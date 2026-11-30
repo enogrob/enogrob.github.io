@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="4.3.4">Jekyll</generator><link href="https://enogrob.github.io/feed.xml" rel="self" type="application/atom+xml" /><link href="https://enogrob.github.io/" rel="alternate" type="text/html" /><updated>2026-11-06T15:08:32+00:00</updated><id>https://enogrob.github.io/feed.xml</id><title type="html">enogrob - Roberto Nogueira’s blog</title><subtitle>Software/Telecommunications Engineer</subtitle><entry xml:lang="en"><title type="html">AI — The Illusion of Infinite Creation</title><link href="https://enogrob.github.io/philosophy/ai-native/society/2026/10/14/ai-the-illusion-of-infinite-creation.html" rel="alternate" type="text/html" title="AI — The Illusion of Infinite Creation" /><published>2026-10-14T09:00:00+00:00</published><updated>2026-10-14T09:00:00+00:00</updated><id>https://enogrob.github.io/philosophy/ai-native/society/2026/10/14/ai-the-illusion-of-infinite-creation</id><content type="html" xml:base="https://enogrob.github.io/philosophy/ai-native/society/2026/10/14/ai-the-illusion-of-infinite-creation.html"><![CDATA[<link rel="stylesheet" href="/assets/css/rich-visual.css" />
+<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="4.3.4">Jekyll</generator><link href="https://enogrob.github.io/feed.xml" rel="self" type="application/atom+xml" /><link href="https://enogrob.github.io/" rel="alternate" type="text/html" /><updated>2026-11-30T22:20:50+00:00</updated><id>https://enogrob.github.io/feed.xml</id><title type="html">enogrob - Roberto Nogueira’s blog</title><subtitle>Software/Telecommunications Engineer</subtitle><entry xml:lang="en"><title type="html">AI — The Illusion of Infinite Creation</title><link href="https://enogrob.github.io/philosophy/ai-native/society/2026/10/14/ai-the-illusion-of-infinite-creation.html" rel="alternate" type="text/html" title="AI — The Illusion of Infinite Creation" /><published>2026-10-14T09:00:00+00:00</published><updated>2026-10-14T09:00:00+00:00</updated><id>https://enogrob.github.io/philosophy/ai-native/society/2026/10/14/ai-the-illusion-of-infinite-creation</id><content type="html" xml:base="https://enogrob.github.io/philosophy/ai-native/society/2026/10/14/ai-the-illusion-of-infinite-creation.html"><![CDATA[<link rel="stylesheet" href="/assets/css/rich-visual.css" />
 
 <link rel="stylesheet" href="/assets/css/semantic-blocks.css" />
 
@@ -2365,7 +2365,879 @@ flowchart TD
   <li><a href="https://www.jcf.org/works/titles/the-hero-with-a-thousand-faces">Joseph Campbell, <em>The Hero with a Thousand Faces</em></a> and <a href="https://mwp.com/product/the-writers-journey-25th-anniversary-edition-mythic-structure-for-writers/">Christopher Vogler, <em>The Writer’s Journey</em></a> — narrative frameworks used only as literary inspiration.</li>
 </ul>
 
-<p><em>Editorial note: The Fool’s Journey and the associations between the Major Arcana and software engineering are original interpretive metaphors. The article does not present AI-Assisted, AI-Driven, and AI-Native as standardized maturity levels.</em></p>]]></content><author><name></name></author><category term="software-engineering" /><category term="ai-native" /><category term="ai-assisted" /><category term="prompting" /><category term="vibe-coding" /><category term="workflows" /><category term="mcp" /><category term="agents" /><category term="skills" /><category term="ai-native" /><category term="evolving-understanding" /><summary type="html"><![CDATA[A developer's map through AI-assisted coding, prompts, vibe coding, tools, agents, skills, and AI-native engineering—told through the Fool's Journey and the evolving nature of understanding.]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="https://enogrob.github.io/assets/images/posts/developers-ai-journey/cover.webp" /><media:content medium="image" url="https://enogrob.github.io/assets/images/posts/developers-ai-journey/cover.webp" xmlns:media="http://search.yahoo.com/mrss/" /></entry><entry><title type="html">From Ericsson Use Cases to AI-Native Systems</title><link href="https://enogrob.github.io/artificial-intelligence/software-engineering/telecom/architecture/2026/10/05/from-ericsson-use-cases-to-ai-native-systems.html" rel="alternate" type="text/html" title="From Ericsson Use Cases to AI-Native Systems" /><published>2026-10-05T15:00:00+00:00</published><updated>2026-10-05T15:00:00+00:00</updated><id>https://enogrob.github.io/artificial-intelligence/software-engineering/telecom/architecture/2026/10/05/from-ericsson-use-cases-to-ai-native-systems</id><content type="html" xml:base="https://enogrob.github.io/artificial-intelligence/software-engineering/telecom/architecture/2026/10/05/from-ericsson-use-cases-to-ai-native-systems.html"><![CDATA[<style>
+<p><em>Editorial note: The Fool’s Journey and the associations between the Major Arcana and software engineering are original interpretive metaphors. The article does not present AI-Assisted, AI-Driven, and AI-Native as standardized maturity levels.</em></p>]]></content><author><name></name></author><category term="software-engineering" /><category term="ai-native" /><category term="ai-assisted" /><category term="prompting" /><category term="vibe-coding" /><category term="workflows" /><category term="mcp" /><category term="agents" /><category term="skills" /><category term="ai-native" /><category term="evolving-understanding" /><summary type="html"><![CDATA[A developer's map through AI-assisted coding, prompts, vibe coding, tools, agents, skills, and AI-native engineering—told through the Fool's Journey and the evolving nature of understanding.]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="https://enogrob.github.io/assets/images/posts/developers-ai-journey/cover.webp" /><media:content medium="image" url="https://enogrob.github.io/assets/images/posts/developers-ai-journey/cover.webp" xmlns:media="http://search.yahoo.com/mrss/" /></entry><entry><title type="html">From Agents to Understanding</title><link href="https://enogrob.github.io/artificial-intelligence/software-engineering/ai-native/2026/10/05/from-agents-to-understanding.html" rel="alternate" type="text/html" title="From Agents to Understanding" /><published>2026-10-05T23:41:00+00:00</published><updated>2026-10-05T23:41:00+00:00</updated><id>https://enogrob.github.io/artificial-intelligence/software-engineering/ai-native/2026/10/05/from-agents-to-understanding</id><content type="html" xml:base="https://enogrob.github.io/artificial-intelligence/software-engineering/ai-native/2026/10/05/from-agents-to-understanding.html"><![CDATA[<p><img src="/assets/images/posts/from-agents-to-understanding/cover.png" alt="From Agents to Understanding — COSMOS, HOLOFLUX, and IOP" /></p>
+
+<blockquote>
+  <p>What if an AI system could describe not only what it should <strong>do</strong>, but what it is trying to <strong>understand</strong>?</p>
+</blockquote>
+
+<p>AI agents are rapidly becoming capable of planning, calling tools, delegating work, maintaining state, inspecting results, and iterating until a task reaches a stopping point.</p>
+
+<p>A simplified agent loop looks like this:</p>
+
+<div class="mermaid-diagram mermaid-diagram--standard">
+
+  <figure class="mermaid-static">
+  <img src="/assets/generated/mermaid/af7a168eeea8be2c925a.svg" alt="Mermaid diagram" loading="lazy" decoding="async" />
+</figure>
+
+</div>
+
+<p>That model is extraordinarily useful. But it is primarily organized around <strong>action</strong>.</p>
+
+<p>There is another question worth exploring:</p>
+
+<blockquote>
+  <p>What would an AI-native architecture look like if <strong>understanding itself became a first-class computational object</strong>?</p>
+</blockquote>
+
+<p>Not understanding hidden inside model weights. Not understanding implied by a final paragraph. But understanding that can be structured, traced, questioned, projected, revised, and acted upon.</p>
+
+<p>This is the territory explored by <strong>HOLOFLUX</strong>, <strong>IOP</strong>, and <strong>COSMOS</strong>.</p>
+
+<h2 id="1-from-execution-to-inquiry">1. From execution to inquiry</h2>
+
+<p>A conventional agent can be represented conceptually as:</p>
+
+<div class="language-ruby highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">agent</span> <span class="ss">:researcher</span> <span class="k">do</span>
+  <span class="n">goal</span> <span class="ss">:answer_question</span>
+
+  <span class="n">plan</span>
+  <span class="n">select_tool</span>
+  <span class="n">execute</span>
+  <span class="n">evaluate</span>
+  <span class="n">repeat</span>
+<span class="k">end</span>
+</code></pre></div></div>
+
+<p>Its central question is:</p>
+
+<blockquote>
+  <p>What should I do next?</p>
+</blockquote>
+
+<p>An inquiry-oriented system introduces another question before action:</p>
+
+<blockquote>
+  <p>What is actually happening here?</p>
+</blockquote>
+
+<div class="language-ruby highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">intent</span> <span class="ss">:understand</span> <span class="k">do</span>
+  <span class="n">observe</span> <span class="ss">:what_is</span>
+
+  <span class="n">expose</span> <span class="ss">:assumptions</span>
+  <span class="n">expose</span> <span class="ss">:contradictions</span>
+
+  <span class="n">preserve</span> <span class="ss">:unknowns</span>
+  <span class="n">preserve</span> <span class="ss">:uncertainty</span>
+
+  <span class="n">allow</span> <span class="ss">:insight</span>
+
+  <span class="n">act_from</span> <span class="ss">:understanding</span>
+<span class="k">end</span>
+</code></pre></div></div>
+
+<p>The movement becomes:</p>
+
+<div class="mermaid-diagram mermaid-diagram--standard">
+
+  <figure class="mermaid-static">
+  <img src="/assets/generated/mermaid/87e317af4de4845b1136.svg" alt="Mermaid diagram" loading="lazy" decoding="async" />
+</figure>
+
+</div>
+
+<p>Action remains important. It is simply no longer the only organizing principle.</p>
+
+<h2 id="2-the-missing-epistemic-layer">2. The missing epistemic layer</h2>
+
+<p>Consider concepts that frequently become mixed together inside AI-generated answers:</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>Reference
+Source
+Source Passage
+Observation
+Claim
+Evidence
+Hypothesis
+Contradiction
+Uncertainty
+Understanding
+</code></pre></div></div>
+
+<p>They are related, but they are not interchangeable:</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>Citation ≠ Source
+Source ≠ Evidence
+Evidence ≠ Claim
+Claim ≠ Understanding
+Operational Success ≠ Epistemic Acceptance
+</code></pre></div></div>
+
+<p>A model successfully retrieving a document does not establish the claims contained in that document. A source asserting something does not automatically turn the assertion into evidence. A generated explanation does not automatically become understanding.</p>
+
+<p>What if those distinctions became part of the runtime?</p>
+
+<h2 id="3-a-practical-case-the-grebennikov-inquiry">3. A practical case: the Grebennikov inquiry</h2>
+
+<p>Viktor S. Grebennikov was an entomologist and naturalist whose book <em>My World</em> includes a chapter describing what he called the <strong>Cavity Structural Effect (CSE)</strong> and extraordinary claims involving antigravitational phenomena.</p>
+
+<p>The purpose of using this case is <strong>not</strong> to assert that antigravity was demonstrated. It is useful precisely because it forces an inquiry system to keep source, observation, interpretation, evidence, contradiction, and unknowns separate.</p>
+
+<p><img src="/assets/images/posts/from-agents-to-understanding/grebennikov-inquiry.png" alt="The Grebennikov Inquiry — source, claim, evidence, replication, contradiction and unknowns" /></p>
+
+<p>A weak summarization pipeline can collapse the semantic layers into something like:</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>Grebennikov discovered an antigravity effect associated with insect structures.
+</code></pre></div></div>
+
+<p>An inquiry-oriented representation keeps the distinctions visible:</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>Grebennikov reported observation X.
+Grebennikov interpreted X as effect Y.
+He proposed mechanism Z.
+Independent confirmation is a separate question.
+Alternative explanations remain possible.
+The claim cannot be treated as established merely because it appears in the primary source.
+</code></pre></div></div>
+
+<h2 id="4-starting-with-intent">4. Starting with intent</h2>
+
+<p>Instead of beginning with:</p>
+
+<div class="language-ruby highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">task</span> <span class="ss">:summarize_grebennikov</span>
+</code></pre></div></div>
+
+<p>we can begin with:</p>
+
+<div class="language-ruby highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">intent</span> <span class="ss">:understand_antigravity_claim</span>
+</code></pre></div></div>
+
+<p>A task such as <code class="language-plaintext highlighter-rouge">summarize</code> already specifies an output. An intent such as <code class="language-plaintext highlighter-rouge">understand</code> defines a purpose while leaving the conclusion open.</p>
+
+<div class="language-ruby highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">intent</span> <span class="ss">:understand_antigravity_claim</span> <span class="k">do</span>
+  <span class="n">preserve</span> <span class="ss">:unknown</span>
+  <span class="n">avoid</span> <span class="ss">:premature_conclusion</span>
+  <span class="n">avoid</span> <span class="ss">:confusing_claim_with_evidence</span>
+<span class="k">end</span>
+</code></pre></div></div>
+
+<p>The system has not been asked to prove Grebennikov correct or wrong. It has been asked to understand what can actually be concluded.</p>
+
+<h2 id="5-context-is-more-than-a-prompt">5. Context is more than a prompt</h2>
+
+<div class="language-ruby highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">context</span> <span class="k">do</span>
+  <span class="kp">include</span> <span class="ss">:grebennikov_primary_source</span>
+  <span class="kp">include</span> <span class="ss">:reported_observations</span>
+  <span class="kp">include</span> <span class="ss">:known_physics</span>
+  <span class="kp">include</span> <span class="ss">:independent_sources</span>
+  <span class="kp">include</span> <span class="ss">:replication_history</span>
+<span class="k">end</span>
+</code></pre></div></div>
+
+<p>Context can itself have structure:</p>
+
+<div class="mermaid-diagram mermaid-diagram--standard">
+
+  <figure class="mermaid-static">
+  <img src="/assets/generated/mermaid/1341b203a527ea134072.svg" alt="Mermaid diagram" loading="lazy" decoding="async" />
+</figure>
+
+</div>
+
+<p>The primary source can become an explicit object:</p>
+
+<div class="language-ruby highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">reference</span> <span class="ss">:grebennikov_primary_source</span> <span class="k">do</span>
+  <span class="n">author</span> <span class="s2">"Viktor S. Grebennikov"</span>
+  <span class="n">work</span> <span class="s2">"My World"</span>
+  <span class="n">chapter</span> <span class="mi">5</span>
+  <span class="n">title</span> <span class="s2">"The Natural Phenomena of AntiGravitation and Invisibility in Insects due to the Grebennikov Cavity Structure Effect"</span>
+  <span class="n">source_type</span> <span class="ss">:book_chapter</span>
+  <span class="n">language</span> <span class="ss">:english_translation</span>
+  <span class="n">url</span> <span class="s2">"https://geomagnetics.org/sitebuildercontent/sitebuilderfiles/myworldbyviktorgrebennikovfinpdf.pdf"</span>
+<span class="k">end</span>
+</code></pre></div></div>
+
+<p>The reference is now part of the semantic model rather than merely an item in a bibliography.</p>
+
+<h2 id="6-epistemic-policies">6. Epistemic policies</h2>
+
+<p>Before asking the system to investigate anything, we can describe the rules under which knowledge may be constructed:</p>
+
+<div class="language-ruby highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">policies</span> <span class="k">do</span>
+  <span class="n">distinguish</span> <span class="ss">:observation</span><span class="p">,</span> <span class="ss">:claim</span>
+  <span class="n">distinguish</span> <span class="ss">:claim</span><span class="p">,</span> <span class="ss">:evidence</span>
+  <span class="n">distinguish</span> <span class="ss">:source</span><span class="p">,</span> <span class="ss">:evidence</span>
+  <span class="n">distinguish</span> <span class="ss">:hypothesis</span><span class="p">,</span> <span class="ss">:demonstrated_mechanism</span>
+
+  <span class="n">preserve</span> <span class="ss">:provenance</span>
+  <span class="n">preserve</span> <span class="ss">:contradiction</span>
+  <span class="n">preserve</span> <span class="ss">:uncertainty</span>
+  <span class="n">preserve</span> <span class="ss">:unknown</span>
+<span class="k">end</span>
+</code></pre></div></div>
+
+<p>These are not merely security guardrails. They are <strong>epistemic guardrails</strong>.</p>
+
+<div class="language-ruby highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">policy</span> <span class="ss">:claim_acceptance</span> <span class="k">do</span>
+  <span class="nb">require</span> <span class="ss">:supporting_evidence</span>
+  <span class="n">preserve</span> <span class="ss">:contradictory_evidence</span>
+  <span class="n">preserve</span> <span class="ss">:source_identity</span>
+  <span class="n">prohibit</span> <span class="ss">:source_as_evidence_by_default</span>
+<span class="k">end</span>
+</code></pre></div></div>
+
+<h2 id="7-holoflux-making-the-semantic-field-explicit">7. HOLOFLUX: making the semantic field explicit</h2>
+
+<p>A compact formulation is:</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>HOLOFLUX = Meaning + Explication
+</code></pre></div></div>
+
+<p>Applied to the Grebennikov case:</p>
+
+<div class="language-ruby highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">holoflux</span> <span class="ss">:grebennikov_field</span> <span class="k">do</span>
+
+  <span class="n">source</span> <span class="ss">:grebennikov_my_world</span> <span class="k">do</span>
+    <span class="n">reference</span> <span class="ss">:grebennikov_primary_source</span>
+    <span class="n">author</span> <span class="s2">"Viktor S. Grebennikov"</span>
+    <span class="n">chapter</span> <span class="mi">5</span>
+  <span class="k">end</span>
+
+  <span class="n">observation</span> <span class="ss">:o1</span> <span class="k">do</span>
+    <span class="n">statement</span> <span class="s2">"Certain insect structures were reported as having unusual microscopic geometries."</span>
+    <span class="n">provenance</span> <span class="k">do</span>
+      <span class="n">source</span> <span class="ss">:grebennikov_my_world</span>
+      <span class="n">location</span> <span class="ss">:chapter_5</span>
+    <span class="k">end</span>
+  <span class="k">end</span>
+
+  <span class="n">claim</span> <span class="ss">:c1</span> <span class="k">do</span>
+    <span class="n">statement</span> <span class="s2">"Cavity structures produce a distinct physical effect."</span>
+    <span class="n">asserted_by</span> <span class="ss">:grebennikov</span>
+    <span class="n">provenance</span> <span class="k">do</span>
+      <span class="n">source</span> <span class="ss">:grebennikov_my_world</span>
+      <span class="n">location</span> <span class="ss">:chapter_5</span>
+    <span class="k">end</span>
+  <span class="k">end</span>
+
+  <span class="n">claim</span> <span class="ss">:c2</span> <span class="k">do</span>
+    <span class="n">statement</span> <span class="s2">"The proposed effect can produce antigravitational behavior."</span>
+    <span class="n">asserted_by</span> <span class="ss">:grebennikov</span>
+    <span class="n">depends_on</span> <span class="ss">:c1</span>
+    <span class="n">provenance</span> <span class="k">do</span>
+      <span class="n">source</span> <span class="ss">:grebennikov_my_world</span>
+      <span class="n">location</span> <span class="ss">:chapter_5</span>
+    <span class="k">end</span>
+  <span class="k">end</span>
+
+  <span class="n">evidence</span> <span class="ss">:e1</span> <span class="k">do</span>
+    <span class="n">supports</span> <span class="ss">:c2</span>
+    <span class="n">status</span> <span class="ss">:insufficient</span>
+    <span class="n">provenance</span> <span class="k">do</span>
+      <span class="n">source</span> <span class="ss">:grebennikov_my_world</span>
+      <span class="n">kind</span> <span class="ss">:reported_experience</span>
+    <span class="k">end</span>
+  <span class="k">end</span>
+
+  <span class="n">unknown</span> <span class="ss">:u1</span> <span class="k">do</span>
+    <span class="n">asks</span> <span class="s2">"Is there an independently reproducible anomalous force?"</span>
+  <span class="k">end</span>
+
+  <span class="n">unknown</span> <span class="ss">:u2</span> <span class="k">do</span>
+    <span class="n">asks</span> <span class="s2">"Can the reported phenomenon be experimentally distinguished from known physical effects?"</span>
+  <span class="k">end</span>
+
+  <span class="n">uncertainty</span> <span class="ss">:high</span>
+<span class="k">end</span>
+</code></pre></div></div>
+
+<p>The prose has become a <strong>semantic field</strong> that can be inspected without collapsing observation, claim, evidence, unknown, and uncertainty into one statement.</p>
+
+<h2 id="8-iop-inquiry-without-a-predetermined-conclusion">8. IOP: inquiry without a predetermined conclusion</h2>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>IOP = Intent + Understanding
+</code></pre></div></div>
+
+<p>Intent here does not mean <code class="language-plaintext highlighter-rouge">produce answer X</code>. It defines the mode of inquiry.</p>
+
+<div class="language-ruby highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">inquiry</span> <span class="ss">:antigravity_claim</span> <span class="k">do</span>
+  <span class="n">observe</span> <span class="ss">:reported_phenomena</span>
+  <span class="n">observe</span> <span class="ss">:measurement_quality</span>
+  <span class="n">observe</span> <span class="ss">:replication_status</span>
+  <span class="n">observe</span> <span class="ss">:alternative_explanations</span>
+
+  <span class="n">preserve</span> <span class="ss">:unknown</span>
+
+  <span class="n">do_not_assume</span> <span class="ss">:claim_is_true</span>
+  <span class="n">do_not_assume</span> <span class="ss">:claim_is_false</span>
+
+  <span class="n">ask</span> <span class="s2">"What is actually demonstrated?"</span>
+  <span class="n">ask</span> <span class="s2">"What remains interpretation?"</span>
+  <span class="n">ask</span> <span class="s2">"What observation could discriminate between competing explanations?"</span>
+<span class="k">end</span>
+</code></pre></div></div>
+
+<p>The conclusion does not need to be forced.</p>
+
+<h2 id="9-allow-not-produce">9. <code class="language-plaintext highlighter-rouge">allow</code>, not <code class="language-plaintext highlighter-rouge">produce</code></h2>
+
+<div class="language-ruby highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">produce</span> <span class="ss">:insight</span>
+</code></pre></div></div>
+
+<p>implies that insight is mechanically generated from a command. An inquiry-oriented DSL can instead say:</p>
+
+<div class="language-ruby highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">emergence</span> <span class="ss">:insight</span> <span class="k">do</span>
+  <span class="n">conditions</span> <span class="ss">:attention</span><span class="p">,</span>
+             <span class="ss">:observation</span><span class="p">,</span>
+             <span class="ss">:sufficient_context</span>
+  <span class="n">commanded</span> <span class="kp">false</span>
+<span class="k">end</span>
+</code></pre></div></div>
+
+<p>or:</p>
+
+<div class="language-ruby highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">inquiry</span> <span class="ss">:understand</span> <span class="k">do</span>
+  <span class="n">observe</span> <span class="ss">:what_is</span>
+  <span class="n">preserve</span> <span class="ss">:contradiction</span>
+  <span class="n">preserve</span> <span class="ss">:unknown</span>
+  <span class="n">remain_with</span> <span class="ss">:question</span>
+  <span class="n">allow</span> <span class="ss">:insight</span>
+<span class="k">end</span>
+</code></pre></div></div>
+
+<p>This introduces an important distinction:</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>cause ≠ condition ≠ emergence
+</code></pre></div></div>
+
+<h2 id="10-understanding-is-not-the-output">10. Understanding is not the output</h2>
+
+<p>Suppose the inquiry reaches this state:</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>The primary source reports an antigravity interpretation of an alleged phenomenon.
+The existence of the source establishes that the claim was made.
+It does not by itself establish that the proposed physical mechanism is valid.
+Independent reproducibility therefore remains a central unresolved question.
+</code></pre></div></div>
+
+<p>That understanding can produce several outputs.</p>
+
+<p><img src="/assets/images/posts/from-agents-to-understanding/understanding-projections.png" alt="Understanding is not the output — one semantic field, multiple projections" /></p>
+
+<div class="mermaid-diagram mermaid-diagram--standard">
+
+  <figure class="mermaid-static">
+  <img src="/assets/generated/mermaid/9e74fca1f1304bebee9d.svg" alt="Mermaid diagram" loading="lazy" decoding="async" />
+</figure>
+
+</div>
+
+<p>The outputs are <strong>projections</strong>. They are not the understanding itself.</p>
+
+<h2 id="11-cosmos-as-the-orchestration-layer">11. COSMOS as the orchestration layer</h2>
+
+<p>COSMOS coordinates the whole:</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>COSMOS = Orchestration of the Whole
+</code></pre></div></div>
+
+<p><img src="/assets/images/posts/from-agents-to-understanding/cosmos-orchestration.png" alt="COSMOS orchestrates the whole — intent-driven AI-native architecture" /></p>
+
+<div class="language-ruby highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">cosmos</span> <span class="ss">:grebennikov_inquiry</span> <span class="k">do</span>
+
+  <span class="n">reference</span> <span class="ss">:primary_source</span> <span class="k">do</span>
+    <span class="n">author</span> <span class="s2">"Viktor S. Grebennikov"</span>
+    <span class="n">work</span> <span class="s2">"My World"</span>
+    <span class="n">chapter</span> <span class="mi">5</span>
+    <span class="n">title</span> <span class="s2">"The Natural Phenomena of AntiGravitation and Invisibility in Insects due to the Grebennikov Cavity Structure Effect"</span>
+    <span class="n">source_type</span> <span class="ss">:book_chapter</span>
+    <span class="n">language</span> <span class="ss">:english_translation</span>
+    <span class="n">url</span> <span class="s2">"https://geomagnetics.org/sitebuildercontent/sitebuilderfiles/myworldbyviktorgrebennikovfinpdf.pdf"</span>
+  <span class="k">end</span>
+
+  <span class="n">intent</span> <span class="ss">:understand_antigravity_claim</span> <span class="k">do</span>
+    <span class="n">preserve</span> <span class="ss">:unknown</span>
+    <span class="n">avoid</span> <span class="ss">:premature_conclusion</span>
+    <span class="n">avoid</span> <span class="ss">:confusing_claim_with_evidence</span>
+  <span class="k">end</span>
+
+  <span class="n">context</span> <span class="k">do</span>
+    <span class="kp">include</span> <span class="n">reference</span><span class="p">(</span><span class="ss">:primary_source</span><span class="p">)</span>
+    <span class="kp">include</span> <span class="ss">:reported_observations</span>
+    <span class="kp">include</span> <span class="ss">:known_physics</span>
+    <span class="kp">include</span> <span class="ss">:independent_sources</span>
+    <span class="kp">include</span> <span class="ss">:replication_history</span>
+  <span class="k">end</span>
+
+  <span class="n">policies</span> <span class="k">do</span>
+    <span class="n">distinguish</span> <span class="ss">:observation</span><span class="p">,</span> <span class="ss">:claim</span>
+    <span class="n">distinguish</span> <span class="ss">:claim</span><span class="p">,</span> <span class="ss">:evidence</span>
+    <span class="n">distinguish</span> <span class="ss">:source</span><span class="p">,</span> <span class="ss">:evidence</span>
+    <span class="n">distinguish</span> <span class="ss">:hypothesis</span><span class="p">,</span> <span class="ss">:demonstrated_mechanism</span>
+
+    <span class="n">preserve</span> <span class="ss">:provenance</span>
+    <span class="n">preserve</span> <span class="ss">:contradiction</span>
+    <span class="n">preserve</span> <span class="ss">:uncertainty</span>
+  <span class="k">end</span>
+
+  <span class="n">capabilities</span> <span class="k">do</span>
+    <span class="n">use</span> <span class="ss">:retrieval</span>
+    <span class="n">use</span> <span class="ss">:source_validation</span>
+    <span class="n">use</span> <span class="ss">:holoflux</span>
+    <span class="n">use</span> <span class="ss">:iop</span>
+    <span class="n">use</span> <span class="ss">:diagram_generation</span>
+  <span class="k">end</span>
+
+  <span class="n">orchestrate</span> <span class="k">do</span>
+    <span class="n">acquire</span> <span class="ss">:sources</span>
+
+    <span class="n">delegate</span> <span class="ss">:semantic_explication</span><span class="p">,</span>
+             <span class="ss">to: :holoflux</span>
+
+    <span class="n">delegate</span> <span class="ss">:inquiry</span><span class="p">,</span>
+             <span class="ss">to: :iop</span>
+
+    <span class="n">integrate</span> <span class="ss">:understanding</span>
+  <span class="k">end</span>
+
+  <span class="n">project</span> <span class="k">do</span>
+    <span class="n">as</span> <span class="ss">:dsl</span>
+    <span class="n">as</span> <span class="ss">:mermaid</span>
+    <span class="n">as</span> <span class="ss">:epistemic_report</span>
+  <span class="k">end</span>
+<span class="k">end</span>
+</code></pre></div></div>
+
+<p>The DSL describes:</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>Intent
+Context
+Policies
+Capabilities
+Orchestration
+Understanding
+Projection
+</code></pre></div></div>
+
+<p>It describes the <strong>epistemic architecture of the system</strong>.</p>
+
+<h2 id="12-from-dsl-to-mermaid">12. From DSL to Mermaid</h2>
+
+<p>Because the semantic model is explicit, it can also be projected as a diagram:</p>
+
+<div class="mermaid-diagram mermaid-diagram--standard">
+
+  <figure class="mermaid-static">
+  <img src="/assets/generated/mermaid/a08a095a2929383f085a.svg" alt="Mermaid diagram" loading="lazy" decoding="async" />
+</figure>
+
+</div>
+
+<p>The important part is not the visual alone. The diagram and the textual explanation come from the same semantic structure.</p>
+
+<h2 id="13-implicate-and-explicate">13. Implicate and explicate</h2>
+
+<p>The architecture suggests an analogy with David Bohm’s distinction between <strong>implicate</strong> and <strong>explicate</strong> order. This is a conceptual analogy, not a claim that the runtime implements Bohm’s physical theory.</p>
+
+<p>A text contains more possible meaning than any one representation of it. Relationships, tensions, assumptions, interpretations, perspectives, and unanswered questions remain partially <strong>enfolded</strong>.</p>
+
+<div class="mermaid-diagram mermaid-diagram--standard">
+
+  <figure class="mermaid-static">
+  <img src="/assets/generated/mermaid/58107d715e2c07b2f667.svg" alt="Mermaid diagram" loading="lazy" decoding="async" />
+</figure>
+
+</div>
+
+<p>A DSL can then be seen as one explicit projection:</p>
+
+<p>The resulting semantic field can then be projected as a DSL, diagram, narrative, or behavior without confusing any one projection with the whole.</p>
+
+<p>The DSL is therefore not the implicate order itself. It is an <strong>explication</strong> of part of it.</p>
+
+<h2 id="14-from-documentation-to-executable-architecture">14. From documentation to executable architecture</h2>
+
+<p>At first, this DSL can serve as architectural documentation. The more interesting possibility is that it eventually becomes executable.</p>
+
+<div class="language-ruby highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">cosmos</span> <span class="ss">:research_system</span> <span class="k">do</span>
+  <span class="n">intent</span> <span class="ss">:understand_article</span>
+
+  <span class="n">policies</span> <span class="k">do</span>
+    <span class="n">preserve</span> <span class="ss">:unknown</span>
+    <span class="n">preserve</span> <span class="ss">:provenance</span>
+  <span class="k">end</span>
+
+  <span class="n">capabilities</span> <span class="k">do</span>
+    <span class="n">use</span> <span class="ss">:retrieval</span>
+    <span class="n">use</span> <span class="ss">:holoflux</span>
+    <span class="n">use</span> <span class="ss">:iop</span>
+  <span class="k">end</span>
+<span class="k">end</span>
+</code></pre></div></div>
+
+<p>A runtime could resolve <code class="language-plaintext highlighter-rouge">use :retrieval</code> into search, RAG, vector storage, an MCP server, a knowledge graph, or an agent. COSMOS deals with <strong>capabilities</strong>; the runtime deals with implementation.</p>
+
+<h2 id="15-agent-behavior-can-become-part-of-the-dsl">15. Agent behavior can become part of the DSL</h2>
+
+<div class="language-ruby highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">agent</span> <span class="ss">:researcher</span> <span class="k">do</span>
+  <span class="n">behavior</span> <span class="ss">:investigate_claim</span> <span class="k">do</span>
+    <span class="n">receive</span> <span class="ss">:claim</span>
+    <span class="n">retrieve</span> <span class="ss">:sources</span>
+    <span class="n">preserve</span> <span class="ss">:provenance</span>
+
+    <span class="n">distinguish</span> <span class="ss">:source</span><span class="p">,</span>
+                <span class="ss">:evidence</span><span class="p">,</span>
+                <span class="ss">:claim</span>
+
+    <span class="n">detect</span> <span class="ss">:contradictions</span>
+    <span class="n">assess</span> <span class="ss">:uncertainty</span>
+
+    <span class="nb">open</span> <span class="ss">:inquiry</span><span class="p">,</span>
+         <span class="ss">when: :unknown_remains</span>
+
+    <span class="n">emit</span> <span class="ss">:understanding</span>
+  <span class="k">end</span>
+<span class="k">end</span>
+</code></pre></div></div>
+
+<p>That leads to a richer model of computation:</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>Entity
+= Meaning
++ State
++ Behavior
++ Relations
++ Transitions
++ Constraints
++ Emergence
+</code></pre></div></div>
+
+<p>and a richer AI-native system:</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>Intent
++ Context
++ Semantic Field
++ Behavior
++ Inquiry
++ Understanding
++ Projection
+</code></pre></div></div>
+
+<h2 id="16-from-agentic-systems-to-inquiry-oriented-systems">16. From agentic systems to inquiry-oriented systems</h2>
+
+<h3 id="chatbot">Chatbot</h3>
+
+<div class="mermaid-diagram mermaid-diagram--standard">
+
+  <figure class="mermaid-static">
+  <img src="/assets/generated/mermaid/88ddb3466dbdeed1acce.svg" alt="Mermaid diagram" loading="lazy" decoding="async" />
+</figure>
+
+</div>
+
+<h3 id="agent">Agent</h3>
+
+<div class="mermaid-diagram mermaid-diagram--standard">
+
+  <figure class="mermaid-static">
+  <img src="/assets/generated/mermaid/0d0bf2d273a9feb295d3.svg" alt="Mermaid diagram" loading="lazy" decoding="async" />
+</figure>
+
+</div>
+
+<h3 id="inquiry-oriented-ai-native-system">Inquiry-Oriented AI-Native System</h3>
+
+<div class="mermaid-diagram mermaid-diagram--standard">
+
+  <figure class="mermaid-static">
+  <img src="/assets/generated/mermaid/87e317af4de4845b1136.svg" alt="Mermaid diagram" loading="lazy" decoding="async" />
+</figure>
+
+</div>
+
+<p>This does not make conventional agents obsolete. It adds another layer.</p>
+
+<p>The agent asks:</p>
+
+<blockquote>
+  <p>What should I do next?</p>
+</blockquote>
+
+<p>The epistemic runtime can also ask:</p>
+
+<blockquote>
+  <p>What do we actually know?</p>
+</blockquote>
+
+<blockquote>
+  <p>Why do we think we know it?</p>
+</blockquote>
+
+<blockquote>
+  <p>What contradicts it?</p>
+</blockquote>
+
+<blockquote>
+  <p>What remains unknown?</p>
+</blockquote>
+
+<blockquote>
+  <p>What conclusion is justified?</p>
+</blockquote>
+
+<h2 id="17-a-krishnamurti-inspired-semantics-of-inquiry">17. A Krishnamurti-inspired semantics of inquiry</h2>
+
+<p>The language of IOP draws inspiration from concepts often explored by J. Krishnamurti:</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>observation
+conditioning
+conflict
+attention
+ending
+insight
+intelligence
+</code></pre></div></div>
+
+<p>The purpose is not to turn those concepts into a deterministic algorithm. Instead, they suggest another vocabulary for computational inquiry:</p>
+
+<div class="language-ruby highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">intent</span> <span class="ss">:understand</span> <span class="k">do</span>
+  <span class="ow">not</span> <span class="ss">:control</span>
+  <span class="ow">not</span> <span class="ss">:premature_conclusion</span>
+
+  <span class="n">observe</span> <span class="ss">:what_is</span>
+  <span class="n">preserve</span> <span class="ss">:unknown</span>
+  <span class="n">remain_with</span> <span class="ss">:question</span>
+
+  <span class="n">allow</span> <span class="ss">:insight</span>
+<span class="k">end</span>
+</code></pre></div></div>
+
+<p>The distinction between <code class="language-plaintext highlighter-rouge">produce :insight</code> and <code class="language-plaintext highlighter-rouge">allow :insight</code> is intentional. The first describes command. The second describes conditions under which something may emerge.</p>
+
+<h2 id="18-what-the-grebennikov-example-reveals">18. What the Grebennikov example reveals</h2>
+
+<p>The antigravity case is useful precisely because it prevents the system from taking an easy path.</p>
+
+<p>An AI could simply say:</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>Grebennikov discovered antigravity.
+</code></pre></div></div>
+
+<p>or jump to the opposite shortcut:</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>The claim is false.
+</code></pre></div></div>
+
+<p>An inquiry-oriented architecture should resist both shortcuts when the available semantic field does not justify them.</p>
+
+<div class="mermaid-diagram mermaid-diagram--standard">
+
+  <figure class="mermaid-static">
+  <img src="/assets/generated/mermaid/f469a02885eab068edbb.svg" alt="Mermaid diagram" loading="lazy" decoding="async" />
+</figure>
+
+</div>
+
+<p>Its strength is not that it produces a stronger opinion. Its strength is that it preserves the difference between:</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>known
+claimed
+supported
+contradicted
+uncertain
+unknown
+</code></pre></div></div>
+
+<h2 id="19-cosmos-holoflux-and-iop">19. COSMOS, HOLOFLUX, and IOP</h2>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>HOLOFLUX
+Meaning + Explication
+
+IOP
+Intent + Understanding
+
+COSMOS
+Orchestration of the Whole
+</code></pre></div></div>
+
+<p>Together:</p>
+
+<div class="mermaid-diagram mermaid-diagram--standard">
+
+  <figure class="mermaid-static">
+  <img src="/assets/generated/mermaid/342e55b2f7a0831a5bc4.svg" alt="Mermaid diagram" loading="lazy" decoding="async" />
+</figure>
+
+</div>
+
+<h2 id="20-toward-an-executable-cosmos-dsl">20. Toward an executable COSMOS DSL</h2>
+
+<div class="language-ruby highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">cosmos</span> <span class="ss">:research_system</span> <span class="k">do</span>
+  <span class="n">intent</span> <span class="ss">:understand</span>
+
+  <span class="n">context</span> <span class="k">do</span>
+    <span class="n">source</span> <span class="ss">:primary_document</span>
+  <span class="k">end</span>
+
+  <span class="n">policies</span> <span class="k">do</span>
+    <span class="n">preserve</span> <span class="ss">:provenance</span>
+    <span class="n">preserve</span> <span class="ss">:unknown</span>
+    <span class="n">preserve</span> <span class="ss">:contradiction</span>
+  <span class="k">end</span>
+
+  <span class="n">capabilities</span> <span class="k">do</span>
+    <span class="n">use</span> <span class="ss">:retrieval</span>
+    <span class="n">use</span> <span class="ss">:holoflux</span>
+    <span class="n">use</span> <span class="ss">:iop</span>
+  <span class="k">end</span>
+
+  <span class="n">orchestrate</span> <span class="k">do</span>
+    <span class="n">integrate</span> <span class="ss">:understanding</span>
+  <span class="k">end</span>
+
+  <span class="n">project</span> <span class="k">do</span>
+    <span class="n">as</span> <span class="ss">:article</span>
+    <span class="n">as</span> <span class="ss">:diagram</span>
+    <span class="n">as</span> <span class="ss">:agent_behavior</span>
+  <span class="k">end</span>
+<span class="k">end</span>
+</code></pre></div></div>
+
+<p>The DSL would no longer merely describe a workflow. It would describe <strong>what kind of cognitive system should exist</strong>. The runtime would determine how to instantiate it.</p>
+
+<h2 id="21-the-larger-shift">21. The larger shift</h2>
+
+<p>Software abstractions have repeatedly moved upward:</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>Machine Instructions
+       ↓
+Procedural Programming
+       ↓
+Object-Oriented Programming
+       ↓
+Distributed Systems
+       ↓
+Cloud-Native Systems
+       ↓
+Agentic Systems
+</code></pre></div></div>
+
+<p>AI-native software may require another set of first-class concepts:</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>Intent
+Meaning
+Context
+Evidence
+Uncertainty
+Inquiry
+Understanding
+</code></pre></div></div>
+
+<p>Perhaps the important transition is not merely:</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>software → agents
+</code></pre></div></div>
+
+<p>but:</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>execution → inquiry
+</code></pre></div></div>
+
+<p>and eventually:</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>opaque reasoning → explicit understanding
+</code></pre></div></div>
+
+<h2 id="conclusion">Conclusion</h2>
+
+<p>AI agents already know how to act. Increasingly, they know how to choose tools, delegate work, maintain context, inspect results, and continue autonomously.</p>
+
+<p>The next architectural question may be different.</p>
+
+<p>Can an AI-native system make explicit:</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>what was observed
+what was claimed
+where it came from
+what supports it
+what contradicts it
+what remains uncertain
+what remains unknown
+what can actually be understood
+</code></pre></div></div>
+
+<p>If so, the fundamental loop changes:</p>
+
+<div class="mermaid-diagram mermaid-diagram--standard">
+
+  <figure class="mermaid-static">
+  <img src="/assets/generated/mermaid/5e0336de87951dd642dd.svg" alt="Mermaid diagram" loading="lazy" decoding="async" />
+</figure>
+
+</div>
+
+<p>becomes:</p>
+
+<p>The system no longer asks only:</p>
+
+<blockquote>
+  <p>What should I do next?</p>
+</blockquote>
+
+<p>It can also ask:</p>
+
+<blockquote>
+  <p>What is actually happening?</p>
+</blockquote>
+
+<blockquote>
+  <p>What do I know?</p>
+</blockquote>
+
+<blockquote>
+  <p>What don’t I know?</p>
+</blockquote>
+
+<blockquote>
+  <p>And what do I truly understand?</p>
+</blockquote>
+
+<p>That is where <strong>HOLOFLUX</strong>, <strong>IOP</strong>, and <strong>COSMOS</strong> begin to converge — not merely into another agent framework, but into an architecture for <strong>AI-native understanding</strong>.</p>
+
+<h2 id="core-formulas">Core formulas</h2>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>HOLOFLUX = Meaning + Explication
+IOP = Intent + Understanding
+COSMOS = Orchestration of the Whole
+</code></pre></div></div>
+
+<div class="mermaid-diagram mermaid-diagram--standard">
+
+  <figure class="mermaid-static">
+  <img src="/assets/generated/mermaid/49118dfdf5f63b0e779a.svg" alt="Mermaid diagram" loading="lazy" decoding="async" />
+</figure>
+
+</div>
+
+<h2 id="references">References</h2>
+
+<ul>
+  <li><strong>Grebennikov, Viktor S. — <em>My World</em>, Chapter 5.</strong> English translation of “The Natural Phenomena of AntiGravitation and Invisibility in Insects due to the Grebennikov Cavity Structure Effect (CSE).” Used here as a primary source for Grebennikov’s claims, not as independent confirmation. <a href="https://geomagnetics.org/sitebuildercontent/sitebuilderfiles/myworldbyviktorgrebennikovfinpdf.pdf">https://geomagnetics.org/sitebuildercontent/sitebuilderfiles/myworldbyviktorgrebennikovfinpdf.pdf</a></li>
+  <li><strong>OpenAI — Agents documentation.</strong> Contemporary reference for agent loops, tools, handoffs, guardrails, state, and orchestration. <a href="https://developers.openai.com/api/docs/guides/agents">https://developers.openai.com/api/docs/guides/agents</a></li>
+  <li><strong>David Bohm.</strong> The implicate/explicate order is used here as a conceptual analogy, not as a claim that HOLOFLUX implements Bohm’s physical theory. <a href="https://www.davidbohm.net/">https://www.davidbohm.net/</a></li>
+  <li><strong>J. Krishnamurti.</strong> Observation, conditioning, attention, conflict, ending, and insight inform the inquiry vocabulary used here as conceptual inspiration rather than deterministic formalization. <a href="https://www.jkrishnamurti.org/">https://www.jkrishnamurti.org/</a></li>
+</ul>
+
+<h2 id="related-concepts">Related concepts</h2>
+
+<ul>
+  <li><strong>HOLOFLUX</strong> — Meaning + Explication</li>
+  <li><strong>IOP</strong> — Intent + Understanding</li>
+  <li><strong>COSMOS</strong> — Intent-driven orchestration of knowledge, meaning, intelligence, and creation</li>
+  <li><strong>IMPLICATE</strong> — Enfolded semantic order from which explicit representations can emerge</li>
+  <li><strong>FACTORIES</strong> — Engines of explication that transform structured meaning and intent into explicit, communicable digital media</li>
+</ul>]]></content><author><name></name></author><category term="artificial-intelligence" /><category term="software-engineering" /><category term="ai-native" /><category term="COSMOS" /><category term="HOLOFLUX" /><category term="IOP" /><category term="DSL" /><category term="agents" /><category term="inquiry" /><category term="epistemic-runtime" /><category term="Grebennikov" /><category term="AI-native" /><summary type="html"><![CDATA[]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="https://enogrob.github.io/assets/images/posts/from-agents-to-understanding/cover.png" /><media:content medium="image" url="https://enogrob.github.io/assets/images/posts/from-agents-to-understanding/cover.png" xmlns:media="http://search.yahoo.com/mrss/" /></entry><entry><title type="html">From Ericsson Use Cases to AI-Native Systems</title><link href="https://enogrob.github.io/artificial-intelligence/software-engineering/telecom/architecture/2026/10/05/from-ericsson-use-cases-to-ai-native-systems.html" rel="alternate" type="text/html" title="From Ericsson Use Cases to AI-Native Systems" /><published>2026-10-05T15:00:00+00:00</published><updated>2026-10-05T15:00:00+00:00</updated><id>https://enogrob.github.io/artificial-intelligence/software-engineering/telecom/architecture/2026/10/05/from-ericsson-use-cases-to-ai-native-systems</id><content type="html" xml:base="https://enogrob.github.io/artificial-intelligence/software-engineering/telecom/architecture/2026/10/05/from-ericsson-use-cases-to-ai-native-systems.html"><![CDATA[<style>
 .mermaid-diagram img,
 .mermaid-diagram svg {
   display: block;
@@ -3677,7 +4549,713 @@ meaning
   <li><a href="https://content.edgarcayce.org/about-us/blog/blog-posts/our-research-into-cayce-s-hall-of-records/">Edgar Cayce’s A.R.E. — Research into Cayce’s “Hall of Records”</a></li>
   <li><a href="https://edgarcayce.org/wp-content/uploads/2025/07/Egypt-at-the-Time-of-Ra-Ta-FINAL.pdf">Edgar Cayce’s A.R.E. — Egypt 10,500 B.C. and the Hall of Records</a></li>
   <li><a href="https://enogrob.github.io/knowledge-management/symbolism/visual-learning/2026/09/14/the-secret-of-the-sphinx.html">The Secret of the Sphinx — Cosmic Cycles and a Legacy for Future Humanity</a></li>
-</ul>]]></content><author><name></name></author><category term="knowledge-management" /><category term="symbolism" /><category term="visual-learning" /><category term="egypt" /><category term="pyramids" /><category term="sphinx" /><category term="osireion" /><category term="hawara" /><category term="megaliths" /><category term="deep-time" /><category term="archaeology" /><category term="symbolism" /><summary type="html"><![CDATA[A journey beneath the visible Egypt: from confirmed voids inside the Great Pyramid to the Osireion, Hawara's Labyrinth, deep time and the question of why monumental architecture was built to endure.]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="https://enogrob.github.io/assets/images/posts/beyond-the-sphinx-architecture-for-deep-time/cover.webp" /><media:content medium="image" url="https://enogrob.github.io/assets/images/posts/beyond-the-sphinx-architecture-for-deep-time/cover.webp" xmlns:media="http://search.yahoo.com/mrss/" /></entry><entry><title type="html">AI Across the SDLC · Part 01 — Discovery &amp;amp; Product Planning</title><link href="https://enogrob.github.io/artificial-intelligence/software-engineering/github-copilot/sdlc/2026/09/30/ai-across-the-sdlc-part-01-discovery-product-planning.html" rel="alternate" type="text/html" title="AI Across the SDLC · Part 01 — Discovery &amp;amp; Product Planning" /><published>2026-09-30T00:00:00+00:00</published><updated>2026-09-30T00:00:00+00:00</updated><id>https://enogrob.github.io/artificial-intelligence/software-engineering/github-copilot/sdlc/2026/09/30/ai-across-the-sdlc-part-01-discovery-product-planning</id><content type="html" xml:base="https://enogrob.github.io/artificial-intelligence/software-engineering/github-copilot/sdlc/2026/09/30/ai-across-the-sdlc-part-01-discovery-product-planning.html"><![CDATA[<p><img src="/assets/images/posts/ai-across-sdlc-part-01-discovery-product-planning/cover.webp" alt="AI Across the SDLC Part 01 cover showing Discovery and Product Planning for CaseFlow." style="width:100%;height:auto;object-fit:contain;" /></p>
+</ul>]]></content><author><name></name></author><category term="knowledge-management" /><category term="symbolism" /><category term="visual-learning" /><category term="egypt" /><category term="pyramids" /><category term="sphinx" /><category term="osireion" /><category term="hawara" /><category term="megaliths" /><category term="deep-time" /><category term="archaeology" /><category term="symbolism" /><summary type="html"><![CDATA[A journey beneath the visible Egypt: from confirmed voids inside the Great Pyramid to the Osireion, Hawara's Labyrinth, deep time and the question of why monumental architecture was built to endure.]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="https://enogrob.github.io/assets/images/posts/beyond-the-sphinx-architecture-for-deep-time/cover.webp" /><media:content medium="image" url="https://enogrob.github.io/assets/images/posts/beyond-the-sphinx-architecture-for-deep-time/cover.webp" xmlns:media="http://search.yahoo.com/mrss/" /></entry><entry><title type="html">Below Intent: The Semantic Infrastructure of Agentic Software Engineering</title><link href="https://enogrob.github.io/artificial-intelligence/software-engineering/architecture/ruby/2026/10/01/below-intent-semantic-infrastructure.html" rel="alternate" type="text/html" title="Below Intent: The Semantic Infrastructure of Agentic Software Engineering" /><published>2026-10-01T00:00:00+00:00</published><updated>2026-10-01T00:00:00+00:00</updated><id>https://enogrob.github.io/artificial-intelligence/software-engineering/architecture/ruby/2026/10/01/below-intent-semantic-infrastructure</id><content type="html" xml:base="https://enogrob.github.io/artificial-intelligence/software-engineering/architecture/ruby/2026/10/01/below-intent-semantic-infrastructure.html"><![CDATA[<figure class="post-figure" style="margin:1.5rem 0;">
+  <img src="/assets/images/posts/below-intent-semantic-infrastructure/cover.webp" alt="Below Intent — human intent flows into product intent, program semantics, runtime evidence, and the software development lifecycle" loading="eager" style="width:100%;height:auto;display:block;object-fit:contain;" />
+  <figcaption>Below intent: the semantic infrastructure that lets agents move from product meaning to program structure, runtime evidence, and back again.</figcaption>
+</figure>
+
+<blockquote>
+  <p><strong>The next problem is not generating more code. It is maintaining semantic continuity from human intent to production evidence across a lifecycle increasingly executed by agents.</strong></p>
+</blockquote>
+
+<p>AI is moving upward toward human intent.</p>
+
+<p>Increasingly, the starting point is not a file, a function, or even a programming language. It is a description of what should exist, what should change, what constraints matter, and what outcome is expected.</p>
+
+<p>Agents can translate that intent into architecture, code, tests, configuration, deployment changes, and operational actions.</p>
+
+<p>But that shift creates a less obvious problem underneath the interface:</p>
+
+<blockquote>
+  <p><strong>Meaning still has to survive the translation.</strong></p>
+</blockquote>
+
+<p>A requirement must remain connected to the evidence that justified it. An architectural decision must remain connected to the trade-offs behind it. Code must remain connected to the intent it implements. Tests must remain connected to the behavior they verify. Deployment and runtime evidence must remain connected to the changes that produced them.</p>
+
+<p>Once agents begin participating across that entire lifecycle, source code alone is no longer enough context.</p>
+
+<p>The engineering system needs a semantic layer that preserves:</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>why something exists
+what it means
+what constrains it
+what implements it
+what verifies it
+what happened when it ran
+what we learned afterward
+</code></pre></div></div>
+
+<p>That leads to the question behind this post:</p>
+
+<blockquote>
+  <p><strong>What semantic infrastructure must exist underneath AI so agents can understand, verify, and operate software reliably?</strong></p>
+</blockquote>
+
+<h2 id="contents">Contents</h2>
+
+<ol>
+  <li><a href="#the-abstraction-moved-up">The abstraction moved up</a></li>
+  <li><a href="#below-intent-semantics-still-matter">Below intent, semantics still matter</a></li>
+  <li><a href="#the-sdlc-is-the-real-test">The SDLC is the real test</a></li>
+  <li><a href="#semantic-continuity">Semantic continuity</a></li>
+  <li><a href="#from-source-code-to-a-program-database">From source code to a program database</a></li>
+  <li><a href="#rubys-paradox-expressiveness-and-inspectability">Ruby’s paradox: expressiveness and inspectability</a></li>
+  <li><a href="#a-dsl-should-compile-into-behavior-and-understanding">A DSL should compile into behavior and understanding</a></li>
+  <li><a href="#one-declaration-many-projections">One declaration, many projections</a></li>
+  <li><a href="#from-program-database-to-engineering-semantic-graph">From program database to engineering semantic graph</a></li>
+  <li><a href="#runtime-observability-becomes-an-agent-interface">Runtime observability becomes an agent interface</a></li>
+  <li><a href="#github-copilot-across-the-lifecycle">GitHub Copilot across the lifecycle</a></li>
+  <li><a href="#what-should-an-agentic-engineering-platform-expose">What should an agentic engineering platform expose?</a></li>
+  <li><a href="#the-opportunity-for-ruby">The opportunity for Ruby</a></li>
+  <li><a href="#conclusion">Conclusion</a></li>
+  <li><a href="#references">References</a></li>
+</ol>
+
+<h2 id="the-abstraction-moved-up">The abstraction moved up</h2>
+
+<p>The history of programming is a history of moving the interface upward.</p>
+
+<p>Machine code exposed the machine. Assembly gave names to instructions. Higher-level languages let us describe algorithms and data structures. Frameworks let us speak in the vocabulary of domains.</p>
+
+<p>AI raises that boundary again.</p>
+
+<figure class="mermaid-static">
+  <img src="/assets/generated/mermaid/f0f8dd924d4f38937860.svg" alt="Mermaid diagram" loading="lazy" decoding="async" />
+</figure>
+
+<p>The addition in the middle matters.</p>
+
+<p>If AI is the human-facing abstraction, the system still needs a representation that preserves more than the latest prompt. It needs to preserve <strong>meaning</strong>: why something exists, which constraints apply, which evidence supports it, how it is implemented, what can change it, and what happened when it ran.</p>
+
+<p>Without that layer, AI may generate implementation faster while the engineering system becomes harder to understand as a whole.</p>
+
+<h2 id="below-intent-semantics-still-matter">Below intent, semantics still matter</h2>
+
+<p>It is tempting to conclude that programming languages matter less once agents write more code.</p>
+
+<p>That is only partly true.</p>
+
+<p><a href="https://dashbit.co/blog/evolving-ai-era">José Valim argues</a> that AI may make typing ergonomics less strategically important. But languages still encode semantics, constraints, execution models, locality, and guarantees. Those properties may become <strong>more important</strong>, not less, when humans no longer inspect every generated line.</p>
+
+<p>The design question changes from:</p>
+
+<blockquote>
+  <p>Which language is nicest for a human to type?</p>
+</blockquote>
+
+<p>to:</p>
+
+<blockquote>
+  <p><strong>Which language and runtime expose the strongest combination of meaning, guarantees, inspectability, and observable execution?</strong></p>
+</blockquote>
+
+<p>That is a much richer question.</p>
+
+<p>Ruby, Elixir, Rust, Java, and other languages are not interchangeable token targets. They expose different semantic worlds.</p>
+
+<p>The AI layer may make it cheaper to move between those worlds. It does not erase the consequences of choosing one.</p>
+
+<h2 id="the-sdlc-is-the-real-test">The SDLC is the real test</h2>
+
+<p>A coding agent can survive with repository context.</p>
+
+<p>An <strong>engineering agent</strong> cannot.</p>
+
+<p>Once AI participates across discovery, planning, architecture, implementation, testing, review, release, production, and feedback, source code becomes only one slice of the context it needs.</p>
+
+<figure class="post-figure" style="margin:1.5rem 0;">
+  <img src="/assets/images/posts/below-intent-semantic-infrastructure/semantic-continuity.webp" alt="Semantic Continuity — human intent flows through discovery, architecture, code, verification, deployment, runtime, and feedback" loading="lazy" style="width:100%;height:auto;display:block;object-fit:contain;" />
+  <figcaption>Semantic continuity means preserving meaning as work moves from intent into architecture, code, evidence, deployment, runtime state, and feedback.</figcaption>
+</figure>
+
+<p>Consider the information required at each phase:</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>Discovery       → customer evidence, product intent, constraints
+Planning        → priorities, acceptance criteria, dependencies
+Architecture    → ADRs, boundaries, contracts, trade-offs
+Development     → repository semantics, instructions, implementation context
+Testing         → expected behavior, invariants, edge cases
+Review          → intent, policy, security rules, diff, architecture
+Release         → gates, deployment state, approvals, provenance
+Production      → traces, state, incidents, dependencies, runbooks
+Feedback        → outcomes, failures, customer signals, learning
+</code></pre></div></div>
+
+<p>If every agent reconstructs this independently, the system develops <strong>semantic drift</strong>.</p>
+
+<p>The architecture agent may understand one version of the intent. The coding agent another. The reviewer sees only the diff. The incident agent sees only the logs.</p>
+
+<p>The real problem is not context size.</p>
+
+<p>It is continuity of meaning.</p>
+
+<h2 id="semantic-continuity">Semantic continuity</h2>
+
+<p>The useful unit is not a prompt.</p>
+
+<p>It is a <strong>semantic thread</strong>.</p>
+
+<p>There is a useful philosophical echo here: Krishnamurti repeatedly challenged the tendency to confuse accumulated knowledge with direct perception. In engineering terms, that is a reminder that a semantic model can support understanding without becoming identical to the reality it represents.</p>
+
+<figure class="mermaid-static">
+  <img src="/assets/generated/mermaid/4f49d59fc37d2082639d.svg" alt="Mermaid diagram" loading="lazy" decoding="async" />
+</figure>
+
+<p>The engineering system should be able to answer questions that cross these boundaries:</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>Which requirement caused this code path to exist?
+
+Which ADR justified this dependency?
+
+Which tests verify the policy behind this behavior?
+
+Which release introduced the change?
+
+Which incident produced the feedback that changed the requirement?
+</code></pre></div></div>
+
+<p>Those are not code-completion questions.</p>
+
+<p>They are <strong>system-understanding questions</strong>.</p>
+
+<blockquote>
+  <p><strong>A model can connect fragments, but the map should never be confused with the whole.</strong></p>
+</blockquote>
+
+<h2 id="from-source-code-to-a-program-database">From source code to a program database</h2>
+
+<p>Agentic tooling invites an important shift.</p>
+
+<p>Traditional IDE interfaces are shaped around how humans browse software: files, lines, columns, symbols, “go to definition.” Language servers already know much more than the interface exposes: references, call graphs, types, and sometimes data-flow relationships.</p>
+
+<p>Why make agents hop through files one fragment at a time?</p>
+
+<p>A program database could expose the program as something queryable.</p>
+
+<p>For example:</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>Find every public function that can eventually reach this operation.
+
+Find all execution paths where this value can become nil.
+
+Find all callers that cross this trust boundary.
+
+Find every component whose output eventually reaches this deployment action.
+</code></pre></div></div>
+
+<p>The important shift is:</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>source files
+    ↓
+parsed structure
+    ↓
+semantic relationships
+    ↓
+queryable program model
+</code></pre></div></div>
+
+<p>For humans, “go to definition” is convenient.</p>
+
+<p>For agents, composing structural queries may be more powerful.</p>
+
+<h2 id="rubys-paradox-expressiveness-and-inspectability">Ruby’s paradox: expressiveness and inspectability</h2>
+
+<p>Ruby is especially interesting because the same features that make it expressive can make structural reasoning harder.</p>
+
+<p>Ruby’s history is full of mechanisms that let libraries create beautiful internal languages:</p>
+
+<div class="language-ruby highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">has_many</span> <span class="ss">:orders</span>
+
+<span class="n">before_action</span> <span class="ss">:authenticate_user!</span>
+
+<span class="n">task</span> <span class="ss">deploy: :environment</span>
+
+<span class="n">expect</span><span class="p">(</span><span class="n">result</span><span class="p">).</span><span class="nf">to</span> <span class="n">be_success</span>
+</code></pre></div></div>
+
+<p>That expressiveness is a strength.</p>
+
+<p>But highly dynamic behavior can also create <strong>action at a distance</strong>:</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>monkey patching
+implicit hooks
+runtime rebinding
+method_missing
+open classes
+dynamic dispatch
+</code></pre></div></div>
+
+<p>Locality is important for agentic tooling. If behavior can be changed from far away, even a good program database has more work to do.</p>
+
+<p>So the opportunity for Ruby is not simply:</p>
+
+<blockquote>
+  <p>more metaprogramming.</p>
+</blockquote>
+
+<p>It may be:</p>
+
+<blockquote>
+  <p><strong>expressive metaprogramming backed by an explicit semantic model.</strong></p>
+</blockquote>
+
+<p>Ruby can remain delightful to read while exposing enough structure for agents to reason about what the DSL actually means.</p>
+
+<h2 id="a-dsl-should-compile-into-behavior-and-understanding">A DSL should compile into behavior and understanding</h2>
+
+<p>This is where the previous post’s idea can evolve.</p>
+
+<p>Consider:</p>
+
+<div class="language-ruby highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">agent</span> <span class="ss">:architect</span> <span class="k">do</span>
+  <span class="n">knows</span> <span class="ss">:architecture</span>
+  <span class="n">uses</span> <span class="ss">:github</span>
+  <span class="n">produces</span> <span class="ss">:adr</span>
+<span class="k">end</span>
+</code></pre></div></div>
+
+<p>The naive interpretation is:</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>DSL
+ ↓
+runtime behavior
+</code></pre></div></div>
+
+<p>A more useful AI-native interpretation is:</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>DSL
+ ├── behavior
+ └── understanding
+</code></pre></div></div>
+
+<figure class="post-figure" style="margin:1.5rem 0;">
+  <img src="/assets/images/posts/below-intent-semantic-infrastructure/behavior-and-understanding.webp" alt="Behavior plus Understanding — Ruby DSL connects runtime, agents, tools and policies to semantic model, graph, guarantees and provenance" loading="lazy" style="width:100%;height:auto;display:block;object-fit:contain;" />
+  <figcaption>An AI-native DSL should not only make things happen; it should also expose what exists, why it exists, what constrains it, and how it can be queried.</figcaption>
+</figure>
+
+<figure class="mermaid-static">
+  <img src="/assets/generated/mermaid/22560772c4b4f2642d39.svg" alt="Mermaid diagram" loading="lazy" decoding="async" />
+</figure>
+
+<p>That gives us a principle worth keeping:</p>
+
+<blockquote>
+  <p><strong>A successful AI-native DSL should compile into both behavior and understanding.</strong></p>
+</blockquote>
+
+<h2 id="one-declaration-many-projections">One declaration, many projections</h2>
+
+<p>This also changes the meaning of <strong>one declaration, many projections</strong>.</p>
+
+<p>In the previous post, one Ruby declaration could generate JSON, Markdown, Mermaid, agent profiles, skills, and runtime configuration.</p>
+
+<p>Now add one more target:</p>
+
+<blockquote>
+  <p><strong>a queryable semantic representation of the engineering system itself.</strong></p>
+</blockquote>
+
+<figure class="post-figure" style="margin:1.5rem 0;">
+  <img src="/assets/images/posts/below-intent-semantic-infrastructure/one-declaration-many-projections.webp" alt="One Declaration, Many Projections — a Ruby DSL generates skills, agents, MCP, documentation, diagrams, semantic graph, and runtime bindings" loading="lazy" style="width:100%;height:auto;display:block;object-fit:contain;" />
+  <figcaption>One declaration can become behavior, AI assets, documentation, diagrams, runtime bindings, and a semantic graph that agents can query.</figcaption>
+</figure>
+
+<p>A declaration such as:</p>
+
+<div class="language-ruby highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">agent</span> <span class="ss">:discovery</span> <span class="k">do</span>
+  <span class="n">goal</span> <span class="s2">"Understand the problem"</span>
+
+  <span class="n">knows</span> <span class="ss">:product</span>
+  <span class="n">uses</span> <span class="ss">:github</span>
+  <span class="n">produces</span> <span class="ss">:discovery_report</span>
+
+  <span class="n">policy</span> <span class="k">do</span>
+    <span class="n">distinguish</span> <span class="ss">:evidence</span><span class="p">,</span> <span class="ss">:inference</span><span class="p">,</span> <span class="ss">:unknowns</span>
+  <span class="k">end</span>
+<span class="k">end</span>
+</code></pre></div></div>
+
+<p>could project into:</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>Agent profile
+Skill package
+MCP bindings
+Documentation
+Mermaid diagrams
+Runtime configuration
+Policy declarations
+Semantic graph
+Program queries
+Provenance links
+</code></pre></div></div>
+
+<p>The Ruby source is no longer merely configuration.</p>
+
+<p>It becomes a <strong>semantic authoring surface</strong>.</p>
+
+<h2 id="from-program-database-to-engineering-semantic-graph">From program database to engineering semantic graph</h2>
+
+<p>A program database is necessary, but an agent that spans the SDLC needs something larger.</p>
+
+<p>It must connect program structure to the history and intent around the program.</p>
+
+<figure class="post-figure" style="margin:1.5rem 0;">
+  <img src="/assets/images/posts/below-intent-semantic-infrastructure/engineering-semantic-graph.webp" alt="The Engineering Semantic Graph — requirement, ADR, code, test, policy, deploy, incident, and feedback linked through a continuous semantic thread" loading="lazy" style="width:100%;height:auto;display:block;object-fit:contain;" />
+  <figcaption>The program is only one layer of the engineering graph. Intent, architecture, verification, deployment, incidents, and feedback carry equally important semantics.</figcaption>
+</figure>
+
+<p>The graph might connect:</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>Requirement
+   ↓
+ADR
+   ↓
+Code
+   ↓
+Tests
+   ↓
+Policy
+   ↓
+Deploy
+   ↓
+Incident
+   ↓
+Feedback
+</code></pre></div></div>
+
+<p>But the useful representation is not merely chronological.</p>
+
+<p>It should preserve relationships such as:</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>Requirement R-17
+  ├── justified by interview evidence E-3
+  ├── shaped by ADR-12
+  ├── implemented by component C-8
+  ├── verified by tests T-4 and T-5
+  ├── constrained by policy P-2
+  ├── deployed in release 142
+  ├── implicated in incident INC-42
+  └── revised after feedback F-9
+</code></pre></div></div>
+
+<p>That is closer to an <strong>engineering semantic graph</strong> than a source-code database.</p>
+
+<blockquote>
+  <p><strong>A semantic graph can improve legibility without claiming completeness. Knowledge helps us see relationships; it does not exhaust reality.</strong></p>
+</blockquote>
+
+<p>It gives different agents different projections of the same underlying meaning.</p>
+
+<figure class="mermaid-static">
+  <img src="/assets/generated/mermaid/3970823e48356dd2a318.svg" alt="Mermaid diagram" loading="lazy" decoding="async" />
+</figure>
+
+<h2 id="runtime-observability-becomes-an-agent-interface">Runtime observability becomes an agent interface</h2>
+
+<p>Debuggers are interfaces designed around human attention.</p>
+
+<p>We set a breakpoint, stop the world, inspect variables, step, inspect again.</p>
+
+<p>Agents do not have the same limitation.</p>
+
+<p>They can collect traces, correlate signals, issue structural queries, and compare state across many processes or requests.</p>
+
+<p>That suggests a different future interface:</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>runtime state
+    ↓
+query
+    ↓
+correlation
+    ↓
+hypothesis
+    ↓
+verification
+</code></pre></div></div>
+
+<p>The BEAM is an example of a runtime already rich in introspectable concepts: processes, supervisors, sockets, ETS tables, applications, and message queues.</p>
+
+<p>That does not make Elixir automatically “the AI language.”</p>
+
+<p>It demonstrates a property that may become strategically important:</p>
+
+<blockquote>
+  <p><strong>runtime state as a first-class, queryable interface for agents.</strong></p>
+</blockquote>
+
+<p>The same question applies to Ruby, Rails, JVM systems, containers, Kubernetes, queues, databases, and observability platforms.</p>
+
+<p>How much of the running system can an agent inspect safely and structurally rather than infer from a pile of logs?</p>
+
+<blockquote>
+  <p><strong>What we know, what is happening, and what we think it means should remain distinct.</strong></p>
+</blockquote>
+
+<p>That distinction matters especially in agentic systems, where retrieved knowledge, live evidence, and model inference can easily collapse into one another if the architecture does not keep them explicit.</p>
+
+<h2 id="github-copilot-across-the-lifecycle">GitHub Copilot across the lifecycle</h2>
+
+<p>This is where the discussion becomes concrete.</p>
+
+<p>GitHub Copilot is no longer a single autocomplete surface.</p>
+
+<p>GitHub documents Agent Skills as reusable task-specific packages that can work with the Copilot cloud agent, code review, Copilot CLI, the GitHub Copilot app, and agent mode in Visual Studio Code. Copilot code review can also use relevant Skills and MCP servers to bring repository and external context into a review.</p>
+
+<p>Copilot CLI exposes another set of primitives: custom agents, MCP servers, hooks, skills, custom instructions, and persistent repository memory.</p>
+
+<p>Those mechanisms are powerful, but they also reveal the architectural problem.</p>
+
+<p>Each surface needs a different slice of meaning:</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>Discovery agent      → product evidence
+Planning agent       → priorities and constraints
+Architecture agent   → system boundaries and ADRs
+Coding agent         → repository semantics
+Review agent         → intent + policy + diff + architecture
+Release agent        → gates + provenance
+Operations agent     → runtime state + runbooks + incidents
+</code></pre></div></div>
+
+<p>If every surface receives an independently assembled context packet, the system works—but the same semantics are encoded repeatedly.</p>
+
+<p>A shared semantic model changes that.</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>                    Engineering Semantic Model
+                              │
+          ┌───────────────────┼───────────────────┐
+          ▼                   ▼                   ▼
+     Product view        Program view        Runtime view
+          │                   │                   │
+   discovery/planning    coding/review      release/operations
+          │                   │                   │
+          └───────────────────┼───────────────────┘
+                              ▼
+                    Different Copilot surfaces
+</code></pre></div></div>
+
+<p>The AI asset is no longer the source of truth.</p>
+
+<p>The AI asset becomes a <strong>projection of the source of truth</strong>.</p>
+
+<p>That distinction is important.</p>
+
+<h2 id="what-should-an-agentic-engineering-platform-expose">What should an agentic engineering platform expose?</h2>
+
+<p>The pieces now separate into clearer layers.</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>SEMANTICS
+  product intent · architecture · program model · lifecycle relationships
+
+KNOWLEDGE
+  RAG · docs · ADRs · runbooks · history
+
+CAPABILITIES
+  Skills · custom agents
+
+ACCESS
+  MCP · tools · APIs
+
+CONTROL
+  instructions · policies · hooks · approvals
+
+EXECUTION SURFACES
+  IDE agent mode · Copilot CLI · Copilot app/cloud agent · code review
+
+EVIDENCE
+  tests · traces · deployments · incidents · feedback
+</code></pre></div></div>
+
+<p>The mistake would be to call all of these “AI assets.”</p>
+
+<p>They are not equivalent.</p>
+
+<p>A Skill tells an agent <strong>how to perform a task</strong>.</p>
+
+<p>MCP gives it <strong>access to tools and external systems</strong>.</p>
+
+<p>RAG retrieves <strong>knowledge</strong>.</p>
+
+<p>A program database exposes <strong>program structure</strong>.</p>
+
+<p>Runtime observability exposes <strong>live execution state</strong>.</p>
+
+<p>An engineering semantic graph connects those layers to <strong>why the system exists and how it evolved</strong>.</p>
+
+<p>That is the deeper infrastructure.</p>
+
+<h2 id="the-opportunity-for-ruby">The opportunity for Ruby</h2>
+
+<p>This brings us back to Ruby.</p>
+
+<p>Ruby does not need to win because agents find its syntax easy to generate.</p>
+
+<p>That would be a weak and temporary advantage.</p>
+
+<p>Its more interesting opportunity is architectural.</p>
+
+<p>Ruby has an unusually rich tradition of turning complicated machinery into domain language:</p>
+
+<div class="language-ruby highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">has_many</span> <span class="ss">:orders</span>
+
+<span class="n">describe</span> <span class="no">Order</span> <span class="k">do</span>
+  <span class="n">it</span> <span class="p">{</span> <span class="n">is_expected</span><span class="p">.</span><span class="nf">to</span> <span class="n">be_valid</span> <span class="p">}</span>
+<span class="k">end</span>
+
+<span class="n">task</span> <span class="ss">deploy: :environment</span>
+</code></pre></div></div>
+
+<p>The AI era creates a new domain vocabulary:</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>Agent
+Skill
+Knowledge
+Tool
+Policy
+Evidence
+Handoff
+Flow
+Runtime
+Incident
+Feedback
+</code></pre></div></div>
+
+<p>Ruby can express that vocabulary elegantly.</p>
+
+<p>But the next step is crucial.</p>
+
+<p>The DSL should not hide the system behind magic. It should create an explicit model that both humans and agents can inspect.</p>
+
+<p>Something like:</p>
+
+<div class="language-ruby highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">engineering_system</span> <span class="ss">:caseflow</span> <span class="k">do</span>
+  <span class="n">requirement</span> <span class="ss">:sla_escalation</span> <span class="k">do</span>
+    <span class="n">evidence</span> <span class="ss">:customer_interviews</span><span class="p">,</span> <span class="ss">:support_ticket_4312</span>
+    <span class="n">constrained_by</span> <span class="ss">:notification_policy</span>
+  <span class="k">end</span>
+
+  <span class="n">architecture</span> <span class="ss">:notifications</span> <span class="k">do</span>
+    <span class="n">decided_by</span> <span class="ss">:adr_003</span>
+    <span class="n">implements</span> <span class="ss">:sla_escalation</span>
+  <span class="k">end</span>
+
+  <span class="n">verification</span> <span class="ss">:sla_request_specs</span> <span class="k">do</span>
+    <span class="n">verifies</span> <span class="ss">:sla_escalation</span>
+  <span class="k">end</span>
+
+  <span class="n">production</span> <span class="ss">:caseflow_api</span> <span class="k">do</span>
+    <span class="n">exposes</span> <span class="ss">:traces</span><span class="p">,</span> <span class="ss">:deployments</span><span class="p">,</span> <span class="ss">:incidents</span>
+  <span class="k">end</span>
+<span class="k">end</span>
+</code></pre></div></div>
+
+<p>That could generate behavior.</p>
+
+<p>It could also answer:</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>Why does this feature exist?
+
+Which evidence justified it?
+
+Which ADR shaped it?
+
+Which tests verify it?
+
+Which policy constrains it?
+
+Which deployment introduced it?
+
+Which incidents changed our understanding of it?
+</code></pre></div></div>
+
+<p>That is the possibility I find most interesting:</p>
+
+<blockquote>
+  <p><strong>Ruby as a semantic compiler for software engineering intent.</strong></p>
+</blockquote>
+
+<p>Not merely a runtime language.</p>
+
+<p>Not merely a pleasant DSL.</p>
+
+<p>A language that turns intent into both executable behavior and queryable understanding.</p>
+
+<h2 id="conclusion">Conclusion</h2>
+
+<p>The abstraction is moving upward.</p>
+
+<p>Humans increasingly describe intent.</p>
+
+<p>Agents increasingly translate that intent into implementation.</p>
+
+<p>But that movement creates a new responsibility underneath AI.</p>
+
+<p>We need systems that preserve what the implementation means.</p>
+
+<p>Program databases and runtime observability point toward better interfaces for coding agents.</p>
+
+<p>The SDLC expands the problem further: agents need product intent, architecture, code semantics, policy, verification evidence, deployment history, runtime state, incidents, and feedback to remain connected.</p>
+
+<p>GitHub Copilot’s expanding surfaces make this problem visible in practice. Skills, custom agents, MCP, hooks, code review, CLI, and cloud execution can all benefit from shared semantics rather than isolated context reconstruction.</p>
+
+<p>And Ruby gives us an intriguing mechanism for expressing that shared model.</p>
+
+<p>As AI moves closer to human intent, software engineering needs an equally strong semantic layer underneath it.</p>
+
+<p>That layer must preserve why a system exists, how it is structured, what constrains it, what verifies it, and what happens when it runs.</p>
+
+<p>Programming languages, program databases, runtime observability, engineering knowledge, and agent infrastructure may increasingly become different projections of that same semantic system.</p>
+
+<p>The future language-design question may therefore be neither:</p>
+
+<blockquote>
+  <p>Which language is fastest?</p>
+</blockquote>
+
+<p>nor:</p>
+
+<blockquote>
+  <p>Which language is easiest for AI to write?</p>
+</blockquote>
+
+<p>It may be:</p>
+
+<blockquote>
+  <p><strong>Which language and engineering platform let humans and agents understand, verify, query, and observe the systems they create together?</strong></p>
+</blockquote>
+
+<p>The challenge is no longer simply to make agents capable of producing software.</p>
+
+<blockquote>
+  <p><strong>It is to make software itself legible to the humans and agents responsible for it.</strong></p>
+</blockquote>
+
+<p>And perhaps the most important requirement for an AI-native engineering system is surprisingly simple:</p>
+
+<blockquote>
+  <p><strong>It should produce both behavior and understanding.</strong></p>
+</blockquote>
+
+<p>Seen in retrospect, this post identifies the semantic layer before giving it a complete architecture.</p>
+
+<h2 id="support-material">Support material</h2>
+
+<p>The companion package contains the Mermaid sources, the concept map, example semantic queries, and a small Ruby sketch of an engineering semantic model.</p>
+
+<p><strong><a href="/assets/downloads/below-intent-semantic-infrastructure-support.zip">Download the support package</a></strong></p>
+
+<h2 id="references">References</h2>
+
+<ul>
+  <li>GitHub Docs — <a href="https://docs.github.com/en/copilot/concepts/agents/code-review">About GitHub Copilot code review</a></li>
+  <li>GitHub Docs — <a href="https://docs.github.com/en/copilot/how-tos/copilot-on-github/customize-copilot/customize-cloud-agent/add-skills">Adding agent skills for GitHub Copilot</a></li>
+  <li>GitHub Docs — <a href="https://docs.github.com/en/copilot/concepts/agents/copilot-cli/about-copilot-cli">About GitHub Copilot CLI</a></li>
+  <li>GitHub Docs — <a href="https://docs.github.com/en/copilot/reference/copilot-cli-reference/cli-command-reference">GitHub Copilot CLI command reference</a></li>
+  <li>GitHub Docs — <a href="https://docs.github.com/en/copilot/how-tos/copilot-sdk/features/mcp">Using MCP servers with the GitHub Copilot SDK</a></li>
+  <li>Previous post — <a href="https://enogrob.github.io/ruby/rails/artificial-intelligence/software-engineering/2026/09/29/pencils-down-intent-up.html">Pencils Down, Intent Up</a></li>
+  <li>Previous post — <a href="https://enogrob.github.io/ruby/artificial-intelligence/software-engineering/architecture/2026/09/30/ruby-in-the-age-of-ai.html">Ruby in the Age of AI</a></li>
+  <li>Previous post — <a href="https://enogrob.github.io/artificial-intelligence/software-engineering/github-copilot/sdlc/2026/09/29/ai-across-the-sdlc-with-github-copilot.html">AI Across the SDLC with GitHub Copilot</a></li>
+  <li>José Valim — <a href="https://dashbit.co/blog/evolving-ai-era">Evolving programming languages in the AI era</a></li>
+</ul>]]></content><author><name></name></author><category term="artificial-intelligence" /><category term="software-engineering" /><category term="architecture" /><category term="ruby" /><category term="agentic-ai" /><category term="ruby" /><category term="dsl" /><category term="github-copilot" /><category term="sdlc" /><category term="semantic-model" /><category term="program-database" /><category term="observability" /><category term="mcp" /><category term="rag" /><summary type="html"><![CDATA[Below intent: the semantic infrastructure that lets agents move from product meaning to program structure, runtime evidence, and back again.]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="https://enogrob.github.io/assets/images/posts/below-intent-semantic-infrastructure/cover.webp" /><media:content medium="image" url="https://enogrob.github.io/assets/images/posts/below-intent-semantic-infrastructure/cover.webp" xmlns:media="http://search.yahoo.com/mrss/" /></entry><entry><title type="html">AI Across the SDLC · Part 01 — Discovery &amp;amp; Product Planning</title><link href="https://enogrob.github.io/artificial-intelligence/software-engineering/github-copilot/sdlc/2026/09/30/ai-across-the-sdlc-part-01-discovery-product-planning.html" rel="alternate" type="text/html" title="AI Across the SDLC · Part 01 — Discovery &amp;amp; Product Planning" /><published>2026-09-30T00:00:00+00:00</published><updated>2026-09-30T00:00:00+00:00</updated><id>https://enogrob.github.io/artificial-intelligence/software-engineering/github-copilot/sdlc/2026/09/30/ai-across-the-sdlc-part-01-discovery-product-planning</id><content type="html" xml:base="https://enogrob.github.io/artificial-intelligence/software-engineering/github-copilot/sdlc/2026/09/30/ai-across-the-sdlc-part-01-discovery-product-planning.html"><![CDATA[<p><img src="/assets/images/posts/ai-across-sdlc-part-01-discovery-product-planning/cover.webp" alt="AI Across the SDLC Part 01 cover showing Discovery and Product Planning for CaseFlow." style="width:100%;height:auto;object-fit:contain;" /></p>
 
 <blockquote>
   <p><strong>Before AI helps us build better software, it should help us understand what should be built — and why.</strong></p>
@@ -4455,812 +6033,4 @@ Runtime / hardware
     <p><strong>José Valim — <em>Evolving programming languages in the AI era</em></strong><br />
 <a href="https://dashbit.co/blog/evolving-ai-era">https://dashbit.co/blog/evolving-ai-era</a></p>
   </li>
-</ul>]]></content><author><name></name></author><category term="ruby" /><category term="rails" /><category term="artificial-intelligence" /><category term="software-engineering" /><category term="ruby" /><category term="ruby-on-rails" /><category term="ai" /><category term="agents" /><category term="dhh" /><category term="omarchy" /><category term="jruby" /><category term="spinel" /><category term="elixir" /><category term="software-engineering" /><summary type="html"><![CDATA[DHH's 'pencils down' moment at Rails World points to a deeper shift: AI is becoming the abstraction closest to human intent. What does that mean for Ruby, Rails, JRuby, Spinel, Elixir, and the future of programming?]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="https://enogrob.github.io/assets/images/posts/pencils-down-intent-up/cover.webp" /><media:content medium="image" url="https://enogrob.github.io/assets/images/posts/pencils-down-intent-up/cover.webp" xmlns:media="http://search.yahoo.com/mrss/" /></entry><entry><title type="html">AI Across the SDLC with GitHub Copilot</title><link href="https://enogrob.github.io/artificial-intelligence/software-engineering/github-copilot/sdlc/2026/09/29/ai-across-the-sdlc-with-github-copilot.html" rel="alternate" type="text/html" title="AI Across the SDLC with GitHub Copilot" /><published>2026-09-29T00:00:00+00:00</published><updated>2026-09-29T00:00:00+00:00</updated><id>https://enogrob.github.io/artificial-intelligence/software-engineering/github-copilot/sdlc/2026/09/29/ai-across-the-sdlc-with-github-copilot</id><content type="html" xml:base="https://enogrob.github.io/artificial-intelligence/software-engineering/github-copilot/sdlc/2026/09/29/ai-across-the-sdlc-with-github-copilot.html"><![CDATA[<p><img src="/assets/images/posts/ai-across-sdlc-github-copilot/cover.webp" alt="AI Across the SDLC with GitHub Copilot: products, reusable AI assets, and a continuous software delivery lifecycle." style="width:100%;height:auto;object-fit:contain;" /></p>
-
-<blockquote>
-  <p><strong>AI transformation is not a Copilot button. Applied AI happens inside SDLC activities; transformation happens when those capabilities become reusable, governed, measurable, and connected across the lifecycle.</strong></p>
-</blockquote>
-
-<p>GitHub Copilot began, for many developers, as a faster way to complete a line of code. That mental model is now too small.</p>
-
-<p>The useful unit is no longer only <strong>code generation</strong>. It is the <strong>software-delivery system</strong> around the code: discovery, planning, architecture, implementation, testing, review, release, production, incident response, learning, and the knowledge that connects one cycle to the next.</p>
-
-<p>This article is the introduction to a larger series. The first installment is <a href="../30/ai-across-the-sdlc-part-01-discovery-product-planning.html">AI Across the SDLC · Part 01 — Discovery &amp; Product Planning</a>. The companion infographic maps the lifecycle in ten pages: an overview followed by discovery, sprint planning, architecture, development, testing, review, release, production, and continuous improvement. <a href="/assets/downloads/ai-across-the-sdlc-with-github-copilot-a4.pdf">Download the source infographic</a>.</p>
-
-<p>The central question is:</p>
-
-<p><strong>How do GitHub Copilot products and reusable AI assets fit together when the goal is not merely “use AI while coding,” but apply AI throughout the SDLC and use those applications as building blocks for a broader AI Transformation?</strong></p>
-
-<h2 id="contents">Contents</h2>
-
-<ul>
-  <li><a href="#applied-vs-transformation">Applied AI and AI Transformation are related, but not identical</a></li>
-  <li><a href="#larger-than-editor">The transformation is larger than the editor</a></li>
-  <li><a href="#product-landscape">The GitHub Copilot product landscape</a></li>
-  <li><a href="#hydrafusion">HydraFusion: runtime multi-model orchestration</a></li>
-  <li><a href="#three-things">Three things that must not be confused</a></li>
-  <li><a href="#ecosystem">A practical model of the Copilot ecosystem</a></li>
-  <li><a href="#across-sdlc">Where AI fits across the SDLC</a></li>
-  <li><a href="#assets">What each AI asset actually does</a></li>
-  <li><a href="#rag-mcp">RAG is knowledge; MCP is access</a></li>
-  <li><a href="#local-global">From local customization to organizational capability</a></li>
-  <li><a href="#governance">Hooks, review, and the return of determinism</a></li>
-  <li><a href="#ai-native">From AI-assisted to AI-native</a></li>
-  <li><a href="#roadmap">The series roadmap</a></li>
-  <li><a href="#closing">Closing the loop</a></li>
-  <li><a href="#references">References</a></li>
-</ul>
-
-<h2 id="applied-vs-transformation">Applied AI and AI Transformation are related, but not identical</h2>
-
-<p>The identification of <strong>Skills, Agents, RAG, MCP, Hooks, Instructions, Memory, SDK, and related assets inside SDLC phases</strong> is best understood first as <strong>Applied AI</strong>: concrete uses of AI to improve a planning activity, architecture decision, development task, test workflow, review, deployment, or incident investigation.</p>
-
-<p><strong>AI Transformation</strong> is the larger organizational change that makes those applications repeatable and systemic.</p>
-
-<p>Applied AI asks:</p>
-
-<blockquote>
-  <p><em>Where can AI improve this activity?</em></p>
-</blockquote>
-
-<p>AI Transformation asks:</p>
-
-<blockquote>
-  <p><em>How do we make those capabilities reusable across teams, governed by policy, connected to organizational knowledge, measurable through engineering outcomes, and continuously improved?</em></p>
-</blockquote>
-
-<figure class="mermaid-static">
-  <img src="/assets/generated/mermaid/cdca8fd90d243ab09ae9.svg" alt="Mermaid diagram" loading="lazy" decoding="async" />
-</figure>
-
-<p>This distinction strengthens the model rather than replacing it. The SDLC map describes <strong>where AI is applied</strong>; the transformation model describes <strong>how those applications become an organizational capability</strong>.</p>
-
-<h2 id="larger-than-editor">The transformation is larger than the editor</h2>
-
-<p>The familiar picture of Copilot is a developer inside an IDE asking for code, explanations, tests, or refactors. That remains useful, but the current GitHub Copilot ecosystem extends far beyond that interaction.</p>
-
-<p>Copilot can participate locally in an IDE or terminal, asynchronously in the cloud, in pull-request review, inside a dedicated desktop application, and programmatically through an SDK. GitHub CLI can also start and track Copilot cloud-agent sessions using <code class="language-plaintext highlighter-rouge">gh agent-task</code>, which is distinct from the separate <strong>GitHub Copilot CLI</strong>.</p>
-
-<p>That distinction matters:</p>
-
-<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>GitHub CLI          = gh, the GitHub platform CLI
-GitHub Copilot CLI  = the local agentic Copilot terminal experience
-</code></pre></div></div>
-
-<p>The result is an ecosystem in which the same knowledge, skills, tools, and controls can support different moments of delivery.</p>
-
-<figure class="post-figure">
-  <img src="/assets/images/posts/ai-across-sdlc-github-copilot/copilot-across-sdlc.webp" alt="GitHub Copilot products and AI assets connected across planning, design, development, testing, release, and operations." loading="lazy" style="width:100%;height:auto;object-fit:contain;" />
-  <figcaption>Applied AI appears at individual SDLC activities; AI Transformation connects those uses into a shared delivery capability.</figcaption>
-</figure>
-
-<h2 id="product-landscape">The GitHub Copilot product landscape</h2>
-
-<p>For this series, it is useful to separate <strong>official GitHub Copilot products/surfaces</strong> from reusable assets and from adjacent orchestration concepts.</p>
-
-<table>
-  <thead>
-    <tr>
-      <th>Product or surface</th>
-      <th>What it contributes to the SDLC</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td>**GitHub Copilot in the IDE**</td>
-      <td>Suggestions, Chat, Ask/Plan/Agent workflows, code edits, tests, explanation, repository work</td>
-    </tr>
-    <tr>
-      <td>**GitHub Copilot CLI**</td>
-      <td>Local agentic work from the terminal: inspect, modify, run commands, delegate to subagents, use skills, hooks and MCP</td>
-    </tr>
-    <tr>
-      <td>**GitHub CLI (<code class="language-plaintext highlighter-rouge">gh</code>)**</td>
-      <td>GitHub platform CLI; can start and track **Copilot cloud agent** sessions using <code class="language-plaintext highlighter-rouge">gh agent-task</code></td>
-    </tr>
-    <tr>
-      <td>**GitHub Copilot app**</td>
-      <td>Desktop application for parallel agent workstreams, GitHub issues/PRs, automations, canvases, local repositories and cloud sandboxes</td>
-    </tr>
-    <tr>
-      <td>**GitHub Copilot cloud agent**</td>
-      <td>Asynchronous agent that can research a repository, make changes and create pull requests in cloud environments</td>
-    </tr>
-    <tr>
-      <td>**GitHub Copilot code review**</td>
-      <td>AI-assisted PR review on GitHub and supported development surfaces</td>
-    </tr>
-    <tr>
-      <td>**GitHub Copilot SDK**</td>
-      <td>Programmatic foundation for building custom Copilot-powered applications, agent sessions and integrations</td>
-    </tr>
-    <tr>
-      <td>**GitHub MCP Server / MCP integrations**</td>
-      <td>Connect Copilot-capable clients and agents with GitHub and external tools/data through MCP</td>
-    </tr>
-    <tr>
-      <td>**Project HydraFusion (Research Preview)**</td>
-      <td>Adaptive multi-model runtime orchestration in Copilot CLI; selects Single, Cascade, or Critique workflows</td>
-    </tr>
-    <tr>
-      <td>**GitHub Mobile / GitHub.com entry points**</td>
-      <td>Additional places to start, monitor or interact with cloud-agent work</td>
-    </tr>
-  </tbody>
-</table>
-
-<p>GitHub’s current documentation explicitly describes the <strong>GitHub Copilot app</strong> as built on Copilot CLI and the Copilot SDK, and describes the cloud agent as accessible from GitHub, IDEs, REST API, GitHub CLI, GitHub MCP Server, mobile, and several external work systems.</p>
-
-<h2 id="hydrafusion">HydraFusion: runtime multi-model orchestration</h2>
-
-<p><strong>Project HydraFusion is an official GitHub Copilot research preview for adaptive multi-model runtime orchestration.</strong> GitHub introduced it in September 2026 as a runtime layer that creates an execution plan and can choose among models from multiple providers according to the task.</p>
-
-<p>HydraFusion is currently available through <strong>GitHub Copilot CLI</strong> as an experimental model option. A developer enables experimental features, selects <code class="language-plaintext highlighter-rouge">HydraFusion (Research Preview)</code>, and then interacts with Copilot normally while the orchestration happens behind the scenes.</p>
-
-<p>Its role is different from Skills, Agents, MCP, Hooks, or Instructions. Those are reusable capabilities, context mechanisms, integrations, or controls. HydraFusion sits closer to the <strong>agentic runtime and model-selection layer</strong>.</p>
-
-<p>A useful mental model is:</p>
-
-<div style="max-width:520px; margin:0 auto;">
-
-  <figure class="mermaid-static">
-  <img src="/assets/generated/mermaid/c79f3f1a934a345c9051.svg" alt="Mermaid diagram" loading="lazy" decoding="async" />
-</figure>
-
-</div>
-
-<p>HydraFusion currently selects one of three execution patterns:</p>
-
-<ul>
-  <li><strong>Single</strong> — one selected model solves the task directly.</li>
-  <li><strong>Cascade</strong> — an efficient model drafts first; a quality gate decides whether to accept or escalate to a stronger model.</li>
-  <li><strong>Critique</strong> — one model drafts, an independent read-only critic from another model family reviews, and the drafting model revises once.</li>
-</ul>
-
-<p>The point is not merely model choice. GitHub describes HydraFusion as <strong>runtime orchestration</strong>: it dynamically constructs the workflow expected to meet a quality target while balancing performance, latency, and cost.</p>
-
-<p>For this SDLC series, that makes HydraFusion relevant mainly where substantial agentic work happens—development, debugging, code transformation, testing, investigation, and other tasks in which the runtime can benefit from choosing a compound workflow rather than a single-model response.</p>
-
-<p>Because it is still a <strong>research preview</strong>, the article should not treat its current behavior, availability, model pool, or workflows as fixed production contracts.</p>
-
-<h2 id="three-things">Three things that must not be confused</h2>
-
-<p>A lot of AI adoption becomes confusing because <strong>product surfaces</strong>, <strong>AI assets</strong>, and <strong>organizational knowledge</strong> are mixed together.</p>
-
-<p>They are related, but they are not the same thing.</p>
-
-<style>
-.copilot-ecosystem-categories {
-  --rv-accent: #a7443e;
-  --rv-border: #d8d5d0;
-  --rv-surface: #f7f6f3;
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 1rem;
-  margin: 1.25rem 0 1.75rem;
-  padding: 0;
-  list-style: none;
-}
-
-.copilot-ecosystem-categories li {
-  min-width: 0;
-  padding: 1rem;
-  border: 1px solid var(--rv-border);
-  border-top: 3px solid var(--rv-accent);
-  background: var(--rv-surface);
-}
-
-.copilot-ecosystem-categories h3 {
-  margin: 0 0 .6rem;
-  font-size: 1.05rem;
-}
-
-.copilot-ecosystem-categories p {
-  margin: .45rem 0 0;
-}
-
-@media (max-width: 680px) {
-  .copilot-ecosystem-categories {
-    grid-template-columns: 1fr;
-  }
-}
-</style>
-
-<ul class="copilot-ecosystem-categories" aria-label="Three distinct parts of the Copilot ecosystem">
-  <li>
-    <h3>Product surfaces</h3>
-    <p><strong>Question:</strong> Where does interaction or execution happen?</p>
-    <p><strong>Examples:</strong> IDE, Copilot CLI, GitHub CLI entry points, Copilot app, GitHub.com, cloud-agent APIs, code review, and custom Copilot SDK experiences.</p>
-  </li>
-  <li>
-    <h3>AI assets</h3>
-    <p><strong>Question:</strong> What behavior, capability, or constraint should be reusable?</p>
-    <p><strong>Examples:</strong> Custom instructions, skills, custom agents, hooks, MCP configurations, plugins, prompts, policies, and evaluation routines.</p>
-  </li>
-  <li>
-    <h3>Knowledge and context</h3>
-    <p><strong>Question:</strong> What should the AI know for this task?</p>
-    <p><strong>Examples:</strong> Repository source, architecture documents, ADRs, runbooks, tickets, standards, product and organizational knowledge, Copilot Memory where supported, and retrieved context through RAG.</p>
-  </li>
-</ul>
-
-<figure class="mermaid-static">
-  <img src="/assets/generated/mermaid/9a7b77121ab79b6e6c6a.svg" alt="Mermaid diagram" loading="lazy" decoding="async" />
-</figure>
-
-<p>This separation is one of the foundations of an AI architecture. A team that stores everything in one giant prompt has not created a reusable capability model; it has created a fragile conversation.</p>
-
-<h2 id="ecosystem">A practical model of the Copilot ecosystem</h2>
-
-<p>A useful way to reason about GitHub Copilot is as a set of layers.</p>
-
-<p><strong>Human intent</strong> enters through a product or execution surface. That surface assembles context from the repository, instructions, memory, skills, and available knowledge. Agents reason over the task. MCP can expose tools and external systems. Hooks can introduce deterministic checks or automation at lifecycle points. Tests, code review, CI results, runtime telemetry, and human decisions become evidence.</p>
-
-<p>The result is not simply “AI generated code.”</p>
-
-<p>It is:</p>
-
-<p><strong>Intent → surface → context → reasoning → tools → controls → evidence → learning.</strong></p>
-
-<figure class="post-figure">
-  <img src="/assets/images/posts/ai-across-sdlc-github-copilot/copilot-ecosystem.webp" alt="The GitHub Copilot ecosystem connecting products and reusable AI assets with the software development lifecycle." loading="lazy" style="width:100%;height:auto;object-fit:contain;" />
-  <figcaption>The ecosystem matters more than any one feature: products provide execution surfaces, assets provide reusable capability, and evidence closes the loop.</figcaption>
-</figure>
-
-<p>GitHub’s Copilot CLI customization model currently includes <strong>custom instructions, hooks, skills, custom agents, MCP servers, plugins, and settings</strong>. Copilot Memory provides persistent repository understanding, and the Copilot SDK makes agent sessions and capabilities programmable.</p>
-
-<p>This is a shift from “AI assistant” toward <strong>programmable agentic infrastructure</strong>.</p>
-
-<h2 id="across-sdlc">Where AI fits across the SDLC</h2>
-
-<p>The companion infographic divides the lifecycle into a beginning, a middle, and what happens after release. That framing is useful because it prevents AI from being reduced to implementation.</p>
-
-<figure class="mermaid-static">
-  <img src="/assets/generated/mermaid/669df2f4a17d69f05ce2.svg" alt="Mermaid diagram" loading="lazy" decoding="async" />
-</figure>
-
-<p>A practical mapping looks like this:</p>
-
-<table>
-  <thead>
-    <tr>
-      <th>SDLC phase</th>
-      <th>GitHub/Copilot surfaces</th>
-      <th>Useful AI assets</th>
-      <th>Applied-AI outcome</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td>Discovery &amp; product planning</td>
-      <td>Copilot Chat, GitHub, Copilot app, SDK experiences</td>
-      <td>Instructions, RAG, MCP, skills</td>
-      <td>Themes, requirements, risks, early roadmap</td>
-    </tr>
-    <tr>
-      <td>Sprint planning &amp; backlog shaping</td>
-      <td>GitHub, Copilot app, GitHub CLI, Copilot CLI</td>
-      <td>Skills, agents, instructions, hooks</td>
-      <td>Stories, criteria, dependencies, sprint plan</td>
-    </tr>
-    <tr>
-      <td>Architecture &amp; solution design</td>
-      <td>IDE, Chat, Copilot CLI, SDK apps</td>
-      <td>RAG, skills, MCP, agents, instructions</td>
-      <td>ADRs, diagrams, contracts, trade-off exploration</td>
-    </tr>
-    <tr>
-      <td>Development</td>
-      <td>IDE Copilot, Copilot CLI, Copilot app, cloud agent</td>
-      <td>Instructions, skills, agents, MCP</td>
-      <td>Code, refactors, documentation, delegated implementation</td>
-    </tr>
-    <tr>
-      <td>Testing &amp; quality engineering</td>
-      <td>IDE, Copilot CLI, cloud agent</td>
-      <td>Skills, hooks, RAG, MCP</td>
-      <td>Tests, edge cases, fixtures, failure analysis</td>
-    </tr>
-    <tr>
-      <td>Code review, security &amp; compliance</td>
-      <td>Copilot code review, GitHub.com, IDE, GitHub CLI</td>
-      <td>Instructions, skills, MCP, hooks</td>
-      <td>Review findings, policy context, suggested fixes</td>
-    </tr>
-    <tr>
-      <td>CI/CD, release &amp; deployment</td>
-      <td>GitHub Actions context, GitHub CLI, Copilot CLI, cloud agent, SDK apps</td>
-      <td>Hooks, MCP, skills, agents</td>
-      <td>Workflow authoring, release notes, rollout and rollback assistance</td>
-    </tr>
-    <tr>
-      <td>Production &amp; incident response</td>
-      <td>Copilot CLI, Copilot app, custom SDK apps, agents</td>
-      <td>MCP, RAG, skills, agents, hooks</td>
-      <td>Correlation, runbook retrieval, investigation, guided remediation</td>
-    </tr>
-    <tr>
-      <td>Feedback &amp; continuous improvement</td>
-      <td>GitHub, Copilot app, SDK apps, Chat</td>
-      <td>RAG, memory, agents, skills</td>
-      <td>Learning captured into backlog, docs, playbooks and new assets</td>
-    </tr>
-  </tbody>
-</table>
-
-<p>This table describes <strong>Applied AI</strong>.</p>
-
-<p>When the same assets become shared across repositories, governed at organization or enterprise level, connected to standardized knowledge, and measured against engineering outcomes, the organization begins moving toward <strong>AI Transformation</strong>.</p>
-
-<h2 id="assets">What each AI asset actually does</h2>
-
-<p>The names overlap enough that teams often ask whether they are interchangeable. They are not.</p>
-
-<figure class="mermaid-static">
-  <img src="/assets/generated/mermaid/f1ec771b22e40cf66577.svg" alt="Mermaid diagram" loading="lazy" decoding="async" />
-</figure>
-
-<h3 id="instructions--the-persistent-how-we-work">Instructions — the persistent “how we work”</h3>
-
-<p>Instructions encode stable guidance such as coding conventions, architecture constraints, testing expectations, build commands, security requirements, and repository context.</p>
-
-<h3 id="skills--reusable-procedures-with-domain-knowledge">Skills — reusable procedures with domain knowledge</h3>
-
-<p>GitHub describes agent skills as reusable folders of instructions, scripts, and resources that can be loaded for specialized tasks. A skill is useful when a capability should be repeatable across work: reviewing a Rails migration, creating an ADR, performing a threat-model pass, or preparing a release.</p>
-
-<h3 id="custom-agents--specialized-responsibility">Custom agents — specialized responsibility</h3>
-
-<p>Custom agents package expertise, prompts, tool permissions, and optionally MCP integrations. They are useful when responsibility itself should be reusable: architecture agent, test-design agent, security reviewer, or incident investigator.</p>
-
-<h3 id="mcp--access-to-tools-and-external-systems">MCP — access to tools and external systems</h3>
-
-<p>MCP lets agents use tools and data sources beyond the immediate repository. It can expose issue trackers, CI/CD systems, databases, observability tools, documentation systems, browsers, and internal services.</p>
-
-<h3 id="hooks--deterministic-control-points">Hooks — deterministic control points</h3>
-
-<p>Hooks execute commands at defined agent lifecycle points. They can automate tests, validation, security checks, logging, policy enforcement, or other deterministic operations.</p>
-
-<h3 id="memory--persistent-context-where-supported">Memory — persistent context where supported</h3>
-
-<p>Copilot Memory stores useful repository facts and preferences so the system can avoid reconstructing all context from scratch in every session. It should complement, not replace, canonical documentation and policy.</p>
-
-<h3 id="plugins--distributable-customization-bundles">Plugins — distributable customization bundles</h3>
-
-<p>Copilot CLI plugins package multiple customization components so teams can distribute reusable behavior more conveniently.</p>
-
-<h3 id="sdk--copilot-as-a-building-block">SDK — Copilot as a building block</h3>
-
-<p>The Copilot SDK lets teams build custom Copilot-powered applications. It supports programmatic sessions and capabilities such as custom agents, MCP integrations, hooks, skills, and observability.</p>
-
-<h3 id="rag--knowledge-retrieval-architecture">RAG — knowledge retrieval architecture</h3>
-
-<p>RAG is not a GitHub-specific file or Copilot product. It is an architecture for finding relevant knowledge and placing that context into an AI task.</p>
-
-<figure class="post-figure">
-  <img src="/assets/images/posts/ai-across-sdlc-github-copilot/products-assets-context.webp" alt="Products, AI assets, and context organized around the GitHub Copilot ecosystem and the SDLC." loading="lazy" style="width:100%;height:auto;object-fit:contain;" />
-  <figcaption>Products are where work happens; AI assets encode reusable capability; knowledge supplies context; controls and evidence make execution governable.</figcaption>
-</figure>
-
-<h2 id="rag-mcp">RAG is knowledge; MCP is access</h2>
-
-<p>This distinction deserves its own section because the two are often treated as synonyms.</p>
-
-<p>They are not.</p>
-
-<p>A RAG system can index multiple repositories, architecture documents, incidents, standards, product knowledge, and runbooks. It performs retrieval so the AI receives a focused slice of that knowledge.</p>
-
-<p>MCP can be one way a Copilot surface or agent <strong>reaches</strong> that RAG system.</p>
-
-<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>RAG = knowledge retrieval architecture
-MCP = protocol for exposing tools and context
-</code></pre></div></div>
-
-<p>A RAG system does not inherently require MCP. It may be embedded in an application, exposed through an API, or integrated into a custom Copilot SDK application.</p>
-
-<p>Conversely, an MCP server does not need to expose RAG. It may expose a deployment API, issue tracker, observability query, database, browser, or another tool.</p>
-
-<p>For a product composed of many repositories, this becomes especially useful: local repository assets can express local truth while a cross-repository knowledge service supplies product-wide context.</p>
-
-<h2 id="local-global">From local customization to organizational capability</h2>
-
-<p>An AI asset has a scope.</p>
-
-<p>Some assets belong <strong>inside a repository</strong> because they describe local reality. Others represent shared organizational capability.</p>
-
-<p>Current Copilot CLI documentation supports custom agents at user, repository, organization, and enterprise scopes, which makes this distinction practical rather than purely conceptual.</p>
-
-<p>A useful pattern is:</p>
-
-<ol>
-  <li>keep repository truth beside the repository;</li>
-  <li>publish shared skills and agents at organization or enterprise scope where supported;</li>
-  <li>package reusable CLI customizations as plugins;</li>
-  <li>expose external capabilities through shared MCP services;</li>
-  <li>centralize cross-repository knowledge behind search/RAG services;</li>
-  <li>use the Copilot SDK when the organization needs a purpose-built workflow or application.</li>
-</ol>
-
-<p>The architectural principle is:</p>
-
-<blockquote>
-  <p><strong>Centralize what represents shared organizational capability; localize what represents repository truth.</strong></p>
-</blockquote>
-
-<p>That is one of the bridges from isolated Applied AI to AI Transformation.</p>
-
-<h2 id="governance">Hooks, review, and the return of determinism</h2>
-
-<p>The more work we delegate to agents, the more valuable deterministic control becomes.</p>
-
-<p>A model can propose a deployment sequence; a hook can require tests before proceeding.</p>
-
-<p>A model can review a change; branch protection can still require human approval.</p>
-
-<p>A model can interpret a security rule; a scanner can still return an objective result.</p>
-
-<p>A model can suggest a rollback; production telemetry can still determine whether the system recovered.</p>
-
-<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>Probabilistic layer:
-reason · explore · summarize · propose · adapt
-
-Deterministic layer:
-validate · enforce · record · approve · measure
-</code></pre></div></div>
-
-<p>GitHub’s hooks documentation explicitly supports lifecycle hooks in Copilot CLI and Copilot cloud agent. Copilot code review can also use custom instructions, agent skills, and configured MCP context, but its output remains evidence to validate rather than an unquestionable approval.</p>
-
-<p>An AI Transformation should therefore not remove engineering controls.</p>
-
-<p>It should make those controls <strong>discoverable, invocable, explainable, and reusable by agents</strong>.</p>
-
-<h2 id="ai-native">From AI-assisted to AI-native</h2>
-
-<p>A useful maturity progression is:</p>
-
-<ol>
-  <li><strong>AI-assisted</strong> — individuals use completion, Chat, and ad hoc prompts.</li>
-  <li><strong>Contextualized</strong> — repositories teach Copilot through instructions, skills, and structured knowledge.</li>
-  <li><strong>Agentic</strong> — bounded tasks are delegated through Copilot CLI, the Copilot app, cloud agent, custom agents, and MCP-connected tools.</li>
-  <li><strong>Governed</strong> — hooks, permissions, review, CI and human checkpoints constrain execution.</li>
-  <li><strong>Learning</strong> — production, incidents, review findings, and engineering metrics feed better context and reusable assets into the next cycle.</li>
-</ol>
-
-<p>Applied AI may happen at any one of these stages.</p>
-
-<p>AI Transformation begins when the organization deliberately connects them.</p>
-
-<h2 id="roadmap">The series roadmap</h2>
-
-<p>The companion infographic is intentionally structured as a future series. This introductory post provides the map; the next posts can zoom into each phase. The first chapter is <a href="../30/ai-across-the-sdlc-part-01-discovery-product-planning.html">AI Across the SDLC · Part 01 — Discovery &amp; Product Planning</a>.</p>
-
-<ol>
-  <li><strong><a href="../30/ai-across-the-sdlc-part-01-discovery-product-planning.html">Discovery &amp; Product Planning</a></strong></li>
-  <li><strong>Sprint Planning &amp; Backlog Shaping</strong></li>
-  <li><strong>Architecture &amp; Solution Design</strong></li>
-  <li><strong>Development &amp; AI Pair Programming</strong></li>
-  <li><strong>Testing &amp; Quality Engineering</strong></li>
-  <li><strong>Code Review, Security &amp; Compliance</strong></li>
-  <li><strong>CI/CD, Release &amp; Deployment</strong></li>
-  <li><strong>Production, Monitoring &amp; Incident Response</strong></li>
-  <li><strong>Feedback, Learning &amp; Continuous Improvement</strong></li>
-</ol>
-
-<p>Every post can ask the same five questions:</p>
-
-<ul>
-  <li>Which <strong>Copilot product/surface</strong> is appropriate here?</li>
-  <li>Which <strong>AI assets</strong> should be reusable?</li>
-  <li>Which <strong>knowledge</strong> must be retrieved?</li>
-  <li>Which <strong>controls and human decisions</strong> must remain explicit?</li>
-  <li>Which <strong>evidence</strong> should feed the next cycle?</li>
-</ul>
-
-<h2 id="closing">Closing the loop</h2>
-
-<p>A software lifecycle is already a feedback system.</p>
-
-<p>AI makes that loop potentially much tighter.</p>
-
-<p>Production telemetry can become investigation context. Incidents can become runbooks and new tests. Review findings can become skills or instructions. Repeated agent failures can become hooks. Product feedback can become backlog evidence. Architecture decisions can become retrievable context for the next implementation.</p>
-
-<figure class="post-figure">
-  <img src="/assets/images/posts/ai-across-sdlc-github-copilot/release-to-learning.webp" alt="A continuous loop from production telemetry and incident response through postmortems, knowledge, backlog, and planning." loading="lazy" style="width:100%;height:auto;object-fit:contain;" />
-  <figcaption>The strongest transformation loop does not end at deployment: real-world signals become context for the next cycle.</figcaption>
-</figure>
-
-<p>The model can now be stated more precisely:</p>
-
-<p><strong>Applied AI improves individual activities. AI Transformation connects those applications into a shared organizational capability.</strong></p>
-
-<p>People define intent. Copilot products provide execution surfaces. AI assets encode reusable capability. Knowledge systems provide context. Controls preserve trust. Evidence creates learning.</p>
-
-<p>That is where GitHub Copilot becomes more than a coding assistant.</p>
-
-<p>It becomes part of the architecture of software delivery.</p>
-
-<h2 id="references">References</h2>
-
-<ul>
-  <li>
-    <p><strong>GitHub Docs — About GitHub Copilot CLI</strong><br />
-<a href="https://docs.github.com/en/copilot/concepts/agents/copilot-cli/about-copilot-cli">https://docs.github.com/en/copilot/concepts/agents/copilot-cli/about-copilot-cli</a></p>
-  </li>
-  <li>
-    <p><strong>GitHub Docs — Customize GitHub Copilot CLI</strong><br />
-<a href="https://docs.github.com/en/copilot/how-tos/copilot-cli/customize-copilot">https://docs.github.com/en/copilot/how-tos/copilot-cli/customize-copilot</a></p>
-  </li>
-  <li>
-    <p><strong>GitHub Docs — Overview of customizing GitHub Copilot CLI</strong><br />
-<a href="https://docs.github.com/en/copilot/how-tos/copilot-cli/customize-copilot/overview">https://docs.github.com/en/copilot/how-tos/copilot-cli/customize-copilot/overview</a></p>
-  </li>
-  <li>
-    <p><strong>GitHub Docs — GitHub Copilot CLI hooks</strong><br />
-<a href="https://docs.github.com/en/copilot/how-tos/copilot-cli/customize-copilot/use-hooks">https://docs.github.com/en/copilot/how-tos/copilot-cli/customize-copilot/use-hooks</a></p>
-  </li>
-  <li>
-    <p><strong>GitHub Docs — GitHub Copilot hooks reference</strong><br />
-<a href="https://docs.github.com/en/copilot/reference/hooks-reference">https://docs.github.com/en/copilot/reference/hooks-reference</a></p>
-  </li>
-  <li>
-    <p><strong>GitHub Docs — About the GitHub Copilot app</strong><br />
-<a href="https://docs.github.com/en/copilot/concepts/agents/github-copilot-app">https://docs.github.com/en/copilot/concepts/agents/github-copilot-app</a></p>
-  </li>
-  <li>
-    <p><strong>GitHub Docs — GitHub Copilot app guides</strong><br />
-<a href="https://docs.github.com/en/copilot/how-tos/github-copilot-app">https://docs.github.com/en/copilot/how-tos/github-copilot-app</a></p>
-  </li>
-  <li>
-    <p><strong>GitHub Docs — GitHub Copilot cloud agent</strong><br />
-<a href="https://docs.github.com/en/copilot/how-tos/use-copilot-agents/cloud-agent">https://docs.github.com/en/copilot/how-tos/use-copilot-agents/cloud-agent</a></p>
-  </li>
-  <li>
-    <p><strong>GitHub Docs — Use Copilot cloud agent from GitHub CLI</strong><br />
-<a href="https://docs.github.com/en/copilot/how-tos/use-copilot-agents/cloud-agent/use-cloud-agent-from-cli">https://docs.github.com/en/copilot/how-tos/use-copilot-agents/cloud-agent/use-cloud-agent-from-cli</a></p>
-  </li>
-  <li>
-    <p><strong>GitHub Docs — About GitHub Copilot code review</strong><br />
-<a href="https://docs.github.com/en/copilot/concepts/agents/code-review">https://docs.github.com/en/copilot/concepts/agents/code-review</a></p>
-  </li>
-  <li>
-    <p><strong>GitHub Docs — Use GitHub Copilot code review</strong><br />
-<a href="https://docs.github.com/en/copilot/how-tos/copilot-on-github/use-copilot-agents/copilot-code-review">https://docs.github.com/en/copilot/how-tos/copilot-on-github/use-copilot-agents/copilot-code-review</a></p>
-  </li>
-  <li>
-    <p><strong>GitHub Docs — Copilot SDK</strong><br />
-<a href="https://docs.github.com/en/copilot/how-tos/copilot-sdk">https://docs.github.com/en/copilot/how-tos/copilot-sdk</a></p>
-  </li>
-  <li>
-    <p><strong>GitHub Docs — Copilot SDK features</strong><br />
-<a href="https://docs.github.com/en/copilot/how-tos/copilot-sdk/features">https://docs.github.com/en/copilot/how-tos/copilot-sdk/features</a></p>
-  </li>
-  <li>
-    <p><strong>GitHub Docs — Copilot Chat in the IDE</strong><br />
-<a href="https://docs.github.com/en/copilot/how-tos/chat-with-copilot/chat-in-ide">https://docs.github.com/en/copilot/how-tos/chat-with-copilot/chat-in-ide</a></p>
-  </li>
-  <li>
-    <p><strong>Model Context Protocol</strong><br />
-<a href="https://modelcontextprotocol.io/">https://modelcontextprotocol.io/</a></p>
-  </li>
-  <li>
-    <p><strong>GitHub Blog — Project HydraFusion: Frontier quality via multi-model orchestration</strong><br />
-<a href="https://github.blog/ai-and-ml/github-copilot/project-hydrafusion-frontier-quality-via-multi-model-orchestration/">https://github.blog/ai-and-ml/github-copilot/project-hydrafusion-frontier-quality-via-multi-model-orchestration/</a></p>
-  </li>
-  <li>
-    <p><strong>Companion infographic — AI Across the SDLC with GitHub Copilot</strong><br />
-<a href="/assets/downloads/ai-across-the-sdlc-with-github-copilot-a4.pdf">Download the 10-page PDF</a></p>
-  </li>
-</ul>]]></content><author><name></name></author><category term="artificial-intelligence" /><category term="software-engineering" /><category term="github-copilot" /><category term="sdlc" /><category term="github-copilot" /><category term="ai-transformation" /><category term="applied-ai" /><category term="sdlc" /><category term="agentic-ai" /><category term="skills" /><category term="agents" /><category term="mcp" /><category term="rag" /><category term="hooks" /><category term="custom-instructions" /><category term="copilot-sdk" /><summary type="html"><![CDATA[A practical map of Applied AI and AI Transformation across the SDLC using the GitHub Copilot product ecosystem, reusable AI assets, organizational knowledge, controls, and feedback loops.]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="https://enogrob.github.io/assets/images/posts/ai-across-sdlc-github-copilot/cover.webp" /><media:content medium="image" url="https://enogrob.github.io/assets/images/posts/ai-across-sdlc-github-copilot/cover.webp" xmlns:media="http://search.yahoo.com/mrss/" /></entry><entry><title type="html">A Copilot Pilot You Can Measure</title><link href="https://enogrob.github.io/ruby/rails/software-engineering/github-copilot/2026/09/26/a-copilot-pilot-you-can-measure.html" rel="alternate" type="text/html" title="A Copilot Pilot You Can Measure" /><published>2026-09-26T00:00:00+00:00</published><updated>2026-09-26T00:00:00+00:00</updated><id>https://enogrob.github.io/ruby/rails/software-engineering/github-copilot/2026/09/26/a-copilot-pilot-you-can-measure</id><content type="html" xml:base="https://enogrob.github.io/ruby/rails/software-engineering/github-copilot/2026/09/26/a-copilot-pilot-you-can-measure.html"><![CDATA[<p><img src="/assets/images/posts/measurable-copilot-rails-pilot/cover.webp" alt="GitHub Copilot for Rails Engineers Part 05: a Rails team scopes a pilot around CaseFlow, establishes a baseline, observes usage, quality and safety separately, and reaches an expand, revise or pause decision beside a digital Copilot-inspired profile." style="width:100%;height:auto;" /></p>
-
-<blockquote>
-  <p><strong>Usage tells you who tried Copilot; it cannot tell you what improved.</strong> Design a small Rails pilot that measures engineering outcomes, protects sensitive context and gives the team a real decision at the end.</p>
-</blockquote>
-
-<p><em>GitHub Copilot for Rails Engineers · Part 05</em></p>
-
-<p>The first four parts followed one CaseFlow Rails repository from orientation to a proposed, reviewed patch and a staged CI workflow. None of those artifacts means a team should turn on every Copilot capability overnight. A solutions architect has to ask a different question: <strong>who can safely try which workflow, what would count as improvement, and what would make us stop?</strong> This article lays out a synthetic 2–4 week pilot. It describes a plan, not an engagement that has taken place.</p>
-
-<p>The <a href="/assets/downloads/measurable-copilot-rails-pilot-support.zip">cumulative companion package</a> includes Parts 01–05, a complete CaseFlow app, a pilot charter, an empty aggregate CSV template, a Ruby summarizer, exercises and answers, and the original Mermaid source. <strong>There are no collected user metrics, measured productivity gains or configured enterprise settings in this package.</strong> The team must obtain consent and validate its actual GitHub plan, product settings and data access before any real pilot.</p>
-
-<h2 id="contents">Contents</h2>
-
-<ul>
-  <li><a href="#question">Choose one bounded question</a></li>
-  <li><a href="#guardrails">Set the safety boundaries first</a></li>
-  <li><a href="#measures">Separate usage from engineering outcomes</a></li>
-  <li><a href="#evidence">Collect the smallest useful evidence</a></li>
-  <li><a href="#decision">Decide whether to expand</a></li>
-  <li><a href="#lab">Try the 50-minute lab</a></li>
-  <li><a href="#references">References and supporting material</a></li>
-</ul>
-
-<h2 id="question">Choose one bounded question</h2>
-
-<p>Here is a useful <strong>hypothesis</strong>, not a promised result: <em>Can a small Rails team use Copilot to orient in unfamiliar code and draft bounded changes while keeping review quality and sensitive context under control?</em> Start with a willing cohort, one Rails repository, two narrow tasks and a named engineering owner. CaseFlow’s <a href="#references">Part 01</a> repository map and <a href="#references">Part 03</a> issue-to-patch exercise are examples of task types; the synthetic app is not customer production code.</p>
-
-<p>Write down before enabling the tool: who may participate; which repo and feature modes are in scope; what data may be sent into prompts; what PR evidence is required; who can pause the pilot; how to collect qualitative feedback; and how long the baseline and pilot windows are. Define comparable work types and any concurrent changes (new reviewer policy, migration, incident) that could affect a comparison. In a 2–4 week pilot, those factors can dominate the signal. Never present a directional association as proof Copilot caused it.</p>
-
-<p>GitHub’s <a href="https://docs.github.com/en/copilot/tutorials/roll-out-at-scale/measure-success">trial measurement guidance</a> recommends goals, adoption/engagement evidence, developer feedback and a decision about expansion. Treat that guidance as a framework; the appropriate thresholds and governance authority belong to the client.</p>
-
-<figure class="mermaid-static">
-  <img src="/assets/generated/mermaid/fb814365f8717726a937.svg" alt="Mermaid diagram" loading="lazy" decoding="async" />
-</figure>
-
-<p>This is a <strong>proposed decision loop</strong>. It does not represent a running customer program. The matching Mermaid source is in <code class="language-plaintext highlighter-rouge">docs/diagrams/05-pilot-decision.mmd</code> in the download.</p>
-
-<h2 id="guardrails">Set the safety boundaries first</h2>
-
-<p>Make a short, explicit threat and data map. Copilot use in VS Code, GitHub.com and cloud agents is not one uniform surface. The organization chooses which capabilities to allow; repository access, feature policy, data handling and permissible prompt content need to be checked <strong>per surface</strong>. Ask a security owner to decide on customer data, credentials, private repositories and any regulated material before trying realistic tasks.</p>
-
-<table>
-  <thead>
-    <tr>
-      <th>Boundary</th>
-      <th>Pilot choice to document</th>
-      <th>Verification before launch</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td>Repository and actor</td>
-      <td>One approved Rails repo and participant cohort</td>
-      <td>Access list, least privilege and enrollment record</td>
-    </tr>
-    <tr>
-      <td>Prompts and context</td>
-      <td>Synthetic CaseFlow examples; no customer records or tokens</td>
-      <td>Prompt rules, example review, approved data types</td>
-    </tr>
-    <tr>
-      <td>Agent actions</td>
-      <td>Default to draft and human review for any proposed PR</td>
-      <td>Repository agent settings, allowed tools and review rules</td>
-    </tr>
-    <tr>
-      <td>Content exclusion</td>
-      <td>Identify sensitive paths but **verify limits by feature**</td>
-      <td>Test the exact VS Code/agent surface; do not assume a universal shield</td>
-    </tr>
-    <tr>
-      <td>Change control</td>
-      <td>Require source review, CI evidence and owner decision</td>
-      <td>Branch protections and escalation route in the target repo</td>
-    </tr>
-    <tr>
-      <td>Measurement</td>
-      <td>Aggregate only the minimum needed</td>
-      <td>Permission, retention period and cohort size review</td>
-    </tr>
-  </tbody>
-</table>
-
-<p>GitHub documents <a href="https://docs.github.com/en/copilot/how-tos/administer-copilot/manage-for-organization/manage-policies">organization Copilot policies</a>, and its <a href="https://docs.github.com/en/copilot/concepts/security-governance-and-network-settings/content-exclusion">content exclusion guide</a> warns that exclusions do <strong>not</strong> cover every feature or mode; in particular, Edit and Agent modes in editors have limitations. Verify the current support table and test the exact client before relying on exclusion. A written rule not to put secrets into prompts remains necessary. GitHub’s <a href="https://docs.github.com/en/copilot/concepts/agents/cloud-agent/about-cloud-agent">cloud agent overview</a> describes an agent that can make code changes for review; enabling it requires separate consideration from IDE suggestions.</p>
-
-<h2 id="measures">Separate usage from engineering outcomes</h2>
-
-<p><img src="/assets/images/posts/measurable-copilot-rails-pilot/usage-is-not-impact.webp" alt="Three proposed evidence lanes from a Rails pilot: reach among eligible developers, quality through rework and defects, and safety through incidents, converging on a baseline comparison marked with a question mark; no measured results are shown." style="width:100%;height:auto;" /></p>
-
-<p><em>Activity and quality answer different questions.</em> Usage telemetry tells you whether eligible developers tried the tool and how engagement changes. Code review, CI and defect evidence tell you how work is going. Developer feedback can explain friction that neither number shows. GitHub’s <a href="https://docs.github.com/en/copilot/reference/copilot-usage-metrics">Copilot usage metrics</a> provide usage and engagement fields; GitHub’s <a href="https://docs.github.com/en/copilot/tutorials/roll-out-at-scale/measure-copilot-impact">measurement path</a> explicitly moves from adoption to engineering outcomes. The API and dashboards require suitable access and can present different aggregations; check definitions and permissions before collecting.</p>
-
-<table>
-  <thead>
-    <tr>
-      <th>Lens</th>
-      <th>Candidate measure</th>
-      <th>Source and interpretation guard</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td>Reach</td>
-      <td>Active Copilot users ÷ eligible pilot developers per time window</td>
-      <td>Only within an agreed cohort; do not publish identifiable small-group usage.</td>
-    </tr>
-    <tr>
-      <td>Experience</td>
-      <td>Anonymous feedback on usefulness and context switching</td>
-      <td>Ask task-specific questions; record selection bias and missing responses.</td>
-    </tr>
-    <tr>
-      <td>Delivery</td>
-      <td>Comparable PR review turnaround and change size</td>
-      <td>Compare similar work, not a fast typo fix with an API migration.</td>
-    </tr>
-    <tr>
-      <td>Quality</td>
-      <td>Review rework, test failures, escaped defects</td>
-      <td>Keep denominator and observation period; an early increase can reflect better detection.</td>
-    </tr>
-    <tr>
-      <td>Safety</td>
-      <td>Prompt policy incidents, access exceptions, unresolved findings</td>
-      <td>A serious breach triggers pause regardless of high activity.</td>
-    </tr>
-  </tbody>
-</table>
-
-<p>For example, if a report lists <em>active users</em>, the ratio needs an <strong>eligible</strong> cohort size for the same time window; assigned licenses alone are not an outcome. Do not calculate a universal “productivity score” by mixing hours, lines of code and review comments. GitHub’s <a href="https://docs.github.com/en/copilot/reference/copilot-usage-metrics/interpret-copilot-metrics">interpretation guide</a> explains how usage metrics should be read, including window definitions. Your pilot’s engineering signals come from the team’s own PR, CI and incident systems and require careful comparison.</p>
-
-<h2 id="evidence">Collect the smallest useful evidence</h2>
-
-<p>The companion <code class="language-plaintext highlighter-rouge">parts/05-adoption-and-governance/pilot-observations.csv</code> is intentionally <strong>header-only</strong>. Fill one aggregate row per cohort and period after permission and source checks. No names, emails, prompt content, source code, customer records or raw tokens belong in it. The accompanying <code class="language-plaintext highlighter-rouge">scripts/summarize_pilot.rb</code> validates integer counts and prints an adoption ratio only where a valid denominator exists; it refuses an empty dataset and makes no causal inference.</p>
-
-<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>ruby scripts/summarize_pilot.rb parts/05-adoption-and-governance/pilot-observations.csv
-</code></pre></div></div>
-
-<p>No script execution or pilot observation was completed in this authoring environment. The <a href="#references">pilot charter</a> supplies field definitions, privacy review and a decision log. For a real organization with permission, use GitHub’s <a href="https://docs.github.com/rest/copilot/copilot-usage-metrics">usage metrics documentation</a> as the starting point for its <em>actual</em> telemetry; this package does not fetch or process user-level API data. Follow the organization’s retention and reporting rules.</p>
-
-<h2 id="decision">Decide whether to expand</h2>
-
-<p>At the checkpoint, ask three separate questions. <strong>Was use enabled and helpful?</strong> Check activity and qualitative feedback. <strong>Was engineering quality at least acceptable for this scoped work?</strong> Inspect PR and CI evidence alongside the pre-pilot baseline and note confounders. <strong>Were the boundaries respected?</strong> Review incidents, data handling and policy exceptions. A strong usage graph cannot cancel a sensitive-context breach. An absent baseline or tiny incomparable sample warrants learning more rather than a claim of benefit.</p>
-
-<p>Choose and record <em>expand to another cohort</em>, <em>revise and rerun</em>, or <em>pause</em>. State who owns the decision and what evidence would change it. The reusable <a href="#references">decision worksheet</a> has blank cells on purpose. In an interview, this framing lets you explain how you would deliver a small client engagement without claiming a deployment or numbers you have not observed.</p>
-
-<h2 id="lab">Try the 50-minute lab</h2>
-
-<style>
-.copilot-pilot-lab-timeline {
-  --rv-accent: #a7443e;
-  --rv-border: #d8d5d0;
-  margin: 1.25rem 0 1.5rem;
-  padding: 0;
-  list-style: none;
-}
-
-.copilot-pilot-lab-timeline li {
-  position: relative;
-  display: grid;
-  grid-template-columns: 5rem minmax(0, 1fr);
-  gap: .75rem;
-  min-width: 0;
-  padding: 0 0 .9rem 1.25rem;
-  border-left: 2px solid var(--rv-border);
-}
-
-.copilot-pilot-lab-timeline li::before {
-  position: absolute;
-  top: .35rem;
-  left: -.4rem;
-  width: .55rem;
-  height: .55rem;
-  border: 2px solid var(--rv-accent);
-  border-radius: 50%;
-  background: #fff;
-  content: "";
-}
-
-.copilot-pilot-lab-timeline li:last-child {
-  padding-bottom: 0;
-  border-left-color: transparent;
-}
-
-.copilot-pilot-lab-timeline__duration {
-  color: var(--rv-accent);
-}
-
-@media (max-width: 420px) {
-  .copilot-pilot-lab-timeline li {
-    grid-template-columns: 1fr;
-    gap: .1rem;
-  }
-}
-</style>
-
-<ol class="copilot-pilot-lab-timeline" aria-label="Five steps in the 50-minute pilot lab">
-  <li><strong class="copilot-pilot-lab-timeline__duration">10 min</strong><span><strong>Scope:</strong> pick two CaseFlow tasks and write the pilot hypothesis, cohort and one exclusion criterion.</span></li>
-  <li><strong class="copilot-pilot-lab-timeline__duration">10 min</strong><span><strong>Threat review:</strong> list three sources of sensitive context and identify one Copilot surface where exclusion coverage needs verification.</span></li>
-  <li><strong class="copilot-pilot-lab-timeline__duration">12 min</strong><span><strong>Measure:</strong> distinguish usage, quality and safety signals; label the source and denominator for each. Inspect the empty CSV and Ruby summarizer; do not fabricate a report.</span></li>
-  <li><strong class="copilot-pilot-lab-timeline__duration">10 min</strong><span><strong>Decision:</strong> complete a <em>hypothetical</em> pause/expand decision using the worked case in the <a href="#references">workbook</a>, clearly labeling it hypothetical.</span></li>
-  <li><strong class="copilot-pilot-lab-timeline__duration">8 min</strong><span><strong>Transfer:</strong> describe your 2-minute pilot recommendation to a Rails engineering lead and security stakeholder.</span></li>
-</ol>
-
-<p>The <a href="#references">workbook with answers</a> contains a prediction exercise, a misleading-metric challenge, a safety scenario and sample interview wording.</p>
-
-<h2 id="references">References and supporting material</h2>
-
-<ul>
-  <li><a href="/assets/downloads/measurable-copilot-rails-pilot-support.zip">Download cumulative companion repository and Part 05 materials</a>. Start at <code class="language-plaintext highlighter-rouge">README.md</code> → <code class="language-plaintext highlighter-rouge">parts/05-adoption-and-governance/README.md</code> → <code class="language-plaintext highlighter-rouge">docs/posts/05-adoption-and-governance/article.md</code>.</li>
-  <li>Companion paths: <code class="language-plaintext highlighter-rouge">parts/05-adoption-and-governance/PILOT-CHARTER.md</code>, <code class="language-plaintext highlighter-rouge">pilot-observations.csv</code>, <code class="language-plaintext highlighter-rouge">DECISION-RECORD.md</code>, <code class="language-plaintext highlighter-rouge">scripts/summarize_pilot.rb</code>, <code class="language-plaintext highlighter-rouge">docs/labs/05-pilot-workbook.md</code>, <code class="language-plaintext highlighter-rouge">docs/diagrams/05-pilot-decision.mmd</code>, <code class="language-plaintext highlighter-rouge">docs/posts/05-adoption-and-governance/post-manifest.md</code>.</li>
-  <li>Prior chapters inside the same companion: <code class="language-plaintext highlighter-rouge">docs/posts/01-first-30-minutes/article.md</code>, <code class="language-plaintext highlighter-rouge">docs/posts/03-issue-to-pr/article.md</code>, <code class="language-plaintext highlighter-rouge">docs/posts/04-ci-and-devsecops/article.md</code>.</li>
-  <li><a href="https://docs.github.com/en/copilot/tutorials/roll-out-at-scale/measure-success">GitHub Docs: measuring trial success</a>; <a href="https://docs.github.com/en/copilot/reference/copilot-usage-metrics">usage metrics</a>; <a href="https://docs.github.com/en/copilot/reference/copilot-usage-metrics/interpret-copilot-metrics">interpretation</a>; <a href="https://docs.github.com/rest/copilot/copilot-usage-metrics">REST usage metrics</a>.</li>
-  <li><a href="https://docs.github.com/en/copilot/concepts/security-governance-and-network-settings/content-exclusion">GitHub Docs: content exclusion and its limitations</a>; <a href="https://docs.github.com/en/copilot/how-tos/administer-copilot/manage-for-organization/manage-policies">organization policy settings</a>; <a href="https://docs.github.com/en/copilot/concepts/agents/cloud-agent/about-cloud-agent">cloud agent overview</a>.</li>
-</ul>]]></content><author><name></name></author><category term="ruby" /><category term="rails" /><category term="software-engineering" /><category term="github-copilot" /><category term="rails" /><category term="github-copilot" /><category term="adoption" /><category term="governance" /><category term="engineering-metrics" /><summary type="html"><![CDATA[Design a small GitHub Copilot pilot for Rails teams with a baseline, consent and policy guardrails, usage and quality signals, and an honest expansion decision.]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="https://enogrob.github.io/assets/images/posts/measurable-copilot-rails-pilot/cover.webp" /><media:content medium="image" url="https://enogrob.github.io/assets/images/posts/measurable-copilot-rails-pilot/cover.webp" xmlns:media="http://search.yahoo.com/mrss/" /></entry></feed>
+</ul>]]></content><author><name></name></author><category term="ruby" /><category term="rails" /><category term="artificial-intelligence" /><category term="software-engineering" /><category term="ruby" /><category term="ruby-on-rails" /><category term="ai" /><category term="agents" /><category term="dhh" /><category term="omarchy" /><category term="jruby" /><category term="spinel" /><category term="elixir" /><category term="software-engineering" /><summary type="html"><![CDATA[DHH's 'pencils down' moment at Rails World points to a deeper shift: AI is becoming the abstraction closest to human intent. What does that mean for Ruby, Rails, JRuby, Spinel, Elixir, and the future of programming?]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="https://enogrob.github.io/assets/images/posts/pencils-down-intent-up/cover.webp" /><media:content medium="image" url="https://enogrob.github.io/assets/images/posts/pencils-down-intent-up/cover.webp" xmlns:media="http://search.yahoo.com/mrss/" /></entry></feed>
