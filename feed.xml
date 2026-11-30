@@ -1,4 +1,1582 @@
-<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="4.3.4">Jekyll</generator><link href="https://enogrob.github.io/feed.xml" rel="self" type="application/atom+xml" /><link href="https://enogrob.github.io/" rel="alternate" type="text/html" /><updated>2026-11-30T22:20:50+00:00</updated><id>https://enogrob.github.io/feed.xml</id><title type="html">enogrob - Roberto Nogueira’s blog</title><subtitle>Software/Telecommunications Engineer</subtitle><entry xml:lang="en"><title type="html">AI — The Illusion of Infinite Creation</title><link href="https://enogrob.github.io/philosophy/ai-native/society/2026/10/14/ai-the-illusion-of-infinite-creation.html" rel="alternate" type="text/html" title="AI — The Illusion of Infinite Creation" /><published>2026-10-14T09:00:00+00:00</published><updated>2026-10-14T09:00:00+00:00</updated><id>https://enogrob.github.io/philosophy/ai-native/society/2026/10/14/ai-the-illusion-of-infinite-creation</id><content type="html" xml:base="https://enogrob.github.io/philosophy/ai-native/society/2026/10/14/ai-the-illusion-of-infinite-creation.html"><![CDATA[<link rel="stylesheet" href="/assets/css/rich-visual.css" />
+<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="4.3.4">Jekyll</generator><link href="https://enogrob.github.io/feed.xml" rel="self" type="application/atom+xml" /><link href="https://enogrob.github.io/" rel="alternate" type="text/html" /><updated>2026-11-30T22:27:00+00:00</updated><id>https://enogrob.github.io/feed.xml</id><title type="html">enogrob - Roberto Nogueira’s blog</title><subtitle>Software/Telecommunications Engineer</subtitle><entry><title type="html">From Agents to Understanding</title><link href="https://enogrob.github.io/artificial-intelligence/software-engineering/ai-native/2026/11/14/from-agents-to-understanding.html" rel="alternate" type="text/html" title="From Agents to Understanding" /><published>2026-11-14T23:41:00+00:00</published><updated>2026-11-14T23:41:00+00:00</updated><id>https://enogrob.github.io/artificial-intelligence/software-engineering/ai-native/2026/11/14/from-agents-to-understanding</id><content type="html" xml:base="https://enogrob.github.io/artificial-intelligence/software-engineering/ai-native/2026/11/14/from-agents-to-understanding.html"><![CDATA[<p><img src="/assets/images/posts/from-agents-to-understanding/cover.png" alt="From Agents to Understanding — COSMOS, HOLOFLUX, and IOP" /></p>
+
+<blockquote>
+  <p>What if an AI system could describe not only what it should <strong>do</strong>, but what it is trying to <strong>understand</strong>?</p>
+</blockquote>
+
+<p>AI agents are rapidly becoming capable of planning, calling tools, delegating work, maintaining state, inspecting results, and iterating until a task reaches a stopping point.</p>
+
+<p>A simplified agent loop looks like this:</p>
+
+<div class="mermaid-diagram mermaid-diagram--standard">
+
+  <figure class="mermaid-static">
+  <img src="/assets/generated/mermaid/af7a168eeea8be2c925a.svg" alt="Mermaid diagram" loading="lazy" decoding="async" />
+</figure>
+
+</div>
+
+<p>That model is extraordinarily useful. But it is primarily organized around <strong>action</strong>.</p>
+
+<p>There is another question worth exploring:</p>
+
+<blockquote>
+  <p>What would an AI-native architecture look like if <strong>understanding itself became a first-class computational object</strong>?</p>
+</blockquote>
+
+<p>Not understanding hidden inside model weights. Not understanding implied by a final paragraph. But understanding that can be structured, traced, questioned, projected, revised, and acted upon.</p>
+
+<p>This is the territory explored by <strong>HOLOFLUX</strong>, <strong>IOP</strong>, and <strong>COSMOS</strong>.</p>
+
+<h2 id="1-from-execution-to-inquiry">1. From execution to inquiry</h2>
+
+<p>A conventional agent can be represented conceptually as:</p>
+
+<div class="language-ruby highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">agent</span> <span class="ss">:researcher</span> <span class="k">do</span>
+  <span class="n">goal</span> <span class="ss">:answer_question</span>
+
+  <span class="n">plan</span>
+  <span class="n">select_tool</span>
+  <span class="n">execute</span>
+  <span class="n">evaluate</span>
+  <span class="n">repeat</span>
+<span class="k">end</span>
+</code></pre></div></div>
+
+<p>Its central question is:</p>
+
+<blockquote>
+  <p>What should I do next?</p>
+</blockquote>
+
+<p>An inquiry-oriented system introduces another question before action:</p>
+
+<blockquote>
+  <p>What is actually happening here?</p>
+</blockquote>
+
+<div class="language-ruby highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">intent</span> <span class="ss">:understand</span> <span class="k">do</span>
+  <span class="n">observe</span> <span class="ss">:what_is</span>
+
+  <span class="n">expose</span> <span class="ss">:assumptions</span>
+  <span class="n">expose</span> <span class="ss">:contradictions</span>
+
+  <span class="n">preserve</span> <span class="ss">:unknowns</span>
+  <span class="n">preserve</span> <span class="ss">:uncertainty</span>
+
+  <span class="n">allow</span> <span class="ss">:insight</span>
+
+  <span class="n">act_from</span> <span class="ss">:understanding</span>
+<span class="k">end</span>
+</code></pre></div></div>
+
+<p>The movement becomes:</p>
+
+<div class="mermaid-diagram mermaid-diagram--standard">
+
+  <figure class="mermaid-static">
+  <img src="/assets/generated/mermaid/87e317af4de4845b1136.svg" alt="Mermaid diagram" loading="lazy" decoding="async" />
+</figure>
+
+</div>
+
+<p>Action remains important. It is simply no longer the only organizing principle.</p>
+
+<h2 id="2-the-missing-epistemic-layer">2. The missing epistemic layer</h2>
+
+<p>Consider concepts that frequently become mixed together inside AI-generated answers:</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>Reference
+Source
+Source Passage
+Observation
+Claim
+Evidence
+Hypothesis
+Contradiction
+Uncertainty
+Understanding
+</code></pre></div></div>
+
+<p>They are related, but they are not interchangeable:</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>Citation ≠ Source
+Source ≠ Evidence
+Evidence ≠ Claim
+Claim ≠ Understanding
+Operational Success ≠ Epistemic Acceptance
+</code></pre></div></div>
+
+<p>A model successfully retrieving a document does not establish the claims contained in that document. A source asserting something does not automatically turn the assertion into evidence. A generated explanation does not automatically become understanding.</p>
+
+<p>What if those distinctions became part of the runtime?</p>
+
+<h2 id="3-a-practical-case-the-grebennikov-inquiry">3. A practical case: the Grebennikov inquiry</h2>
+
+<p>Viktor S. Grebennikov was an entomologist and naturalist whose book <em>My World</em> includes a chapter describing what he called the <strong>Cavity Structural Effect (CSE)</strong> and extraordinary claims involving antigravitational phenomena.</p>
+
+<p>The purpose of using this case is <strong>not</strong> to assert that antigravity was demonstrated. It is useful precisely because it forces an inquiry system to keep source, observation, interpretation, evidence, contradiction, and unknowns separate.</p>
+
+<p><img src="/assets/images/posts/from-agents-to-understanding/grebennikov-inquiry.png" alt="The Grebennikov Inquiry — source, claim, evidence, replication, contradiction and unknowns" /></p>
+
+<p>A weak summarization pipeline can collapse the semantic layers into something like:</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>Grebennikov discovered an antigravity effect associated with insect structures.
+</code></pre></div></div>
+
+<p>An inquiry-oriented representation keeps the distinctions visible:</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>Grebennikov reported observation X.
+Grebennikov interpreted X as effect Y.
+He proposed mechanism Z.
+Independent confirmation is a separate question.
+Alternative explanations remain possible.
+The claim cannot be treated as established merely because it appears in the primary source.
+</code></pre></div></div>
+
+<h2 id="4-starting-with-intent">4. Starting with intent</h2>
+
+<p>Instead of beginning with:</p>
+
+<div class="language-ruby highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">task</span> <span class="ss">:summarize_grebennikov</span>
+</code></pre></div></div>
+
+<p>we can begin with:</p>
+
+<div class="language-ruby highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">intent</span> <span class="ss">:understand_antigravity_claim</span>
+</code></pre></div></div>
+
+<p>A task such as <code class="language-plaintext highlighter-rouge">summarize</code> already specifies an output. An intent such as <code class="language-plaintext highlighter-rouge">understand</code> defines a purpose while leaving the conclusion open.</p>
+
+<div class="language-ruby highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">intent</span> <span class="ss">:understand_antigravity_claim</span> <span class="k">do</span>
+  <span class="n">preserve</span> <span class="ss">:unknown</span>
+  <span class="n">avoid</span> <span class="ss">:premature_conclusion</span>
+  <span class="n">avoid</span> <span class="ss">:confusing_claim_with_evidence</span>
+<span class="k">end</span>
+</code></pre></div></div>
+
+<p>The system has not been asked to prove Grebennikov correct or wrong. It has been asked to understand what can actually be concluded.</p>
+
+<h2 id="5-context-is-more-than-a-prompt">5. Context is more than a prompt</h2>
+
+<div class="language-ruby highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">context</span> <span class="k">do</span>
+  <span class="kp">include</span> <span class="ss">:grebennikov_primary_source</span>
+  <span class="kp">include</span> <span class="ss">:reported_observations</span>
+  <span class="kp">include</span> <span class="ss">:known_physics</span>
+  <span class="kp">include</span> <span class="ss">:independent_sources</span>
+  <span class="kp">include</span> <span class="ss">:replication_history</span>
+<span class="k">end</span>
+</code></pre></div></div>
+
+<p>Context can itself have structure:</p>
+
+<div class="mermaid-diagram mermaid-diagram--standard">
+
+  <figure class="mermaid-static">
+  <img src="/assets/generated/mermaid/1341b203a527ea134072.svg" alt="Mermaid diagram" loading="lazy" decoding="async" />
+</figure>
+
+</div>
+
+<p>The primary source can become an explicit object:</p>
+
+<div class="language-ruby highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">reference</span> <span class="ss">:grebennikov_primary_source</span> <span class="k">do</span>
+  <span class="n">author</span> <span class="s2">"Viktor S. Grebennikov"</span>
+  <span class="n">work</span> <span class="s2">"My World"</span>
+  <span class="n">chapter</span> <span class="mi">5</span>
+  <span class="n">title</span> <span class="s2">"The Natural Phenomena of AntiGravitation and Invisibility in Insects due to the Grebennikov Cavity Structure Effect"</span>
+  <span class="n">source_type</span> <span class="ss">:book_chapter</span>
+  <span class="n">language</span> <span class="ss">:english_translation</span>
+  <span class="n">url</span> <span class="s2">"https://geomagnetics.org/sitebuildercontent/sitebuilderfiles/myworldbyviktorgrebennikovfinpdf.pdf"</span>
+<span class="k">end</span>
+</code></pre></div></div>
+
+<p>The reference is now part of the semantic model rather than merely an item in a bibliography.</p>
+
+<h2 id="6-epistemic-policies">6. Epistemic policies</h2>
+
+<p>Before asking the system to investigate anything, we can describe the rules under which knowledge may be constructed:</p>
+
+<div class="language-ruby highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">policies</span> <span class="k">do</span>
+  <span class="n">distinguish</span> <span class="ss">:observation</span><span class="p">,</span> <span class="ss">:claim</span>
+  <span class="n">distinguish</span> <span class="ss">:claim</span><span class="p">,</span> <span class="ss">:evidence</span>
+  <span class="n">distinguish</span> <span class="ss">:source</span><span class="p">,</span> <span class="ss">:evidence</span>
+  <span class="n">distinguish</span> <span class="ss">:hypothesis</span><span class="p">,</span> <span class="ss">:demonstrated_mechanism</span>
+
+  <span class="n">preserve</span> <span class="ss">:provenance</span>
+  <span class="n">preserve</span> <span class="ss">:contradiction</span>
+  <span class="n">preserve</span> <span class="ss">:uncertainty</span>
+  <span class="n">preserve</span> <span class="ss">:unknown</span>
+<span class="k">end</span>
+</code></pre></div></div>
+
+<p>These are not merely security guardrails. They are <strong>epistemic guardrails</strong>.</p>
+
+<div class="language-ruby highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">policy</span> <span class="ss">:claim_acceptance</span> <span class="k">do</span>
+  <span class="nb">require</span> <span class="ss">:supporting_evidence</span>
+  <span class="n">preserve</span> <span class="ss">:contradictory_evidence</span>
+  <span class="n">preserve</span> <span class="ss">:source_identity</span>
+  <span class="n">prohibit</span> <span class="ss">:source_as_evidence_by_default</span>
+<span class="k">end</span>
+</code></pre></div></div>
+
+<h2 id="7-holoflux-making-the-semantic-field-explicit">7. HOLOFLUX: making the semantic field explicit</h2>
+
+<p>A compact formulation is:</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>HOLOFLUX = Meaning + Explication
+</code></pre></div></div>
+
+<p>Applied to the Grebennikov case:</p>
+
+<div class="language-ruby highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">holoflux</span> <span class="ss">:grebennikov_field</span> <span class="k">do</span>
+
+  <span class="n">source</span> <span class="ss">:grebennikov_my_world</span> <span class="k">do</span>
+    <span class="n">reference</span> <span class="ss">:grebennikov_primary_source</span>
+    <span class="n">author</span> <span class="s2">"Viktor S. Grebennikov"</span>
+    <span class="n">chapter</span> <span class="mi">5</span>
+  <span class="k">end</span>
+
+  <span class="n">observation</span> <span class="ss">:o1</span> <span class="k">do</span>
+    <span class="n">statement</span> <span class="s2">"Certain insect structures were reported as having unusual microscopic geometries."</span>
+    <span class="n">provenance</span> <span class="k">do</span>
+      <span class="n">source</span> <span class="ss">:grebennikov_my_world</span>
+      <span class="n">location</span> <span class="ss">:chapter_5</span>
+    <span class="k">end</span>
+  <span class="k">end</span>
+
+  <span class="n">claim</span> <span class="ss">:c1</span> <span class="k">do</span>
+    <span class="n">statement</span> <span class="s2">"Cavity structures produce a distinct physical effect."</span>
+    <span class="n">asserted_by</span> <span class="ss">:grebennikov</span>
+    <span class="n">provenance</span> <span class="k">do</span>
+      <span class="n">source</span> <span class="ss">:grebennikov_my_world</span>
+      <span class="n">location</span> <span class="ss">:chapter_5</span>
+    <span class="k">end</span>
+  <span class="k">end</span>
+
+  <span class="n">claim</span> <span class="ss">:c2</span> <span class="k">do</span>
+    <span class="n">statement</span> <span class="s2">"The proposed effect can produce antigravitational behavior."</span>
+    <span class="n">asserted_by</span> <span class="ss">:grebennikov</span>
+    <span class="n">depends_on</span> <span class="ss">:c1</span>
+    <span class="n">provenance</span> <span class="k">do</span>
+      <span class="n">source</span> <span class="ss">:grebennikov_my_world</span>
+      <span class="n">location</span> <span class="ss">:chapter_5</span>
+    <span class="k">end</span>
+  <span class="k">end</span>
+
+  <span class="n">evidence</span> <span class="ss">:e1</span> <span class="k">do</span>
+    <span class="n">supports</span> <span class="ss">:c2</span>
+    <span class="n">status</span> <span class="ss">:insufficient</span>
+    <span class="n">provenance</span> <span class="k">do</span>
+      <span class="n">source</span> <span class="ss">:grebennikov_my_world</span>
+      <span class="n">kind</span> <span class="ss">:reported_experience</span>
+    <span class="k">end</span>
+  <span class="k">end</span>
+
+  <span class="n">unknown</span> <span class="ss">:u1</span> <span class="k">do</span>
+    <span class="n">asks</span> <span class="s2">"Is there an independently reproducible anomalous force?"</span>
+  <span class="k">end</span>
+
+  <span class="n">unknown</span> <span class="ss">:u2</span> <span class="k">do</span>
+    <span class="n">asks</span> <span class="s2">"Can the reported phenomenon be experimentally distinguished from known physical effects?"</span>
+  <span class="k">end</span>
+
+  <span class="n">uncertainty</span> <span class="ss">:high</span>
+<span class="k">end</span>
+</code></pre></div></div>
+
+<p>The prose has become a <strong>semantic field</strong> that can be inspected without collapsing observation, claim, evidence, unknown, and uncertainty into one statement.</p>
+
+<h2 id="8-iop-inquiry-without-a-predetermined-conclusion">8. IOP: inquiry without a predetermined conclusion</h2>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>IOP = Intent + Understanding
+</code></pre></div></div>
+
+<p>Intent here does not mean <code class="language-plaintext highlighter-rouge">produce answer X</code>. It defines the mode of inquiry.</p>
+
+<div class="language-ruby highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">inquiry</span> <span class="ss">:antigravity_claim</span> <span class="k">do</span>
+  <span class="n">observe</span> <span class="ss">:reported_phenomena</span>
+  <span class="n">observe</span> <span class="ss">:measurement_quality</span>
+  <span class="n">observe</span> <span class="ss">:replication_status</span>
+  <span class="n">observe</span> <span class="ss">:alternative_explanations</span>
+
+  <span class="n">preserve</span> <span class="ss">:unknown</span>
+
+  <span class="n">do_not_assume</span> <span class="ss">:claim_is_true</span>
+  <span class="n">do_not_assume</span> <span class="ss">:claim_is_false</span>
+
+  <span class="n">ask</span> <span class="s2">"What is actually demonstrated?"</span>
+  <span class="n">ask</span> <span class="s2">"What remains interpretation?"</span>
+  <span class="n">ask</span> <span class="s2">"What observation could discriminate between competing explanations?"</span>
+<span class="k">end</span>
+</code></pre></div></div>
+
+<p>The conclusion does not need to be forced.</p>
+
+<h2 id="9-allow-not-produce">9. <code class="language-plaintext highlighter-rouge">allow</code>, not <code class="language-plaintext highlighter-rouge">produce</code></h2>
+
+<div class="language-ruby highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">produce</span> <span class="ss">:insight</span>
+</code></pre></div></div>
+
+<p>implies that insight is mechanically generated from a command. An inquiry-oriented DSL can instead say:</p>
+
+<div class="language-ruby highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">emergence</span> <span class="ss">:insight</span> <span class="k">do</span>
+  <span class="n">conditions</span> <span class="ss">:attention</span><span class="p">,</span>
+             <span class="ss">:observation</span><span class="p">,</span>
+             <span class="ss">:sufficient_context</span>
+  <span class="n">commanded</span> <span class="kp">false</span>
+<span class="k">end</span>
+</code></pre></div></div>
+
+<p>or:</p>
+
+<div class="language-ruby highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">inquiry</span> <span class="ss">:understand</span> <span class="k">do</span>
+  <span class="n">observe</span> <span class="ss">:what_is</span>
+  <span class="n">preserve</span> <span class="ss">:contradiction</span>
+  <span class="n">preserve</span> <span class="ss">:unknown</span>
+  <span class="n">remain_with</span> <span class="ss">:question</span>
+  <span class="n">allow</span> <span class="ss">:insight</span>
+<span class="k">end</span>
+</code></pre></div></div>
+
+<p>This introduces an important distinction:</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>cause ≠ condition ≠ emergence
+</code></pre></div></div>
+
+<h2 id="10-understanding-is-not-the-output">10. Understanding is not the output</h2>
+
+<p>Suppose the inquiry reaches this state:</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>The primary source reports an antigravity interpretation of an alleged phenomenon.
+The existence of the source establishes that the claim was made.
+It does not by itself establish that the proposed physical mechanism is valid.
+Independent reproducibility therefore remains a central unresolved question.
+</code></pre></div></div>
+
+<p>That understanding can produce several outputs.</p>
+
+<p><img src="/assets/images/posts/from-agents-to-understanding/understanding-projections.png" alt="Understanding is not the output — one semantic field, multiple projections" /></p>
+
+<div class="mermaid-diagram mermaid-diagram--standard">
+
+  <figure class="mermaid-static">
+  <img src="/assets/generated/mermaid/9e74fca1f1304bebee9d.svg" alt="Mermaid diagram" loading="lazy" decoding="async" />
+</figure>
+
+</div>
+
+<p>The outputs are <strong>projections</strong>. They are not the understanding itself.</p>
+
+<h2 id="11-cosmos-as-the-orchestration-layer">11. COSMOS as the orchestration layer</h2>
+
+<p>COSMOS coordinates the whole:</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>COSMOS = Orchestration of the Whole
+</code></pre></div></div>
+
+<p><img src="/assets/images/posts/from-agents-to-understanding/cosmos-orchestration.png" alt="COSMOS orchestrates the whole — intent-driven AI-native architecture" /></p>
+
+<div class="language-ruby highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">cosmos</span> <span class="ss">:grebennikov_inquiry</span> <span class="k">do</span>
+
+  <span class="n">reference</span> <span class="ss">:primary_source</span> <span class="k">do</span>
+    <span class="n">author</span> <span class="s2">"Viktor S. Grebennikov"</span>
+    <span class="n">work</span> <span class="s2">"My World"</span>
+    <span class="n">chapter</span> <span class="mi">5</span>
+    <span class="n">title</span> <span class="s2">"The Natural Phenomena of AntiGravitation and Invisibility in Insects due to the Grebennikov Cavity Structure Effect"</span>
+    <span class="n">source_type</span> <span class="ss">:book_chapter</span>
+    <span class="n">language</span> <span class="ss">:english_translation</span>
+    <span class="n">url</span> <span class="s2">"https://geomagnetics.org/sitebuildercontent/sitebuilderfiles/myworldbyviktorgrebennikovfinpdf.pdf"</span>
+  <span class="k">end</span>
+
+  <span class="n">intent</span> <span class="ss">:understand_antigravity_claim</span> <span class="k">do</span>
+    <span class="n">preserve</span> <span class="ss">:unknown</span>
+    <span class="n">avoid</span> <span class="ss">:premature_conclusion</span>
+    <span class="n">avoid</span> <span class="ss">:confusing_claim_with_evidence</span>
+  <span class="k">end</span>
+
+  <span class="n">context</span> <span class="k">do</span>
+    <span class="kp">include</span> <span class="n">reference</span><span class="p">(</span><span class="ss">:primary_source</span><span class="p">)</span>
+    <span class="kp">include</span> <span class="ss">:reported_observations</span>
+    <span class="kp">include</span> <span class="ss">:known_physics</span>
+    <span class="kp">include</span> <span class="ss">:independent_sources</span>
+    <span class="kp">include</span> <span class="ss">:replication_history</span>
+  <span class="k">end</span>
+
+  <span class="n">policies</span> <span class="k">do</span>
+    <span class="n">distinguish</span> <span class="ss">:observation</span><span class="p">,</span> <span class="ss">:claim</span>
+    <span class="n">distinguish</span> <span class="ss">:claim</span><span class="p">,</span> <span class="ss">:evidence</span>
+    <span class="n">distinguish</span> <span class="ss">:source</span><span class="p">,</span> <span class="ss">:evidence</span>
+    <span class="n">distinguish</span> <span class="ss">:hypothesis</span><span class="p">,</span> <span class="ss">:demonstrated_mechanism</span>
+
+    <span class="n">preserve</span> <span class="ss">:provenance</span>
+    <span class="n">preserve</span> <span class="ss">:contradiction</span>
+    <span class="n">preserve</span> <span class="ss">:uncertainty</span>
+  <span class="k">end</span>
+
+  <span class="n">capabilities</span> <span class="k">do</span>
+    <span class="n">use</span> <span class="ss">:retrieval</span>
+    <span class="n">use</span> <span class="ss">:source_validation</span>
+    <span class="n">use</span> <span class="ss">:holoflux</span>
+    <span class="n">use</span> <span class="ss">:iop</span>
+    <span class="n">use</span> <span class="ss">:diagram_generation</span>
+  <span class="k">end</span>
+
+  <span class="n">orchestrate</span> <span class="k">do</span>
+    <span class="n">acquire</span> <span class="ss">:sources</span>
+
+    <span class="n">delegate</span> <span class="ss">:semantic_explication</span><span class="p">,</span>
+             <span class="ss">to: :holoflux</span>
+
+    <span class="n">delegate</span> <span class="ss">:inquiry</span><span class="p">,</span>
+             <span class="ss">to: :iop</span>
+
+    <span class="n">integrate</span> <span class="ss">:understanding</span>
+  <span class="k">end</span>
+
+  <span class="n">project</span> <span class="k">do</span>
+    <span class="n">as</span> <span class="ss">:dsl</span>
+    <span class="n">as</span> <span class="ss">:mermaid</span>
+    <span class="n">as</span> <span class="ss">:epistemic_report</span>
+  <span class="k">end</span>
+<span class="k">end</span>
+</code></pre></div></div>
+
+<p>The DSL describes:</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>Intent
+Context
+Policies
+Capabilities
+Orchestration
+Understanding
+Projection
+</code></pre></div></div>
+
+<p>It describes the <strong>epistemic architecture of the system</strong>.</p>
+
+<h2 id="12-from-dsl-to-mermaid">12. From DSL to Mermaid</h2>
+
+<p>Because the semantic model is explicit, it can also be projected as a diagram:</p>
+
+<div class="mermaid-diagram mermaid-diagram--standard">
+
+  <figure class="mermaid-static">
+  <img src="/assets/generated/mermaid/a08a095a2929383f085a.svg" alt="Mermaid diagram" loading="lazy" decoding="async" />
+</figure>
+
+</div>
+
+<p>The important part is not the visual alone. The diagram and the textual explanation come from the same semantic structure.</p>
+
+<h2 id="13-implicate-and-explicate">13. Implicate and explicate</h2>
+
+<p>The architecture suggests an analogy with David Bohm’s distinction between <strong>implicate</strong> and <strong>explicate</strong> order. This is a conceptual analogy, not a claim that the runtime implements Bohm’s physical theory.</p>
+
+<p>A text contains more possible meaning than any one representation of it. Relationships, tensions, assumptions, interpretations, perspectives, and unanswered questions remain partially <strong>enfolded</strong>.</p>
+
+<div class="mermaid-diagram mermaid-diagram--standard">
+
+  <figure class="mermaid-static">
+  <img src="/assets/generated/mermaid/58107d715e2c07b2f667.svg" alt="Mermaid diagram" loading="lazy" decoding="async" />
+</figure>
+
+</div>
+
+<p>A DSL can then be seen as one explicit projection:</p>
+
+<p>The resulting semantic field can then be projected as a DSL, diagram, narrative, or behavior without confusing any one projection with the whole.</p>
+
+<p>The DSL is therefore not the implicate order itself. It is an <strong>explication</strong> of part of it.</p>
+
+<h2 id="14-from-documentation-to-executable-architecture">14. From documentation to executable architecture</h2>
+
+<p>At first, this DSL can serve as architectural documentation. The more interesting possibility is that it eventually becomes executable.</p>
+
+<div class="language-ruby highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">cosmos</span> <span class="ss">:research_system</span> <span class="k">do</span>
+  <span class="n">intent</span> <span class="ss">:understand_article</span>
+
+  <span class="n">policies</span> <span class="k">do</span>
+    <span class="n">preserve</span> <span class="ss">:unknown</span>
+    <span class="n">preserve</span> <span class="ss">:provenance</span>
+  <span class="k">end</span>
+
+  <span class="n">capabilities</span> <span class="k">do</span>
+    <span class="n">use</span> <span class="ss">:retrieval</span>
+    <span class="n">use</span> <span class="ss">:holoflux</span>
+    <span class="n">use</span> <span class="ss">:iop</span>
+  <span class="k">end</span>
+<span class="k">end</span>
+</code></pre></div></div>
+
+<p>A runtime could resolve <code class="language-plaintext highlighter-rouge">use :retrieval</code> into search, RAG, vector storage, an MCP server, a knowledge graph, or an agent. COSMOS deals with <strong>capabilities</strong>; the runtime deals with implementation.</p>
+
+<h2 id="15-agent-behavior-can-become-part-of-the-dsl">15. Agent behavior can become part of the DSL</h2>
+
+<div class="language-ruby highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">agent</span> <span class="ss">:researcher</span> <span class="k">do</span>
+  <span class="n">behavior</span> <span class="ss">:investigate_claim</span> <span class="k">do</span>
+    <span class="n">receive</span> <span class="ss">:claim</span>
+    <span class="n">retrieve</span> <span class="ss">:sources</span>
+    <span class="n">preserve</span> <span class="ss">:provenance</span>
+
+    <span class="n">distinguish</span> <span class="ss">:source</span><span class="p">,</span>
+                <span class="ss">:evidence</span><span class="p">,</span>
+                <span class="ss">:claim</span>
+
+    <span class="n">detect</span> <span class="ss">:contradictions</span>
+    <span class="n">assess</span> <span class="ss">:uncertainty</span>
+
+    <span class="nb">open</span> <span class="ss">:inquiry</span><span class="p">,</span>
+         <span class="ss">when: :unknown_remains</span>
+
+    <span class="n">emit</span> <span class="ss">:understanding</span>
+  <span class="k">end</span>
+<span class="k">end</span>
+</code></pre></div></div>
+
+<p>That leads to a richer model of computation:</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>Entity
+= Meaning
++ State
++ Behavior
++ Relations
++ Transitions
++ Constraints
++ Emergence
+</code></pre></div></div>
+
+<p>and a richer AI-native system:</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>Intent
++ Context
++ Semantic Field
++ Behavior
++ Inquiry
++ Understanding
++ Projection
+</code></pre></div></div>
+
+<h2 id="16-from-agentic-systems-to-inquiry-oriented-systems">16. From agentic systems to inquiry-oriented systems</h2>
+
+<h3 id="chatbot">Chatbot</h3>
+
+<div class="mermaid-diagram mermaid-diagram--standard">
+
+  <figure class="mermaid-static">
+  <img src="/assets/generated/mermaid/88ddb3466dbdeed1acce.svg" alt="Mermaid diagram" loading="lazy" decoding="async" />
+</figure>
+
+</div>
+
+<h3 id="agent">Agent</h3>
+
+<div class="mermaid-diagram mermaid-diagram--standard">
+
+  <figure class="mermaid-static">
+  <img src="/assets/generated/mermaid/0d0bf2d273a9feb295d3.svg" alt="Mermaid diagram" loading="lazy" decoding="async" />
+</figure>
+
+</div>
+
+<h3 id="inquiry-oriented-ai-native-system">Inquiry-Oriented AI-Native System</h3>
+
+<div class="mermaid-diagram mermaid-diagram--standard">
+
+  <figure class="mermaid-static">
+  <img src="/assets/generated/mermaid/87e317af4de4845b1136.svg" alt="Mermaid diagram" loading="lazy" decoding="async" />
+</figure>
+
+</div>
+
+<p>This does not make conventional agents obsolete. It adds another layer.</p>
+
+<p>The agent asks:</p>
+
+<blockquote>
+  <p>What should I do next?</p>
+</blockquote>
+
+<p>The epistemic runtime can also ask:</p>
+
+<blockquote>
+  <p>What do we actually know?</p>
+</blockquote>
+
+<blockquote>
+  <p>Why do we think we know it?</p>
+</blockquote>
+
+<blockquote>
+  <p>What contradicts it?</p>
+</blockquote>
+
+<blockquote>
+  <p>What remains unknown?</p>
+</blockquote>
+
+<blockquote>
+  <p>What conclusion is justified?</p>
+</blockquote>
+
+<h2 id="17-a-krishnamurti-inspired-semantics-of-inquiry">17. A Krishnamurti-inspired semantics of inquiry</h2>
+
+<p>The language of IOP draws inspiration from concepts often explored by J. Krishnamurti:</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>observation
+conditioning
+conflict
+attention
+ending
+insight
+intelligence
+</code></pre></div></div>
+
+<p>The purpose is not to turn those concepts into a deterministic algorithm. Instead, they suggest another vocabulary for computational inquiry:</p>
+
+<div class="language-ruby highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">intent</span> <span class="ss">:understand</span> <span class="k">do</span>
+  <span class="ow">not</span> <span class="ss">:control</span>
+  <span class="ow">not</span> <span class="ss">:premature_conclusion</span>
+
+  <span class="n">observe</span> <span class="ss">:what_is</span>
+  <span class="n">preserve</span> <span class="ss">:unknown</span>
+  <span class="n">remain_with</span> <span class="ss">:question</span>
+
+  <span class="n">allow</span> <span class="ss">:insight</span>
+<span class="k">end</span>
+</code></pre></div></div>
+
+<p>The distinction between <code class="language-plaintext highlighter-rouge">produce :insight</code> and <code class="language-plaintext highlighter-rouge">allow :insight</code> is intentional. The first describes command. The second describes conditions under which something may emerge.</p>
+
+<h2 id="18-what-the-grebennikov-example-reveals">18. What the Grebennikov example reveals</h2>
+
+<p>The antigravity case is useful precisely because it prevents the system from taking an easy path.</p>
+
+<p>An AI could simply say:</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>Grebennikov discovered antigravity.
+</code></pre></div></div>
+
+<p>or jump to the opposite shortcut:</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>The claim is false.
+</code></pre></div></div>
+
+<p>An inquiry-oriented architecture should resist both shortcuts when the available semantic field does not justify them.</p>
+
+<div class="mermaid-diagram mermaid-diagram--standard">
+
+  <figure class="mermaid-static">
+  <img src="/assets/generated/mermaid/f469a02885eab068edbb.svg" alt="Mermaid diagram" loading="lazy" decoding="async" />
+</figure>
+
+</div>
+
+<p>Its strength is not that it produces a stronger opinion. Its strength is that it preserves the difference between:</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>known
+claimed
+supported
+contradicted
+uncertain
+unknown
+</code></pre></div></div>
+
+<h2 id="19-cosmos-holoflux-and-iop">19. COSMOS, HOLOFLUX, and IOP</h2>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>HOLOFLUX
+Meaning + Explication
+
+IOP
+Intent + Understanding
+
+COSMOS
+Orchestration of the Whole
+</code></pre></div></div>
+
+<p>Together:</p>
+
+<div class="mermaid-diagram mermaid-diagram--standard">
+
+  <figure class="mermaid-static">
+  <img src="/assets/generated/mermaid/342e55b2f7a0831a5bc4.svg" alt="Mermaid diagram" loading="lazy" decoding="async" />
+</figure>
+
+</div>
+
+<h2 id="20-toward-an-executable-cosmos-dsl">20. Toward an executable COSMOS DSL</h2>
+
+<div class="language-ruby highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">cosmos</span> <span class="ss">:research_system</span> <span class="k">do</span>
+  <span class="n">intent</span> <span class="ss">:understand</span>
+
+  <span class="n">context</span> <span class="k">do</span>
+    <span class="n">source</span> <span class="ss">:primary_document</span>
+  <span class="k">end</span>
+
+  <span class="n">policies</span> <span class="k">do</span>
+    <span class="n">preserve</span> <span class="ss">:provenance</span>
+    <span class="n">preserve</span> <span class="ss">:unknown</span>
+    <span class="n">preserve</span> <span class="ss">:contradiction</span>
+  <span class="k">end</span>
+
+  <span class="n">capabilities</span> <span class="k">do</span>
+    <span class="n">use</span> <span class="ss">:retrieval</span>
+    <span class="n">use</span> <span class="ss">:holoflux</span>
+    <span class="n">use</span> <span class="ss">:iop</span>
+  <span class="k">end</span>
+
+  <span class="n">orchestrate</span> <span class="k">do</span>
+    <span class="n">integrate</span> <span class="ss">:understanding</span>
+  <span class="k">end</span>
+
+  <span class="n">project</span> <span class="k">do</span>
+    <span class="n">as</span> <span class="ss">:article</span>
+    <span class="n">as</span> <span class="ss">:diagram</span>
+    <span class="n">as</span> <span class="ss">:agent_behavior</span>
+  <span class="k">end</span>
+<span class="k">end</span>
+</code></pre></div></div>
+
+<p>The DSL would no longer merely describe a workflow. It would describe <strong>what kind of cognitive system should exist</strong>. The runtime would determine how to instantiate it.</p>
+
+<h2 id="21-the-larger-shift">21. The larger shift</h2>
+
+<p>Software abstractions have repeatedly moved upward:</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>Machine Instructions
+       ↓
+Procedural Programming
+       ↓
+Object-Oriented Programming
+       ↓
+Distributed Systems
+       ↓
+Cloud-Native Systems
+       ↓
+Agentic Systems
+</code></pre></div></div>
+
+<p>AI-native software may require another set of first-class concepts:</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>Intent
+Meaning
+Context
+Evidence
+Uncertainty
+Inquiry
+Understanding
+</code></pre></div></div>
+
+<p>Perhaps the important transition is not merely:</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>software → agents
+</code></pre></div></div>
+
+<p>but:</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>execution → inquiry
+</code></pre></div></div>
+
+<p>and eventually:</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>opaque reasoning → explicit understanding
+</code></pre></div></div>
+
+<h2 id="conclusion">Conclusion</h2>
+
+<p>AI agents already know how to act. Increasingly, they know how to choose tools, delegate work, maintain context, inspect results, and continue autonomously.</p>
+
+<p>The next architectural question may be different.</p>
+
+<p>Can an AI-native system make explicit:</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>what was observed
+what was claimed
+where it came from
+what supports it
+what contradicts it
+what remains uncertain
+what remains unknown
+what can actually be understood
+</code></pre></div></div>
+
+<p>If so, the fundamental loop changes:</p>
+
+<div class="mermaid-diagram mermaid-diagram--standard">
+
+  <figure class="mermaid-static">
+  <img src="/assets/generated/mermaid/5e0336de87951dd642dd.svg" alt="Mermaid diagram" loading="lazy" decoding="async" />
+</figure>
+
+</div>
+
+<p>becomes:</p>
+
+<p>The system no longer asks only:</p>
+
+<blockquote>
+  <p>What should I do next?</p>
+</blockquote>
+
+<p>It can also ask:</p>
+
+<blockquote>
+  <p>What is actually happening?</p>
+</blockquote>
+
+<blockquote>
+  <p>What do I know?</p>
+</blockquote>
+
+<blockquote>
+  <p>What don’t I know?</p>
+</blockquote>
+
+<blockquote>
+  <p>And what do I truly understand?</p>
+</blockquote>
+
+<p>That is where <strong>HOLOFLUX</strong>, <strong>IOP</strong>, and <strong>COSMOS</strong> begin to converge — not merely into another agent framework, but into an architecture for <strong>AI-native understanding</strong>.</p>
+
+<h2 id="core-formulas">Core formulas</h2>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>HOLOFLUX = Meaning + Explication
+IOP = Intent + Understanding
+COSMOS = Orchestration of the Whole
+</code></pre></div></div>
+
+<div class="mermaid-diagram mermaid-diagram--standard">
+
+  <figure class="mermaid-static">
+  <img src="/assets/generated/mermaid/49118dfdf5f63b0e779a.svg" alt="Mermaid diagram" loading="lazy" decoding="async" />
+</figure>
+
+</div>
+
+<h2 id="references">References</h2>
+
+<ul>
+  <li><strong>Grebennikov, Viktor S. — <em>My World</em>, Chapter 5.</strong> English translation of “The Natural Phenomena of AntiGravitation and Invisibility in Insects due to the Grebennikov Cavity Structure Effect (CSE).” Used here as a primary source for Grebennikov’s claims, not as independent confirmation. <a href="https://geomagnetics.org/sitebuildercontent/sitebuilderfiles/myworldbyviktorgrebennikovfinpdf.pdf">https://geomagnetics.org/sitebuildercontent/sitebuilderfiles/myworldbyviktorgrebennikovfinpdf.pdf</a></li>
+  <li><strong>OpenAI — Agents documentation.</strong> Contemporary reference for agent loops, tools, handoffs, guardrails, state, and orchestration. <a href="https://developers.openai.com/api/docs/guides/agents">https://developers.openai.com/api/docs/guides/agents</a></li>
+  <li><strong>David Bohm.</strong> The implicate/explicate order is used here as a conceptual analogy, not as a claim that HOLOFLUX implements Bohm’s physical theory. <a href="https://www.davidbohm.net/">https://www.davidbohm.net/</a></li>
+  <li><strong>J. Krishnamurti.</strong> Observation, conditioning, attention, conflict, ending, and insight inform the inquiry vocabulary used here as conceptual inspiration rather than deterministic formalization. <a href="https://www.jkrishnamurti.org/">https://www.jkrishnamurti.org/</a></li>
+</ul>
+
+<h2 id="related-concepts">Related concepts</h2>
+
+<ul>
+  <li><strong>HOLOFLUX</strong> — Meaning + Explication</li>
+  <li><strong>IOP</strong> — Intent + Understanding</li>
+  <li><strong>COSMOS</strong> — Intent-driven orchestration of knowledge, meaning, intelligence, and creation</li>
+  <li><strong>IMPLICATE</strong> — Enfolded semantic order from which explicit representations can emerge</li>
+  <li><strong>FACTORIES</strong> — Engines of explication that transform structured meaning and intent into explicit, communicable digital media</li>
+</ul>]]></content><author><name></name></author><category term="artificial-intelligence" /><category term="software-engineering" /><category term="ai-native" /><category term="COSMOS" /><category term="HOLOFLUX" /><category term="IOP" /><category term="DSL" /><category term="agents" /><category term="inquiry" /><category term="epistemic-runtime" /><category term="Grebennikov" /><category term="AI-native" /><summary type="html"><![CDATA[]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="https://enogrob.github.io/assets/images/posts/from-agents-to-understanding/cover.png" /><media:content medium="image" url="https://enogrob.github.io/assets/images/posts/from-agents-to-understanding/cover.png" xmlns:media="http://search.yahoo.com/mrss/" /></entry><entry><title type="html">Below Intent: The Semantic Infrastructure of Agentic Software Engineering</title><link href="https://enogrob.github.io/artificial-intelligence/software-engineering/architecture/ruby/2026/11/07/below-intent-semantic-infrastructure.html" rel="alternate" type="text/html" title="Below Intent: The Semantic Infrastructure of Agentic Software Engineering" /><published>2026-11-07T00:00:00+00:00</published><updated>2026-11-07T00:00:00+00:00</updated><id>https://enogrob.github.io/artificial-intelligence/software-engineering/architecture/ruby/2026/11/07/below-intent-semantic-infrastructure</id><content type="html" xml:base="https://enogrob.github.io/artificial-intelligence/software-engineering/architecture/ruby/2026/11/07/below-intent-semantic-infrastructure.html"><![CDATA[<figure class="post-figure" style="margin:1.5rem 0;">
+  <img src="/assets/images/posts/below-intent-semantic-infrastructure/cover.webp" alt="Below Intent — human intent flows into product intent, program semantics, runtime evidence, and the software development lifecycle" loading="eager" style="width:100%;height:auto;display:block;object-fit:contain;" />
+  <figcaption>Below intent: the semantic infrastructure that lets agents move from product meaning to program structure, runtime evidence, and back again.</figcaption>
+</figure>
+
+<blockquote>
+  <p><strong>The next problem is not generating more code. It is maintaining semantic continuity from human intent to production evidence across a lifecycle increasingly executed by agents.</strong></p>
+</blockquote>
+
+<p>AI is moving upward toward human intent.</p>
+
+<p>Increasingly, the starting point is not a file, a function, or even a programming language. It is a description of what should exist, what should change, what constraints matter, and what outcome is expected.</p>
+
+<p>Agents can translate that intent into architecture, code, tests, configuration, deployment changes, and operational actions.</p>
+
+<p>But that shift creates a less obvious problem underneath the interface:</p>
+
+<blockquote>
+  <p><strong>Meaning still has to survive the translation.</strong></p>
+</blockquote>
+
+<p>A requirement must remain connected to the evidence that justified it. An architectural decision must remain connected to the trade-offs behind it. Code must remain connected to the intent it implements. Tests must remain connected to the behavior they verify. Deployment and runtime evidence must remain connected to the changes that produced them.</p>
+
+<p>Once agents begin participating across that entire lifecycle, source code alone is no longer enough context.</p>
+
+<p>The engineering system needs a semantic layer that preserves:</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>why something exists
+what it means
+what constrains it
+what implements it
+what verifies it
+what happened when it ran
+what we learned afterward
+</code></pre></div></div>
+
+<p>That leads to the question behind this post:</p>
+
+<blockquote>
+  <p><strong>What semantic infrastructure must exist underneath AI so agents can understand, verify, and operate software reliably?</strong></p>
+</blockquote>
+
+<h2 id="contents">Contents</h2>
+
+<ol>
+  <li><a href="#the-abstraction-moved-up">The abstraction moved up</a></li>
+  <li><a href="#below-intent-semantics-still-matter">Below intent, semantics still matter</a></li>
+  <li><a href="#the-sdlc-is-the-real-test">The SDLC is the real test</a></li>
+  <li><a href="#semantic-continuity">Semantic continuity</a></li>
+  <li><a href="#from-source-code-to-a-program-database">From source code to a program database</a></li>
+  <li><a href="#rubys-paradox-expressiveness-and-inspectability">Ruby’s paradox: expressiveness and inspectability</a></li>
+  <li><a href="#a-dsl-should-compile-into-behavior-and-understanding">A DSL should compile into behavior and understanding</a></li>
+  <li><a href="#one-declaration-many-projections">One declaration, many projections</a></li>
+  <li><a href="#from-program-database-to-engineering-semantic-graph">From program database to engineering semantic graph</a></li>
+  <li><a href="#runtime-observability-becomes-an-agent-interface">Runtime observability becomes an agent interface</a></li>
+  <li><a href="#github-copilot-across-the-lifecycle">GitHub Copilot across the lifecycle</a></li>
+  <li><a href="#what-should-an-agentic-engineering-platform-expose">What should an agentic engineering platform expose?</a></li>
+  <li><a href="#the-opportunity-for-ruby">The opportunity for Ruby</a></li>
+  <li><a href="#conclusion">Conclusion</a></li>
+  <li><a href="#references">References</a></li>
+</ol>
+
+<h2 id="the-abstraction-moved-up">The abstraction moved up</h2>
+
+<p>The history of programming is a history of moving the interface upward.</p>
+
+<p>Machine code exposed the machine. Assembly gave names to instructions. Higher-level languages let us describe algorithms and data structures. Frameworks let us speak in the vocabulary of domains.</p>
+
+<p>AI raises that boundary again.</p>
+
+<figure class="mermaid-static">
+  <img src="/assets/generated/mermaid/f0f8dd924d4f38937860.svg" alt="Mermaid diagram" loading="lazy" decoding="async" />
+</figure>
+
+<p>The addition in the middle matters.</p>
+
+<p>If AI is the human-facing abstraction, the system still needs a representation that preserves more than the latest prompt. It needs to preserve <strong>meaning</strong>: why something exists, which constraints apply, which evidence supports it, how it is implemented, what can change it, and what happened when it ran.</p>
+
+<p>Without that layer, AI may generate implementation faster while the engineering system becomes harder to understand as a whole.</p>
+
+<h2 id="below-intent-semantics-still-matter">Below intent, semantics still matter</h2>
+
+<p>It is tempting to conclude that programming languages matter less once agents write more code.</p>
+
+<p>That is only partly true.</p>
+
+<p><a href="https://dashbit.co/blog/evolving-ai-era">José Valim argues</a> that AI may make typing ergonomics less strategically important. But languages still encode semantics, constraints, execution models, locality, and guarantees. Those properties may become <strong>more important</strong>, not less, when humans no longer inspect every generated line.</p>
+
+<p>The design question changes from:</p>
+
+<blockquote>
+  <p>Which language is nicest for a human to type?</p>
+</blockquote>
+
+<p>to:</p>
+
+<blockquote>
+  <p><strong>Which language and runtime expose the strongest combination of meaning, guarantees, inspectability, and observable execution?</strong></p>
+</blockquote>
+
+<p>That is a much richer question.</p>
+
+<p>Ruby, Elixir, Rust, Java, and other languages are not interchangeable token targets. They expose different semantic worlds.</p>
+
+<p>The AI layer may make it cheaper to move between those worlds. It does not erase the consequences of choosing one.</p>
+
+<h2 id="the-sdlc-is-the-real-test">The SDLC is the real test</h2>
+
+<p>A coding agent can survive with repository context.</p>
+
+<p>An <strong>engineering agent</strong> cannot.</p>
+
+<p>Once AI participates across discovery, planning, architecture, implementation, testing, review, release, production, and feedback, source code becomes only one slice of the context it needs.</p>
+
+<figure class="post-figure" style="margin:1.5rem 0;">
+  <img src="/assets/images/posts/below-intent-semantic-infrastructure/semantic-continuity.webp" alt="Semantic Continuity — human intent flows through discovery, architecture, code, verification, deployment, runtime, and feedback" loading="lazy" style="width:100%;height:auto;display:block;object-fit:contain;" />
+  <figcaption>Semantic continuity means preserving meaning as work moves from intent into architecture, code, evidence, deployment, runtime state, and feedback.</figcaption>
+</figure>
+
+<p>Consider the information required at each phase:</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>Discovery       → customer evidence, product intent, constraints
+Planning        → priorities, acceptance criteria, dependencies
+Architecture    → ADRs, boundaries, contracts, trade-offs
+Development     → repository semantics, instructions, implementation context
+Testing         → expected behavior, invariants, edge cases
+Review          → intent, policy, security rules, diff, architecture
+Release         → gates, deployment state, approvals, provenance
+Production      → traces, state, incidents, dependencies, runbooks
+Feedback        → outcomes, failures, customer signals, learning
+</code></pre></div></div>
+
+<p>If every agent reconstructs this independently, the system develops <strong>semantic drift</strong>.</p>
+
+<p>The architecture agent may understand one version of the intent. The coding agent another. The reviewer sees only the diff. The incident agent sees only the logs.</p>
+
+<p>The real problem is not context size.</p>
+
+<p>It is continuity of meaning.</p>
+
+<h2 id="semantic-continuity">Semantic continuity</h2>
+
+<p>The useful unit is not a prompt.</p>
+
+<p>It is a <strong>semantic thread</strong>.</p>
+
+<p>There is a useful philosophical echo here: Krishnamurti repeatedly challenged the tendency to confuse accumulated knowledge with direct perception. In engineering terms, that is a reminder that a semantic model can support understanding without becoming identical to the reality it represents.</p>
+
+<figure class="mermaid-static">
+  <img src="/assets/generated/mermaid/4f49d59fc37d2082639d.svg" alt="Mermaid diagram" loading="lazy" decoding="async" />
+</figure>
+
+<p>The engineering system should be able to answer questions that cross these boundaries:</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>Which requirement caused this code path to exist?
+
+Which ADR justified this dependency?
+
+Which tests verify the policy behind this behavior?
+
+Which release introduced the change?
+
+Which incident produced the feedback that changed the requirement?
+</code></pre></div></div>
+
+<p>Those are not code-completion questions.</p>
+
+<p>They are <strong>system-understanding questions</strong>.</p>
+
+<blockquote>
+  <p><strong>A model can connect fragments, but the map should never be confused with the whole.</strong></p>
+</blockquote>
+
+<h2 id="from-source-code-to-a-program-database">From source code to a program database</h2>
+
+<p>Agentic tooling invites an important shift.</p>
+
+<p>Traditional IDE interfaces are shaped around how humans browse software: files, lines, columns, symbols, “go to definition.” Language servers already know much more than the interface exposes: references, call graphs, types, and sometimes data-flow relationships.</p>
+
+<p>Why make agents hop through files one fragment at a time?</p>
+
+<p>A program database could expose the program as something queryable.</p>
+
+<p>For example:</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>Find every public function that can eventually reach this operation.
+
+Find all execution paths where this value can become nil.
+
+Find all callers that cross this trust boundary.
+
+Find every component whose output eventually reaches this deployment action.
+</code></pre></div></div>
+
+<p>The important shift is:</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>source files
+    ↓
+parsed structure
+    ↓
+semantic relationships
+    ↓
+queryable program model
+</code></pre></div></div>
+
+<p>For humans, “go to definition” is convenient.</p>
+
+<p>For agents, composing structural queries may be more powerful.</p>
+
+<h2 id="rubys-paradox-expressiveness-and-inspectability">Ruby’s paradox: expressiveness and inspectability</h2>
+
+<p>Ruby is especially interesting because the same features that make it expressive can make structural reasoning harder.</p>
+
+<p>Ruby’s history is full of mechanisms that let libraries create beautiful internal languages:</p>
+
+<div class="language-ruby highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">has_many</span> <span class="ss">:orders</span>
+
+<span class="n">before_action</span> <span class="ss">:authenticate_user!</span>
+
+<span class="n">task</span> <span class="ss">deploy: :environment</span>
+
+<span class="n">expect</span><span class="p">(</span><span class="n">result</span><span class="p">).</span><span class="nf">to</span> <span class="n">be_success</span>
+</code></pre></div></div>
+
+<p>That expressiveness is a strength.</p>
+
+<p>But highly dynamic behavior can also create <strong>action at a distance</strong>:</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>monkey patching
+implicit hooks
+runtime rebinding
+method_missing
+open classes
+dynamic dispatch
+</code></pre></div></div>
+
+<p>Locality is important for agentic tooling. If behavior can be changed from far away, even a good program database has more work to do.</p>
+
+<p>So the opportunity for Ruby is not simply:</p>
+
+<blockquote>
+  <p>more metaprogramming.</p>
+</blockquote>
+
+<p>It may be:</p>
+
+<blockquote>
+  <p><strong>expressive metaprogramming backed by an explicit semantic model.</strong></p>
+</blockquote>
+
+<p>Ruby can remain delightful to read while exposing enough structure for agents to reason about what the DSL actually means.</p>
+
+<h2 id="a-dsl-should-compile-into-behavior-and-understanding">A DSL should compile into behavior and understanding</h2>
+
+<p>This is where the previous post’s idea can evolve.</p>
+
+<p>Consider:</p>
+
+<div class="language-ruby highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">agent</span> <span class="ss">:architect</span> <span class="k">do</span>
+  <span class="n">knows</span> <span class="ss">:architecture</span>
+  <span class="n">uses</span> <span class="ss">:github</span>
+  <span class="n">produces</span> <span class="ss">:adr</span>
+<span class="k">end</span>
+</code></pre></div></div>
+
+<p>The naive interpretation is:</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>DSL
+ ↓
+runtime behavior
+</code></pre></div></div>
+
+<p>A more useful AI-native interpretation is:</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>DSL
+ ├── behavior
+ └── understanding
+</code></pre></div></div>
+
+<figure class="post-figure" style="margin:1.5rem 0;">
+  <img src="/assets/images/posts/below-intent-semantic-infrastructure/behavior-and-understanding.webp" alt="Behavior plus Understanding — Ruby DSL connects runtime, agents, tools and policies to semantic model, graph, guarantees and provenance" loading="lazy" style="width:100%;height:auto;display:block;object-fit:contain;" />
+  <figcaption>An AI-native DSL should not only make things happen; it should also expose what exists, why it exists, what constrains it, and how it can be queried.</figcaption>
+</figure>
+
+<figure class="mermaid-static">
+  <img src="/assets/generated/mermaid/22560772c4b4f2642d39.svg" alt="Mermaid diagram" loading="lazy" decoding="async" />
+</figure>
+
+<p>That gives us a principle worth keeping:</p>
+
+<blockquote>
+  <p><strong>A successful AI-native DSL should compile into both behavior and understanding.</strong></p>
+</blockquote>
+
+<h2 id="one-declaration-many-projections">One declaration, many projections</h2>
+
+<p>This also changes the meaning of <strong>one declaration, many projections</strong>.</p>
+
+<p>In the previous post, one Ruby declaration could generate JSON, Markdown, Mermaid, agent profiles, skills, and runtime configuration.</p>
+
+<p>Now add one more target:</p>
+
+<blockquote>
+  <p><strong>a queryable semantic representation of the engineering system itself.</strong></p>
+</blockquote>
+
+<figure class="post-figure" style="margin:1.5rem 0;">
+  <img src="/assets/images/posts/below-intent-semantic-infrastructure/one-declaration-many-projections.webp" alt="One Declaration, Many Projections — a Ruby DSL generates skills, agents, MCP, documentation, diagrams, semantic graph, and runtime bindings" loading="lazy" style="width:100%;height:auto;display:block;object-fit:contain;" />
+  <figcaption>One declaration can become behavior, AI assets, documentation, diagrams, runtime bindings, and a semantic graph that agents can query.</figcaption>
+</figure>
+
+<p>A declaration such as:</p>
+
+<div class="language-ruby highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">agent</span> <span class="ss">:discovery</span> <span class="k">do</span>
+  <span class="n">goal</span> <span class="s2">"Understand the problem"</span>
+
+  <span class="n">knows</span> <span class="ss">:product</span>
+  <span class="n">uses</span> <span class="ss">:github</span>
+  <span class="n">produces</span> <span class="ss">:discovery_report</span>
+
+  <span class="n">policy</span> <span class="k">do</span>
+    <span class="n">distinguish</span> <span class="ss">:evidence</span><span class="p">,</span> <span class="ss">:inference</span><span class="p">,</span> <span class="ss">:unknowns</span>
+  <span class="k">end</span>
+<span class="k">end</span>
+</code></pre></div></div>
+
+<p>could project into:</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>Agent profile
+Skill package
+MCP bindings
+Documentation
+Mermaid diagrams
+Runtime configuration
+Policy declarations
+Semantic graph
+Program queries
+Provenance links
+</code></pre></div></div>
+
+<p>The Ruby source is no longer merely configuration.</p>
+
+<p>It becomes a <strong>semantic authoring surface</strong>.</p>
+
+<h2 id="from-program-database-to-engineering-semantic-graph">From program database to engineering semantic graph</h2>
+
+<p>A program database is necessary, but an agent that spans the SDLC needs something larger.</p>
+
+<p>It must connect program structure to the history and intent around the program.</p>
+
+<figure class="post-figure" style="margin:1.5rem 0;">
+  <img src="/assets/images/posts/below-intent-semantic-infrastructure/engineering-semantic-graph.webp" alt="The Engineering Semantic Graph — requirement, ADR, code, test, policy, deploy, incident, and feedback linked through a continuous semantic thread" loading="lazy" style="width:100%;height:auto;display:block;object-fit:contain;" />
+  <figcaption>The program is only one layer of the engineering graph. Intent, architecture, verification, deployment, incidents, and feedback carry equally important semantics.</figcaption>
+</figure>
+
+<p>The graph might connect:</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>Requirement
+   ↓
+ADR
+   ↓
+Code
+   ↓
+Tests
+   ↓
+Policy
+   ↓
+Deploy
+   ↓
+Incident
+   ↓
+Feedback
+</code></pre></div></div>
+
+<p>But the useful representation is not merely chronological.</p>
+
+<p>It should preserve relationships such as:</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>Requirement R-17
+  ├── justified by interview evidence E-3
+  ├── shaped by ADR-12
+  ├── implemented by component C-8
+  ├── verified by tests T-4 and T-5
+  ├── constrained by policy P-2
+  ├── deployed in release 142
+  ├── implicated in incident INC-42
+  └── revised after feedback F-9
+</code></pre></div></div>
+
+<p>That is closer to an <strong>engineering semantic graph</strong> than a source-code database.</p>
+
+<blockquote>
+  <p><strong>A semantic graph can improve legibility without claiming completeness. Knowledge helps us see relationships; it does not exhaust reality.</strong></p>
+</blockquote>
+
+<p>It gives different agents different projections of the same underlying meaning.</p>
+
+<figure class="mermaid-static">
+  <img src="/assets/generated/mermaid/3970823e48356dd2a318.svg" alt="Mermaid diagram" loading="lazy" decoding="async" />
+</figure>
+
+<h2 id="runtime-observability-becomes-an-agent-interface">Runtime observability becomes an agent interface</h2>
+
+<p>Debuggers are interfaces designed around human attention.</p>
+
+<p>We set a breakpoint, stop the world, inspect variables, step, inspect again.</p>
+
+<p>Agents do not have the same limitation.</p>
+
+<p>They can collect traces, correlate signals, issue structural queries, and compare state across many processes or requests.</p>
+
+<p>That suggests a different future interface:</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>runtime state
+    ↓
+query
+    ↓
+correlation
+    ↓
+hypothesis
+    ↓
+verification
+</code></pre></div></div>
+
+<p>The BEAM is an example of a runtime already rich in introspectable concepts: processes, supervisors, sockets, ETS tables, applications, and message queues.</p>
+
+<p>That does not make Elixir automatically “the AI language.”</p>
+
+<p>It demonstrates a property that may become strategically important:</p>
+
+<blockquote>
+  <p><strong>runtime state as a first-class, queryable interface for agents.</strong></p>
+</blockquote>
+
+<p>The same question applies to Ruby, Rails, JVM systems, containers, Kubernetes, queues, databases, and observability platforms.</p>
+
+<p>How much of the running system can an agent inspect safely and structurally rather than infer from a pile of logs?</p>
+
+<blockquote>
+  <p><strong>What we know, what is happening, and what we think it means should remain distinct.</strong></p>
+</blockquote>
+
+<p>That distinction matters especially in agentic systems, where retrieved knowledge, live evidence, and model inference can easily collapse into one another if the architecture does not keep them explicit.</p>
+
+<h2 id="github-copilot-across-the-lifecycle">GitHub Copilot across the lifecycle</h2>
+
+<p>This is where the discussion becomes concrete.</p>
+
+<p>GitHub Copilot is no longer a single autocomplete surface.</p>
+
+<p>GitHub documents Agent Skills as reusable task-specific packages that can work with the Copilot cloud agent, code review, Copilot CLI, the GitHub Copilot app, and agent mode in Visual Studio Code. Copilot code review can also use relevant Skills and MCP servers to bring repository and external context into a review.</p>
+
+<p>Copilot CLI exposes another set of primitives: custom agents, MCP servers, hooks, skills, custom instructions, and persistent repository memory.</p>
+
+<p>Those mechanisms are powerful, but they also reveal the architectural problem.</p>
+
+<p>Each surface needs a different slice of meaning:</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>Discovery agent      → product evidence
+Planning agent       → priorities and constraints
+Architecture agent   → system boundaries and ADRs
+Coding agent         → repository semantics
+Review agent         → intent + policy + diff + architecture
+Release agent        → gates + provenance
+Operations agent     → runtime state + runbooks + incidents
+</code></pre></div></div>
+
+<p>If every surface receives an independently assembled context packet, the system works—but the same semantics are encoded repeatedly.</p>
+
+<p>A shared semantic model changes that.</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>                    Engineering Semantic Model
+                              │
+          ┌───────────────────┼───────────────────┐
+          ▼                   ▼                   ▼
+     Product view        Program view        Runtime view
+          │                   │                   │
+   discovery/planning    coding/review      release/operations
+          │                   │                   │
+          └───────────────────┼───────────────────┘
+                              ▼
+                    Different Copilot surfaces
+</code></pre></div></div>
+
+<p>The AI asset is no longer the source of truth.</p>
+
+<p>The AI asset becomes a <strong>projection of the source of truth</strong>.</p>
+
+<p>That distinction is important.</p>
+
+<h2 id="what-should-an-agentic-engineering-platform-expose">What should an agentic engineering platform expose?</h2>
+
+<p>The pieces now separate into clearer layers.</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>SEMANTICS
+  product intent · architecture · program model · lifecycle relationships
+
+KNOWLEDGE
+  RAG · docs · ADRs · runbooks · history
+
+CAPABILITIES
+  Skills · custom agents
+
+ACCESS
+  MCP · tools · APIs
+
+CONTROL
+  instructions · policies · hooks · approvals
+
+EXECUTION SURFACES
+  IDE agent mode · Copilot CLI · Copilot app/cloud agent · code review
+
+EVIDENCE
+  tests · traces · deployments · incidents · feedback
+</code></pre></div></div>
+
+<p>The mistake would be to call all of these “AI assets.”</p>
+
+<p>They are not equivalent.</p>
+
+<p>A Skill tells an agent <strong>how to perform a task</strong>.</p>
+
+<p>MCP gives it <strong>access to tools and external systems</strong>.</p>
+
+<p>RAG retrieves <strong>knowledge</strong>.</p>
+
+<p>A program database exposes <strong>program structure</strong>.</p>
+
+<p>Runtime observability exposes <strong>live execution state</strong>.</p>
+
+<p>An engineering semantic graph connects those layers to <strong>why the system exists and how it evolved</strong>.</p>
+
+<p>That is the deeper infrastructure.</p>
+
+<h2 id="the-opportunity-for-ruby">The opportunity for Ruby</h2>
+
+<p>This brings us back to Ruby.</p>
+
+<p>Ruby does not need to win because agents find its syntax easy to generate.</p>
+
+<p>That would be a weak and temporary advantage.</p>
+
+<p>Its more interesting opportunity is architectural.</p>
+
+<p>Ruby has an unusually rich tradition of turning complicated machinery into domain language:</p>
+
+<div class="language-ruby highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">has_many</span> <span class="ss">:orders</span>
+
+<span class="n">describe</span> <span class="no">Order</span> <span class="k">do</span>
+  <span class="n">it</span> <span class="p">{</span> <span class="n">is_expected</span><span class="p">.</span><span class="nf">to</span> <span class="n">be_valid</span> <span class="p">}</span>
+<span class="k">end</span>
+
+<span class="n">task</span> <span class="ss">deploy: :environment</span>
+</code></pre></div></div>
+
+<p>The AI era creates a new domain vocabulary:</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>Agent
+Skill
+Knowledge
+Tool
+Policy
+Evidence
+Handoff
+Flow
+Runtime
+Incident
+Feedback
+</code></pre></div></div>
+
+<p>Ruby can express that vocabulary elegantly.</p>
+
+<p>But the next step is crucial.</p>
+
+<p>The DSL should not hide the system behind magic. It should create an explicit model that both humans and agents can inspect.</p>
+
+<p>Something like:</p>
+
+<div class="language-ruby highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">engineering_system</span> <span class="ss">:caseflow</span> <span class="k">do</span>
+  <span class="n">requirement</span> <span class="ss">:sla_escalation</span> <span class="k">do</span>
+    <span class="n">evidence</span> <span class="ss">:customer_interviews</span><span class="p">,</span> <span class="ss">:support_ticket_4312</span>
+    <span class="n">constrained_by</span> <span class="ss">:notification_policy</span>
+  <span class="k">end</span>
+
+  <span class="n">architecture</span> <span class="ss">:notifications</span> <span class="k">do</span>
+    <span class="n">decided_by</span> <span class="ss">:adr_003</span>
+    <span class="n">implements</span> <span class="ss">:sla_escalation</span>
+  <span class="k">end</span>
+
+  <span class="n">verification</span> <span class="ss">:sla_request_specs</span> <span class="k">do</span>
+    <span class="n">verifies</span> <span class="ss">:sla_escalation</span>
+  <span class="k">end</span>
+
+  <span class="n">production</span> <span class="ss">:caseflow_api</span> <span class="k">do</span>
+    <span class="n">exposes</span> <span class="ss">:traces</span><span class="p">,</span> <span class="ss">:deployments</span><span class="p">,</span> <span class="ss">:incidents</span>
+  <span class="k">end</span>
+<span class="k">end</span>
+</code></pre></div></div>
+
+<p>That could generate behavior.</p>
+
+<p>It could also answer:</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>Why does this feature exist?
+
+Which evidence justified it?
+
+Which ADR shaped it?
+
+Which tests verify it?
+
+Which policy constrains it?
+
+Which deployment introduced it?
+
+Which incidents changed our understanding of it?
+</code></pre></div></div>
+
+<p>That is the possibility I find most interesting:</p>
+
+<blockquote>
+  <p><strong>Ruby as a semantic compiler for software engineering intent.</strong></p>
+</blockquote>
+
+<p>Not merely a runtime language.</p>
+
+<p>Not merely a pleasant DSL.</p>
+
+<p>A language that turns intent into both executable behavior and queryable understanding.</p>
+
+<h2 id="conclusion">Conclusion</h2>
+
+<p>The abstraction is moving upward.</p>
+
+<p>Humans increasingly describe intent.</p>
+
+<p>Agents increasingly translate that intent into implementation.</p>
+
+<p>But that movement creates a new responsibility underneath AI.</p>
+
+<p>We need systems that preserve what the implementation means.</p>
+
+<p>Program databases and runtime observability point toward better interfaces for coding agents.</p>
+
+<p>The SDLC expands the problem further: agents need product intent, architecture, code semantics, policy, verification evidence, deployment history, runtime state, incidents, and feedback to remain connected.</p>
+
+<p>GitHub Copilot’s expanding surfaces make this problem visible in practice. Skills, custom agents, MCP, hooks, code review, CLI, and cloud execution can all benefit from shared semantics rather than isolated context reconstruction.</p>
+
+<p>And Ruby gives us an intriguing mechanism for expressing that shared model.</p>
+
+<p>As AI moves closer to human intent, software engineering needs an equally strong semantic layer underneath it.</p>
+
+<p>That layer must preserve why a system exists, how it is structured, what constrains it, what verifies it, and what happens when it runs.</p>
+
+<p>Programming languages, program databases, runtime observability, engineering knowledge, and agent infrastructure may increasingly become different projections of that same semantic system.</p>
+
+<p>The future language-design question may therefore be neither:</p>
+
+<blockquote>
+  <p>Which language is fastest?</p>
+</blockquote>
+
+<p>nor:</p>
+
+<blockquote>
+  <p>Which language is easiest for AI to write?</p>
+</blockquote>
+
+<p>It may be:</p>
+
+<blockquote>
+  <p><strong>Which language and engineering platform let humans and agents understand, verify, query, and observe the systems they create together?</strong></p>
+</blockquote>
+
+<p>The challenge is no longer simply to make agents capable of producing software.</p>
+
+<blockquote>
+  <p><strong>It is to make software itself legible to the humans and agents responsible for it.</strong></p>
+</blockquote>
+
+<p>And perhaps the most important requirement for an AI-native engineering system is surprisingly simple:</p>
+
+<blockquote>
+  <p><strong>It should produce both behavior and understanding.</strong></p>
+</blockquote>
+
+<p>Seen in retrospect, this post identifies the semantic layer before giving it a complete architecture.</p>
+
+<h2 id="support-material">Support material</h2>
+
+<p>The companion package contains the Mermaid sources, the concept map, example semantic queries, and a small Ruby sketch of an engineering semantic model.</p>
+
+<p><strong><a href="/assets/downloads/below-intent-semantic-infrastructure-support.zip">Download the support package</a></strong></p>
+
+<h2 id="references">References</h2>
+
+<ul>
+  <li>GitHub Docs — <a href="https://docs.github.com/en/copilot/concepts/agents/code-review">About GitHub Copilot code review</a></li>
+  <li>GitHub Docs — <a href="https://docs.github.com/en/copilot/how-tos/copilot-on-github/customize-copilot/customize-cloud-agent/add-skills">Adding agent skills for GitHub Copilot</a></li>
+  <li>GitHub Docs — <a href="https://docs.github.com/en/copilot/concepts/agents/copilot-cli/about-copilot-cli">About GitHub Copilot CLI</a></li>
+  <li>GitHub Docs — <a href="https://docs.github.com/en/copilot/reference/copilot-cli-reference/cli-command-reference">GitHub Copilot CLI command reference</a></li>
+  <li>GitHub Docs — <a href="https://docs.github.com/en/copilot/how-tos/copilot-sdk/features/mcp">Using MCP servers with the GitHub Copilot SDK</a></li>
+  <li>Previous post — <a href="https://enogrob.github.io/ruby/rails/artificial-intelligence/software-engineering/2026/09/29/pencils-down-intent-up.html">Pencils Down, Intent Up</a></li>
+  <li>Previous post — <a href="https://enogrob.github.io/ruby/artificial-intelligence/software-engineering/architecture/2026/09/30/ruby-in-the-age-of-ai.html">Ruby in the Age of AI</a></li>
+  <li>Previous post — <a href="https://enogrob.github.io/artificial-intelligence/software-engineering/github-copilot/sdlc/2026/09/29/ai-across-the-sdlc-with-github-copilot.html">AI Across the SDLC with GitHub Copilot</a></li>
+  <li>José Valim — <a href="https://dashbit.co/blog/evolving-ai-era">Evolving programming languages in the AI era</a></li>
+</ul>]]></content><author><name></name></author><category term="artificial-intelligence" /><category term="software-engineering" /><category term="architecture" /><category term="ruby" /><category term="agentic-ai" /><category term="ruby" /><category term="dsl" /><category term="github-copilot" /><category term="sdlc" /><category term="semantic-model" /><category term="program-database" /><category term="observability" /><category term="mcp" /><category term="rag" /><summary type="html"><![CDATA[Below intent: the semantic infrastructure that lets agents move from product meaning to program structure, runtime evidence, and back again.]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="https://enogrob.github.io/assets/images/posts/below-intent-semantic-infrastructure/cover.webp" /><media:content medium="image" url="https://enogrob.github.io/assets/images/posts/below-intent-semantic-infrastructure/cover.webp" xmlns:media="http://search.yahoo.com/mrss/" /></entry><entry xml:lang="en"><title type="html">AI — The Illusion of Infinite Creation</title><link href="https://enogrob.github.io/philosophy/ai-native/society/2026/10/14/ai-the-illusion-of-infinite-creation.html" rel="alternate" type="text/html" title="AI — The Illusion of Infinite Creation" /><published>2026-10-14T09:00:00+00:00</published><updated>2026-10-14T09:00:00+00:00</updated><id>https://enogrob.github.io/philosophy/ai-native/society/2026/10/14/ai-the-illusion-of-infinite-creation</id><content type="html" xml:base="https://enogrob.github.io/philosophy/ai-native/society/2026/10/14/ai-the-illusion-of-infinite-creation.html"><![CDATA[<link rel="stylesheet" href="/assets/css/rich-visual.css" />
 
 <link rel="stylesheet" href="/assets/css/semantic-blocks.css" />
 
@@ -2365,879 +3943,7 @@ flowchart TD
   <li><a href="https://www.jcf.org/works/titles/the-hero-with-a-thousand-faces">Joseph Campbell, <em>The Hero with a Thousand Faces</em></a> and <a href="https://mwp.com/product/the-writers-journey-25th-anniversary-edition-mythic-structure-for-writers/">Christopher Vogler, <em>The Writer’s Journey</em></a> — narrative frameworks used only as literary inspiration.</li>
 </ul>
 
-<p><em>Editorial note: The Fool’s Journey and the associations between the Major Arcana and software engineering are original interpretive metaphors. The article does not present AI-Assisted, AI-Driven, and AI-Native as standardized maturity levels.</em></p>]]></content><author><name></name></author><category term="software-engineering" /><category term="ai-native" /><category term="ai-assisted" /><category term="prompting" /><category term="vibe-coding" /><category term="workflows" /><category term="mcp" /><category term="agents" /><category term="skills" /><category term="ai-native" /><category term="evolving-understanding" /><summary type="html"><![CDATA[A developer's map through AI-assisted coding, prompts, vibe coding, tools, agents, skills, and AI-native engineering—told through the Fool's Journey and the evolving nature of understanding.]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="https://enogrob.github.io/assets/images/posts/developers-ai-journey/cover.webp" /><media:content medium="image" url="https://enogrob.github.io/assets/images/posts/developers-ai-journey/cover.webp" xmlns:media="http://search.yahoo.com/mrss/" /></entry><entry><title type="html">From Agents to Understanding</title><link href="https://enogrob.github.io/artificial-intelligence/software-engineering/ai-native/2026/10/05/from-agents-to-understanding.html" rel="alternate" type="text/html" title="From Agents to Understanding" /><published>2026-10-05T23:41:00+00:00</published><updated>2026-10-05T23:41:00+00:00</updated><id>https://enogrob.github.io/artificial-intelligence/software-engineering/ai-native/2026/10/05/from-agents-to-understanding</id><content type="html" xml:base="https://enogrob.github.io/artificial-intelligence/software-engineering/ai-native/2026/10/05/from-agents-to-understanding.html"><![CDATA[<p><img src="/assets/images/posts/from-agents-to-understanding/cover.png" alt="From Agents to Understanding — COSMOS, HOLOFLUX, and IOP" /></p>
-
-<blockquote>
-  <p>What if an AI system could describe not only what it should <strong>do</strong>, but what it is trying to <strong>understand</strong>?</p>
-</blockquote>
-
-<p>AI agents are rapidly becoming capable of planning, calling tools, delegating work, maintaining state, inspecting results, and iterating until a task reaches a stopping point.</p>
-
-<p>A simplified agent loop looks like this:</p>
-
-<div class="mermaid-diagram mermaid-diagram--standard">
-
-  <figure class="mermaid-static">
-  <img src="/assets/generated/mermaid/af7a168eeea8be2c925a.svg" alt="Mermaid diagram" loading="lazy" decoding="async" />
-</figure>
-
-</div>
-
-<p>That model is extraordinarily useful. But it is primarily organized around <strong>action</strong>.</p>
-
-<p>There is another question worth exploring:</p>
-
-<blockquote>
-  <p>What would an AI-native architecture look like if <strong>understanding itself became a first-class computational object</strong>?</p>
-</blockquote>
-
-<p>Not understanding hidden inside model weights. Not understanding implied by a final paragraph. But understanding that can be structured, traced, questioned, projected, revised, and acted upon.</p>
-
-<p>This is the territory explored by <strong>HOLOFLUX</strong>, <strong>IOP</strong>, and <strong>COSMOS</strong>.</p>
-
-<h2 id="1-from-execution-to-inquiry">1. From execution to inquiry</h2>
-
-<p>A conventional agent can be represented conceptually as:</p>
-
-<div class="language-ruby highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">agent</span> <span class="ss">:researcher</span> <span class="k">do</span>
-  <span class="n">goal</span> <span class="ss">:answer_question</span>
-
-  <span class="n">plan</span>
-  <span class="n">select_tool</span>
-  <span class="n">execute</span>
-  <span class="n">evaluate</span>
-  <span class="n">repeat</span>
-<span class="k">end</span>
-</code></pre></div></div>
-
-<p>Its central question is:</p>
-
-<blockquote>
-  <p>What should I do next?</p>
-</blockquote>
-
-<p>An inquiry-oriented system introduces another question before action:</p>
-
-<blockquote>
-  <p>What is actually happening here?</p>
-</blockquote>
-
-<div class="language-ruby highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">intent</span> <span class="ss">:understand</span> <span class="k">do</span>
-  <span class="n">observe</span> <span class="ss">:what_is</span>
-
-  <span class="n">expose</span> <span class="ss">:assumptions</span>
-  <span class="n">expose</span> <span class="ss">:contradictions</span>
-
-  <span class="n">preserve</span> <span class="ss">:unknowns</span>
-  <span class="n">preserve</span> <span class="ss">:uncertainty</span>
-
-  <span class="n">allow</span> <span class="ss">:insight</span>
-
-  <span class="n">act_from</span> <span class="ss">:understanding</span>
-<span class="k">end</span>
-</code></pre></div></div>
-
-<p>The movement becomes:</p>
-
-<div class="mermaid-diagram mermaid-diagram--standard">
-
-  <figure class="mermaid-static">
-  <img src="/assets/generated/mermaid/87e317af4de4845b1136.svg" alt="Mermaid diagram" loading="lazy" decoding="async" />
-</figure>
-
-</div>
-
-<p>Action remains important. It is simply no longer the only organizing principle.</p>
-
-<h2 id="2-the-missing-epistemic-layer">2. The missing epistemic layer</h2>
-
-<p>Consider concepts that frequently become mixed together inside AI-generated answers:</p>
-
-<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>Reference
-Source
-Source Passage
-Observation
-Claim
-Evidence
-Hypothesis
-Contradiction
-Uncertainty
-Understanding
-</code></pre></div></div>
-
-<p>They are related, but they are not interchangeable:</p>
-
-<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>Citation ≠ Source
-Source ≠ Evidence
-Evidence ≠ Claim
-Claim ≠ Understanding
-Operational Success ≠ Epistemic Acceptance
-</code></pre></div></div>
-
-<p>A model successfully retrieving a document does not establish the claims contained in that document. A source asserting something does not automatically turn the assertion into evidence. A generated explanation does not automatically become understanding.</p>
-
-<p>What if those distinctions became part of the runtime?</p>
-
-<h2 id="3-a-practical-case-the-grebennikov-inquiry">3. A practical case: the Grebennikov inquiry</h2>
-
-<p>Viktor S. Grebennikov was an entomologist and naturalist whose book <em>My World</em> includes a chapter describing what he called the <strong>Cavity Structural Effect (CSE)</strong> and extraordinary claims involving antigravitational phenomena.</p>
-
-<p>The purpose of using this case is <strong>not</strong> to assert that antigravity was demonstrated. It is useful precisely because it forces an inquiry system to keep source, observation, interpretation, evidence, contradiction, and unknowns separate.</p>
-
-<p><img src="/assets/images/posts/from-agents-to-understanding/grebennikov-inquiry.png" alt="The Grebennikov Inquiry — source, claim, evidence, replication, contradiction and unknowns" /></p>
-
-<p>A weak summarization pipeline can collapse the semantic layers into something like:</p>
-
-<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>Grebennikov discovered an antigravity effect associated with insect structures.
-</code></pre></div></div>
-
-<p>An inquiry-oriented representation keeps the distinctions visible:</p>
-
-<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>Grebennikov reported observation X.
-Grebennikov interpreted X as effect Y.
-He proposed mechanism Z.
-Independent confirmation is a separate question.
-Alternative explanations remain possible.
-The claim cannot be treated as established merely because it appears in the primary source.
-</code></pre></div></div>
-
-<h2 id="4-starting-with-intent">4. Starting with intent</h2>
-
-<p>Instead of beginning with:</p>
-
-<div class="language-ruby highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">task</span> <span class="ss">:summarize_grebennikov</span>
-</code></pre></div></div>
-
-<p>we can begin with:</p>
-
-<div class="language-ruby highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">intent</span> <span class="ss">:understand_antigravity_claim</span>
-</code></pre></div></div>
-
-<p>A task such as <code class="language-plaintext highlighter-rouge">summarize</code> already specifies an output. An intent such as <code class="language-plaintext highlighter-rouge">understand</code> defines a purpose while leaving the conclusion open.</p>
-
-<div class="language-ruby highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">intent</span> <span class="ss">:understand_antigravity_claim</span> <span class="k">do</span>
-  <span class="n">preserve</span> <span class="ss">:unknown</span>
-  <span class="n">avoid</span> <span class="ss">:premature_conclusion</span>
-  <span class="n">avoid</span> <span class="ss">:confusing_claim_with_evidence</span>
-<span class="k">end</span>
-</code></pre></div></div>
-
-<p>The system has not been asked to prove Grebennikov correct or wrong. It has been asked to understand what can actually be concluded.</p>
-
-<h2 id="5-context-is-more-than-a-prompt">5. Context is more than a prompt</h2>
-
-<div class="language-ruby highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">context</span> <span class="k">do</span>
-  <span class="kp">include</span> <span class="ss">:grebennikov_primary_source</span>
-  <span class="kp">include</span> <span class="ss">:reported_observations</span>
-  <span class="kp">include</span> <span class="ss">:known_physics</span>
-  <span class="kp">include</span> <span class="ss">:independent_sources</span>
-  <span class="kp">include</span> <span class="ss">:replication_history</span>
-<span class="k">end</span>
-</code></pre></div></div>
-
-<p>Context can itself have structure:</p>
-
-<div class="mermaid-diagram mermaid-diagram--standard">
-
-  <figure class="mermaid-static">
-  <img src="/assets/generated/mermaid/1341b203a527ea134072.svg" alt="Mermaid diagram" loading="lazy" decoding="async" />
-</figure>
-
-</div>
-
-<p>The primary source can become an explicit object:</p>
-
-<div class="language-ruby highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">reference</span> <span class="ss">:grebennikov_primary_source</span> <span class="k">do</span>
-  <span class="n">author</span> <span class="s2">"Viktor S. Grebennikov"</span>
-  <span class="n">work</span> <span class="s2">"My World"</span>
-  <span class="n">chapter</span> <span class="mi">5</span>
-  <span class="n">title</span> <span class="s2">"The Natural Phenomena of AntiGravitation and Invisibility in Insects due to the Grebennikov Cavity Structure Effect"</span>
-  <span class="n">source_type</span> <span class="ss">:book_chapter</span>
-  <span class="n">language</span> <span class="ss">:english_translation</span>
-  <span class="n">url</span> <span class="s2">"https://geomagnetics.org/sitebuildercontent/sitebuilderfiles/myworldbyviktorgrebennikovfinpdf.pdf"</span>
-<span class="k">end</span>
-</code></pre></div></div>
-
-<p>The reference is now part of the semantic model rather than merely an item in a bibliography.</p>
-
-<h2 id="6-epistemic-policies">6. Epistemic policies</h2>
-
-<p>Before asking the system to investigate anything, we can describe the rules under which knowledge may be constructed:</p>
-
-<div class="language-ruby highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">policies</span> <span class="k">do</span>
-  <span class="n">distinguish</span> <span class="ss">:observation</span><span class="p">,</span> <span class="ss">:claim</span>
-  <span class="n">distinguish</span> <span class="ss">:claim</span><span class="p">,</span> <span class="ss">:evidence</span>
-  <span class="n">distinguish</span> <span class="ss">:source</span><span class="p">,</span> <span class="ss">:evidence</span>
-  <span class="n">distinguish</span> <span class="ss">:hypothesis</span><span class="p">,</span> <span class="ss">:demonstrated_mechanism</span>
-
-  <span class="n">preserve</span> <span class="ss">:provenance</span>
-  <span class="n">preserve</span> <span class="ss">:contradiction</span>
-  <span class="n">preserve</span> <span class="ss">:uncertainty</span>
-  <span class="n">preserve</span> <span class="ss">:unknown</span>
-<span class="k">end</span>
-</code></pre></div></div>
-
-<p>These are not merely security guardrails. They are <strong>epistemic guardrails</strong>.</p>
-
-<div class="language-ruby highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">policy</span> <span class="ss">:claim_acceptance</span> <span class="k">do</span>
-  <span class="nb">require</span> <span class="ss">:supporting_evidence</span>
-  <span class="n">preserve</span> <span class="ss">:contradictory_evidence</span>
-  <span class="n">preserve</span> <span class="ss">:source_identity</span>
-  <span class="n">prohibit</span> <span class="ss">:source_as_evidence_by_default</span>
-<span class="k">end</span>
-</code></pre></div></div>
-
-<h2 id="7-holoflux-making-the-semantic-field-explicit">7. HOLOFLUX: making the semantic field explicit</h2>
-
-<p>A compact formulation is:</p>
-
-<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>HOLOFLUX = Meaning + Explication
-</code></pre></div></div>
-
-<p>Applied to the Grebennikov case:</p>
-
-<div class="language-ruby highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">holoflux</span> <span class="ss">:grebennikov_field</span> <span class="k">do</span>
-
-  <span class="n">source</span> <span class="ss">:grebennikov_my_world</span> <span class="k">do</span>
-    <span class="n">reference</span> <span class="ss">:grebennikov_primary_source</span>
-    <span class="n">author</span> <span class="s2">"Viktor S. Grebennikov"</span>
-    <span class="n">chapter</span> <span class="mi">5</span>
-  <span class="k">end</span>
-
-  <span class="n">observation</span> <span class="ss">:o1</span> <span class="k">do</span>
-    <span class="n">statement</span> <span class="s2">"Certain insect structures were reported as having unusual microscopic geometries."</span>
-    <span class="n">provenance</span> <span class="k">do</span>
-      <span class="n">source</span> <span class="ss">:grebennikov_my_world</span>
-      <span class="n">location</span> <span class="ss">:chapter_5</span>
-    <span class="k">end</span>
-  <span class="k">end</span>
-
-  <span class="n">claim</span> <span class="ss">:c1</span> <span class="k">do</span>
-    <span class="n">statement</span> <span class="s2">"Cavity structures produce a distinct physical effect."</span>
-    <span class="n">asserted_by</span> <span class="ss">:grebennikov</span>
-    <span class="n">provenance</span> <span class="k">do</span>
-      <span class="n">source</span> <span class="ss">:grebennikov_my_world</span>
-      <span class="n">location</span> <span class="ss">:chapter_5</span>
-    <span class="k">end</span>
-  <span class="k">end</span>
-
-  <span class="n">claim</span> <span class="ss">:c2</span> <span class="k">do</span>
-    <span class="n">statement</span> <span class="s2">"The proposed effect can produce antigravitational behavior."</span>
-    <span class="n">asserted_by</span> <span class="ss">:grebennikov</span>
-    <span class="n">depends_on</span> <span class="ss">:c1</span>
-    <span class="n">provenance</span> <span class="k">do</span>
-      <span class="n">source</span> <span class="ss">:grebennikov_my_world</span>
-      <span class="n">location</span> <span class="ss">:chapter_5</span>
-    <span class="k">end</span>
-  <span class="k">end</span>
-
-  <span class="n">evidence</span> <span class="ss">:e1</span> <span class="k">do</span>
-    <span class="n">supports</span> <span class="ss">:c2</span>
-    <span class="n">status</span> <span class="ss">:insufficient</span>
-    <span class="n">provenance</span> <span class="k">do</span>
-      <span class="n">source</span> <span class="ss">:grebennikov_my_world</span>
-      <span class="n">kind</span> <span class="ss">:reported_experience</span>
-    <span class="k">end</span>
-  <span class="k">end</span>
-
-  <span class="n">unknown</span> <span class="ss">:u1</span> <span class="k">do</span>
-    <span class="n">asks</span> <span class="s2">"Is there an independently reproducible anomalous force?"</span>
-  <span class="k">end</span>
-
-  <span class="n">unknown</span> <span class="ss">:u2</span> <span class="k">do</span>
-    <span class="n">asks</span> <span class="s2">"Can the reported phenomenon be experimentally distinguished from known physical effects?"</span>
-  <span class="k">end</span>
-
-  <span class="n">uncertainty</span> <span class="ss">:high</span>
-<span class="k">end</span>
-</code></pre></div></div>
-
-<p>The prose has become a <strong>semantic field</strong> that can be inspected without collapsing observation, claim, evidence, unknown, and uncertainty into one statement.</p>
-
-<h2 id="8-iop-inquiry-without-a-predetermined-conclusion">8. IOP: inquiry without a predetermined conclusion</h2>
-
-<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>IOP = Intent + Understanding
-</code></pre></div></div>
-
-<p>Intent here does not mean <code class="language-plaintext highlighter-rouge">produce answer X</code>. It defines the mode of inquiry.</p>
-
-<div class="language-ruby highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">inquiry</span> <span class="ss">:antigravity_claim</span> <span class="k">do</span>
-  <span class="n">observe</span> <span class="ss">:reported_phenomena</span>
-  <span class="n">observe</span> <span class="ss">:measurement_quality</span>
-  <span class="n">observe</span> <span class="ss">:replication_status</span>
-  <span class="n">observe</span> <span class="ss">:alternative_explanations</span>
-
-  <span class="n">preserve</span> <span class="ss">:unknown</span>
-
-  <span class="n">do_not_assume</span> <span class="ss">:claim_is_true</span>
-  <span class="n">do_not_assume</span> <span class="ss">:claim_is_false</span>
-
-  <span class="n">ask</span> <span class="s2">"What is actually demonstrated?"</span>
-  <span class="n">ask</span> <span class="s2">"What remains interpretation?"</span>
-  <span class="n">ask</span> <span class="s2">"What observation could discriminate between competing explanations?"</span>
-<span class="k">end</span>
-</code></pre></div></div>
-
-<p>The conclusion does not need to be forced.</p>
-
-<h2 id="9-allow-not-produce">9. <code class="language-plaintext highlighter-rouge">allow</code>, not <code class="language-plaintext highlighter-rouge">produce</code></h2>
-
-<div class="language-ruby highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">produce</span> <span class="ss">:insight</span>
-</code></pre></div></div>
-
-<p>implies that insight is mechanically generated from a command. An inquiry-oriented DSL can instead say:</p>
-
-<div class="language-ruby highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">emergence</span> <span class="ss">:insight</span> <span class="k">do</span>
-  <span class="n">conditions</span> <span class="ss">:attention</span><span class="p">,</span>
-             <span class="ss">:observation</span><span class="p">,</span>
-             <span class="ss">:sufficient_context</span>
-  <span class="n">commanded</span> <span class="kp">false</span>
-<span class="k">end</span>
-</code></pre></div></div>
-
-<p>or:</p>
-
-<div class="language-ruby highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">inquiry</span> <span class="ss">:understand</span> <span class="k">do</span>
-  <span class="n">observe</span> <span class="ss">:what_is</span>
-  <span class="n">preserve</span> <span class="ss">:contradiction</span>
-  <span class="n">preserve</span> <span class="ss">:unknown</span>
-  <span class="n">remain_with</span> <span class="ss">:question</span>
-  <span class="n">allow</span> <span class="ss">:insight</span>
-<span class="k">end</span>
-</code></pre></div></div>
-
-<p>This introduces an important distinction:</p>
-
-<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>cause ≠ condition ≠ emergence
-</code></pre></div></div>
-
-<h2 id="10-understanding-is-not-the-output">10. Understanding is not the output</h2>
-
-<p>Suppose the inquiry reaches this state:</p>
-
-<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>The primary source reports an antigravity interpretation of an alleged phenomenon.
-The existence of the source establishes that the claim was made.
-It does not by itself establish that the proposed physical mechanism is valid.
-Independent reproducibility therefore remains a central unresolved question.
-</code></pre></div></div>
-
-<p>That understanding can produce several outputs.</p>
-
-<p><img src="/assets/images/posts/from-agents-to-understanding/understanding-projections.png" alt="Understanding is not the output — one semantic field, multiple projections" /></p>
-
-<div class="mermaid-diagram mermaid-diagram--standard">
-
-  <figure class="mermaid-static">
-  <img src="/assets/generated/mermaid/9e74fca1f1304bebee9d.svg" alt="Mermaid diagram" loading="lazy" decoding="async" />
-</figure>
-
-</div>
-
-<p>The outputs are <strong>projections</strong>. They are not the understanding itself.</p>
-
-<h2 id="11-cosmos-as-the-orchestration-layer">11. COSMOS as the orchestration layer</h2>
-
-<p>COSMOS coordinates the whole:</p>
-
-<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>COSMOS = Orchestration of the Whole
-</code></pre></div></div>
-
-<p><img src="/assets/images/posts/from-agents-to-understanding/cosmos-orchestration.png" alt="COSMOS orchestrates the whole — intent-driven AI-native architecture" /></p>
-
-<div class="language-ruby highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">cosmos</span> <span class="ss">:grebennikov_inquiry</span> <span class="k">do</span>
-
-  <span class="n">reference</span> <span class="ss">:primary_source</span> <span class="k">do</span>
-    <span class="n">author</span> <span class="s2">"Viktor S. Grebennikov"</span>
-    <span class="n">work</span> <span class="s2">"My World"</span>
-    <span class="n">chapter</span> <span class="mi">5</span>
-    <span class="n">title</span> <span class="s2">"The Natural Phenomena of AntiGravitation and Invisibility in Insects due to the Grebennikov Cavity Structure Effect"</span>
-    <span class="n">source_type</span> <span class="ss">:book_chapter</span>
-    <span class="n">language</span> <span class="ss">:english_translation</span>
-    <span class="n">url</span> <span class="s2">"https://geomagnetics.org/sitebuildercontent/sitebuilderfiles/myworldbyviktorgrebennikovfinpdf.pdf"</span>
-  <span class="k">end</span>
-
-  <span class="n">intent</span> <span class="ss">:understand_antigravity_claim</span> <span class="k">do</span>
-    <span class="n">preserve</span> <span class="ss">:unknown</span>
-    <span class="n">avoid</span> <span class="ss">:premature_conclusion</span>
-    <span class="n">avoid</span> <span class="ss">:confusing_claim_with_evidence</span>
-  <span class="k">end</span>
-
-  <span class="n">context</span> <span class="k">do</span>
-    <span class="kp">include</span> <span class="n">reference</span><span class="p">(</span><span class="ss">:primary_source</span><span class="p">)</span>
-    <span class="kp">include</span> <span class="ss">:reported_observations</span>
-    <span class="kp">include</span> <span class="ss">:known_physics</span>
-    <span class="kp">include</span> <span class="ss">:independent_sources</span>
-    <span class="kp">include</span> <span class="ss">:replication_history</span>
-  <span class="k">end</span>
-
-  <span class="n">policies</span> <span class="k">do</span>
-    <span class="n">distinguish</span> <span class="ss">:observation</span><span class="p">,</span> <span class="ss">:claim</span>
-    <span class="n">distinguish</span> <span class="ss">:claim</span><span class="p">,</span> <span class="ss">:evidence</span>
-    <span class="n">distinguish</span> <span class="ss">:source</span><span class="p">,</span> <span class="ss">:evidence</span>
-    <span class="n">distinguish</span> <span class="ss">:hypothesis</span><span class="p">,</span> <span class="ss">:demonstrated_mechanism</span>
-
-    <span class="n">preserve</span> <span class="ss">:provenance</span>
-    <span class="n">preserve</span> <span class="ss">:contradiction</span>
-    <span class="n">preserve</span> <span class="ss">:uncertainty</span>
-  <span class="k">end</span>
-
-  <span class="n">capabilities</span> <span class="k">do</span>
-    <span class="n">use</span> <span class="ss">:retrieval</span>
-    <span class="n">use</span> <span class="ss">:source_validation</span>
-    <span class="n">use</span> <span class="ss">:holoflux</span>
-    <span class="n">use</span> <span class="ss">:iop</span>
-    <span class="n">use</span> <span class="ss">:diagram_generation</span>
-  <span class="k">end</span>
-
-  <span class="n">orchestrate</span> <span class="k">do</span>
-    <span class="n">acquire</span> <span class="ss">:sources</span>
-
-    <span class="n">delegate</span> <span class="ss">:semantic_explication</span><span class="p">,</span>
-             <span class="ss">to: :holoflux</span>
-
-    <span class="n">delegate</span> <span class="ss">:inquiry</span><span class="p">,</span>
-             <span class="ss">to: :iop</span>
-
-    <span class="n">integrate</span> <span class="ss">:understanding</span>
-  <span class="k">end</span>
-
-  <span class="n">project</span> <span class="k">do</span>
-    <span class="n">as</span> <span class="ss">:dsl</span>
-    <span class="n">as</span> <span class="ss">:mermaid</span>
-    <span class="n">as</span> <span class="ss">:epistemic_report</span>
-  <span class="k">end</span>
-<span class="k">end</span>
-</code></pre></div></div>
-
-<p>The DSL describes:</p>
-
-<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>Intent
-Context
-Policies
-Capabilities
-Orchestration
-Understanding
-Projection
-</code></pre></div></div>
-
-<p>It describes the <strong>epistemic architecture of the system</strong>.</p>
-
-<h2 id="12-from-dsl-to-mermaid">12. From DSL to Mermaid</h2>
-
-<p>Because the semantic model is explicit, it can also be projected as a diagram:</p>
-
-<div class="mermaid-diagram mermaid-diagram--standard">
-
-  <figure class="mermaid-static">
-  <img src="/assets/generated/mermaid/a08a095a2929383f085a.svg" alt="Mermaid diagram" loading="lazy" decoding="async" />
-</figure>
-
-</div>
-
-<p>The important part is not the visual alone. The diagram and the textual explanation come from the same semantic structure.</p>
-
-<h2 id="13-implicate-and-explicate">13. Implicate and explicate</h2>
-
-<p>The architecture suggests an analogy with David Bohm’s distinction between <strong>implicate</strong> and <strong>explicate</strong> order. This is a conceptual analogy, not a claim that the runtime implements Bohm’s physical theory.</p>
-
-<p>A text contains more possible meaning than any one representation of it. Relationships, tensions, assumptions, interpretations, perspectives, and unanswered questions remain partially <strong>enfolded</strong>.</p>
-
-<div class="mermaid-diagram mermaid-diagram--standard">
-
-  <figure class="mermaid-static">
-  <img src="/assets/generated/mermaid/58107d715e2c07b2f667.svg" alt="Mermaid diagram" loading="lazy" decoding="async" />
-</figure>
-
-</div>
-
-<p>A DSL can then be seen as one explicit projection:</p>
-
-<p>The resulting semantic field can then be projected as a DSL, diagram, narrative, or behavior without confusing any one projection with the whole.</p>
-
-<p>The DSL is therefore not the implicate order itself. It is an <strong>explication</strong> of part of it.</p>
-
-<h2 id="14-from-documentation-to-executable-architecture">14. From documentation to executable architecture</h2>
-
-<p>At first, this DSL can serve as architectural documentation. The more interesting possibility is that it eventually becomes executable.</p>
-
-<div class="language-ruby highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">cosmos</span> <span class="ss">:research_system</span> <span class="k">do</span>
-  <span class="n">intent</span> <span class="ss">:understand_article</span>
-
-  <span class="n">policies</span> <span class="k">do</span>
-    <span class="n">preserve</span> <span class="ss">:unknown</span>
-    <span class="n">preserve</span> <span class="ss">:provenance</span>
-  <span class="k">end</span>
-
-  <span class="n">capabilities</span> <span class="k">do</span>
-    <span class="n">use</span> <span class="ss">:retrieval</span>
-    <span class="n">use</span> <span class="ss">:holoflux</span>
-    <span class="n">use</span> <span class="ss">:iop</span>
-  <span class="k">end</span>
-<span class="k">end</span>
-</code></pre></div></div>
-
-<p>A runtime could resolve <code class="language-plaintext highlighter-rouge">use :retrieval</code> into search, RAG, vector storage, an MCP server, a knowledge graph, or an agent. COSMOS deals with <strong>capabilities</strong>; the runtime deals with implementation.</p>
-
-<h2 id="15-agent-behavior-can-become-part-of-the-dsl">15. Agent behavior can become part of the DSL</h2>
-
-<div class="language-ruby highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">agent</span> <span class="ss">:researcher</span> <span class="k">do</span>
-  <span class="n">behavior</span> <span class="ss">:investigate_claim</span> <span class="k">do</span>
-    <span class="n">receive</span> <span class="ss">:claim</span>
-    <span class="n">retrieve</span> <span class="ss">:sources</span>
-    <span class="n">preserve</span> <span class="ss">:provenance</span>
-
-    <span class="n">distinguish</span> <span class="ss">:source</span><span class="p">,</span>
-                <span class="ss">:evidence</span><span class="p">,</span>
-                <span class="ss">:claim</span>
-
-    <span class="n">detect</span> <span class="ss">:contradictions</span>
-    <span class="n">assess</span> <span class="ss">:uncertainty</span>
-
-    <span class="nb">open</span> <span class="ss">:inquiry</span><span class="p">,</span>
-         <span class="ss">when: :unknown_remains</span>
-
-    <span class="n">emit</span> <span class="ss">:understanding</span>
-  <span class="k">end</span>
-<span class="k">end</span>
-</code></pre></div></div>
-
-<p>That leads to a richer model of computation:</p>
-
-<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>Entity
-= Meaning
-+ State
-+ Behavior
-+ Relations
-+ Transitions
-+ Constraints
-+ Emergence
-</code></pre></div></div>
-
-<p>and a richer AI-native system:</p>
-
-<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>Intent
-+ Context
-+ Semantic Field
-+ Behavior
-+ Inquiry
-+ Understanding
-+ Projection
-</code></pre></div></div>
-
-<h2 id="16-from-agentic-systems-to-inquiry-oriented-systems">16. From agentic systems to inquiry-oriented systems</h2>
-
-<h3 id="chatbot">Chatbot</h3>
-
-<div class="mermaid-diagram mermaid-diagram--standard">
-
-  <figure class="mermaid-static">
-  <img src="/assets/generated/mermaid/88ddb3466dbdeed1acce.svg" alt="Mermaid diagram" loading="lazy" decoding="async" />
-</figure>
-
-</div>
-
-<h3 id="agent">Agent</h3>
-
-<div class="mermaid-diagram mermaid-diagram--standard">
-
-  <figure class="mermaid-static">
-  <img src="/assets/generated/mermaid/0d0bf2d273a9feb295d3.svg" alt="Mermaid diagram" loading="lazy" decoding="async" />
-</figure>
-
-</div>
-
-<h3 id="inquiry-oriented-ai-native-system">Inquiry-Oriented AI-Native System</h3>
-
-<div class="mermaid-diagram mermaid-diagram--standard">
-
-  <figure class="mermaid-static">
-  <img src="/assets/generated/mermaid/87e317af4de4845b1136.svg" alt="Mermaid diagram" loading="lazy" decoding="async" />
-</figure>
-
-</div>
-
-<p>This does not make conventional agents obsolete. It adds another layer.</p>
-
-<p>The agent asks:</p>
-
-<blockquote>
-  <p>What should I do next?</p>
-</blockquote>
-
-<p>The epistemic runtime can also ask:</p>
-
-<blockquote>
-  <p>What do we actually know?</p>
-</blockquote>
-
-<blockquote>
-  <p>Why do we think we know it?</p>
-</blockquote>
-
-<blockquote>
-  <p>What contradicts it?</p>
-</blockquote>
-
-<blockquote>
-  <p>What remains unknown?</p>
-</blockquote>
-
-<blockquote>
-  <p>What conclusion is justified?</p>
-</blockquote>
-
-<h2 id="17-a-krishnamurti-inspired-semantics-of-inquiry">17. A Krishnamurti-inspired semantics of inquiry</h2>
-
-<p>The language of IOP draws inspiration from concepts often explored by J. Krishnamurti:</p>
-
-<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>observation
-conditioning
-conflict
-attention
-ending
-insight
-intelligence
-</code></pre></div></div>
-
-<p>The purpose is not to turn those concepts into a deterministic algorithm. Instead, they suggest another vocabulary for computational inquiry:</p>
-
-<div class="language-ruby highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">intent</span> <span class="ss">:understand</span> <span class="k">do</span>
-  <span class="ow">not</span> <span class="ss">:control</span>
-  <span class="ow">not</span> <span class="ss">:premature_conclusion</span>
-
-  <span class="n">observe</span> <span class="ss">:what_is</span>
-  <span class="n">preserve</span> <span class="ss">:unknown</span>
-  <span class="n">remain_with</span> <span class="ss">:question</span>
-
-  <span class="n">allow</span> <span class="ss">:insight</span>
-<span class="k">end</span>
-</code></pre></div></div>
-
-<p>The distinction between <code class="language-plaintext highlighter-rouge">produce :insight</code> and <code class="language-plaintext highlighter-rouge">allow :insight</code> is intentional. The first describes command. The second describes conditions under which something may emerge.</p>
-
-<h2 id="18-what-the-grebennikov-example-reveals">18. What the Grebennikov example reveals</h2>
-
-<p>The antigravity case is useful precisely because it prevents the system from taking an easy path.</p>
-
-<p>An AI could simply say:</p>
-
-<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>Grebennikov discovered antigravity.
-</code></pre></div></div>
-
-<p>or jump to the opposite shortcut:</p>
-
-<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>The claim is false.
-</code></pre></div></div>
-
-<p>An inquiry-oriented architecture should resist both shortcuts when the available semantic field does not justify them.</p>
-
-<div class="mermaid-diagram mermaid-diagram--standard">
-
-  <figure class="mermaid-static">
-  <img src="/assets/generated/mermaid/f469a02885eab068edbb.svg" alt="Mermaid diagram" loading="lazy" decoding="async" />
-</figure>
-
-</div>
-
-<p>Its strength is not that it produces a stronger opinion. Its strength is that it preserves the difference between:</p>
-
-<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>known
-claimed
-supported
-contradicted
-uncertain
-unknown
-</code></pre></div></div>
-
-<h2 id="19-cosmos-holoflux-and-iop">19. COSMOS, HOLOFLUX, and IOP</h2>
-
-<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>HOLOFLUX
-Meaning + Explication
-
-IOP
-Intent + Understanding
-
-COSMOS
-Orchestration of the Whole
-</code></pre></div></div>
-
-<p>Together:</p>
-
-<div class="mermaid-diagram mermaid-diagram--standard">
-
-  <figure class="mermaid-static">
-  <img src="/assets/generated/mermaid/342e55b2f7a0831a5bc4.svg" alt="Mermaid diagram" loading="lazy" decoding="async" />
-</figure>
-
-</div>
-
-<h2 id="20-toward-an-executable-cosmos-dsl">20. Toward an executable COSMOS DSL</h2>
-
-<div class="language-ruby highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">cosmos</span> <span class="ss">:research_system</span> <span class="k">do</span>
-  <span class="n">intent</span> <span class="ss">:understand</span>
-
-  <span class="n">context</span> <span class="k">do</span>
-    <span class="n">source</span> <span class="ss">:primary_document</span>
-  <span class="k">end</span>
-
-  <span class="n">policies</span> <span class="k">do</span>
-    <span class="n">preserve</span> <span class="ss">:provenance</span>
-    <span class="n">preserve</span> <span class="ss">:unknown</span>
-    <span class="n">preserve</span> <span class="ss">:contradiction</span>
-  <span class="k">end</span>
-
-  <span class="n">capabilities</span> <span class="k">do</span>
-    <span class="n">use</span> <span class="ss">:retrieval</span>
-    <span class="n">use</span> <span class="ss">:holoflux</span>
-    <span class="n">use</span> <span class="ss">:iop</span>
-  <span class="k">end</span>
-
-  <span class="n">orchestrate</span> <span class="k">do</span>
-    <span class="n">integrate</span> <span class="ss">:understanding</span>
-  <span class="k">end</span>
-
-  <span class="n">project</span> <span class="k">do</span>
-    <span class="n">as</span> <span class="ss">:article</span>
-    <span class="n">as</span> <span class="ss">:diagram</span>
-    <span class="n">as</span> <span class="ss">:agent_behavior</span>
-  <span class="k">end</span>
-<span class="k">end</span>
-</code></pre></div></div>
-
-<p>The DSL would no longer merely describe a workflow. It would describe <strong>what kind of cognitive system should exist</strong>. The runtime would determine how to instantiate it.</p>
-
-<h2 id="21-the-larger-shift">21. The larger shift</h2>
-
-<p>Software abstractions have repeatedly moved upward:</p>
-
-<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>Machine Instructions
-       ↓
-Procedural Programming
-       ↓
-Object-Oriented Programming
-       ↓
-Distributed Systems
-       ↓
-Cloud-Native Systems
-       ↓
-Agentic Systems
-</code></pre></div></div>
-
-<p>AI-native software may require another set of first-class concepts:</p>
-
-<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>Intent
-Meaning
-Context
-Evidence
-Uncertainty
-Inquiry
-Understanding
-</code></pre></div></div>
-
-<p>Perhaps the important transition is not merely:</p>
-
-<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>software → agents
-</code></pre></div></div>
-
-<p>but:</p>
-
-<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>execution → inquiry
-</code></pre></div></div>
-
-<p>and eventually:</p>
-
-<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>opaque reasoning → explicit understanding
-</code></pre></div></div>
-
-<h2 id="conclusion">Conclusion</h2>
-
-<p>AI agents already know how to act. Increasingly, they know how to choose tools, delegate work, maintain context, inspect results, and continue autonomously.</p>
-
-<p>The next architectural question may be different.</p>
-
-<p>Can an AI-native system make explicit:</p>
-
-<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>what was observed
-what was claimed
-where it came from
-what supports it
-what contradicts it
-what remains uncertain
-what remains unknown
-what can actually be understood
-</code></pre></div></div>
-
-<p>If so, the fundamental loop changes:</p>
-
-<div class="mermaid-diagram mermaid-diagram--standard">
-
-  <figure class="mermaid-static">
-  <img src="/assets/generated/mermaid/5e0336de87951dd642dd.svg" alt="Mermaid diagram" loading="lazy" decoding="async" />
-</figure>
-
-</div>
-
-<p>becomes:</p>
-
-<p>The system no longer asks only:</p>
-
-<blockquote>
-  <p>What should I do next?</p>
-</blockquote>
-
-<p>It can also ask:</p>
-
-<blockquote>
-  <p>What is actually happening?</p>
-</blockquote>
-
-<blockquote>
-  <p>What do I know?</p>
-</blockquote>
-
-<blockquote>
-  <p>What don’t I know?</p>
-</blockquote>
-
-<blockquote>
-  <p>And what do I truly understand?</p>
-</blockquote>
-
-<p>That is where <strong>HOLOFLUX</strong>, <strong>IOP</strong>, and <strong>COSMOS</strong> begin to converge — not merely into another agent framework, but into an architecture for <strong>AI-native understanding</strong>.</p>
-
-<h2 id="core-formulas">Core formulas</h2>
-
-<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>HOLOFLUX = Meaning + Explication
-IOP = Intent + Understanding
-COSMOS = Orchestration of the Whole
-</code></pre></div></div>
-
-<div class="mermaid-diagram mermaid-diagram--standard">
-
-  <figure class="mermaid-static">
-  <img src="/assets/generated/mermaid/49118dfdf5f63b0e779a.svg" alt="Mermaid diagram" loading="lazy" decoding="async" />
-</figure>
-
-</div>
-
-<h2 id="references">References</h2>
-
-<ul>
-  <li><strong>Grebennikov, Viktor S. — <em>My World</em>, Chapter 5.</strong> English translation of “The Natural Phenomena of AntiGravitation and Invisibility in Insects due to the Grebennikov Cavity Structure Effect (CSE).” Used here as a primary source for Grebennikov’s claims, not as independent confirmation. <a href="https://geomagnetics.org/sitebuildercontent/sitebuilderfiles/myworldbyviktorgrebennikovfinpdf.pdf">https://geomagnetics.org/sitebuildercontent/sitebuilderfiles/myworldbyviktorgrebennikovfinpdf.pdf</a></li>
-  <li><strong>OpenAI — Agents documentation.</strong> Contemporary reference for agent loops, tools, handoffs, guardrails, state, and orchestration. <a href="https://developers.openai.com/api/docs/guides/agents">https://developers.openai.com/api/docs/guides/agents</a></li>
-  <li><strong>David Bohm.</strong> The implicate/explicate order is used here as a conceptual analogy, not as a claim that HOLOFLUX implements Bohm’s physical theory. <a href="https://www.davidbohm.net/">https://www.davidbohm.net/</a></li>
-  <li><strong>J. Krishnamurti.</strong> Observation, conditioning, attention, conflict, ending, and insight inform the inquiry vocabulary used here as conceptual inspiration rather than deterministic formalization. <a href="https://www.jkrishnamurti.org/">https://www.jkrishnamurti.org/</a></li>
-</ul>
-
-<h2 id="related-concepts">Related concepts</h2>
-
-<ul>
-  <li><strong>HOLOFLUX</strong> — Meaning + Explication</li>
-  <li><strong>IOP</strong> — Intent + Understanding</li>
-  <li><strong>COSMOS</strong> — Intent-driven orchestration of knowledge, meaning, intelligence, and creation</li>
-  <li><strong>IMPLICATE</strong> — Enfolded semantic order from which explicit representations can emerge</li>
-  <li><strong>FACTORIES</strong> — Engines of explication that transform structured meaning and intent into explicit, communicable digital media</li>
-</ul>]]></content><author><name></name></author><category term="artificial-intelligence" /><category term="software-engineering" /><category term="ai-native" /><category term="COSMOS" /><category term="HOLOFLUX" /><category term="IOP" /><category term="DSL" /><category term="agents" /><category term="inquiry" /><category term="epistemic-runtime" /><category term="Grebennikov" /><category term="AI-native" /><summary type="html"><![CDATA[]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="https://enogrob.github.io/assets/images/posts/from-agents-to-understanding/cover.png" /><media:content medium="image" url="https://enogrob.github.io/assets/images/posts/from-agents-to-understanding/cover.png" xmlns:media="http://search.yahoo.com/mrss/" /></entry><entry><title type="html">From Ericsson Use Cases to AI-Native Systems</title><link href="https://enogrob.github.io/artificial-intelligence/software-engineering/telecom/architecture/2026/10/05/from-ericsson-use-cases-to-ai-native-systems.html" rel="alternate" type="text/html" title="From Ericsson Use Cases to AI-Native Systems" /><published>2026-10-05T15:00:00+00:00</published><updated>2026-10-05T15:00:00+00:00</updated><id>https://enogrob.github.io/artificial-intelligence/software-engineering/telecom/architecture/2026/10/05/from-ericsson-use-cases-to-ai-native-systems</id><content type="html" xml:base="https://enogrob.github.io/artificial-intelligence/software-engineering/telecom/architecture/2026/10/05/from-ericsson-use-cases-to-ai-native-systems.html"><![CDATA[<style>
+<p><em>Editorial note: The Fool’s Journey and the associations between the Major Arcana and software engineering are original interpretive metaphors. The article does not present AI-Assisted, AI-Driven, and AI-Native as standardized maturity levels.</em></p>]]></content><author><name></name></author><category term="software-engineering" /><category term="ai-native" /><category term="ai-assisted" /><category term="prompting" /><category term="vibe-coding" /><category term="workflows" /><category term="mcp" /><category term="agents" /><category term="skills" /><category term="ai-native" /><category term="evolving-understanding" /><summary type="html"><![CDATA[A developer's map through AI-assisted coding, prompts, vibe coding, tools, agents, skills, and AI-native engineering—told through the Fool's Journey and the evolving nature of understanding.]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="https://enogrob.github.io/assets/images/posts/developers-ai-journey/cover.webp" /><media:content medium="image" url="https://enogrob.github.io/assets/images/posts/developers-ai-journey/cover.webp" xmlns:media="http://search.yahoo.com/mrss/" /></entry><entry><title type="html">From Ericsson Use Cases to AI-Native Systems</title><link href="https://enogrob.github.io/artificial-intelligence/software-engineering/telecom/architecture/2026/10/05/from-ericsson-use-cases-to-ai-native-systems.html" rel="alternate" type="text/html" title="From Ericsson Use Cases to AI-Native Systems" /><published>2026-10-05T15:00:00+00:00</published><updated>2026-10-05T15:00:00+00:00</updated><id>https://enogrob.github.io/artificial-intelligence/software-engineering/telecom/architecture/2026/10/05/from-ericsson-use-cases-to-ai-native-systems</id><content type="html" xml:base="https://enogrob.github.io/artificial-intelligence/software-engineering/telecom/architecture/2026/10/05/from-ericsson-use-cases-to-ai-native-systems.html"><![CDATA[<style>
 .mermaid-diagram img,
 .mermaid-diagram svg {
   display: block;
@@ -4549,713 +5255,7 @@ meaning
   <li><a href="https://content.edgarcayce.org/about-us/blog/blog-posts/our-research-into-cayce-s-hall-of-records/">Edgar Cayce’s A.R.E. — Research into Cayce’s “Hall of Records”</a></li>
   <li><a href="https://edgarcayce.org/wp-content/uploads/2025/07/Egypt-at-the-Time-of-Ra-Ta-FINAL.pdf">Edgar Cayce’s A.R.E. — Egypt 10,500 B.C. and the Hall of Records</a></li>
   <li><a href="https://enogrob.github.io/knowledge-management/symbolism/visual-learning/2026/09/14/the-secret-of-the-sphinx.html">The Secret of the Sphinx — Cosmic Cycles and a Legacy for Future Humanity</a></li>
-</ul>]]></content><author><name></name></author><category term="knowledge-management" /><category term="symbolism" /><category term="visual-learning" /><category term="egypt" /><category term="pyramids" /><category term="sphinx" /><category term="osireion" /><category term="hawara" /><category term="megaliths" /><category term="deep-time" /><category term="archaeology" /><category term="symbolism" /><summary type="html"><![CDATA[A journey beneath the visible Egypt: from confirmed voids inside the Great Pyramid to the Osireion, Hawara's Labyrinth, deep time and the question of why monumental architecture was built to endure.]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="https://enogrob.github.io/assets/images/posts/beyond-the-sphinx-architecture-for-deep-time/cover.webp" /><media:content medium="image" url="https://enogrob.github.io/assets/images/posts/beyond-the-sphinx-architecture-for-deep-time/cover.webp" xmlns:media="http://search.yahoo.com/mrss/" /></entry><entry><title type="html">Below Intent: The Semantic Infrastructure of Agentic Software Engineering</title><link href="https://enogrob.github.io/artificial-intelligence/software-engineering/architecture/ruby/2026/10/01/below-intent-semantic-infrastructure.html" rel="alternate" type="text/html" title="Below Intent: The Semantic Infrastructure of Agentic Software Engineering" /><published>2026-10-01T00:00:00+00:00</published><updated>2026-10-01T00:00:00+00:00</updated><id>https://enogrob.github.io/artificial-intelligence/software-engineering/architecture/ruby/2026/10/01/below-intent-semantic-infrastructure</id><content type="html" xml:base="https://enogrob.github.io/artificial-intelligence/software-engineering/architecture/ruby/2026/10/01/below-intent-semantic-infrastructure.html"><![CDATA[<figure class="post-figure" style="margin:1.5rem 0;">
-  <img src="/assets/images/posts/below-intent-semantic-infrastructure/cover.webp" alt="Below Intent — human intent flows into product intent, program semantics, runtime evidence, and the software development lifecycle" loading="eager" style="width:100%;height:auto;display:block;object-fit:contain;" />
-  <figcaption>Below intent: the semantic infrastructure that lets agents move from product meaning to program structure, runtime evidence, and back again.</figcaption>
-</figure>
-
-<blockquote>
-  <p><strong>The next problem is not generating more code. It is maintaining semantic continuity from human intent to production evidence across a lifecycle increasingly executed by agents.</strong></p>
-</blockquote>
-
-<p>AI is moving upward toward human intent.</p>
-
-<p>Increasingly, the starting point is not a file, a function, or even a programming language. It is a description of what should exist, what should change, what constraints matter, and what outcome is expected.</p>
-
-<p>Agents can translate that intent into architecture, code, tests, configuration, deployment changes, and operational actions.</p>
-
-<p>But that shift creates a less obvious problem underneath the interface:</p>
-
-<blockquote>
-  <p><strong>Meaning still has to survive the translation.</strong></p>
-</blockquote>
-
-<p>A requirement must remain connected to the evidence that justified it. An architectural decision must remain connected to the trade-offs behind it. Code must remain connected to the intent it implements. Tests must remain connected to the behavior they verify. Deployment and runtime evidence must remain connected to the changes that produced them.</p>
-
-<p>Once agents begin participating across that entire lifecycle, source code alone is no longer enough context.</p>
-
-<p>The engineering system needs a semantic layer that preserves:</p>
-
-<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>why something exists
-what it means
-what constrains it
-what implements it
-what verifies it
-what happened when it ran
-what we learned afterward
-</code></pre></div></div>
-
-<p>That leads to the question behind this post:</p>
-
-<blockquote>
-  <p><strong>What semantic infrastructure must exist underneath AI so agents can understand, verify, and operate software reliably?</strong></p>
-</blockquote>
-
-<h2 id="contents">Contents</h2>
-
-<ol>
-  <li><a href="#the-abstraction-moved-up">The abstraction moved up</a></li>
-  <li><a href="#below-intent-semantics-still-matter">Below intent, semantics still matter</a></li>
-  <li><a href="#the-sdlc-is-the-real-test">The SDLC is the real test</a></li>
-  <li><a href="#semantic-continuity">Semantic continuity</a></li>
-  <li><a href="#from-source-code-to-a-program-database">From source code to a program database</a></li>
-  <li><a href="#rubys-paradox-expressiveness-and-inspectability">Ruby’s paradox: expressiveness and inspectability</a></li>
-  <li><a href="#a-dsl-should-compile-into-behavior-and-understanding">A DSL should compile into behavior and understanding</a></li>
-  <li><a href="#one-declaration-many-projections">One declaration, many projections</a></li>
-  <li><a href="#from-program-database-to-engineering-semantic-graph">From program database to engineering semantic graph</a></li>
-  <li><a href="#runtime-observability-becomes-an-agent-interface">Runtime observability becomes an agent interface</a></li>
-  <li><a href="#github-copilot-across-the-lifecycle">GitHub Copilot across the lifecycle</a></li>
-  <li><a href="#what-should-an-agentic-engineering-platform-expose">What should an agentic engineering platform expose?</a></li>
-  <li><a href="#the-opportunity-for-ruby">The opportunity for Ruby</a></li>
-  <li><a href="#conclusion">Conclusion</a></li>
-  <li><a href="#references">References</a></li>
-</ol>
-
-<h2 id="the-abstraction-moved-up">The abstraction moved up</h2>
-
-<p>The history of programming is a history of moving the interface upward.</p>
-
-<p>Machine code exposed the machine. Assembly gave names to instructions. Higher-level languages let us describe algorithms and data structures. Frameworks let us speak in the vocabulary of domains.</p>
-
-<p>AI raises that boundary again.</p>
-
-<figure class="mermaid-static">
-  <img src="/assets/generated/mermaid/f0f8dd924d4f38937860.svg" alt="Mermaid diagram" loading="lazy" decoding="async" />
-</figure>
-
-<p>The addition in the middle matters.</p>
-
-<p>If AI is the human-facing abstraction, the system still needs a representation that preserves more than the latest prompt. It needs to preserve <strong>meaning</strong>: why something exists, which constraints apply, which evidence supports it, how it is implemented, what can change it, and what happened when it ran.</p>
-
-<p>Without that layer, AI may generate implementation faster while the engineering system becomes harder to understand as a whole.</p>
-
-<h2 id="below-intent-semantics-still-matter">Below intent, semantics still matter</h2>
-
-<p>It is tempting to conclude that programming languages matter less once agents write more code.</p>
-
-<p>That is only partly true.</p>
-
-<p><a href="https://dashbit.co/blog/evolving-ai-era">José Valim argues</a> that AI may make typing ergonomics less strategically important. But languages still encode semantics, constraints, execution models, locality, and guarantees. Those properties may become <strong>more important</strong>, not less, when humans no longer inspect every generated line.</p>
-
-<p>The design question changes from:</p>
-
-<blockquote>
-  <p>Which language is nicest for a human to type?</p>
-</blockquote>
-
-<p>to:</p>
-
-<blockquote>
-  <p><strong>Which language and runtime expose the strongest combination of meaning, guarantees, inspectability, and observable execution?</strong></p>
-</blockquote>
-
-<p>That is a much richer question.</p>
-
-<p>Ruby, Elixir, Rust, Java, and other languages are not interchangeable token targets. They expose different semantic worlds.</p>
-
-<p>The AI layer may make it cheaper to move between those worlds. It does not erase the consequences of choosing one.</p>
-
-<h2 id="the-sdlc-is-the-real-test">The SDLC is the real test</h2>
-
-<p>A coding agent can survive with repository context.</p>
-
-<p>An <strong>engineering agent</strong> cannot.</p>
-
-<p>Once AI participates across discovery, planning, architecture, implementation, testing, review, release, production, and feedback, source code becomes only one slice of the context it needs.</p>
-
-<figure class="post-figure" style="margin:1.5rem 0;">
-  <img src="/assets/images/posts/below-intent-semantic-infrastructure/semantic-continuity.webp" alt="Semantic Continuity — human intent flows through discovery, architecture, code, verification, deployment, runtime, and feedback" loading="lazy" style="width:100%;height:auto;display:block;object-fit:contain;" />
-  <figcaption>Semantic continuity means preserving meaning as work moves from intent into architecture, code, evidence, deployment, runtime state, and feedback.</figcaption>
-</figure>
-
-<p>Consider the information required at each phase:</p>
-
-<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>Discovery       → customer evidence, product intent, constraints
-Planning        → priorities, acceptance criteria, dependencies
-Architecture    → ADRs, boundaries, contracts, trade-offs
-Development     → repository semantics, instructions, implementation context
-Testing         → expected behavior, invariants, edge cases
-Review          → intent, policy, security rules, diff, architecture
-Release         → gates, deployment state, approvals, provenance
-Production      → traces, state, incidents, dependencies, runbooks
-Feedback        → outcomes, failures, customer signals, learning
-</code></pre></div></div>
-
-<p>If every agent reconstructs this independently, the system develops <strong>semantic drift</strong>.</p>
-
-<p>The architecture agent may understand one version of the intent. The coding agent another. The reviewer sees only the diff. The incident agent sees only the logs.</p>
-
-<p>The real problem is not context size.</p>
-
-<p>It is continuity of meaning.</p>
-
-<h2 id="semantic-continuity">Semantic continuity</h2>
-
-<p>The useful unit is not a prompt.</p>
-
-<p>It is a <strong>semantic thread</strong>.</p>
-
-<p>There is a useful philosophical echo here: Krishnamurti repeatedly challenged the tendency to confuse accumulated knowledge with direct perception. In engineering terms, that is a reminder that a semantic model can support understanding without becoming identical to the reality it represents.</p>
-
-<figure class="mermaid-static">
-  <img src="/assets/generated/mermaid/4f49d59fc37d2082639d.svg" alt="Mermaid diagram" loading="lazy" decoding="async" />
-</figure>
-
-<p>The engineering system should be able to answer questions that cross these boundaries:</p>
-
-<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>Which requirement caused this code path to exist?
-
-Which ADR justified this dependency?
-
-Which tests verify the policy behind this behavior?
-
-Which release introduced the change?
-
-Which incident produced the feedback that changed the requirement?
-</code></pre></div></div>
-
-<p>Those are not code-completion questions.</p>
-
-<p>They are <strong>system-understanding questions</strong>.</p>
-
-<blockquote>
-  <p><strong>A model can connect fragments, but the map should never be confused with the whole.</strong></p>
-</blockquote>
-
-<h2 id="from-source-code-to-a-program-database">From source code to a program database</h2>
-
-<p>Agentic tooling invites an important shift.</p>
-
-<p>Traditional IDE interfaces are shaped around how humans browse software: files, lines, columns, symbols, “go to definition.” Language servers already know much more than the interface exposes: references, call graphs, types, and sometimes data-flow relationships.</p>
-
-<p>Why make agents hop through files one fragment at a time?</p>
-
-<p>A program database could expose the program as something queryable.</p>
-
-<p>For example:</p>
-
-<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>Find every public function that can eventually reach this operation.
-
-Find all execution paths where this value can become nil.
-
-Find all callers that cross this trust boundary.
-
-Find every component whose output eventually reaches this deployment action.
-</code></pre></div></div>
-
-<p>The important shift is:</p>
-
-<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>source files
-    ↓
-parsed structure
-    ↓
-semantic relationships
-    ↓
-queryable program model
-</code></pre></div></div>
-
-<p>For humans, “go to definition” is convenient.</p>
-
-<p>For agents, composing structural queries may be more powerful.</p>
-
-<h2 id="rubys-paradox-expressiveness-and-inspectability">Ruby’s paradox: expressiveness and inspectability</h2>
-
-<p>Ruby is especially interesting because the same features that make it expressive can make structural reasoning harder.</p>
-
-<p>Ruby’s history is full of mechanisms that let libraries create beautiful internal languages:</p>
-
-<div class="language-ruby highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">has_many</span> <span class="ss">:orders</span>
-
-<span class="n">before_action</span> <span class="ss">:authenticate_user!</span>
-
-<span class="n">task</span> <span class="ss">deploy: :environment</span>
-
-<span class="n">expect</span><span class="p">(</span><span class="n">result</span><span class="p">).</span><span class="nf">to</span> <span class="n">be_success</span>
-</code></pre></div></div>
-
-<p>That expressiveness is a strength.</p>
-
-<p>But highly dynamic behavior can also create <strong>action at a distance</strong>:</p>
-
-<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>monkey patching
-implicit hooks
-runtime rebinding
-method_missing
-open classes
-dynamic dispatch
-</code></pre></div></div>
-
-<p>Locality is important for agentic tooling. If behavior can be changed from far away, even a good program database has more work to do.</p>
-
-<p>So the opportunity for Ruby is not simply:</p>
-
-<blockquote>
-  <p>more metaprogramming.</p>
-</blockquote>
-
-<p>It may be:</p>
-
-<blockquote>
-  <p><strong>expressive metaprogramming backed by an explicit semantic model.</strong></p>
-</blockquote>
-
-<p>Ruby can remain delightful to read while exposing enough structure for agents to reason about what the DSL actually means.</p>
-
-<h2 id="a-dsl-should-compile-into-behavior-and-understanding">A DSL should compile into behavior and understanding</h2>
-
-<p>This is where the previous post’s idea can evolve.</p>
-
-<p>Consider:</p>
-
-<div class="language-ruby highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">agent</span> <span class="ss">:architect</span> <span class="k">do</span>
-  <span class="n">knows</span> <span class="ss">:architecture</span>
-  <span class="n">uses</span> <span class="ss">:github</span>
-  <span class="n">produces</span> <span class="ss">:adr</span>
-<span class="k">end</span>
-</code></pre></div></div>
-
-<p>The naive interpretation is:</p>
-
-<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>DSL
- ↓
-runtime behavior
-</code></pre></div></div>
-
-<p>A more useful AI-native interpretation is:</p>
-
-<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>DSL
- ├── behavior
- └── understanding
-</code></pre></div></div>
-
-<figure class="post-figure" style="margin:1.5rem 0;">
-  <img src="/assets/images/posts/below-intent-semantic-infrastructure/behavior-and-understanding.webp" alt="Behavior plus Understanding — Ruby DSL connects runtime, agents, tools and policies to semantic model, graph, guarantees and provenance" loading="lazy" style="width:100%;height:auto;display:block;object-fit:contain;" />
-  <figcaption>An AI-native DSL should not only make things happen; it should also expose what exists, why it exists, what constrains it, and how it can be queried.</figcaption>
-</figure>
-
-<figure class="mermaid-static">
-  <img src="/assets/generated/mermaid/22560772c4b4f2642d39.svg" alt="Mermaid diagram" loading="lazy" decoding="async" />
-</figure>
-
-<p>That gives us a principle worth keeping:</p>
-
-<blockquote>
-  <p><strong>A successful AI-native DSL should compile into both behavior and understanding.</strong></p>
-</blockquote>
-
-<h2 id="one-declaration-many-projections">One declaration, many projections</h2>
-
-<p>This also changes the meaning of <strong>one declaration, many projections</strong>.</p>
-
-<p>In the previous post, one Ruby declaration could generate JSON, Markdown, Mermaid, agent profiles, skills, and runtime configuration.</p>
-
-<p>Now add one more target:</p>
-
-<blockquote>
-  <p><strong>a queryable semantic representation of the engineering system itself.</strong></p>
-</blockquote>
-
-<figure class="post-figure" style="margin:1.5rem 0;">
-  <img src="/assets/images/posts/below-intent-semantic-infrastructure/one-declaration-many-projections.webp" alt="One Declaration, Many Projections — a Ruby DSL generates skills, agents, MCP, documentation, diagrams, semantic graph, and runtime bindings" loading="lazy" style="width:100%;height:auto;display:block;object-fit:contain;" />
-  <figcaption>One declaration can become behavior, AI assets, documentation, diagrams, runtime bindings, and a semantic graph that agents can query.</figcaption>
-</figure>
-
-<p>A declaration such as:</p>
-
-<div class="language-ruby highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">agent</span> <span class="ss">:discovery</span> <span class="k">do</span>
-  <span class="n">goal</span> <span class="s2">"Understand the problem"</span>
-
-  <span class="n">knows</span> <span class="ss">:product</span>
-  <span class="n">uses</span> <span class="ss">:github</span>
-  <span class="n">produces</span> <span class="ss">:discovery_report</span>
-
-  <span class="n">policy</span> <span class="k">do</span>
-    <span class="n">distinguish</span> <span class="ss">:evidence</span><span class="p">,</span> <span class="ss">:inference</span><span class="p">,</span> <span class="ss">:unknowns</span>
-  <span class="k">end</span>
-<span class="k">end</span>
-</code></pre></div></div>
-
-<p>could project into:</p>
-
-<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>Agent profile
-Skill package
-MCP bindings
-Documentation
-Mermaid diagrams
-Runtime configuration
-Policy declarations
-Semantic graph
-Program queries
-Provenance links
-</code></pre></div></div>
-
-<p>The Ruby source is no longer merely configuration.</p>
-
-<p>It becomes a <strong>semantic authoring surface</strong>.</p>
-
-<h2 id="from-program-database-to-engineering-semantic-graph">From program database to engineering semantic graph</h2>
-
-<p>A program database is necessary, but an agent that spans the SDLC needs something larger.</p>
-
-<p>It must connect program structure to the history and intent around the program.</p>
-
-<figure class="post-figure" style="margin:1.5rem 0;">
-  <img src="/assets/images/posts/below-intent-semantic-infrastructure/engineering-semantic-graph.webp" alt="The Engineering Semantic Graph — requirement, ADR, code, test, policy, deploy, incident, and feedback linked through a continuous semantic thread" loading="lazy" style="width:100%;height:auto;display:block;object-fit:contain;" />
-  <figcaption>The program is only one layer of the engineering graph. Intent, architecture, verification, deployment, incidents, and feedback carry equally important semantics.</figcaption>
-</figure>
-
-<p>The graph might connect:</p>
-
-<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>Requirement
-   ↓
-ADR
-   ↓
-Code
-   ↓
-Tests
-   ↓
-Policy
-   ↓
-Deploy
-   ↓
-Incident
-   ↓
-Feedback
-</code></pre></div></div>
-
-<p>But the useful representation is not merely chronological.</p>
-
-<p>It should preserve relationships such as:</p>
-
-<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>Requirement R-17
-  ├── justified by interview evidence E-3
-  ├── shaped by ADR-12
-  ├── implemented by component C-8
-  ├── verified by tests T-4 and T-5
-  ├── constrained by policy P-2
-  ├── deployed in release 142
-  ├── implicated in incident INC-42
-  └── revised after feedback F-9
-</code></pre></div></div>
-
-<p>That is closer to an <strong>engineering semantic graph</strong> than a source-code database.</p>
-
-<blockquote>
-  <p><strong>A semantic graph can improve legibility without claiming completeness. Knowledge helps us see relationships; it does not exhaust reality.</strong></p>
-</blockquote>
-
-<p>It gives different agents different projections of the same underlying meaning.</p>
-
-<figure class="mermaid-static">
-  <img src="/assets/generated/mermaid/3970823e48356dd2a318.svg" alt="Mermaid diagram" loading="lazy" decoding="async" />
-</figure>
-
-<h2 id="runtime-observability-becomes-an-agent-interface">Runtime observability becomes an agent interface</h2>
-
-<p>Debuggers are interfaces designed around human attention.</p>
-
-<p>We set a breakpoint, stop the world, inspect variables, step, inspect again.</p>
-
-<p>Agents do not have the same limitation.</p>
-
-<p>They can collect traces, correlate signals, issue structural queries, and compare state across many processes or requests.</p>
-
-<p>That suggests a different future interface:</p>
-
-<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>runtime state
-    ↓
-query
-    ↓
-correlation
-    ↓
-hypothesis
-    ↓
-verification
-</code></pre></div></div>
-
-<p>The BEAM is an example of a runtime already rich in introspectable concepts: processes, supervisors, sockets, ETS tables, applications, and message queues.</p>
-
-<p>That does not make Elixir automatically “the AI language.”</p>
-
-<p>It demonstrates a property that may become strategically important:</p>
-
-<blockquote>
-  <p><strong>runtime state as a first-class, queryable interface for agents.</strong></p>
-</blockquote>
-
-<p>The same question applies to Ruby, Rails, JVM systems, containers, Kubernetes, queues, databases, and observability platforms.</p>
-
-<p>How much of the running system can an agent inspect safely and structurally rather than infer from a pile of logs?</p>
-
-<blockquote>
-  <p><strong>What we know, what is happening, and what we think it means should remain distinct.</strong></p>
-</blockquote>
-
-<p>That distinction matters especially in agentic systems, where retrieved knowledge, live evidence, and model inference can easily collapse into one another if the architecture does not keep them explicit.</p>
-
-<h2 id="github-copilot-across-the-lifecycle">GitHub Copilot across the lifecycle</h2>
-
-<p>This is where the discussion becomes concrete.</p>
-
-<p>GitHub Copilot is no longer a single autocomplete surface.</p>
-
-<p>GitHub documents Agent Skills as reusable task-specific packages that can work with the Copilot cloud agent, code review, Copilot CLI, the GitHub Copilot app, and agent mode in Visual Studio Code. Copilot code review can also use relevant Skills and MCP servers to bring repository and external context into a review.</p>
-
-<p>Copilot CLI exposes another set of primitives: custom agents, MCP servers, hooks, skills, custom instructions, and persistent repository memory.</p>
-
-<p>Those mechanisms are powerful, but they also reveal the architectural problem.</p>
-
-<p>Each surface needs a different slice of meaning:</p>
-
-<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>Discovery agent      → product evidence
-Planning agent       → priorities and constraints
-Architecture agent   → system boundaries and ADRs
-Coding agent         → repository semantics
-Review agent         → intent + policy + diff + architecture
-Release agent        → gates + provenance
-Operations agent     → runtime state + runbooks + incidents
-</code></pre></div></div>
-
-<p>If every surface receives an independently assembled context packet, the system works—but the same semantics are encoded repeatedly.</p>
-
-<p>A shared semantic model changes that.</p>
-
-<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>                    Engineering Semantic Model
-                              │
-          ┌───────────────────┼───────────────────┐
-          ▼                   ▼                   ▼
-     Product view        Program view        Runtime view
-          │                   │                   │
-   discovery/planning    coding/review      release/operations
-          │                   │                   │
-          └───────────────────┼───────────────────┘
-                              ▼
-                    Different Copilot surfaces
-</code></pre></div></div>
-
-<p>The AI asset is no longer the source of truth.</p>
-
-<p>The AI asset becomes a <strong>projection of the source of truth</strong>.</p>
-
-<p>That distinction is important.</p>
-
-<h2 id="what-should-an-agentic-engineering-platform-expose">What should an agentic engineering platform expose?</h2>
-
-<p>The pieces now separate into clearer layers.</p>
-
-<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>SEMANTICS
-  product intent · architecture · program model · lifecycle relationships
-
-KNOWLEDGE
-  RAG · docs · ADRs · runbooks · history
-
-CAPABILITIES
-  Skills · custom agents
-
-ACCESS
-  MCP · tools · APIs
-
-CONTROL
-  instructions · policies · hooks · approvals
-
-EXECUTION SURFACES
-  IDE agent mode · Copilot CLI · Copilot app/cloud agent · code review
-
-EVIDENCE
-  tests · traces · deployments · incidents · feedback
-</code></pre></div></div>
-
-<p>The mistake would be to call all of these “AI assets.”</p>
-
-<p>They are not equivalent.</p>
-
-<p>A Skill tells an agent <strong>how to perform a task</strong>.</p>
-
-<p>MCP gives it <strong>access to tools and external systems</strong>.</p>
-
-<p>RAG retrieves <strong>knowledge</strong>.</p>
-
-<p>A program database exposes <strong>program structure</strong>.</p>
-
-<p>Runtime observability exposes <strong>live execution state</strong>.</p>
-
-<p>An engineering semantic graph connects those layers to <strong>why the system exists and how it evolved</strong>.</p>
-
-<p>That is the deeper infrastructure.</p>
-
-<h2 id="the-opportunity-for-ruby">The opportunity for Ruby</h2>
-
-<p>This brings us back to Ruby.</p>
-
-<p>Ruby does not need to win because agents find its syntax easy to generate.</p>
-
-<p>That would be a weak and temporary advantage.</p>
-
-<p>Its more interesting opportunity is architectural.</p>
-
-<p>Ruby has an unusually rich tradition of turning complicated machinery into domain language:</p>
-
-<div class="language-ruby highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">has_many</span> <span class="ss">:orders</span>
-
-<span class="n">describe</span> <span class="no">Order</span> <span class="k">do</span>
-  <span class="n">it</span> <span class="p">{</span> <span class="n">is_expected</span><span class="p">.</span><span class="nf">to</span> <span class="n">be_valid</span> <span class="p">}</span>
-<span class="k">end</span>
-
-<span class="n">task</span> <span class="ss">deploy: :environment</span>
-</code></pre></div></div>
-
-<p>The AI era creates a new domain vocabulary:</p>
-
-<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>Agent
-Skill
-Knowledge
-Tool
-Policy
-Evidence
-Handoff
-Flow
-Runtime
-Incident
-Feedback
-</code></pre></div></div>
-
-<p>Ruby can express that vocabulary elegantly.</p>
-
-<p>But the next step is crucial.</p>
-
-<p>The DSL should not hide the system behind magic. It should create an explicit model that both humans and agents can inspect.</p>
-
-<p>Something like:</p>
-
-<div class="language-ruby highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">engineering_system</span> <span class="ss">:caseflow</span> <span class="k">do</span>
-  <span class="n">requirement</span> <span class="ss">:sla_escalation</span> <span class="k">do</span>
-    <span class="n">evidence</span> <span class="ss">:customer_interviews</span><span class="p">,</span> <span class="ss">:support_ticket_4312</span>
-    <span class="n">constrained_by</span> <span class="ss">:notification_policy</span>
-  <span class="k">end</span>
-
-  <span class="n">architecture</span> <span class="ss">:notifications</span> <span class="k">do</span>
-    <span class="n">decided_by</span> <span class="ss">:adr_003</span>
-    <span class="n">implements</span> <span class="ss">:sla_escalation</span>
-  <span class="k">end</span>
-
-  <span class="n">verification</span> <span class="ss">:sla_request_specs</span> <span class="k">do</span>
-    <span class="n">verifies</span> <span class="ss">:sla_escalation</span>
-  <span class="k">end</span>
-
-  <span class="n">production</span> <span class="ss">:caseflow_api</span> <span class="k">do</span>
-    <span class="n">exposes</span> <span class="ss">:traces</span><span class="p">,</span> <span class="ss">:deployments</span><span class="p">,</span> <span class="ss">:incidents</span>
-  <span class="k">end</span>
-<span class="k">end</span>
-</code></pre></div></div>
-
-<p>That could generate behavior.</p>
-
-<p>It could also answer:</p>
-
-<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>Why does this feature exist?
-
-Which evidence justified it?
-
-Which ADR shaped it?
-
-Which tests verify it?
-
-Which policy constrains it?
-
-Which deployment introduced it?
-
-Which incidents changed our understanding of it?
-</code></pre></div></div>
-
-<p>That is the possibility I find most interesting:</p>
-
-<blockquote>
-  <p><strong>Ruby as a semantic compiler for software engineering intent.</strong></p>
-</blockquote>
-
-<p>Not merely a runtime language.</p>
-
-<p>Not merely a pleasant DSL.</p>
-
-<p>A language that turns intent into both executable behavior and queryable understanding.</p>
-
-<h2 id="conclusion">Conclusion</h2>
-
-<p>The abstraction is moving upward.</p>
-
-<p>Humans increasingly describe intent.</p>
-
-<p>Agents increasingly translate that intent into implementation.</p>
-
-<p>But that movement creates a new responsibility underneath AI.</p>
-
-<p>We need systems that preserve what the implementation means.</p>
-
-<p>Program databases and runtime observability point toward better interfaces for coding agents.</p>
-
-<p>The SDLC expands the problem further: agents need product intent, architecture, code semantics, policy, verification evidence, deployment history, runtime state, incidents, and feedback to remain connected.</p>
-
-<p>GitHub Copilot’s expanding surfaces make this problem visible in practice. Skills, custom agents, MCP, hooks, code review, CLI, and cloud execution can all benefit from shared semantics rather than isolated context reconstruction.</p>
-
-<p>And Ruby gives us an intriguing mechanism for expressing that shared model.</p>
-
-<p>As AI moves closer to human intent, software engineering needs an equally strong semantic layer underneath it.</p>
-
-<p>That layer must preserve why a system exists, how it is structured, what constrains it, what verifies it, and what happens when it runs.</p>
-
-<p>Programming languages, program databases, runtime observability, engineering knowledge, and agent infrastructure may increasingly become different projections of that same semantic system.</p>
-
-<p>The future language-design question may therefore be neither:</p>
-
-<blockquote>
-  <p>Which language is fastest?</p>
-</blockquote>
-
-<p>nor:</p>
-
-<blockquote>
-  <p>Which language is easiest for AI to write?</p>
-</blockquote>
-
-<p>It may be:</p>
-
-<blockquote>
-  <p><strong>Which language and engineering platform let humans and agents understand, verify, query, and observe the systems they create together?</strong></p>
-</blockquote>
-
-<p>The challenge is no longer simply to make agents capable of producing software.</p>
-
-<blockquote>
-  <p><strong>It is to make software itself legible to the humans and agents responsible for it.</strong></p>
-</blockquote>
-
-<p>And perhaps the most important requirement for an AI-native engineering system is surprisingly simple:</p>
-
-<blockquote>
-  <p><strong>It should produce both behavior and understanding.</strong></p>
-</blockquote>
-
-<p>Seen in retrospect, this post identifies the semantic layer before giving it a complete architecture.</p>
-
-<h2 id="support-material">Support material</h2>
-
-<p>The companion package contains the Mermaid sources, the concept map, example semantic queries, and a small Ruby sketch of an engineering semantic model.</p>
-
-<p><strong><a href="/assets/downloads/below-intent-semantic-infrastructure-support.zip">Download the support package</a></strong></p>
-
-<h2 id="references">References</h2>
-
-<ul>
-  <li>GitHub Docs — <a href="https://docs.github.com/en/copilot/concepts/agents/code-review">About GitHub Copilot code review</a></li>
-  <li>GitHub Docs — <a href="https://docs.github.com/en/copilot/how-tos/copilot-on-github/customize-copilot/customize-cloud-agent/add-skills">Adding agent skills for GitHub Copilot</a></li>
-  <li>GitHub Docs — <a href="https://docs.github.com/en/copilot/concepts/agents/copilot-cli/about-copilot-cli">About GitHub Copilot CLI</a></li>
-  <li>GitHub Docs — <a href="https://docs.github.com/en/copilot/reference/copilot-cli-reference/cli-command-reference">GitHub Copilot CLI command reference</a></li>
-  <li>GitHub Docs — <a href="https://docs.github.com/en/copilot/how-tos/copilot-sdk/features/mcp">Using MCP servers with the GitHub Copilot SDK</a></li>
-  <li>Previous post — <a href="https://enogrob.github.io/ruby/rails/artificial-intelligence/software-engineering/2026/09/29/pencils-down-intent-up.html">Pencils Down, Intent Up</a></li>
-  <li>Previous post — <a href="https://enogrob.github.io/ruby/artificial-intelligence/software-engineering/architecture/2026/09/30/ruby-in-the-age-of-ai.html">Ruby in the Age of AI</a></li>
-  <li>Previous post — <a href="https://enogrob.github.io/artificial-intelligence/software-engineering/github-copilot/sdlc/2026/09/29/ai-across-the-sdlc-with-github-copilot.html">AI Across the SDLC with GitHub Copilot</a></li>
-  <li>José Valim — <a href="https://dashbit.co/blog/evolving-ai-era">Evolving programming languages in the AI era</a></li>
-</ul>]]></content><author><name></name></author><category term="artificial-intelligence" /><category term="software-engineering" /><category term="architecture" /><category term="ruby" /><category term="agentic-ai" /><category term="ruby" /><category term="dsl" /><category term="github-copilot" /><category term="sdlc" /><category term="semantic-model" /><category term="program-database" /><category term="observability" /><category term="mcp" /><category term="rag" /><summary type="html"><![CDATA[Below intent: the semantic infrastructure that lets agents move from product meaning to program structure, runtime evidence, and back again.]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="https://enogrob.github.io/assets/images/posts/below-intent-semantic-infrastructure/cover.webp" /><media:content medium="image" url="https://enogrob.github.io/assets/images/posts/below-intent-semantic-infrastructure/cover.webp" xmlns:media="http://search.yahoo.com/mrss/" /></entry><entry><title type="html">AI Across the SDLC · Part 01 — Discovery &amp;amp; Product Planning</title><link href="https://enogrob.github.io/artificial-intelligence/software-engineering/github-copilot/sdlc/2026/09/30/ai-across-the-sdlc-part-01-discovery-product-planning.html" rel="alternate" type="text/html" title="AI Across the SDLC · Part 01 — Discovery &amp;amp; Product Planning" /><published>2026-09-30T00:00:00+00:00</published><updated>2026-09-30T00:00:00+00:00</updated><id>https://enogrob.github.io/artificial-intelligence/software-engineering/github-copilot/sdlc/2026/09/30/ai-across-the-sdlc-part-01-discovery-product-planning</id><content type="html" xml:base="https://enogrob.github.io/artificial-intelligence/software-engineering/github-copilot/sdlc/2026/09/30/ai-across-the-sdlc-part-01-discovery-product-planning.html"><![CDATA[<p><img src="/assets/images/posts/ai-across-sdlc-part-01-discovery-product-planning/cover.webp" alt="AI Across the SDLC Part 01 cover showing Discovery and Product Planning for CaseFlow." style="width:100%;height:auto;object-fit:contain;" /></p>
+</ul>]]></content><author><name></name></author><category term="knowledge-management" /><category term="symbolism" /><category term="visual-learning" /><category term="egypt" /><category term="pyramids" /><category term="sphinx" /><category term="osireion" /><category term="hawara" /><category term="megaliths" /><category term="deep-time" /><category term="archaeology" /><category term="symbolism" /><summary type="html"><![CDATA[A journey beneath the visible Egypt: from confirmed voids inside the Great Pyramid to the Osireion, Hawara's Labyrinth, deep time and the question of why monumental architecture was built to endure.]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="https://enogrob.github.io/assets/images/posts/beyond-the-sphinx-architecture-for-deep-time/cover.webp" /><media:content medium="image" url="https://enogrob.github.io/assets/images/posts/beyond-the-sphinx-architecture-for-deep-time/cover.webp" xmlns:media="http://search.yahoo.com/mrss/" /></entry><entry><title type="html">AI Across the SDLC · Part 01 — Discovery &amp;amp; Product Planning</title><link href="https://enogrob.github.io/artificial-intelligence/software-engineering/github-copilot/sdlc/2026/09/30/ai-across-the-sdlc-part-01-discovery-product-planning.html" rel="alternate" type="text/html" title="AI Across the SDLC · Part 01 — Discovery &amp;amp; Product Planning" /><published>2026-09-30T00:00:00+00:00</published><updated>2026-09-30T00:00:00+00:00</updated><id>https://enogrob.github.io/artificial-intelligence/software-engineering/github-copilot/sdlc/2026/09/30/ai-across-the-sdlc-part-01-discovery-product-planning</id><content type="html" xml:base="https://enogrob.github.io/artificial-intelligence/software-engineering/github-copilot/sdlc/2026/09/30/ai-across-the-sdlc-part-01-discovery-product-planning.html"><![CDATA[<p><img src="/assets/images/posts/ai-across-sdlc-part-01-discovery-product-planning/cover.webp" alt="AI Across the SDLC Part 01 cover showing Discovery and Product Planning for CaseFlow." style="width:100%;height:auto;object-fit:contain;" /></p>
 
 <blockquote>
   <p><strong>Before AI helps us build better software, it should help us understand what should be built — and why.</strong></p>
