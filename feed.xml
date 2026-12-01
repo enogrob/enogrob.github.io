@@ -1,4 +1,1787 @@
-<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="4.3.4">Jekyll</generator><link href="https://enogrob.github.io/feed.xml" rel="self" type="application/atom+xml" /><link href="https://enogrob.github.io/" rel="alternate" type="text/html" /><updated>2026-11-30T22:59:14+00:00</updated><id>https://enogrob.github.io/feed.xml</id><title type="html">enogrob - Roberto Nogueira’s blog</title><subtitle>Software/Telecommunications Engineer</subtitle><entry><title type="html">From Agents to Understanding</title><link href="https://enogrob.github.io/artificial-intelligence/software-engineering/ai-native/2026/11/14/from-agents-to-understanding.html" rel="alternate" type="text/html" title="From Agents to Understanding" /><published>2026-11-14T23:41:00+00:00</published><updated>2026-11-14T23:41:00+00:00</updated><id>https://enogrob.github.io/artificial-intelligence/software-engineering/ai-native/2026/11/14/from-agents-to-understanding</id><content type="html" xml:base="https://enogrob.github.io/artificial-intelligence/software-engineering/ai-native/2026/11/14/from-agents-to-understanding.html"><![CDATA[<p><img src="/assets/images/posts/from-agents-to-understanding/cover.png" alt="From Agents to Understanding — COSMOS, HOLOFLUX, and IOP" /></p>
+<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="4.3.4">Jekyll</generator><link href="https://enogrob.github.io/feed.xml" rel="self" type="application/atom+xml" /><link href="https://enogrob.github.io/" rel="alternate" type="text/html" /><updated>2026-12-01T14:16:19+00:00</updated><id>https://enogrob.github.io/feed.xml</id><title type="html">enogrob - Roberto Nogueira’s blog</title><subtitle>Software/Telecommunications Engineer</subtitle><entry><title type="html">Intent-Oriented Programming</title><link href="https://enogrob.github.io/artificial-intelligence/software-engineering/ruby/architecture/2026/11/28/intent-oriented-programming.html" rel="alternate" type="text/html" title="Intent-Oriented Programming" /><published>2026-11-28T08:00:00+00:00</published><updated>2026-11-28T08:00:00+00:00</updated><id>https://enogrob.github.io/artificial-intelligence/software-engineering/ruby/architecture/2026/11/28/intent-oriented-programming</id><content type="html" xml:base="https://enogrob.github.io/artificial-intelligence/software-engineering/ruby/architecture/2026/11/28/intent-oriented-programming.html"><![CDATA[<figure class="post-figure" style="margin:1.5rem 0;">
+  <img src="/assets/images/posts/intent-oriented-programming/cover.webp" alt="Intent-Oriented Programming — a symbolic human form reaches toward a red holoflux of intent, connecting evidence, constraints, outcomes, policies, verification, observation, feedback, agents, architecture, code, tests, and runtime evidence" loading="eager" style="width:100%;height:auto;display:block;object-fit:contain;" />
+  <figcaption>Intent as the organizing semantic center: human purpose unfolds through evidence, constraints, coordinated agency, implementation, verification, observation, and feedback.</figcaption>
+</figure>
+
+<blockquote>
+  <p><strong>If AI can increasingly generate the implementation, should programmers still organize software primarily around implementation structures?</strong></p>
+</blockquote>
+
+<p>Object-oriented programming gave us a powerful organizing idea: model a system as objects with state, identity, relationships, and behavior.</p>
+
+<p>That abstraction changed software because it changed the unit around which programmers thought.</p>
+
+<p>But AI introduces a strange inversion.</p>
+
+<p>A growing part of implementation can now be delegated. Agents can explore repositories, propose architecture, write code, generate tests, review changes, operate tools, and inspect runtime evidence.</p>
+
+<p>If implementation becomes cheaper to produce, perhaps the next important programming abstraction is not another way to organize implementation.</p>
+
+<p>Perhaps it is a way to organize <strong>intent</strong>.</p>
+
+<p>Not intent as a prompt.</p>
+
+<p>Not intent as a ticket.</p>
+
+<p>Not intent as a one-line requirement handed to an agent and forgotten.</p>
+
+<p>But intent as a <strong>living semantic structure</strong>:</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>Intent
+Evidence
+Constraints
+Outcome
+Policy
+Verification
+Observation
+Feedback
+</code></pre></div></div>
+
+<p>This post explores that possibility.</p>
+
+<p>The philosophical figures used later are <strong>conceptual lenses, not authorities for the programming model</strong>. Bohm, Minsky, and Krishnamurti illuminate different aspects of the problem; the engineering proposal must stand on its own.</p>
+
+<p>I will call it <strong>Intent-Oriented Programming</strong>.</p>
+
+<h2 id="contents">Contents</h2>
+
+<ol>
+  <li><a href="#from-objects-to-intent">From objects to intent</a></li>
+  <li><a href="#intent-is-not-a-prompt">Intent is not a prompt</a></li>
+  <li><a href="#a-programming-unit-for-the-agentic-age">A programming unit for the agentic age</a></li>
+  <li><a href="#bohm-from-implicate-meaning-to-explicate-form">Bohm: from implicate meaning to explicate form</a></li>
+  <li><a href="#minsky-intent-organizes-a-society">Minsky: intent organizes a society</a></li>
+  <li><a href="#krishnamurti-observation-before-interpretation">Krishnamurti: observation before interpretation</a></li>
+  <li><a href="#the-intent-loop">The intent loop</a></li>
+  <li><a href="#what-intent-oriented-programming-might-look-like">What Intent-Oriented Programming might look like</a></li>
+  <li><a href="#why-ruby-is-an-unusually-good-laboratory">Why Ruby is an unusually good laboratory</a></li>
+  <li><a href="#rails-after-convention-over-configuration">Rails after convention over configuration</a></li>
+  <li><a href="#intent-does-not-replace-objects">Intent does not replace objects</a></li>
+  <li><a href="#where-holoflux-fits">Where Holoflux fits</a></li>
+  <li><a href="#a-small-executable-experiment">A small executable experiment</a></li>
+  <li><a href="#the-deeper-responsibility">The deeper responsibility</a></li>
+  <li><a href="#conclusion">Conclusion</a></li>
+  <li><a href="#references">References</a></li>
+</ol>
+
+<h2 id="from-objects-to-intent">From objects to intent</h2>
+
+<p>Object-oriented programming asks questions such as:</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>What objects exist?
+What state do they hold?
+What behavior do they expose?
+How do they collaborate?
+</code></pre></div></div>
+
+<p>Those remain useful questions.</p>
+
+<p>Intent-Oriented Programming begins one level earlier:</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>What are we trying to change?
+Why?
+What evidence supports that intention?
+What constraints must survive?
+What outcome would count as success?
+Who or what may act?
+How will the result be verified?
+What will reality tell us afterward?
+</code></pre></div></div>
+
+<figure class="post-figure" style="margin:1.5rem 0;">
+  <img src="/assets/images/posts/intent-oriented-programming/from-objects-to-intent.webp" alt="From Objects to Intent — implementation structures on one side and intent, evidence, constraints, outcome, policy, verification, observation and feedback on the other" loading="lazy" style="width:100%;height:auto;display:block;object-fit:contain;" />
+  <figcaption>The proposal is not to discard implementation structures, but to place a semantic unit above them: intent with evidence, boundaries, outcomes, verification, and observation.</figcaption>
+</figure>
+
+<p>The shift can be summarized like this:</p>
+
+<figure class="mermaid-static">
+  <img src="/assets/generated/mermaid/38d7674ea885bd9399c9.svg" alt="Mermaid diagram" loading="lazy" decoding="async" />
+</figure>
+
+<p>The object is an implementation abstraction.</p>
+
+<p>The intent is an engineering-semantic abstraction.</p>
+
+<p>That distinction matters once AI becomes capable of moving between the two.</p>
+
+<h2 id="intent-is-not-a-prompt">Intent is not a prompt</h2>
+
+<p>A prompt is an instruction given at a moment in time.</p>
+
+<p>An intent should survive the moment.</p>
+
+<p>For example:</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>"Improve checkout reliability."
+</code></pre></div></div>
+
+<p>is not enough.</p>
+
+<p>A useful intent might carry:</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>Intent
+  reduce checkout failures
+
+Evidence
+  support tickets
+  abandonment metrics
+  payment errors
+
+Outcome
+  higher successful-checkout rate
+
+Constraints
+  PCI boundaries
+  idempotency
+  no duplicate charges
+
+Verification
+  contract tests
+  failure-path tests
+  reconciliation checks
+
+Observation
+  payment latency
+  retry rate
+  failed-checkout rate
+
+Feedback
+  new incidents
+  customer reports
+  production behavior
+</code></pre></div></div>
+
+<p>The intent is therefore not only <em>what we want</em>.</p>
+
+<p>It also carries <strong>why we believe it matters, what must remain true, and how reality is allowed to disagree with us</strong>.</p>
+
+<p>That last part is crucial.</p>
+
+<h2 id="a-programming-unit-for-the-agentic-age">A programming unit for the agentic age</h2>
+
+<p>Traditional source code is full of implementation units:</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>class
+function
+object
+module
+service
+component
+</code></pre></div></div>
+
+<p>Intent-Oriented Programming adds another unit above them:</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>intent
+</code></pre></div></div>
+
+<p>But an intent cannot stand alone.</p>
+
+<p>A minimal structure might be:</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>Intent
+├── Evidence
+├── Desired outcome
+├── Constraints
+├── Policies
+├── Delegation
+├── Verification
+├── Observation
+└── Feedback
+</code></pre></div></div>
+
+<p>This gives an AI agent something richer than a task description.</p>
+
+<p>It gives the agent an <strong>engineering contract</strong>.</p>
+
+<figure class="mermaid-static">
+  <img src="/assets/generated/mermaid/42a2bde7b37f5ece50ef.svg" alt="Mermaid diagram" loading="lazy" decoding="async" />
+</figure>
+
+<p>The point is not that this exact vocabulary is final.</p>
+
+<p>The point is that we can make <strong>intent itself executable and inspectable</strong>.</p>
+
+<h2 id="bohm-from-implicate-meaning-to-explicate-form">Bohm: from implicate meaning to explicate form</h2>
+
+<p>David Bohm gives us a useful metaphor for this transition.</p>
+
+<p>In his discussion of the <strong>implicate</strong> and <strong>explicate</strong> orders, Bohm describes an order in which patterns may be enfolded and then unfolded into explicit form. His broader idea of the <strong>holomovement</strong> emphasizes movement and wholeness rather than isolated static parts.</p>
+
+<p>I am not claiming software engineering is Bohmian physics.</p>
+
+<p>The metaphor is useful because intent has a similar relationship to implementation.</p>
+
+<p>Intent contains more than a list of instructions.</p>
+
+<p>It can enfold:</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>purpose
+constraints
+relationships
+trade-offs
+expectations
+possibilities
+</code></pre></div></div>
+
+<p>Implementation unfolds these into explicit structures:</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>architecture
+code
+tests
+configuration
+deployment
+runtime behavior
+</code></pre></div></div>
+
+<figure class="post-figure" style="margin:1.5rem 0;">
+  <img src="/assets/images/posts/intent-oriented-programming/bohm-unfolding-intent.webp" alt="From Intent to Explicate Form — a conceptual portrait of David Bohm beside intent unfolding through agents into architecture, code, tests, deployment and runtime evidence" loading="lazy" style="width:100%;height:auto;display:block;object-fit:contain;" />
+  <figcaption>Interpretive illustration: Bohm's implicate/explicate vocabulary is used here as a metaphor for meaning unfolding into software form and returning through evidence.</figcaption>
+</figure>
+
+<p>AI changes the economics of this unfolding.</p>
+
+<p>Instead of requiring a human to manually translate every layer:</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>intent
+  ↓
+design
+  ↓
+implementation
+</code></pre></div></div>
+
+<p>we increasingly have:</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>intent
+  ↓
+semantic model
+  ↓
+agents
+  ↓
+many possible implementations
+</code></pre></div></div>
+
+<p>And production creates the reverse pressure:</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>runtime evidence
+  ↓
+incidents
+  ↓
+feedback
+  ↓
+new understanding
+  ↓
+revised intent
+</code></pre></div></div>
+
+<p>Intent-Oriented Programming is therefore not a one-way compiler.</p>
+
+<p>It is a <strong>continuous movement between meaning and form</strong>.</p>
+
+<h2 id="minsky-intent-organizes-a-society">Minsky: intent organizes a society</h2>
+
+<p>Marvin Minsky gives us another essential piece.</p>
+
+<p>In <em>The Society of Mind</em>, intelligence is not treated as one indivisible faculty. It is explained through the interaction of many relatively limited agents.</p>
+
+<p>That maps unusually well to modern agentic engineering.</p>
+
+<p>An intent probably should not be handed to one gigantic agent that is expected to understand the product, architecture, implementation, testing, security, deployment, and production equally well.</p>
+
+<p>A better structure is a <strong>society of specialized agents</strong>.</p>
+
+<figure class="post-figure" style="margin:1.5rem 0;">
+  <img src="/assets/images/posts/intent-oriented-programming/minsky-society-of-agents.webp" alt="Intent Organizes a Society — a conceptual portrait of Marvin Minsky with specialized discovery, architecture, development, testing, security and operations agents" loading="lazy" style="width:100%;height:auto;display:block;object-fit:contain;" />
+  <figcaption>Interpretive illustration: intent coordinates specialized agents with bounded responsibilities rather than assuming one agent is the whole engineering system.</figcaption>
+</figure>
+
+<p>The programming model changes from:</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>intent
+  ↓
+one agent
+  ↓
+answer
+</code></pre></div></div>
+
+<p>to:</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>intent
+  ↓
+specialized society
+  ├── discovery
+  ├── architecture
+  ├── implementation
+  ├── testing
+  ├── security
+  └── operations
+</code></pre></div></div>
+
+<p>Each agent can have bounded:</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>knowledge
+skills
+tools
+permissions
+responsibilities
+evidence requirements
+</code></pre></div></div>
+
+<p>The intent becomes the structure that coordinates them.</p>
+
+<figure class="mermaid-static">
+  <img src="/assets/generated/mermaid/87f5527f5c995c52e506.svg" alt="Mermaid diagram" loading="lazy" decoding="async" />
+</figure>
+
+<p>This is where Intent-Oriented Programming becomes more than a DSL.</p>
+
+<p>It becomes a model for <strong>organized agency</strong>.</p>
+
+<h2 id="krishnamurti-observation-before-interpretation">Krishnamurti: observation before interpretation</h2>
+
+<p>There is also an epistemological problem.</p>
+
+<p>An AI system can accumulate enormous amounts of knowledge:</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>documentation
+ADRs
+tickets
+code
+tests
+incident history
+RAG
+memory
+previous agent conclusions
+</code></pre></div></div>
+
+<p>But accumulated knowledge is not identical to what is happening now.</p>
+
+<p>Krishnamurti repeatedly distinguished observation from the concepts, memories, and judgments through which we interpret what we see. In the language of engineering, that suggests a discipline that is surprisingly practical:</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>what is happening
+      ≠
+what we know
+      ≠
+what we think it means
+      ≠
+what remains unknown
+</code></pre></div></div>
+
+<figure class="post-figure" style="margin:1.5rem 0;">
+  <img src="/assets/images/posts/intent-oriented-programming/krishnamurti-observation.webp" alt="Observation Before Interpretation — a conceptual portrait of J. Krishnamurti beside observation, knowledge, inference and unknowns" loading="lazy" style="width:100%;height:auto;display:block;object-fit:contain;" />
+  <figcaption>Interpretive illustration: observation, accumulated knowledge, inference, and the unknown should remain distinguishable in an agentic engineering system.</figcaption>
+</figure>
+
+<p>This has direct consequences for AI systems.</p>
+
+<p>An agent looking at a failing production service should not collapse:</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>RAG result
+historical incident
+current trace
+model hypothesis
+</code></pre></div></div>
+
+<p>into one undifferentiated “understanding.”</p>
+
+<p>A better model keeps them distinct:</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>Observed evidence
+Historical knowledge
+Inference
+Unknowns
+</code></pre></div></div>
+
+<p>That gives us another principle for Intent-Oriented Programming:</p>
+
+<blockquote>
+  <p><strong>Intent must remain revisable in the presence of observation.</strong></p>
+</blockquote>
+
+<p>If reality contradicts the original assumption, the system should not merely optimize harder toward the original intent.</p>
+
+<p>It should be able to question it.</p>
+
+<h2 id="the-intent-loop">The intent loop</h2>
+
+<p>These three lenses now meet.</p>
+
+<p>Bohm gives us a metaphor for movement between implicit meaning and explicit form.</p>
+
+<p>Minsky gives us a model for coordinated specialized agency.</p>
+
+<p>Krishnamurti reminds us not to confuse accumulated representation with direct observation.</p>
+
+<p>Together they suggest a programming loop:</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>Intent
+  ↓
+Semantic structure
+  ↓
+Society of agents
+  ↓
+Implementation
+  ↓
+Observation
+  ↓
+Evidence
+  ↓
+Learning
+  ↓
+Revised intent
+</code></pre></div></div>
+
+<p>The key difference from a conventional development pipeline is that <strong>intent is not immutable</strong>.</p>
+
+<p>It is a living part of the system.</p>
+
+<h2 id="what-intent-oriented-programming-might-look-like">What Intent-Oriented Programming might look like</h2>
+
+<p>Ruby makes the idea easy to experiment with.</p>
+
+<p>Imagine:</p>
+
+<div class="language-ruby highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">intent</span> <span class="ss">:reduce_checkout_failure</span> <span class="k">do</span>
+  <span class="n">evidence</span> <span class="ss">:support_tickets</span><span class="p">,</span>
+           <span class="ss">:checkout_metrics</span><span class="p">,</span>
+           <span class="ss">:payment_errors</span>
+
+  <span class="n">outcome</span> <span class="ss">:successful_checkout</span>
+
+  <span class="n">constraints</span> <span class="k">do</span>
+    <span class="nb">require</span> <span class="ss">:pci_compliance</span>
+    <span class="n">preserve</span> <span class="ss">:idempotency</span>
+    <span class="n">prevent</span> <span class="ss">:duplicate_charge</span>
+  <span class="k">end</span>
+
+  <span class="n">delegate</span> <span class="ss">:architecture</span><span class="p">,</span>
+           <span class="ss">:implementation</span><span class="p">,</span>
+           <span class="ss">:verification</span>
+
+  <span class="n">verify</span> <span class="ss">:checkout_contract</span><span class="p">,</span>
+         <span class="ss">:payment_failure_paths</span><span class="p">,</span>
+         <span class="ss">:reconciliation</span>
+
+  <span class="n">observe</span> <span class="ss">:checkout_success_rate</span><span class="p">,</span>
+          <span class="ss">:payment_latency</span><span class="p">,</span>
+          <span class="ss">:retry_rate</span>
+
+  <span class="n">revise_from</span> <span class="ss">:incidents</span><span class="p">,</span>
+              <span class="ss">:customer_feedback</span><span class="p">,</span>
+              <span class="ss">:runtime_evidence</span>
+<span class="k">end</span>
+</code></pre></div></div>
+
+<p>This is not meant to replace classes.</p>
+
+<p>It is meant to answer questions classes do not naturally answer:</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>Why does this behavior exist?
+Which evidence justified it?
+Which constraints must never be violated?
+What outcome are we optimizing?
+Who may act on it?
+How do we know the implementation is acceptable?
+Which runtime observations should challenge our assumptions?
+</code></pre></div></div>
+
+<p>The compiler—or framework—could project this one intent into many artifacts:</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>agent tasks
+architecture prompts
+policy checks
+test plans
+observability configuration
+documentation
+semantic graph
+evaluation criteria
+review context
+</code></pre></div></div>
+
+<p>That is where the programming model becomes interesting.</p>
+
+<h2 id="why-ruby-is-an-unusually-good-laboratory">Why Ruby is an unusually good laboratory</h2>
+
+<p>Ruby has a long history of creating languages inside the language.</p>
+
+<p>Rails:</p>
+
+<div class="language-ruby highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">has_many</span> <span class="ss">:orders</span>
+</code></pre></div></div>
+
+<p>RSpec:</p>
+
+<div class="language-ruby highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">expect</span><span class="p">(</span><span class="n">order</span><span class="p">).</span><span class="nf">to</span> <span class="n">be_valid</span>
+</code></pre></div></div>
+
+<p>Rake:</p>
+
+<div class="language-ruby highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">task</span> <span class="ss">deploy: :environment</span>
+</code></pre></div></div>
+
+<p>Bundler:</p>
+
+<div class="language-ruby highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">gem</span> <span class="s2">"rails"</span>
+</code></pre></div></div>
+
+<p>These APIs do more than shorten code.</p>
+
+<p>They turn infrastructure into <strong>domain vocabulary</strong>.</p>
+
+<p>Intent-Oriented Programming needs exactly that ability.</p>
+
+<p>Its primitives are not primarily machine operations.</p>
+
+<p>They are engineering concepts:</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>intent
+evidence
+constraint
+outcome
+policy
+delegate
+verify
+observe
+revise
+</code></pre></div></div>
+
+<p>Ruby can make these executable without making them look like configuration plumbing.</p>
+
+<p>But the AI age adds a new requirement.</p>
+
+<p>The DSL must not hide meaning behind runtime magic.</p>
+
+<p>It should produce an explicit semantic representation that agents can inspect.</p>
+
+<p>So the design goal becomes:</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>Ruby expressiveness
+        +
+explicit semantic model
+        +
+machine inspectability
+</code></pre></div></div>
+
+<p>Not just beautiful syntax.</p>
+
+<h2 id="rails-after-convention-over-configuration">Rails after convention over configuration</h2>
+
+<p>Rails may have an equally interesting opportunity.</p>
+
+<p>Convention over configuration historically reduced human cognitive load.</p>
+
+<p>The agentic interpretation could be:</p>
+
+<blockquote>
+  <p><strong>Convention over configuration gives agents a more predictable semantic environment.</strong></p>
+</blockquote>
+
+<p>A Rails application already encodes a large amount of structure:</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>routes
+controllers
+models
+associations
+validations
+jobs
+transactions
+migrations
+policies
+tests
+events
+deployment conventions
+</code></pre></div></div>
+
+<p>If Rails made these relationships more explicitly queryable, an agent could ask:</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>What can change an Order?
+
+Which business rule protects this transition?
+
+Which jobs can eventually modify this model?
+
+Which request specs verify this endpoint?
+
+Which migration introduced this field?
+
+Which runtime signal should reveal a failure here?
+</code></pre></div></div>
+
+<p>That is a larger opportunity than simply adding an AI assistant to Rails.</p>
+
+<p>It suggests <strong>Rails itself as a semantic environment for agents</strong>.</p>
+
+<h2 id="intent-does-not-replace-objects">Intent does not replace objects</h2>
+
+<p>A new abstraction does not need to destroy the previous one.</p>
+
+<p>SQL did not eliminate data structures.</p>
+
+<p>Rails did not eliminate HTTP.</p>
+
+<p>Objects did not eliminate functions.</p>
+
+<p>Intent does not eliminate objects.</p>
+
+<p>The layers can coexist:</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>Intent
+   ↓
+Engineering semantics
+   ↓
+Architecture
+   ↓
+Objects / services / modules
+   ↓
+Functions / data
+   ↓
+Runtime
+</code></pre></div></div>
+
+<p>Intent-Oriented Programming would sit above implementation structures.</p>
+
+<p>Its purpose would be to preserve <strong>why</strong> those structures exist and connect them to evidence and observation.</p>
+
+<p>That is why the name matters.</p>
+
+<p>This is not “prompt-oriented programming.”</p>
+
+<p>The intent is durable.</p>
+
+<p>The prompt is transient.</p>
+
+<h2 id="where-holoflux-fits">Where Holoflux fits</h2>
+
+<p>A later development of this idea makes the semantic layer underneath intent more explicit.</p>
+
+<p><a href="/artificial-intelligence/software-engineering/ruby/visual-learning/philosophy/2026/10/01/holoflux-a-semantic-and-visual-language.html">Holoflux</a> does <strong>not</strong> replace Intent-Oriented Programming. The two ideas operate at different levels.</p>
+
+<p>Intent-Oriented Programming remains the <strong>programming paradigm</strong>: it proposes <code class="language-plaintext highlighter-rouge">intent</code> as a first-class computational unit that carries goals, constraints, evidence, delegation, verification, observation, and revision.</p>
+
+<p>Holoflux provides the <strong>semantic substrate</strong> in which that intent can be interpreted and acted upon. It makes explicit the concepts, relations, contexts, constraints, evidence, and movements that give an intent meaning beyond the latest prompt.</p>
+
+<p>The relationship can be summarized as:</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>OOP       → organizes computation around objects
+FP        → organizes computation around functions
+IOP       → organizes computation around intent
+Holoflux  → provides the semantic space in which intent operates
+</code></pre></div></div>
+
+<p>That distinction matters because an intent should not invent the meaning of the domain every time it executes. It should navigate a structured semantic environment, select relevant evidence, coordinate action, and remain open to correction by observation.</p>
+
+<p>There are at least two useful modes of intent:</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>Epistemic intent
+    ↓
+understand · explain · compare · visualize
+    ↓
+explication
+
+Operational intent
+    ↓
+change · create · migrate · optimize · deploy
+    ↓
+execution
+</code></pre></div></div>
+
+<p>The first produces explicate forms such as prose, diagrams, maps, or visual language. The second produces changes in the computational world through agents, tools, code, infrastructure, and runtime actions.</p>
+
+<p>Both return evidence to the semantic model.</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>Human intent
+    ↓
+Intent-Oriented Programming
+    ↓
+Holoflux semantic space
+    ↓
+Explication / Execution
+    ↓
+Artifact or changed world
+    ↓
+Observation + evidence
+    ↓
+Revised semantic model
+    ↓
+Revised intent
+</code></pre></div></div>
+
+<p>This strengthens the original proposal rather than narrowing it. IOP remains the paradigm that organizes computation around intent; Holoflux explains the semantic environment that makes such intent durable, inspectable, and revisable.</p>
+
+<h2 id="a-small-executable-experiment">A small executable experiment</h2>
+
+<p>The companion package includes a small dependency-free Ruby prototype that tests this idea.</p>
+
+<p>The declaration:</p>
+
+<div class="language-ruby highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="nb">system</span> <span class="o">=</span> <span class="no">IntentSystem</span><span class="p">.</span><span class="nf">define</span> <span class="k">do</span>
+  <span class="n">intent</span> <span class="ss">:reduce_checkout_failure</span> <span class="k">do</span>
+    <span class="n">evidence</span> <span class="ss">:support_tickets</span><span class="p">,</span> <span class="ss">:checkout_metrics</span>
+    <span class="n">outcome</span> <span class="ss">:successful_checkout</span>
+
+    <span class="n">constraints</span> <span class="k">do</span>
+      <span class="nb">require</span> <span class="ss">:pci_compliance</span>
+      <span class="n">preserve</span> <span class="ss">:idempotency</span>
+    <span class="k">end</span>
+
+    <span class="n">delegate</span> <span class="ss">:architecture</span><span class="p">,</span> <span class="ss">:implementation</span><span class="p">,</span> <span class="ss">:verification</span>
+    <span class="n">verify</span> <span class="ss">:checkout_contract</span><span class="p">,</span> <span class="ss">:payment_failure_paths</span>
+    <span class="n">observe</span> <span class="ss">:success_rate</span><span class="p">,</span> <span class="ss">:latency</span>
+    <span class="n">revise_from</span> <span class="ss">:incidents</span><span class="p">,</span> <span class="ss">:customer_feedback</span>
+  <span class="k">end</span>
+<span class="k">end</span>
+</code></pre></div></div>
+
+<p>creates an explicit semantic model.</p>
+
+<p>The prototype can serialize that model to JSON and generate a Mermaid view of the intent lifecycle.</p>
+
+<p>The important experiment is not the syntax.</p>
+
+<p>It is the invariant:</p>
+
+<blockquote>
+  <p><strong>the executable declaration and the inspectable semantic model come from the same source.</strong></p>
+</blockquote>
+
+<p>The included tests were run against Ruby 3.3 in the authoring environment.</p>
+
+<p><strong><a href="/assets/downloads/intent-oriented-programming-support.zip">Download the Intent-Oriented Programming support package</a></strong></p>
+
+<h2 id="the-deeper-responsibility">The deeper responsibility</h2>
+
+<p>The AI age creates a temptation to focus entirely on generation:</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>How much code can the agent write?
+How quickly?
+How autonomously?
+</code></pre></div></div>
+
+<p>Intent-Oriented Programming asks a different set of questions:</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>Does the system still know why this code exists?
+
+Can it distinguish evidence from inference?
+
+Can it preserve constraints across agent handoffs?
+
+Can runtime evidence challenge the original plan?
+
+Can humans inspect the semantic structure that guided the agents?
+
+Can a new agent inherit the intent without reconstructing it from fragments?
+</code></pre></div></div>
+
+<p>Those questions are less spectacular than autonomous code generation.</p>
+
+<p>They may be more important.</p>
+
+<p>Because the challenge of agentic software is not merely producing more implementation.</p>
+
+<p>It is preserving <strong>meaning while implementation becomes increasingly fluid</strong>.</p>
+
+<figure class="post-figure" style="margin:1.5rem 0;">
+  <img src="/assets/images/posts/intent-oriented-programming/intent-loop-conclusion.webp" alt="The Intent Loop — a red holoflux at the center of a circular engineering cycle connecting intent, semantic structure, society of agents, implementation, observation, evidence, learning, and revised intent" loading="lazy" style="width:100%;height:auto;display:block;object-fit:contain;" />
+  <figcaption>A closing synthesis: intent becomes a living loop that moves through structure, coordinated agency, implementation, observation, evidence, learning, and revised intent.</figcaption>
+</figure>
+
+<h2 id="conclusion">Conclusion</h2>
+
+<p>Object-oriented programming helped us organize implementation around objects.</p>
+
+<p>The agentic era gives us a reason to explore another organizing principle above implementation:</p>
+
+<blockquote>
+  <p><strong>intent.</strong></p>
+</blockquote>
+
+<p>Intent-Oriented Programming would treat intent as a first-class, executable, inspectable engineering structure.</p>
+
+<p>It would carry:</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>evidence
+constraints
+outcomes
+policies
+delegation
+verification
+observation
+feedback
+</code></pre></div></div>
+
+<p>AI agents could then unfold that structure into implementations.</p>
+
+<p>A society of specialized agents could collaborate around it.</p>
+
+<p>Runtime evidence could challenge it.</p>
+
+<p>Humans could inspect it.</p>
+
+<p>And the intent itself could evolve.</p>
+
+<p>The result is not programming without code.</p>
+
+<p>It is programming where code is no longer the only—or even the highest—artifact that matters.</p>
+
+<p>Perhaps the next programming question is therefore not:</p>
+
+<blockquote>
+  <p>What objects should this system contain?</p>
+</blockquote>
+
+<p>But:</p>
+
+<blockquote>
+  <p><strong>What intention is this system trying to make real, what must remain true while it does so, and what evidence will tell us whether we were right?</strong></p>
+</blockquote>
+
+<p>That is a different starting point.</p>
+
+<p>And AI may finally make it practical.</p>
+
+<h2 id="references">References</h2>
+
+<ul>
+  <li>
+    <p><strong>David Bohm — <em>The Implicate Order: A New Order for Physics</em></strong><br />
+<a href="https://www.religion-online.org/article/the-implicate-order-a-new-order-for-physics/">https://www.religion-online.org/article/the-implicate-order-a-new-order-for-physics/</a></p>
+  </li>
+  <li>
+    <p><strong>Marvin Minsky — <em>The Society of Mind</em></strong><br />
+<a href="https://mitpressbookstore.mit.edu/book/9780671657130">https://mitpressbookstore.mit.edu/book/9780671657130</a></p>
+  </li>
+  <li>
+    <p><strong>MIT Press — Marvin Minsky / <em>Perceptrons</em> and society theories of mind</strong><br />
+<a href="https://mitpress.mit.edu/9780262534772/perceptrons/">https://mitpress.mit.edu/9780262534772/perceptrons/</a></p>
+  </li>
+  <li>
+    <p><strong>Krishnamurti Foundation Trust — <em>The Core of Krishnamurti’s Teachings</em></strong><br />
+<a href="https://kfoundation.org/core-of-the-teachings/">https://kfoundation.org/core-of-the-teachings/</a></p>
+  </li>
+  <li>
+    <p><strong>Krishnamurti Foundation Trust — <em>Thought and observation</em></strong><br />
+<a href="https://kfoundation.org/media/thought-and-observation/">https://kfoundation.org/media/thought-and-observation/</a></p>
+  </li>
+  <li>
+    <p><strong>Previous post — <em>Below Intent: The Semantic Infrastructure of Agentic Software Engineering</em></strong><br />
+<a href="/artificial-intelligence/software-engineering/architecture/ruby/2026/10/01/below-intent-semantic-infrastructure.html">/artificial-intelligence/software-engineering/architecture/ruby/2026/10/01/below-intent-semantic-infrastructure.html</a></p>
+  </li>
+  <li>
+    <p><strong>Related post — <em>Holoflux: A Semantic and Visual Language</em></strong><br />
+<a href="/artificial-intelligence/software-engineering/ruby/visual-learning/philosophy/2026/10/01/holoflux-a-semantic-and-visual-language.html">/artificial-intelligence/software-engineering/ruby/visual-learning/philosophy/2026/10/01/holoflux-a-semantic-and-visual-language.html</a></p>
+  </li>
+  <li>
+    <p><strong>Previous post — <em>Ruby in the Age of AI</em></strong><br />
+<a href="/ruby/artificial-intelligence/software-engineering/architecture/2026/09/30/ruby-in-the-age-of-ai.html">/ruby/artificial-intelligence/software-engineering/architecture/2026/09/30/ruby-in-the-age-of-ai.html</a></p>
+  </li>
+</ul>]]></content><author><name></name></author><category term="artificial-intelligence" /><category term="software-engineering" /><category term="ruby" /><category term="architecture" /><category term="intent-oriented-programming" /><category term="agentic-ai" /><category term="ruby" /><category term="dsl" /><category term="semantic-model" /><category term="society-of-agents" /><category term="david-bohm" /><category term="marvin-minsky" /><category term="krishnamurti" /><summary type="html"><![CDATA[Intent as the organizing semantic center: human purpose unfolds through evidence, constraints, coordinated agency, implementation, verification, observation, and feedback.]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="https://enogrob.github.io/assets/images/posts/intent-oriented-programming/cover.webp" /><media:content medium="image" url="https://enogrob.github.io/assets/images/posts/intent-oriented-programming/cover.webp" xmlns:media="http://search.yahoo.com/mrss/" /></entry><entry><title type="html">From the Architecture of the Mind to AI-Native Intelligence</title><link href="https://enogrob.github.io/artificial-intelligence/software-engineering/philosophy/visual-learning/2026/11/21/from-the-architecture-of-the-mind-to-ai-native-intelligence.html" rel="alternate" type="text/html" title="From the Architecture of the Mind to AI-Native Intelligence" /><published>2026-11-21T00:00:00+00:00</published><updated>2026-11-21T00:00:00+00:00</updated><id>https://enogrob.github.io/artificial-intelligence/software-engineering/philosophy/visual-learning/2026/11/21/from-the-architecture-of-the-mind-to-ai-native-intelligence</id><content type="html" xml:base="https://enogrob.github.io/artificial-intelligence/software-engineering/philosophy/visual-learning/2026/11/21/from-the-architecture-of-the-mind-to-ai-native-intelligence.html"><![CDATA[<p><img src="/assets/images/posts/from-the-architecture-of-the-mind-to-ai-native-intelligence/cover.webp" alt="From the Architecture of the Mind to AI-Native Intelligence — visual cover connecting cognitive concepts to AI-native architecture" loading="eager" style="width:100%;height:auto;" /></p>
+
+<p><strong>Modern AI borrowed the vocabulary of the mind. The more interesting question is whether it also preserved the distinctions behind that vocabulary.</strong></p>
+
+<h2 id="contents">Contents</h2>
+
+<ol>
+  <li><a href="#1-ai-already-speaks-the-language-of-the-mind">AI already speaks the language of the mind</a></li>
+  <li><a href="#2-memory-is-not-knowledge">Memory is not knowledge</a></li>
+  <li><a href="#3-attention-is-not-necessarily-attention">Attention is not necessarily attention</a></li>
+  <li><a href="#4-observation-is-not-interpretation">Observation is not interpretation</a></li>
+  <li><a href="#5-retrieval-is-not-evidence">Retrieval is not evidence</a></li>
+  <li><a href="#6-current-ai-native-architecture-is-largely-operational">Current AI-native architecture is largely operational</a></li>
+  <li><a href="#7-from-an-operational-loop-to-an-epistemic-loop">From an operational loop to an epistemic loop</a></li>
+  <li><a href="#8-the-unknown-should-be-a-valid-computational-state">The unknown should be a valid computational state</a></li>
+  <li><a href="#9-contradiction-should-not-merely-be-suppressed">Contradiction should not merely be suppressed</a></li>
+  <li><a href="#10-from-ruby-metaphor-to-an-experimental-cognitive-dsl">From Ruby metaphor to an experimental cognitive DSL</a></li>
+  <li><a href="#11-a-dsl-can-become-a-semantic-model">A DSL can become a semantic model</a></li>
+  <li><a href="#12-three-layers-of-ai-native-architecture">Three layers of AI-native architecture</a></li>
+  <li><a href="#13-memory-knowledge-and-understanding">Memory, knowledge, and understanding</a></li>
+  <li><a href="#14-reasoning-may-not-be-enough">Reasoning may not be enough</a></li>
+  <li><a href="#15-from-answer-generation-to-inquiry">From answer generation to inquiry</a></li>
+  <li><a href="#16-returning-to-krishnamurti">Returning to Krishnamurti</a></li>
+  <li><a href="#17-architecture-of-inquiry">Architecture of Inquiry</a></li>
+  <li><a href="#conceptual-notes">Conceptual notes</a></li>
+  <li><a href="#references">References</a></li>
+</ol>
+
+<p>In <strong>Architecture of the Mind</strong>, we used systems thinking, software architecture, and Ruby as metaphors for exploring some of J. Krishnamurti’s observations about conditioning, memory, knowledge, thought, attention, insight, and action.</p>
+
+<p>The architecture revolved around a simple question:</p>
+
+<blockquote>
+  <p><strong>Can the brain meet what-is directly, without translating the present through the accumulated past?</strong></p>
+</blockquote>
+
+<p>The model deliberately distinguished two movements.</p>
+
+<p>The first was the recursive movement of the known:</p>
+
+<div class="mermaid-diagram mermaid-diagram--medium">
+
+  <figure class="mermaid-static">
+  <img src="/assets/generated/mermaid/ddddd4a84be249e1b434.svg" alt="Mermaid diagram" loading="lazy" decoding="async" />
+</figure>
+
+</div>
+
+<p>The second pointed toward something very different:</p>
+
+<div class="mermaid-diagram mermaid-diagram--medium">
+
+  <figure class="mermaid-static">
+  <img src="/assets/generated/mermaid/c0ca6bd5d65a69981857.svg" alt="Mermaid diagram" loading="lazy" decoding="async" />
+</figure>
+
+</div>
+
+<p>The architecture was never intended to claim that the human mind is software.</p>
+
+<p>It was a map.</p>
+
+<p>And as the previous post emphasized:</p>
+
+<blockquote>
+  <p><strong>The description is not the described.</strong></p>
+</blockquote>
+
+<p>That distinction becomes even more important when we turn toward artificial intelligence.</p>
+
+<p>Modern AI already speaks extensively in the vocabulary of cognition: <strong>memory, attention, reasoning, knowledge, reflection, planning, learning, intelligence, agents.</strong></p>
+
+<p>But borrowing the vocabulary of the mind does not necessarily mean that we have preserved the distinctions behind it.</p>
+
+<p>This raises a different question:</p>
+
+<blockquote>
+  <p><strong>What happens if we use the architecture of the mind not as a blueprint for AI, but as a way of questioning AI architecture?</strong></p>
+</blockquote>
+
+<p>That takes us from an <strong>Architecture of the Mind</strong> toward an <strong>Architecture of AI-Native Intelligence</strong>.</p>
+
+<h2 id="1-ai-already-speaks-the-language-of-the-mind">1. AI already speaks the language of the mind</h2>
+
+<p>Modern AI systems increasingly operate through loops rather than isolated model calls.</p>
+
+<p>An agent can receive a goal, interpret instructions, maintain context, call tools, inspect results, transfer work to another agent, preserve state, and continue until a stopping condition is reached.</p>
+
+<p>At a high level, we could simplify much of today’s agentic architecture as:</p>
+
+<div class="mermaid-diagram mermaid-diagram--medium">
+
+  <figure class="mermaid-static">
+  <img src="/assets/generated/mermaid/c74a938bf1be857c93e6.svg" alt="Mermaid diagram" loading="lazy" decoding="async" />
+</figure>
+
+</div>
+
+<p>This is already substantially different from conventional application architecture.</p>
+
+<p>Traditional software commonly defines the path in advance:</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>INPUT → FUNCTION → FUNCTION → FUNCTION → OUTPUT
+</code></pre></div></div>
+
+<p>Agentic software increasingly describes:</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>goal
+context
+capabilities
+constraints
+environment
+</code></pre></div></div>
+
+<p>and allows the model and runtime to determine part of the path.</p>
+
+<p>That is an important characteristic of AI-native systems.</p>
+
+<p>But something remains hidden inside the loop.</p>
+
+<blockquote>
+  <p><strong>What does the system actually understand while it is doing this?</strong></p>
+</blockquote>
+
+<h2 id="2-memory-is-not-knowledge">2. Memory is not knowledge</h2>
+
+<p>One of the distinctions from the earlier architecture immediately becomes useful.</p>
+
+<p>There, memory and knowledge participated in the same movement but were not identical:</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>EXPERIENCE → MEMORY → KNOWLEDGE → THOUGHT
+</code></pre></div></div>
+
+<p>The distinction becomes equally useful in AI.</p>
+
+<p>An AI system may contain:</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>context window
+conversation history
+retrieved documents
+vector embeddings
+persistent state
+event history
+model parameters
+external databases
+</code></pre></div></div>
+
+<p>We often group several of these under the word <strong>memory</strong>.</p>
+
+<p>But they perform different functions.</p>
+
+<p>A conversation history is not the same thing as a retrieved document. A retrieved document is not the same thing as model parameters. Persisted workflow state is not necessarily knowledge. And none of them automatically constitutes understanding.</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>CONVERSATION HISTORY
+        ≠
+RETRIEVED INFORMATION
+        ≠
+MODEL KNOWLEDGE
+        ≠
+WORKFLOW STATE
+        ≠
+UNDERSTANDING
+</code></pre></div></div>
+
+<blockquote>
+  <p><strong>When information becomes available to an AI system, has the system remembered something, known something, or understood something?</strong></p>
+</blockquote>
+
+<p>Those are not necessarily the same event.</p>
+
+<h2 id="3-attention-is-not-necessarily-attention">3. Attention is not necessarily attention</h2>
+
+<p>The word <strong>attention</strong> provides an even clearer example.</p>
+
+<p>In machine learning, attention refers to computational mechanisms that weight relationships among representations.</p>
+
+<p>In Krishnamurti’s vocabulary, attention points toward something very different.</p>
+
+<p>The previous architecture described <strong>choiceless awareness</strong> as observation without a psychological controller continuously deciding:</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>keep this
+reject that
+believe this
+avoid that
+</code></pre></div></div>
+
+<p>These concepts should not be collapsed.</p>
+
+<p>We should not write:</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>Transformer attention = Krishnamurti's attention
+</code></pre></div></div>
+
+<p>A more careful relationship is:</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>HUMAN / PHILOSOPHICAL CONCEPT
+            ↓
+     FUNCTIONAL ANALOGY
+            ↓
+COMPUTATIONAL IMPLEMENTATION
+</code></pre></div></div>
+
+<p>For example:</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>ATTENTION
+
+Krishnamurti:
+observation without psychological choice
+
+AI systems:
+representation weighting
+context selection
+retrieval
+routing
+salience
+</code></pre></div></div>
+
+<p>There may be useful functional parallels.</p>
+
+<p>There is no reason to assume conceptual identity.</p>
+
+<p>And the mismatch itself may be more interesting than the similarity.</p>
+
+<h2 id="4-observation-is-not-interpretation">4. Observation is not interpretation</h2>
+
+<p>The distinction between observation and interpretation may be even more important for AI architecture.</p>
+
+<p>The earlier model began with:</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>WHAT-IS → OBSERVATION
+</code></pre></div></div>
+
+<p>But it also showed another movement:</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>WHAT-IS → MEMORY → KNOWLEDGE → THOUGHT → INTERPRETATION
+</code></pre></div></div>
+
+<p>The same distinction appears constantly in AI systems.</p>
+
+<p>Suppose an agent reads a deployment log containing:</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>The application stopped responding at 14:03 UTC.
+</code></pre></div></div>
+
+<p>That statement comes from an external source.</p>
+
+<p>The model may then generate:</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>The deployment probably failed because
+the database migration timed out.
+</code></pre></div></div>
+
+<p>These are epistemically different objects.</p>
+
+<p>The first is closer to <strong>source / observation</strong>. The second is <strong>interpretation / claim</strong>.</p>
+
+<p>Yet generated answers can easily flatten them into a single paragraph.</p>
+
+<p>A more explicit architecture would preserve the movement:</p>
+
+<div class="mermaid-diagram mermaid-diagram--medium">
+
+  <figure class="mermaid-static">
+  <img src="/assets/generated/mermaid/70853da75c84d825ae45.svg" alt="Mermaid diagram" loading="lazy" decoding="async" />
+</figure>
+
+</div>
+
+<p>and then ask:</p>
+
+<blockquote>
+  <p><strong>What evidence supports the claim?</strong></p>
+</blockquote>
+
+<p>This changes the role of the architecture.</p>
+
+<p>It is no longer concerned only with execution.</p>
+
+<p>It begins to represent <strong>how the system came to hold something as meaningful or plausible</strong>.</p>
+
+<h2 id="5-retrieval-is-not-evidence">5. Retrieval is not evidence</h2>
+
+<p>This distinction exposes another common shortcut.</p>
+
+<p>An AI system retrieves a document.</p>
+
+<p>Therefore it has a source.</p>
+
+<p>But:</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>SOURCE ≠ EVIDENCE
+</code></pre></div></div>
+
+<p>A source may contain evidence. It may also contain opinion, speculation, incorrect information, conflicting interpretation, historical information that no longer applies, or statements irrelevant to the claim being evaluated.</p>
+
+<p>So a more careful architecture might require:</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>SOURCE → PASSAGE → OBSERVATION → EVIDENCE → CLAIM
+</code></pre></div></div>
+
+<p>rather than:</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>SOURCE → ANSWER
+</code></pre></div></div>
+
+<p>Access to more information does not automatically produce better understanding.</p>
+
+<p>Sometimes it merely produces more material to interpret.</p>
+
+<h2 id="6-current-ai-native-architecture-is-largely-operational">6. Current AI-native architecture is largely operational</h2>
+
+<p>If we simplify today’s agent systems, their strongest abstractions tend to surround execution.</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>GOAL → PLAN → TOOL → RESULT → STATE → NEXT ACTION
+</code></pre></div></div>
+
+<p>Supporting concepts include:</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>instructions
+models
+tools
+MCP
+handoffs
+guardrails
+sandboxing
+state
+memory
+tracing
+evaluation
+</code></pre></div></div>
+
+<p>These are powerful capabilities.</p>
+
+<p>They are increasingly sophisticated at answering:</p>
+
+<blockquote>
+  <p><strong>What should happen next?</strong></p>
+</blockquote>
+
+<p>But consider a different set of questions:</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>What was actually observed?
+What was inferred?
+What is merely assumed?
+What is being claimed?
+What supports that claim?
+What contradicts it?
+What remains unknown?
+What changed the current understanding?
+</code></pre></div></div>
+
+<p>These concepts can certainly be implemented today.</p>
+
+<p>But they are not necessarily first-class semantic elements of the underlying agent runtime.</p>
+
+<p>That suggests another architectural layer.</p>
+
+<p><img src="/assets/images/posts/from-the-architecture-of-the-mind-to-ai-native-intelligence/from-objects-to-intent.webp" alt="From implementation structure toward intent-centered and meaning-centered AI-native architecture" loading="lazy" style="width:100%;height:auto;" /></p>
+
+<p><em>From implementation structure toward engineering meaning: intent, context, evidence, verification, observation, and feedback become architectural concerns.</em></p>
+
+<h2 id="7-from-an-operational-loop-to-an-epistemic-loop">7. From an operational loop to an epistemic loop</h2>
+
+<p>The conventional agent loop asks something like:</p>
+
+<blockquote>
+  <p><strong>What should I do next to complete this goal?</strong></p>
+</blockquote>
+
+<p>Imagine adding another question:</p>
+
+<blockquote>
+  <p><strong>What do I currently understand, and why?</strong></p>
+</blockquote>
+
+<p>The architecture changes.</p>
+
+<p>Instead of primarily:</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>PLAN → EXECUTE → OBSERVE RESULT → PLAN AGAIN
+</code></pre></div></div>
+
+<p>we begin to see:</p>
+
+<div class="mermaid-diagram mermaid-diagram--medium">
+
+  <figure class="mermaid-static">
+  <img src="/assets/generated/mermaid/69d3b74d08ba8636dca0.svg" alt="Mermaid diagram" loading="lazy" decoding="async" />
+</figure>
+
+</div>
+
+<p>Action remains important.</p>
+
+<p>But action now emerges from an evolving epistemic state.</p>
+
+<p>This is no longer merely an agent completing a task.</p>
+
+<p>It is a system whose <strong>state of understanding changes through interaction</strong>.</p>
+
+<p><img src="/assets/images/posts/from-the-architecture-of-the-mind-to-ai-native-intelligence/operational-vs-epistemic.webp" alt="Operational and epistemic AI loops contrasted inside an AI-native architecture" loading="lazy" style="width:100%;height:auto;" /></p>
+
+<p><em>The operational loop asks what to do next. The epistemic loop asks what is currently understood, what supports it, and what remains unresolved.</em></p>
+
+<h2 id="8-the-unknown-should-be-a-valid-computational-state">8. The unknown should be a valid computational state</h2>
+
+<p>Software engineering often prefers explicit states:</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>true / false
+success / failure
+valid / invalid
+completed / pending
+</code></pre></div></div>
+
+<p>Generative AI introduced probability and ambiguity into software execution, but applications still frequently push models toward producing an answer.</p>
+
+<p>An architecture of inquiry should allow another state:</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>UNKNOWN
+</code></pre></div></div>
+
+<p>Not <code class="language-plaintext highlighter-rouge">error</code>. Not <code class="language-plaintext highlighter-rouge">nil</code>. Not <code class="language-plaintext highlighter-rouge">failure</code>.</p>
+
+<p>But:</p>
+
+<blockquote>
+  <p><strong>There is currently insufficient basis for understanding this.</strong></p>
+</blockquote>
+
+<p>Consider:</p>
+
+<div class="language-ruby highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">inquiry</span> <span class="s2">"Why did the deployment fail?"</span> <span class="k">do</span>
+  <span class="n">observe</span> <span class="s2">"Service became unavailable at 14:03 UTC"</span>
+
+  <span class="n">claim</span> <span class="s2">"The database migration caused the failure"</span> <span class="k">do</span>
+    <span class="n">confidence</span> <span class="ss">:low</span>
+  <span class="k">end</span>
+
+  <span class="n">evidence</span> <span class="s2">"deployment.log"</span> <span class="k">do</span>
+    <span class="n">supports</span> <span class="ss">:partial</span>
+  <span class="k">end</span>
+
+  <span class="n">conclude</span> <span class="ss">:unknown</span>
+<span class="k">end</span>
+</code></pre></div></div>
+
+<p>The system has still learned something.</p>
+
+<p>It knows what was observed, what is suspected, what evidence exists, and what remains missing.</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>UNKNOWN ≠ NOTHING
+</code></pre></div></div>
+
+<p>An explicit unknown may contain considerable structure.</p>
+
+<p>Perhaps an intelligent system should sometimes become <strong>more precise about what it does not know</strong>, rather than more confident about an answer.</p>
+
+<h2 id="9-contradiction-should-not-merely-be-suppressed">9. Contradiction should not merely be suppressed</h2>
+
+<p>Suppose two sources support incompatible claims.</p>
+
+<p>A system optimized primarily for answer generation may attempt to synthesize them immediately.</p>
+
+<p>But contradiction itself can be useful information.</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>SOURCE A → CLAIM X
+SOURCE B → CLAIM NOT-X
+</code></pre></div></div>
+
+<p>Instead of forcing <code class="language-plaintext highlighter-rouge">X</code> or <code class="language-plaintext highlighter-rouge">NOT-X</code>, an epistemic architecture could represent:</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>CONTRADICTION
+</code></pre></div></div>
+
+<p>and preserve claim A, claim B, source A, source B, context, confidence, and time.</p>
+
+<p>The contradiction then becomes a trigger for inquiry:</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>CONTRADICTION → NEW QUESTION → NEW EVIDENCE → REVISION
+</code></pre></div></div>
+
+<p>The architecture is not trying to eliminate ambiguity as quickly as possible.</p>
+
+<p>It is trying to understand <strong>why the ambiguity exists</strong>.</p>
+
+<h2 id="10-from-ruby-metaphor-to-an-experimental-cognitive-dsl">10. From Ruby metaphor to an experimental cognitive DSL</h2>
+
+<p>The previous post used Ruby to make the architecture of mind easier to see.</p>
+
+<p>We can now take the metaphor one step further.</p>
+
+<p>Suppose we describe an architecture not primarily in terms of objects and services, but in terms of epistemic distinctions.</p>
+
+<div class="language-ruby highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">architecture</span> <span class="ss">:intelligence</span> <span class="k">do</span>
+  <span class="n">distinguish</span> <span class="ss">:observation</span><span class="p">,</span> <span class="ss">:interpretation</span>
+  <span class="n">distinguish</span> <span class="ss">:memory</span><span class="p">,</span> <span class="ss">:knowledge</span><span class="p">,</span> <span class="ss">:understanding</span>
+  <span class="n">distinguish</span> <span class="ss">:source</span><span class="p">,</span> <span class="ss">:evidence</span><span class="p">,</span> <span class="ss">:claim</span>
+
+  <span class="n">preserve</span> <span class="ss">:unknown</span>
+  <span class="n">expose</span> <span class="ss">:uncertainty</span>
+  <span class="n">detect</span> <span class="ss">:contradiction</span>
+
+  <span class="n">inquiry</span> <span class="k">do</span>
+    <span class="n">observe</span>
+    <span class="n">question</span>
+    <span class="n">hypothesize</span>
+    <span class="n">seek_evidence</span>
+    <span class="n">revise</span>
+  <span class="k">end</span>
+
+  <span class="n">act</span> <span class="ss">only_from: :current_understanding</span>
+<span class="k">end</span>
+</code></pre></div></div>
+
+<p>This is still Ruby-like syntax.</p>
+
+<p>But notice what it describes.</p>
+
+<p>Not merely what the machine should execute, but how the system should relate observation, interpretation, evidence, uncertainty, and understanding.</p>
+
+<p>We could make it concrete:</p>
+
+<div class="language-ruby highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">inquiry</span> <span class="s2">"What caused the outage?"</span> <span class="k">do</span>
+  <span class="n">observe</span> <span class="s2">"Health checks started failing at 14:03"</span>
+
+  <span class="n">distinguish</span> <span class="k">do</span>
+    <span class="n">fact</span>       <span class="s2">"Health checks failed"</span>
+    <span class="n">hypothesis</span> <span class="s2">"Database saturation caused the outage"</span>
+    <span class="n">assumption</span> <span class="s2">"Traffic increased immediately beforehand"</span>
+  <span class="k">end</span>
+
+  <span class="n">claim</span> <span class="s2">"Database saturation caused the outage"</span> <span class="k">do</span>
+    <span class="n">confidence</span> <span class="ss">:medium</span>
+  <span class="k">end</span>
+
+  <span class="n">require_evidence</span> <span class="k">do</span>
+    <span class="n">database_metrics</span>
+    <span class="n">request_traces</span>
+    <span class="n">deployment_history</span>
+  <span class="k">end</span>
+
+  <span class="n">preserve_unknown</span> <span class="ss">unless: :sufficient_evidence</span>
+<span class="k">end</span>
+</code></pre></div></div>
+
+<p>The architecture now exposes distinctions that are usually buried inside a prompt or a generated response.</p>
+
+<p>That alone may be useful.</p>
+
+<h2 id="11-a-dsl-can-become-a-semantic-model">11. A DSL can become a semantic model</h2>
+
+<p>Once these elements are explicit, the DSL does not need to remain text.</p>
+
+<p>It can become an intermediate semantic representation.</p>
+
+<div class="mermaid-diagram mermaid-diagram--medium">
+
+  <figure class="mermaid-static">
+  <img src="/assets/generated/mermaid/6c88242d7be8f5ba5b34.svg" alt="Mermaid diagram" loading="lazy" decoding="async" />
+</figure>
+
+</div>
+
+<p>The diagram is no longer merely an illustration manually drawn after the architecture was designed.</p>
+
+<p>It becomes a <strong>projection of the architecture itself</strong>.</p>
+
+<p>This introduces an interesting possibility:</p>
+
+<blockquote>
+  <p><strong>Code, diagrams, explanations, traces, and runtime state could be different views of the same semantic structure.</strong></p>
+</blockquote>
+
+<h2 id="12-three-layers-of-ai-native-architecture">12. Three layers of AI-native architecture</h2>
+
+<p>This suggests separating AI-native architecture into at least three conceptual layers.</p>
+
+<div class="mermaid-diagram mermaid-diagram--medium">
+
+  <figure class="mermaid-static">
+  <img src="/assets/generated/mermaid/ef75d91b73c4e17d18c1.svg" alt="Mermaid diagram" loading="lazy" decoding="async" />
+</figure>
+
+</div>
+
+<p>The <strong>intent layer</strong> expresses why something is being attempted.</p>
+
+<p>The <strong>operational layer</strong> provides the capabilities needed to perform the work.</p>
+
+<p>Modern agent frameworks are increasingly sophisticated in this operational layer: tools, MCP, handoffs, state, sandbox environments, guardrails, tracing, and multi-agent orchestration are becoming standard architectural concerns.</p>
+
+<p>The proposed <strong>epistemic layer</strong> asks different questions:</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>What was observed?
+What is being inferred?
+What is merely assumed?
+What is the claim?
+Where did the supporting information originate?
+What counts as evidence?
+What contradicts the current model?
+What remains uncertain?
+What is currently understood?
+</code></pre></div></div>
+
+<p>This layer does not replace agent orchestration.</p>
+
+<p>It complements it.</p>
+
+<p><img src="/assets/images/posts/from-the-architecture-of-the-mind-to-ai-native-intelligence/architecture-of-inquiry.webp" alt="Intent, epistemic, and operational layers of an AI-native architecture centered on inquiry and understanding" loading="lazy" style="width:100%;height:auto;" /></p>
+
+<p><em>An AI-native system can be viewed as more than operational orchestration: intent, epistemic state, and execution form distinct but connected layers.</em></p>
+
+<h2 id="13-memory-knowledge-and-understanding">13. Memory, knowledge, and understanding</h2>
+
+<p>We can now return to perhaps the most important distinction:</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>MEMORY ≠ KNOWLEDGE ≠ UNDERSTANDING
+</code></pre></div></div>
+
+<p>A possible computational interpretation is:</p>
+
+<h3 id="memory">Memory</h3>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>What has been retained?
+</code></pre></div></div>
+
+<h3 id="knowledge">Knowledge</h3>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>What information is currently available?
+</code></pre></div></div>
+
+<h3 id="understanding">Understanding</h3>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>What relationships does the system
+currently hold as meaningful,
+and on what basis?
+</code></pre></div></div>
+
+<p>Understanding would therefore involve more than stored information.</p>
+
+<p>It may require relationships among:</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>Claims
+Evidence
+Sources
+Context
+Perspective
+Contradictions
+Uncertainty
+Time
+Provenance
+</code></pre></div></div>
+
+<p>Most importantly, understanding would need to be revisable.</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>UNDERSTANDING(t0)
+        ↓
+NEW OBSERVATION
+        ↓
+CONTRADICTION
+        ↓
+INQUIRY
+        ↓
+UNDERSTANDING(t1)
+</code></pre></div></div>
+
+<p>Understanding becomes less like a stored answer and more like a <strong>living semantic state</strong>.</p>
+
+<h2 id="14-reasoning-may-not-be-enough">14. Reasoning may not be enough</h2>
+
+<p>Reasoning is already central to contemporary AI.</p>
+
+<p>Models can decompose problems, select tools, evaluate intermediate results, revise plans, and perform increasingly long sequences of work.</p>
+
+<p>But an important distinction emerges:</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>REASONING ≠ UNDERSTANDING
+</code></pre></div></div>
+
+<p>Reasoning describes a process.</p>
+
+<p>Understanding describes a state of meaningful relationships produced or revised through that process.</p>
+
+<p>A system can reason from a false assumption. It can produce a coherent derivation from unreliable evidence. It can plan effectively toward a misunderstood objective.</p>
+
+<p>So an architecture of intelligence may need to ask not only:</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>Can the model reason?
+</code></pre></div></div>
+
+<p>but:</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>What is the reasoning operating on?
+Which observations are trusted?
+Which assumptions were introduced?
+Which evidence supports the conclusion?
+What remains unresolved?
+</code></pre></div></div>
+
+<p>Reasoning becomes one part of inquiry rather than the whole architecture.</p>
+
+<h2 id="15-from-answer-generation-to-inquiry">15. From answer generation to inquiry</h2>
+
+<p>This may reveal a deeper transition.</p>
+
+<p>Much of generative AI began with:</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>PROMPT → MODEL → ANSWER
+</code></pre></div></div>
+
+<p>Agentic AI extended this toward:</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>GOAL → PLAN → TOOLS → ACTION → RESULT
+</code></pre></div></div>
+
+<p>An architecture of inquiry would add another movement:</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>INTENT
+  ↓
+OBSERVATION
+  ↓
+QUESTION
+  ↓
+INTERPRETATION
+  ↓
+CLAIM
+  ↓
+EVIDENCE
+  ↓
+UNCERTAINTY
+  ↓
+UNDERSTANDING
+  ↓
+ACTION
+</code></pre></div></div>
+
+<p>and then:</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>ACTION → NEW OBSERVATION → REVISED UNDERSTANDING
+</code></pre></div></div>
+
+<p>This makes the architecture recursive.</p>
+
+<p>But unlike a simple execution loop, what changes after each iteration is not merely the plan.</p>
+
+<p>What changes is the system’s <strong>semantic relationship to the problem</strong>.</p>
+
+<h2 id="16-returning-to-krishnamurti">16. Returning to Krishnamurti</h2>
+
+<p>At this point, it is important to return to where the investigation began.</p>
+
+<p>Krishnamurti’s exploration of memory, thought, attention, insight, and intelligence should not be translated mechanically into software architecture.</p>
+
+<p>We should resist equations such as:</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>human memory = vector database
+thought = token generation
+attention = attention matrix
+insight = inference
+intelligence = model capability
+</code></pre></div></div>
+
+<p>The value of the comparison lies in doing the opposite:</p>
+
+<p><strong>preserving the distinctions.</strong></p>
+
+<p>The previous architecture asked:</p>
+
+<blockquote>
+  <p><strong>Can the brain meet what-is directly, without translating the present through the accumulated past?</strong></p>
+</blockquote>
+
+<p>For AI architecture, a related question might be:</p>
+
+<blockquote>
+  <p><strong>Can an intelligent system distinguish what it observes from what it generates about what it observes?</strong></p>
+</blockquote>
+
+<p>Then another:</p>
+
+<blockquote>
+  <p><strong>Can it distinguish information from interpretation, evidence from claim, and accumulated knowledge from current understanding?</strong></p>
+</blockquote>
+
+<p>And perhaps another:</p>
+
+<blockquote>
+  <p><strong>Can it remain with the unknown when the available evidence does not justify a conclusion?</strong></p>
+</blockquote>
+
+<p>These may be more interesting architectural questions than simply asking how many tools an agent can invoke.</p>
+
+<h2 id="17-architecture-of-inquiry">17. Architecture of Inquiry</h2>
+
+<p>Modern AI borrowed much of the vocabulary of the mind.</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>Memory
+Attention
+Reasoning
+Learning
+Knowledge
+Intelligence
+Agents
+</code></pre></div></div>
+
+<p>But vocabulary can hide differences.</p>
+
+<p>A word that sounds familiar may represent a completely different mechanism.</p>
+
+<p>The interesting task, therefore, is not to claim that AI reproduces the mind.</p>
+
+<p>It is to use these conceptual differences to ask better architectural questions.</p>
+
+<p>Perhaps an AI-native architecture should explicitly represent:</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>what was observed
+what was retrieved
+what was interpreted
+what was assumed
+what is being claimed
+what evidence supports it
+what contradicts it
+what remains unknown
+what changed
+what is currently understood
+</code></pre></div></div>
+
+<p>This would shift part of the emphasis from <strong>answer generation</strong> toward <strong>inquiry</strong>.</p>
+
+<p>From:</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>GOAL → PLAN → EXECUTE
+</code></pre></div></div>
+
+<p>Toward:</p>
+
+<div class="mermaid-diagram mermaid-diagram--medium">
+
+  <figure class="mermaid-static">
+  <img src="/assets/generated/mermaid/9a8a5dda39f429c95807.svg" alt="Mermaid diagram" loading="lazy" decoding="async" />
+</figure>
+
+</div>
+
+<p>The system still needs models.</p>
+
+<p>It still needs memory.</p>
+
+<p>It still needs tools.</p>
+
+<p>It still needs planning, execution, state, guardrails, and observability.</p>
+
+<p>But perhaps these are not the entire architecture of intelligence.</p>
+
+<p>Perhaps AI-native systems should represent not only <strong>what they can do</strong>, but also:</p>
+
+<blockquote>
+  <p><strong>what they know, what they assume, what they cannot yet establish, and how their understanding changes.</strong></p>
+</blockquote>
+
+<p>That would take us beyond an architecture of agents.</p>
+
+<p>It would begin to look like an:</p>
+
+<h1 id="architecture-of-inquiry">Architecture of Inquiry</h1>
+
+<p>And perhaps that is where the next investigation should begin.</p>
+
+<h2 id="conceptual-notes">Conceptual notes</h2>
+
+<p>This post continues the systems-thinking approach introduced in <strong>Architecture of the Mind: A Visual Model Through Ruby and Systems Thinking</strong>, where memory, knowledge, thought, conditioning, awareness, insight, and action were represented as related movements rather than isolated components.</p>
+
+<p>The comparison with current AI architecture is deliberately functional, not ontological. Computational memory is not human memory; machine-learning attention is not choiceless attention; model inference is not thought in Krishnamurti’s sense; and no claim is made here that current AI systems possess consciousness or human understanding.</p>
+
+<p>The purpose of the comparison is narrower:</p>
+
+<blockquote>
+  <p><strong>to discover whether distinctions developed while investigating the mind can help us design more explicit, inspectable, and epistemically disciplined AI systems.</strong></p>
+</blockquote>
+
+<h2 id="references">References</h2>
+
+<ul>
+  <li>
+    <p>Roberto Nogueira — <strong>Architecture of the Mind: A Visual Model Through Ruby and Systems Thinking</strong><br />
+https://enogrob.github.io/philosophy/consciousness/visual-learning/ruby/2026/09/08/architecture-of-the-mind-krishnamurti.html</p>
+  </li>
+  <li>
+    <p>OpenAI — <strong>Agents SDK</strong><br />
+https://developers.openai.com/api/docs/guides/agents/sdk</p>
+  </li>
+  <li>
+    <p>OpenAI — <strong>Running Agents</strong><br />
+https://developers.openai.com/api/docs/guides/agents/running-agents</p>
+  </li>
+  <li>
+    <p>OpenAI — <strong>Integrations and Observability</strong><br />
+https://developers.openai.com/api/docs/guides/agents/integrations-observability</p>
+  </li>
+  <li>
+    <p>OpenAI — <strong>Introducing the Agents API</strong><br />
+https://openai.com/index/introducing-the-agents-api/</p>
+  </li>
+  <li>
+    <p>Anthropic — <strong>Building Effective AI Agents</strong><br />
+https://resources.anthropic.com/building-effective-ai-agents</p>
+  </li>
+</ul>]]></content><author><name></name></author><category term="artificial-intelligence" /><category term="software-engineering" /><category term="philosophy" /><category term="visual-learning" /><category term="ai-native" /><category term="agents" /><category term="architecture" /><category term="cognition" /><category term="epistemology" /><category term="inquiry" /><category term="krishnamurti" /><category term="ruby" /><summary type="html"><![CDATA[]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="https://enogrob.github.io/assets/images/posts/from-the-architecture-of-the-mind-to-ai-native-intelligence/cover.webp" /><media:content medium="image" url="https://enogrob.github.io/assets/images/posts/from-the-architecture-of-the-mind-to-ai-native-intelligence/cover.webp" xmlns:media="http://search.yahoo.com/mrss/" /></entry><entry><title type="html">From Agents to Understanding</title><link href="https://enogrob.github.io/artificial-intelligence/software-engineering/ai-native/2026/11/14/from-agents-to-understanding.html" rel="alternate" type="text/html" title="From Agents to Understanding" /><published>2026-11-14T23:41:00+00:00</published><updated>2026-11-14T23:41:00+00:00</updated><id>https://enogrob.github.io/artificial-intelligence/software-engineering/ai-native/2026/11/14/from-agents-to-understanding</id><content type="html" xml:base="https://enogrob.github.io/artificial-intelligence/software-engineering/ai-native/2026/11/14/from-agents-to-understanding.html"><![CDATA[<p><img src="/assets/images/posts/from-agents-to-understanding/cover.png" alt="From Agents to Understanding — COSMOS, HOLOFLUX, and IOP" /></p>
 
 <blockquote>
   <p>What if an AI system could describe not only what it should <strong>do</strong>, but what it is trying to <strong>understand</strong>?</p>
@@ -5254,782 +7037,4 @@ meaning
   <li><a href="https://content.edgarcayce.org/about-us/blog/blog-posts/our-research-into-cayce-s-hall-of-records/">Edgar Cayce’s A.R.E. — Research into Cayce’s “Hall of Records”</a></li>
   <li><a href="https://edgarcayce.org/wp-content/uploads/2025/07/Egypt-at-the-Time-of-Ra-Ta-FINAL.pdf">Edgar Cayce’s A.R.E. — Egypt 10,500 B.C. and the Hall of Records</a></li>
   <li><a href="https://enogrob.github.io/knowledge-management/symbolism/visual-learning/2026/09/14/the-secret-of-the-sphinx.html">The Secret of the Sphinx — Cosmic Cycles and a Legacy for Future Humanity</a></li>
-</ul>]]></content><author><name></name></author><category term="knowledge-management" /><category term="symbolism" /><category term="visual-learning" /><category term="egypt" /><category term="pyramids" /><category term="sphinx" /><category term="osireion" /><category term="hawara" /><category term="megaliths" /><category term="deep-time" /><category term="archaeology" /><category term="symbolism" /><summary type="html"><![CDATA[A journey beneath the visible Egypt: from confirmed voids inside the Great Pyramid to the Osireion, Hawara's Labyrinth, deep time and the question of why monumental architecture was built to endure.]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="https://enogrob.github.io/assets/images/posts/beyond-the-sphinx-architecture-for-deep-time/cover.webp" /><media:content medium="image" url="https://enogrob.github.io/assets/images/posts/beyond-the-sphinx-architecture-for-deep-time/cover.webp" xmlns:media="http://search.yahoo.com/mrss/" /></entry><entry><title type="html">AI Across the SDLC · Part 01 — Discovery &amp;amp; Product Planning</title><link href="https://enogrob.github.io/artificial-intelligence/software-engineering/github-copilot/sdlc/2026/09/30/ai-across-the-sdlc-part-01-discovery-product-planning.html" rel="alternate" type="text/html" title="AI Across the SDLC · Part 01 — Discovery &amp;amp; Product Planning" /><published>2026-09-30T00:00:00+00:00</published><updated>2026-09-30T00:00:00+00:00</updated><id>https://enogrob.github.io/artificial-intelligence/software-engineering/github-copilot/sdlc/2026/09/30/ai-across-the-sdlc-part-01-discovery-product-planning</id><content type="html" xml:base="https://enogrob.github.io/artificial-intelligence/software-engineering/github-copilot/sdlc/2026/09/30/ai-across-the-sdlc-part-01-discovery-product-planning.html"><![CDATA[<p><img src="/assets/images/posts/ai-across-sdlc-part-01-discovery-product-planning/cover.webp" alt="AI Across the SDLC Part 01 cover showing Discovery and Product Planning for CaseFlow." style="width:100%;height:auto;object-fit:contain;" /></p>
-
-<blockquote>
-  <p><strong>Before AI helps us build better software, it should help us understand what should be built — and why.</strong></p>
-</blockquote>
-
-<p>In the introductory map for this series, the SDLC was presented as a lifecycle that can be progressively transformed by GitHub Copilot products, AI assets, knowledge, controls, and feedback loops. This first installment starts at the beginning: <strong>product discovery</strong>.</p>
-
-<p>The practical challenge is simple, but foundational:</p>
-
-<blockquote>
-  <p>How do we transform scattered signals — interviews, support tickets, roadmap notes, existing documentation, and architecture constraints — into a clean, evidence-based understanding of what should happen next?</p>
-</blockquote>
-
-<p>In this post, the running example is <strong>CaseFlow</strong>, a Rails-based product used to manage operational cases. The discovery topic is an apparently straightforward request: <strong>SLA-based escalation</strong>. The trick is that we do <strong>not</strong> want to jump directly from request to implementation. We first want <strong>product intent</strong>.</p>
-
-<h2 id="contents">Contents</h2>
-
-<ul>
-  <li><a href="#why-discovery-matters">Why discovery matters in an AI-enabled SDLC</a></li>
-  <li><a href="#initialize-context">The first shift: initialize context only when needed</a></li>
-  <li><a href="#signals-to-intent">From signals to product intent</a></li>
-  <li><a href="#evidence-inference-unknowns">Evidence, inference, and unknowns</a></li>
-  <li><a href="#workflow-context">Discovery workflow in context</a></li>
-  <li><a href="#caseflow-lab">A simple lab with CaseFlow</a></li>
-  <li><a href="#support-material">Support material included in this package</a></li>
-  <li><a href="#references">References</a></li>
-</ul>
-
-<h2 id="why-discovery-matters">Why discovery matters in an AI-enabled SDLC</h2>
-
-<p>It is tempting to think of AI as an implementation accelerator. But a weak understanding of the problem simply leads to <strong>faster mistakes</strong>.</p>
-
-<p>Discovery is where we decide whether a request is:</p>
-<ul>
-  <li>a real problem,</li>
-  <li>a pattern across multiple signals,</li>
-  <li>aligned with product direction,</li>
-  <li>constrained by existing architecture,</li>
-  <li>or still too ambiguous to become backlog work.</li>
-</ul>
-
-<p>That is why discovery is a strong place to begin introducing AI assets.</p>
-
-<p>In this phase, the most relevant building blocks are:</p>
-
-<ul>
-  <li><strong>Instructions</strong> — how the assistant should behave during discovery;</li>
-  <li><strong>Discovery Skill</strong> — a reusable method for synthesizing signals;</li>
-  <li><strong>Product Discovery Agent</strong> — a role-oriented way to analyze the problem;</li>
-  <li><strong>Product Knowledge / early RAG</strong> — the relevant product context gathered from the repository and support materials;</li>
-  <li><strong>MCP (optional)</strong> — useful if discovery must reach external tools or data sources.</li>
-</ul>
-
-<div class="mermaid-diagram mermaid-diagram-wide">
-
-  <figure class="mermaid-static">
-  <img src="/assets/generated/mermaid/d9acb1b2bfbfd58a1f75.svg" alt="Mermaid diagram" loading="lazy" decoding="async" />
-</figure>
-
-</div>
-
-<p>The goal is not code. The goal is a <strong>discovery report</strong> that creates a reliable bridge to backlog shaping.</p>
-
-<h2 id="initialize-context">The first shift: initialize context only when needed</h2>
-
-<p>A practical pattern for this series is to introduce Copilot commands and shifts when they become useful.</p>
-
-<p>Discovery is one of those moments.</p>
-
-<p>Before asking the assistant to analyze a product request, it often helps to first improve its understanding of the repository and surrounding project context. In practice, that may mean using <strong><code class="language-plaintext highlighter-rouge">copilot init</code></strong> or an IDE-centered <strong><code class="language-plaintext highlighter-rouge">/init</code></strong> workflow if repository understanding still feels shallow or fragmented.</p>
-
-<p>The principle is straightforward:</p>
-
-<blockquote>
-  <p>Use initialization when context is incomplete, not as a ritual.</p>
-</blockquote>
-
-<p>In the CaseFlow example, repository context matters because discovery is not purely business-facing. The repository and support materials already contain clues about architecture, conventions, dependencies, constraints, and prior decisions.</p>
-
-<figure class="post-figure">
-  <img src="/assets/images/posts/ai-across-sdlc-part-01-discovery-product-planning/initialize-repository-context.webp" alt="Initialize the repository context for CaseFlow before product discovery." loading="lazy" style="width:100%;height:auto;object-fit:contain;" />
-  <figcaption>The first shift appears when it becomes necessary: teach Copilot how the repository works before asking it to reason about discovery.</figcaption>
-</figure>
-
-<p>A useful mental checklist after initialization is:</p>
-
-<ul>
-  <li>Does Copilot understand the repository structure?</li>
-  <li>Does it see the most relevant product and architecture documents?</li>
-  <li>Does it know the main conventions and recurring workflows?</li>
-  <li>Can it identify the parts of the product that matter to the current discovery topic?</li>
-</ul>
-
-<p>If the answer is still weak, discovery analysis will also be weak.</p>
-
-<div class="mermaid-diagram mermaid-diagram-wide">
-
-  <figure class="mermaid-static">
-  <img src="/assets/generated/mermaid/447f53a1f2b3dd9fd6e9.svg" alt="Mermaid diagram" loading="lazy" decoding="async" />
-</figure>
-
-</div>
-
-<h2 id="signals-to-intent">From signals to product intent</h2>
-
-<p>For this first post, the CaseFlow request is: <strong>add SLA-based escalation</strong>.</p>
-
-<p>At first glance, that sounds implementation-ready. But in discovery we are still answering questions like:</p>
-
-<ul>
-  <li>Is the underlying problem clearly stated?</li>
-  <li>What signals support the request?</li>
-  <li>Which product outcomes might it improve?</li>
-  <li>Which constraints or trade-offs already exist?</li>
-  <li>What should be clarified before backlog creation?</li>
-</ul>
-
-<p>That is why “signals” matter.</p>
-
-<p>Typical sources include:</p>
-
-<ul>
-  <li>customer interviews,</li>
-  <li>support tickets,</li>
-  <li>product vision,</li>
-  <li>roadmap notes,</li>
-  <li>existing documentation,</li>
-  <li>architecture decision records,</li>
-  <li>and current system context.</li>
-</ul>
-
-<p>The point of AI in this phase is to <strong>connect</strong> those sources, not simply summarize them in isolation.</p>
-
-<p>A useful output is <strong>product intent</strong> — a concise, evidence-based view of the problem, its context, and the most justified next step.</p>
-
-<h2 id="evidence-inference-unknowns">Evidence, inference, and unknowns</h2>
-
-<p>This is the most important intellectual discipline in the whole article.</p>
-
-<p>Bad discovery often happens because conclusions are not labeled clearly enough. A team begins with vague signals, and then treats inference as fact.</p>
-
-<p>A useful discovery workflow should always distinguish:</p>
-
-<ul>
-  <li><strong>Observed / evidence</strong> — what the sources actually say;</li>
-  <li><strong>Inference</strong> — what appears likely, and why;</li>
-  <li><strong>Unknowns</strong> — what is still unclear and should block premature certainty.</li>
-</ul>
-
-<figure class="post-figure">
-  <img src="/assets/images/posts/ai-across-sdlc-part-01-discovery-product-planning/evidence-inference-unknowns.webp" alt="Evidence, inference, and unknowns flowing into a discovery report before backlog creation." loading="lazy" style="width:100%;height:auto;object-fit:contain;" />
-  <figcaption>One of the main habits of discovery work: separate evidence, inference, and unknowns before creating backlog items.</figcaption>
-</figure>
-
-<div class="mermaid-diagram mermaid-diagram-wide">
-
-  <figure class="mermaid-static">
-  <img src="/assets/generated/mermaid/bf81cd6783a1e50c66a8.svg" alt="Mermaid diagram" loading="lazy" decoding="async" />
-</figure>
-
-</div>
-
-<p>This approach makes the discovery report far more trustworthy. It also makes later product and engineering conversations healthier, because assumptions remain visible instead of hiding inside apparently confident statements.</p>
-
-<h2 id="workflow-context">Discovery workflow in context</h2>
-
-<p>Once we step back, discovery becomes a coordination point between several layers:</p>
-
-<ul>
-  <li><strong>product knowledge sources</strong> on the left,</li>
-  <li><strong>GitHub Copilot products</strong> in the middle,</li>
-  <li><strong>AI assets</strong> below,</li>
-  <li>and a cleaner <strong>product intent</strong> output on the right.</li>
-</ul>
-
-<figure class="post-figure">
-  <img src="/assets/images/posts/ai-across-sdlc-part-01-discovery-product-planning/discovery-workflow-in-context.webp" alt="Discovery workflow in context showing product knowledge, GitHub Copilot products, AI assets, and product intent." loading="lazy" style="width:100%;height:auto;object-fit:contain;" />
-  <figcaption>Discovery becomes clearer when products, assets, and knowledge are seen as one workflow instead of isolated tools.</figcaption>
-</figure>
-
-<p>At this phase, GitHub Copilot can help through different surfaces:</p>
-
-<ul>
-  <li><strong>Copilot in the IDE</strong> for focused exploration inside the repository;</li>
-  <li><strong>Copilot Chat</strong> for questioning, reframing, and comparing findings;</li>
-  <li><strong>GitHub Copilot CLI</strong> for structured investigation in a local project context;</li>
-  <li><strong>GitHub Copilot App</strong> when broader workspace-level context helps discovery.</li>
-</ul>
-
-<p>The key is not to use every product at once. It is to use the right surface for the kind of reasoning the moment requires.</p>
-
-<h2 id="caseflow-lab">A simple lab with CaseFlow</h2>
-
-<p>This package includes a small support lab around CaseFlow.</p>
-
-<p>The discovery topic is <strong>SLA-based escalation</strong>. The support materials include:</p>
-
-<ul>
-  <li>product vision and roadmap,</li>
-  <li>personas,</li>
-  <li>synthetic customer interviews,</li>
-  <li>support tickets,</li>
-  <li>a feature request,</li>
-  <li>system overview,</li>
-  <li>ADRs,</li>
-  <li>discovery instructions,</li>
-  <li>a reusable Discovery Skill,</li>
-  <li>a Product Discovery Agent definition,</li>
-  <li>a discovery report template,</li>
-  <li>and a sample discovery report.</li>
-</ul>
-
-<p>A good exercise is:</p>
-
-<blockquote>
-  <p>Ask Copilot to analyze the CaseFlow discovery materials and produce a discovery report for SLA-based escalation. The report must explicitly distinguish observed evidence, inferred insights, and unknowns.</p>
-</blockquote>
-
-<p>A strong result should make it easy to answer:</p>
-
-<ul>
-  <li>Is the request justified?</li>
-  <li>What is already supported by evidence?</li>
-  <li>What remains unclear?</li>
-  <li>Should the next action be a user story, a spike, or a follow-up discovery step?</li>
-</ul>
-
-<style>
-.discovery-next-steps {
-  --rv-accent: #a7443e;
-  --rv-border: #d8d5d0;
-  --rv-surface: #f7f6f3;
-  margin: 1.5rem 0 2rem;
-}
-
-.discovery-next-steps__list {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 1rem;
-  margin: 0;
-  padding: 0;
-  list-style: none;
-}
-
-.discovery-next-steps__item {
-  min-width: 0;
-  padding: 1rem;
-  border: 1px solid var(--rv-border);
-  border-top: 3px solid var(--rv-accent);
-  background: var(--rv-surface);
-}
-
-.discovery-next-steps__item h4 {
-  margin: 0 0 .5rem;
-  font-size: 1.05rem;
-}
-
-.discovery-next-steps__item p {
-  margin: 0;
-}
-
-@media (max-width: 640px) {
-  .discovery-next-steps__list {
-    grid-template-columns: 1fr;
-  }
-}
-</style>
-
-<section class="discovery-next-steps" aria-labelledby="discovery-next-steps-title">
-  <h3 id="discovery-next-steps-title">Choose the next move by the uncertainty left</h3>
-  <ul class="discovery-next-steps__list">
-    <li class="discovery-next-steps__item">
-      <h4>User story</h4>
-      <p>Shape the request into backlog work when the problem and intended outcome are clear enough to act on.</p>
-    </li>
-    <li class="discovery-next-steps__item">
-      <h4>Spike</h4>
-      <p>Investigate a consequential technical or product question that prevents reliable scope.</p>
-    </li>
-    <li class="discovery-next-steps__item">
-      <h4>More discovery</h4>
-      <p>Gather or clarify evidence when the problem, its impact, or the product intent is still uncertain.</p>
-    </li>
-  </ul>
-</section>
-
-<h2 id="support-material">Support material included in this package</h2>
-
-<p>The complete companion lab is available as a downloadable package:</p>
-
-<ul>
-  <li><a href="/assets/downloads/ai-across-sdlc-part01-discovery-support.zip">Download the Part 01 Discovery support package</a></li>
-</ul>
-
-<p>It includes:</p>
-
-<ul>
-  <li>product vision, roadmap, and personas;</li>
-  <li>synthetic customer interviews, support tickets, and a feature request;</li>
-  <li>CaseFlow architecture notes and ADRs;</li>
-  <li>discovery instructions;</li>
-  <li>a reusable Discovery Skill;</li>
-  <li>a Product Discovery Agent;</li>
-  <li>exercises and suggested answers;</li>
-  <li>discovery-report template and sample answer.</li>
-</ul>
-
-<p>The lab is intentionally lightweight. Its purpose is not to simulate an entire enterprise system yet, but to establish a repeatable <strong>discovery discipline</strong> that later posts can build on.</p>
-
-<h2 id="references">References</h2>
-
-<ul>
-  <li>
-    <p><strong>GitHub Docs — Get started with GitHub Copilot</strong><br />
-<a href="https://docs.github.com/en/copilot/get-started">https://docs.github.com/en/copilot/get-started</a></p>
-  </li>
-  <li>
-    <p><strong>GitHub Docs — Chat in the IDE with GitHub Copilot</strong><br />
-<a href="https://docs.github.com/en/copilot/how-tos/chat-with-copilot/chat-in-ide">https://docs.github.com/en/copilot/how-tos/chat-with-copilot/chat-in-ide</a></p>
-  </li>
-  <li>
-    <p><strong>GitHub Docs — About GitHub Copilot CLI</strong><br />
-<a href="https://docs.github.com/en/copilot/concepts/agents/copilot-cli/about-copilot-cli">https://docs.github.com/en/copilot/concepts/agents/copilot-cli/about-copilot-cli</a></p>
-  </li>
-  <li>
-    <p><strong>GitHub Docs — Customize GitHub Copilot CLI</strong><br />
-<a href="https://docs.github.com/en/copilot/how-tos/copilot-cli/customize-copilot">https://docs.github.com/en/copilot/how-tos/copilot-cli/customize-copilot</a></p>
-  </li>
-  <li>
-    <p><strong>GitHub Docs — About the GitHub Copilot app</strong><br />
-<a href="https://docs.github.com/en/copilot/concepts/agents/github-copilot-app">https://docs.github.com/en/copilot/concepts/agents/github-copilot-app</a></p>
-  </li>
-  <li>
-    <p><strong>GitHub Docs — Model Context Protocol</strong><br />
-<a href="https://modelcontextprotocol.io/">https://modelcontextprotocol.io/</a></p>
-  </li>
-  <li>
-    <p><strong>Series context — AI Across the SDLC with GitHub Copilot</strong><br />
-<a href="../29/ai-across-the-sdlc-with-github-copilot.html">../29/ai-across-the-sdlc-with-github-copilot.html</a></p>
-  </li>
-</ul>]]></content><author><name></name></author><category term="artificial-intelligence" /><category term="software-engineering" /><category term="github-copilot" /><category term="sdlc" /><category term="github-copilot" /><category term="product-discovery" /><category term="sdlc" /><category term="caseflow" /><category term="skills" /><category term="agents" /><category term="rag" /><category term="mcp" /><summary type="html"><![CDATA[How to use GitHub Copilot, repository context, product knowledge, and reusable AI assets to move from scattered signals to product intent in CaseFlow.]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="https://enogrob.github.io/assets/images/posts/ai-across-sdlc-part-01-discovery-product-planning/cover.webp" /><media:content medium="image" url="https://enogrob.github.io/assets/images/posts/ai-across-sdlc-part-01-discovery-product-planning/cover.webp" xmlns:media="http://search.yahoo.com/mrss/" /></entry><entry><title type="html">Pencils Down, Intent Up</title><link href="https://enogrob.github.io/ruby/rails/artificial-intelligence/software-engineering/2026/09/29/pencils-down-intent-up.html" rel="alternate" type="text/html" title="Pencils Down, Intent Up" /><published>2026-09-29T15:00:00+00:00</published><updated>2026-09-29T15:00:00+00:00</updated><id>https://enogrob.github.io/ruby/rails/artificial-intelligence/software-engineering/2026/09/29/pencils-down-intent-up</id><content type="html" xml:base="https://enogrob.github.io/ruby/rails/artificial-intelligence/software-engineering/2026/09/29/pencils-down-intent-up.html"><![CDATA[<figure class="post-figure" style="margin:1.5rem 0;">
-  <img src="/assets/images/posts/pencils-down-intent-up/cover.webp" alt="Pencils Down, Intent Up — AI as the new abstraction above Ruby" loading="eager" style="width:100%;height:auto;display:block;object-fit:contain;" />
-  <figcaption>The new abstraction boundary: from human intent to agents, then into programming languages and systems.</figcaption>
-</figure>
-
-<blockquote>
-  <p><strong>Pencils down. Intent up.</strong> If AI becomes the abstraction closest to human intent, Ruby may matter less as what we type—and more as what we still want to understand.</p>
-</blockquote>
-
-<p>DHH walked onto the Rails World 2026 stage with a message that would have sounded almost heretical a few years earlier: <strong>put the pencils down</strong>.</p>
-
-<p>Not because programming no longer matters. Not because software engineering has disappeared. But because the highest-leverage work is rapidly moving away from manually typing every implementation detail and toward <strong>delegating as much as possible to AI agents</strong>—then improving how we specify, evaluate, correct, and evolve what those agents produce.</p>
-
-<p>For someone whose work helped make programming itself feel more human, that is a remarkable turn.</p>
-
-<p>I had been critical of DHH for spending so much energy on Omarchy while, from my perspective, Ruby on Rails seemed to be moving more cautiously around AI. But perhaps I was looking at it backward. Omarchy may have been part of the path that made this shift visible. Its own site now presents it as an <strong>agentic Linux</strong> and explicitly describes an environment where agents can debug problems, customize the system, and help users change it continuously.</p>
-
-<p>The interesting question is therefore not whether DHH changed his mind.</p>
-
-<p>The interesting question is what he finally saw.</p>
-
-<blockquote>
-  <p><strong>The abstraction closest to the programmer is no longer necessarily a programming language. It may be AI itself.</strong></p>
-</blockquote>
-
-<p>And that changes the Ruby conversation completely.</p>
-
-<h2 id="contents">Contents</h2>
-
-<ul>
-  <li><a href="#the-pencils-down-moment">The pencils-down moment</a></li>
-  <li><a href="#the-abstraction-moved-again">The abstraction moved again</a></li>
-  <li><a href="#when-ai-became-the-new-ruby">When AI became the new Ruby</a></li>
-  <li><a href="#omarchy-may-have-been-the-laboratory">Omarchy may have been the laboratory</a></li>
-  <li><a href="#performance-is-becoming-cheaper-to-explore">Performance is becoming cheaper to explore</a></li>
-  <li><a href="#ruby-does-not-need-to-beat-rust-at-being-rust">Ruby does not need to beat Rust at being Rust</a></li>
-  <li><a href="#the-language-we-still-want-to-read">The language we still want to read</a></li>
-  <li><a href="#spinel-jruby-and-the-cost-of-opportunity">Spinel, JRuby, and the cost of opportunity</a></li>
-  <li><a href="#what-if-the-answer-is-not-ruby">What if the answer is not Ruby?</a></li>
-  <li><a href="#a-wider-opportunity-landscape">A wider opportunity landscape</a></li>
-  <li><a href="#pencils-down-does-not-mean-ruby-down">Pencils down does not mean Ruby down</a></li>
-  <li><a href="#references">References</a></li>
-</ul>
-
-<h2 id="the-pencils-down-moment">The pencils-down moment</h2>
-
-<p>The <a href="https://www.youtube.com/watch?v=vDjW_dRyKXY">Rails World 2026 opening keynote</a> is useful precisely because the message is not subtle. DHH is describing a new default: instead of beginning with handwritten implementation, begin with delegation.</p>
-
-<p>That does <strong>not</strong> mean engineering judgment disappears. In fact, it makes judgment more important.</p>
-
-<p>The engineer still has to decide:</p>
-
-<ul>
-  <li>what should exist;</li>
-  <li>what constraints matter;</li>
-  <li>what trade-offs are acceptable;</li>
-  <li>what evidence is sufficient;</li>
-  <li>whether the result is understandable;</li>
-  <li>whether it belongs in the system at all.</li>
-</ul>
-
-<p>The mechanical act of producing source code is only one part of that work—and increasingly, it is a part an agent can perform.</p>
-
-<p>The provocative phrase is therefore useful because it forces us to separate two things we often treated as the same:</p>
-
-<p><strong>programming</strong> and <strong>typing programs</strong>.</p>
-
-<p>They are no longer synonymous.</p>
-
-<h2 id="the-abstraction-moved-again">The abstraction moved again</h2>
-
-<p>Programming has always been a history of abstraction.</p>
-
-<p>We stopped thinking directly in electrical states. Then we stopped writing machine instructions. Assembly gave way to higher-level languages. Higher-level languages moved closer to the domain. Ruby went unusually far in that direction by making expressiveness, readability, and programmer happiness central design concerns.</p>
-
-<p>Then another layer appeared.</p>
-
-<figure class="mermaid-static">
-  <img src="/assets/generated/mermaid/2506ed8d402e8110ce7f.svg" alt="Mermaid diagram" loading="lazy" decoding="async" />
-</figure>
-
-<p>The important thing about this diagram is not the exact order of every technology. It is the direction of travel.</p>
-
-<p>Each major abstraction layer lets the human express <strong>more intent with less concern for mechanism</strong>.</p>
-
-<p>Ruby was important because it moved programming closer to the way developers wanted to think.</p>
-
-<p>AI moves the interface closer still.</p>
-
-<h2 id="when-ai-became-the-new-ruby">When AI became the new Ruby</h2>
-
-<figure class="post-figure" style="margin:1.5rem 0;">
-  <img src="/assets/images/posts/pencils-down-intent-up/abstraction-shift.webp" alt="The abstraction stack from machine and assembly through programming languages, Ruby, AI agents, and human intent" loading="lazy" style="width:100%;height:auto;display:block;object-fit:contain;" />
-  <figcaption>AI moves the abstraction boundary closer to human intent; programming languages remain implementation layers beneath it.</figcaption>
-</figure>
-
-<p>In my earlier post, <a href="https://enogrob.github.io/ruby/rails/software-history/2026/09/23/when-ruby-made-the-industry-rethink-programming.html">When Ruby Made the Industry Rethink Programming</a>, I ended a section called <strong>The question for today</strong> with this thought:</p>
-
-<blockquote>
-  <p><strong>Today’s Ruby might become tomorrow’s assembly.</strong><br />
-<strong>And AI, tomorrow’s Ruby.</strong></p>
-</blockquote>
-
-<p>The phrase can sound like a demotion of Ruby. I increasingly think it is the opposite.</p>
-
-<p>Ruby’s historical advantage was that it felt unusually close to the programmer. It removed ceremony. It let ideas surface with less syntactic friction. It treated source code as something humans should enjoy reading and writing.</p>
-
-<p>But natural language is closer to human intent than Ruby syntax can ever be.</p>
-
-<p>That means AI is now occupying the position that Ruby once occupied relative to lower-level languages: <strong>the most human-facing abstraction in the stack</strong>.</p>
-
-<p>The interface becomes something like:</p>
-
-<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>Human intent
-    ↓
-Natural language
-    ↓
-AI / agents
-    ↓
-Ruby / Elixir / Java / Rust / ...
-    ↓
-Runtime / hardware
-</code></pre></div></div>
-
-<p>The consequence is profound: the programming language may increasingly become an <strong>implementation target</strong> rather than the primary interface through which the human expresses the system.</p>
-
-<h2 id="omarchy-may-have-been-the-laboratory">Omarchy may have been the laboratory</h2>
-
-<figure class="post-figure" style="margin:1.5rem 0;">
-  <img src="/assets/images/posts/pencils-down-intent-up/omarchy-agentic-os.webp" alt="Omarchy represented as an agentic operating environment where user intent flows through agents into terminal, files, plugins, themes, debugging, and automation" loading="lazy" style="width:100%;height:auto;display:block;object-fit:contain;" />
-  <figcaption>Omarchy as an agentic environment: intent is delegated into tools, diagnosis, configuration, and continuous change.</figcaption>
-</figure>
-
-<p>This is why I now see Omarchy differently.</p>
-
-<p>I used to look at DHH’s attention on Omarchy and think: why invest so heavily there while AI is changing the development model around Rails?</p>
-
-<p>But Omarchy itself may have been an experiment in exactly that new model.</p>
-
-<p>The project’s current language is explicit: Omarchy describes itself as <strong>“Beautiful, fun &amp; agentic Linux”</strong> and as a malleable operating system for the age of agents. Its site says agents can debug issues and that users should be able to modify the operating system with the same ease with which they can vibe-code an application.</p>
-
-<p>That moves AI out of the editor sidebar.</p>
-
-<p>The agent is no longer just autocomplete.</p>
-
-<p>It can become a participant in the environment:</p>
-
-<figure class="mermaid-static">
-  <img src="/assets/generated/mermaid/2f1e578e6ee871593509.svg" alt="Mermaid diagram" loading="lazy" decoding="async" />
-</figure>
-
-<p>The environment becomes malleable.</p>
-
-<p>That is a very different mental model from “AI helps me write code faster.”</p>
-
-<p>And it helps explain the Rails World message: once you experience software as something that can be changed through intent and delegation, manually writing every line begins to feel like starting one abstraction layer too low.</p>
-
-<h2 id="performance-is-becoming-cheaper-to-explore">Performance is becoming cheaper to explore</h2>
-
-<p>Another clue came shortly afterward in <a href="https://x.com/dhh/status/2104633108092092880">DHH’s post about converting an implementation to Ruby with AI</a>.</p>
-
-<p>The interesting part is not simply that a Ruby version could perform well in a particular experiment. Performance comparisons are highly workload-specific, and one result should not be turned into a universal benchmark.</p>
-
-<p>The larger point is this:</p>
-
-<p><strong>DHH did not have to personally perform every step of the rewrite. The AI could explore the implementation space for him.</strong></p>
-
-<p>That changes the economics of experimentation.</p>
-
-<p>Historically, a rewrite carried a large human cost:</p>
-
-<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>idea → design → rewrite → debug → benchmark → reconsider
-</code></pre></div></div>
-
-<p>Now the loop can become:</p>
-
-<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>idea → delegate → inspect → benchmark → redirect → repeat
-</code></pre></div></div>
-
-<p>The cost of asking <em>“What if we implemented this differently?”</em> collapses.</p>
-
-<p>That matters more than any single benchmark result.</p>
-
-<h2 id="ruby-does-not-need-to-beat-rust-at-being-rust">Ruby does not need to beat Rust at being Rust</h2>
-
-<p>For years, programming-language discussions often became contests:</p>
-
-<p>Which language is faster? Which runtime uses less memory? Which compiler produces the best machine code? Which ecosystem wins the benchmark?</p>
-
-<p>Those questions still matter. Infrastructure does not become free because an agent wrote the code.</p>
-
-<p>But the strategic meaning changes.</p>
-
-<p>If an AI agent can generate a specialized Rust implementation when a hot path genuinely needs Rust, Ruby does not necessarily need to transform itself into Rust to remain relevant.</p>
-
-<p>Likewise, if Java is the better fit for a particular deployment environment, an agent can explore that path. A reply to DHH’s performance discussion even raised exactly that question: <a href="https://x.com/BaronHakkinen/status/2104648060680994846">why not consider Java rather than Rust?</a></p>
-
-<p>This is where the new abstraction layer becomes liberating.</p>
-
-<p>The language does not need to win every category.</p>
-
-<p>The system needs to make it cheap to select the right implementation while preserving a surface humans can understand.</p>
-
-<h2 id="the-language-we-still-want-to-read">The language we still want to read</h2>
-
-<figure class="post-figure" style="margin:1.5rem 0;">
-  <img src="/assets/images/posts/pencils-down-intent-up/ruby-readable-artifact.webp" alt="AI agents producing implementations in Ruby, Rust, Java, and Elixir, with Ruby highlighted as a readable artifact for human review" loading="lazy" style="width:100%;height:auto;display:block;object-fit:contain;" />
-  <figcaption>When agents can generate many implementations, the human bottleneck shifts toward reading, reviewing, and maintaining the result.</figcaption>
-</figure>
-
-<p>There is a paradox here.</p>
-
-<p>As AI makes <strong>writing</strong> code cheaper, <strong>reading</strong> code may become more important.</p>
-
-<p>Agents can produce far more code than a human can review. They can generate alternatives in Ruby, Rust, Java, Elixir, or whatever else is available. Human attention, however, remains scarce.</p>
-
-<p>That means a new optimization target appears:</p>
-
-<blockquote>
-  <p><strong>In an agentic world, readability may become more valuable than writability.</strong></p>
-</blockquote>
-
-<p>Imagine assigning an agent a substantial task. It returns an implementation. You now need to decide whether to trust it, modify it, maintain it, explain it to another engineer, or debug it six months later.</p>
-
-<p>Which language do you want to encounter?</p>
-
-<p>That question gives Ruby a powerful new role.</p>
-
-<p>Not necessarily the language humans type the most.</p>
-
-<p>Perhaps the language humans most want to <strong>read</strong>.</p>
-
-<p>Ruby’s human orientation becomes an interface for verification.</p>
-
-<figure class="mermaid-static">
-  <img src="/assets/generated/mermaid/7cb9720c91887f5fdf55.svg" alt="Mermaid diagram" loading="lazy" decoding="async" />
-</figure>
-
-<p>The question is no longer just, “What is easiest to produce?”</p>
-
-<p>It becomes, “What leaves behind the clearest artifact for humans and agents to reason about together?”</p>
-
-<p>Ruby has an unusually strong answer to that question.</p>
-
-<h2 id="spinel-jruby-and-the-cost-of-opportunity">Spinel, JRuby, and the cost of opportunity</h2>
-
-<p>This is also where projects such as <a href="https://github.com/matz/spinel">Spinel</a> become interesting in a different way.</p>
-
-<p>Spinel is an ahead-of-time Ruby compiler. Its current README describes a pipeline that parses Ruby with Prism, performs whole-program type inference, emits optimized C, invokes the system compiler, and produces a standalone native executable.</p>
-
-<p>That is technically fascinating.</p>
-
-<p>But the arrival of agentic development introduces another question beyond technical merit:</p>
-
-<blockquote>
-  <p><strong>Where should the Ruby community spend its finite attention in a world where agents make cross-language experimentation dramatically cheaper?</strong></p>
-</blockquote>
-
-<p>That is not an argument that Spinel should not exist. Experiments that push Ruby into new execution models can teach us a great deal.</p>
-
-<p>It is an argument that the <strong>opportunity cost has changed</strong>.</p>
-
-<p>If the goal is to reach different runtime characteristics, perhaps some experiments should also revisit paths that already connect Ruby to mature execution environments.</p>
-
-<p><a href="https://www.jruby.org/">JRuby</a> is the obvious example. JRuby is Ruby on the JVM. Its current project site highlights real threading, the JVM library ecosystem, platform independence, and Ruby 4.0 compatibility in the current JRuby 10.1.x line.</p>
-
-<p>That suggests a different kind of question:</p>
-
-<p>Instead of asking only:</p>
-
-<blockquote>
-  <p>How do we make Ruby itself compile into something faster?</p>
-</blockquote>
-
-<p>we can also ask:</p>
-
-<blockquote>
-  <p>How can agents make the cost of moving Ruby workloads across execution models almost trivial?</p>
-</blockquote>
-
-<p>Those are not mutually exclusive paths.</p>
-
-<p>They are experiments in a much larger search space.</p>
-
-<h2 id="what-if-the-answer-is-not-ruby">What if the answer is not Ruby?</h2>
-
-<p>And then comes the uncomfortable—but useful—question.</p>
-
-<p>What if the best answer for a particular subsystem is not Ruby at all?</p>
-
-<p>Perhaps the system needs the JVM ecosystem.</p>
-
-<p>Perhaps it needs Rust at a performance boundary.</p>
-
-<p>Perhaps it needs the BEAM.</p>
-
-<p><a href="https://elixir-lang.org/">Elixir</a> is especially interesting in this context because its strengths are not merely syntactic. It sits on decades of Erlang experience around concurrency, distribution, and fault tolerance. Its official site emphasizes vertical and horizontal scalability, message-oriented systems, and robust recovery from failures.</p>
-
-<p>That distinction becomes even more interesting in the AI era. In <a href="https://dashbit.co/blog/evolving-ai-era"><em>Evolving programming languages in the AI era</em></a>, José Valim argues that if agents write more of the code, languages may compete less on human typing ergonomics and more on <strong>semantics, guarantees, and runtime capabilities</strong>. Erlang and Elixir are a useful example: isolated processes and message passing deliberately constrain how concurrent programs are structured, but programs that fit the model inherit useful properties around isolation and fault tolerance.</p>
-
-<p>Valim also points to the BEAM’s runtime introspection as a potential advantage for agentic tooling. Processes, supervisors, sockets, ETS tables, and message queues are already observable runtime concepts. Instead of making an agent imitate a human stepping through a debugger, future tooling could let agents query and explore those runtime structures directly.</p>
-
-<p>In that sense, Elixir is interesting here for two reasons: agents may make it cheaper to cross a language boundary, <strong>and the AI era may change which properties of a language and runtime are strategically valuable</strong>.</p>
-
-<p>In the old model, adopting another language could mean a steep organizational cost: new expertise, tooling, conventions, deployment, and maintenance burden.</p>
-
-<p>Agents do not eliminate those costs.</p>
-
-<p>But they can lower the friction of exploring them.</p>
-
-<p>That means the Ruby community may benefit from becoming <strong>more open</strong>, not more defensive.</p>
-
-<p>Ruby can be the language in which we express and inspect much of a product while agents help us cross boundaries when another runtime or paradigm is genuinely useful.</p>
-
-<p>That is not defeat.</p>
-
-<p>That is leverage.</p>
-
-<h2 id="a-wider-opportunity-landscape">A wider opportunity landscape</h2>
-
-<figure class="post-figure" style="margin:1.5rem 0;">
-  <img src="/assets/images/posts/pencils-down-intent-up/ruby-crossroads.webp" alt="Ruby at a crossroads with paths toward CRuby and YJIT, JRuby and the JVM, Spinel AOT, Elixir and the BEAM, and polyglot AI agents" loading="lazy" style="width:100%;height:auto;display:block;object-fit:contain;" />
-  <figcaption>The Ruby ecosystem does not need a single answer: agents make multiple runtime and language paths cheaper to explore.</figcaption>
-</figure>
-
-<p>The future of Ruby does not need to collapse into a single bet.</p>
-
-<p>It can expand.</p>
-
-<figure class="mermaid-static">
-  <img src="/assets/generated/mermaid/17f090ef1350ed94618f.svg" alt="Mermaid diagram" loading="lazy" decoding="async" />
-</figure>
-
-<p>CRuby and YJIT can continue improving the mainstream runtime.</p>
-
-<p>JRuby can make the JVM an increasingly accessible execution target.</p>
-
-<p>Spinel can explore ahead-of-time compilation and native deployment.</p>
-
-<p>Elixir can inspire—or directly participate in—systems where the BEAM’s concurrency model is the stronger fit.</p>
-
-<p>Agents can sit above all of them and make experimentation less expensive.</p>
-
-<p>The strategic shift is from <strong>language loyalty as a constraint</strong> to <strong>language choice as a delegated implementation decision</strong>.</p>
-
-<p>And that can actually make Ruby more valuable, because Ruby no longer has to pretend to be the optimal substrate for every problem.</p>
-
-<h2 id="pencils-down-does-not-mean-ruby-down">Pencils down does not mean Ruby down</h2>
-
-<p>There is understandable euphoria around AI right now, including in DHH’s recent remarks. Some of it will be right. Some of it will be exaggerated. The tools will improve, fail, surprise us, and force us to revise our assumptions repeatedly.</p>
-
-<p>So this is not a prediction that handwritten programming disappears tomorrow.</p>
-
-<p>It is a recognition that the center of gravity is moving.</p>
-
-<p>For decades, we improved programming by creating languages that let humans talk to computers at higher and higher levels of abstraction.</p>
-
-<p>Ruby became one of the clearest expressions of that movement.</p>
-
-<p>AI now moves the boundary again.</p>
-
-<p>Our native language can increasingly become the abstraction through which we describe what we want, while agents translate intent into programs, tests, configurations, migrations, deployments, and perhaps entire environments.</p>
-
-<p>That does not make programming languages irrelevant.</p>
-
-<p>It changes what we need from them.</p>
-
-<p>We may care less about how pleasant they are to type for eight hours a day and more about whether they produce systems that are easy to inspect, explain, modify, and trust.</p>
-
-<p>Which brings us back to Ruby.</p>
-
-<p>Ruby may no longer be the highest abstraction in the stack.</p>
-
-<p>But it can still be one of the best places for humans to meet the code that agents leave behind.</p>
-
-<p>And if an agent needs to generate something I am expected to understand, review, and live with, I still know which language I would rather open first.</p>
-
-<blockquote>
-  <p><strong>Today’s Ruby might become tomorrow’s assembly.</strong><br />
-<strong>And AI, tomorrow’s Ruby.</strong></p>
-
-  <p>But that does not make Ruby less important.</p>
-
-  <p>It may finally allow Ruby to become exactly what it always wanted to be:</p>
-
-  <p><strong>a language for humans.</strong></p>
-</blockquote>
-
-<blockquote>
-  <p><strong>📄 TAKEAWAY</strong></p>
-
-  <p>Pencils down does not mean Ruby down. It may mean the field around Ruby just became much larger.</p>
-</blockquote>
-
-<h2 id="references">References</h2>
-
-<ul>
-  <li>
-    <p><strong>DHH — Rails World 2026 Opening Keynote</strong><br />
-<a href="https://www.youtube.com/watch?v=vDjW_dRyKXY">https://www.youtube.com/watch?v=vDjW_dRyKXY</a></p>
-  </li>
-  <li>
-    <p><strong>DHH — “Pencils down” discussion on X</strong><br />
-<a href="https://x.com/dhh/status/2102936073642869121">https://x.com/dhh/status/2102936073642869121</a></p>
-  </li>
-  <li>
-    <p><strong>Roberto Nogueira — <em>When Ruby Made the Industry Rethink Programming</em></strong><br />
-<a href="https://enogrob.github.io/ruby/rails/software-history/2026/09/23/when-ruby-made-the-industry-rethink-programming.html">https://enogrob.github.io/ruby/rails/software-history/2026/09/23/when-ruby-made-the-industry-rethink-programming.html</a></p>
-  </li>
-  <li>
-    <p><strong>DHH — Ruby conversion / performance experiment on X</strong><br />
-<a href="https://x.com/dhh/status/2104633108092092880">https://x.com/dhh/status/2104633108092092880</a></p>
-  </li>
-  <li>
-    <p><strong>BaronHakkinen — response suggesting Java in the Rust discussion</strong><br />
-<a href="https://x.com/BaronHakkinen/status/2104648060680994846">https://x.com/BaronHakkinen/status/2104648060680994846</a></p>
-  </li>
-  <li>
-    <p><strong>Omarchy — <em>Beautiful, fun &amp; agentic Linux</em></strong><br />
-<a href="https://omarchy.nz/">https://omarchy.nz/</a></p>
-  </li>
-  <li>
-    <p><strong>Spinel — Ruby AOT Compiler</strong><br />
-<a href="https://github.com/matz/spinel">https://github.com/matz/spinel</a></p>
-  </li>
-  <li>
-    <p><strong>JRuby — The Ruby Programming Language on the JVM</strong><br />
-<a href="https://www.jruby.org/">https://www.jruby.org/</a></p>
-  </li>
-  <li>
-    <p><strong>Elixir — official language site</strong><br />
-<a href="https://elixir-lang.org/">https://elixir-lang.org/</a></p>
-  </li>
-  <li>
-    <p><strong>José Valim — <em>Evolving programming languages in the AI era</em></strong><br />
-<a href="https://dashbit.co/blog/evolving-ai-era">https://dashbit.co/blog/evolving-ai-era</a></p>
-  </li>
-</ul>]]></content><author><name></name></author><category term="ruby" /><category term="rails" /><category term="artificial-intelligence" /><category term="software-engineering" /><category term="ruby" /><category term="ruby-on-rails" /><category term="ai" /><category term="agents" /><category term="dhh" /><category term="omarchy" /><category term="jruby" /><category term="spinel" /><category term="elixir" /><category term="software-engineering" /><summary type="html"><![CDATA[DHH's 'pencils down' moment at Rails World points to a deeper shift: AI is becoming the abstraction closest to human intent. What does that mean for Ruby, Rails, JRuby, Spinel, Elixir, and the future of programming?]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="https://enogrob.github.io/assets/images/posts/pencils-down-intent-up/cover.webp" /><media:content medium="image" url="https://enogrob.github.io/assets/images/posts/pencils-down-intent-up/cover.webp" xmlns:media="http://search.yahoo.com/mrss/" /></entry></feed>
+</ul>]]></content><author><name></name></author><category term="knowledge-management" /><category term="symbolism" /><category term="visual-learning" /><category term="egypt" /><category term="pyramids" /><category term="sphinx" /><category term="osireion" /><category term="hawara" /><category term="megaliths" /><category term="deep-time" /><category term="archaeology" /><category term="symbolism" /><summary type="html"><![CDATA[A journey beneath the visible Egypt: from confirmed voids inside the Great Pyramid to the Osireion, Hawara's Labyrinth, deep time and the question of why monumental architecture was built to endure.]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="https://enogrob.github.io/assets/images/posts/beyond-the-sphinx-architecture-for-deep-time/cover.webp" /><media:content medium="image" url="https://enogrob.github.io/assets/images/posts/beyond-the-sphinx-architecture-for-deep-time/cover.webp" xmlns:media="http://search.yahoo.com/mrss/" /></entry></feed>
