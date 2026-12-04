@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+  <meta charset="utf-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- Begin Jekyll SEO tag v2.8.0 -->
+<title>ZOAT — Beyond Context Engineering | enogrob - Roberto Nogueira’s blog</title>
+<meta name="generator" content="Jekyll v4.3.4">
+<meta property="og:title" content="ZOAT — Beyond Context Engineering">
+<meta property="og:locale" content="en">
+<meta name="description" content="ZOAT is an experimental IOP-first language exploration: a Ruby-shaped way to guide LLM interpretation from intention toward evidence-qualified understanding and realization.">
+<meta property="og:description" content="ZOAT is an experimental IOP-first language exploration: a Ruby-shaped way to guide LLM interpretation from intention toward evidence-qualified understanding and realization.">
+<link rel="canonical" href="https://enogrob.github.io/artificial-intelligence/software-engineering/ruby/ai-native/2026/11/26/zoat-beyond-context-engineering.html">
+<meta property="og:url" content="https://enogrob.github.io/artificial-intelligence/software-engineering/ruby/ai-native/2026/11/26/zoat-beyond-context-engineering.html">
+<meta property="og:site_name" content="enogrob - Roberto Nogueira’s blog">
+<meta property="og:image" content="https://enogrob.github.io/assets/images/posts/zoat-ai-native-language/cover.webp">
+<meta property="og:type" content="article">
+<meta property="article:published_time" content="2026-11-26T00:00:00+00:00">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="twitter:image" content="https://enogrob.github.io/assets/images/posts/zoat-ai-native-language/cover.webp">
+<meta property="twitter:title" content="ZOAT — Beyond Context Engineering">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BlogPosting","dateModified":"2026-11-26T00:00:00+00:00","datePublished":"2026-11-26T00:00:00+00:00","description":"ZOAT is an experimental IOP-first language exploration: a Ruby-shaped way to guide LLM interpretation from intention toward evidence-qualified understanding and realization.","headline":"ZOAT — Beyond Context Engineering","image":"https://enogrob.github.io/assets/images/posts/zoat-ai-native-language/cover.webp","mainEntityOfPage":{"@type":"WebPage","@id":"https://enogrob.github.io/artificial-intelligence/software-engineering/ruby/ai-native/2026/11/26/zoat-beyond-context-engineering.html"},"url":"https://enogrob.github.io/artificial-intelligence/software-engineering/ruby/ai-native/2026/11/26/zoat-beyond-context-engineering.html"}</script>
+<!-- End Jekyll SEO tag -->
+<link rel="stylesheet" href="/assets/main.css">
+<link type="application/atom+xml" rel="alternate" href="https://enogrob.github.io/feed.xml" title="enogrob - Roberto Nogueira's blog">
+</head>
+<body>
+<header class="site-header" role="banner">
+
+  <div class="wrapper">
+<a class="site-title" rel="author" href="/">enogrob - Roberto Nogueira's blog</a><nav class="site-nav">
+        <input type="checkbox" id="nav-trigger" class="nav-trigger">
+        <label for="nav-trigger">
+          <span class="menu-icon">
+            <svg viewbox="0 0 18 15" width="18px" height="15px">
+              <path d="M18,1.484c0,0.82-0.665,1.484-1.484,1.484H1.484C0.665,2.969,0,2.304,0,1.484l0,0C0,0.665,0.665,0,1.484,0 h15.032C17.335,0,18,0.665,18,1.484L18,1.484z M18,7.516C18,8.335,17.335,9,16.516,9H1.484C0.665,9,0,8.335,0,7.516l0,0 c0-0.82,0.665-1.484,1.484-1.484h15.032C17.335,6.031,18,6.696,18,7.516L18,7.516z M18,13.516C18,14.335,17.335,15,16.516,15H1.484 C0.665,15,0,14.335,0,13.516l0,0c0-0.82,0.665-1.483,1.484-1.483h15.032C17.335,12.031,18,12.695,18,13.516L18,13.516z"></path>
+            </svg>
+          </span>
+        </label>
+
+        <div class="trigger">
+<a class="page-link" href="/newsletter/">Newsletter</a><a class="page-link" href="/projects/">Projects</a><a class="page-link" href="/about/">About</a>
+</div>
+      </nav>
+</div>
+</header>
+<main class="page-content" aria-label="Content">
+      <div class="wrapper">
+        
+<link rel="stylesheet" href="/assets/css/static-mermaid.css">
+
+<a href="_posts/2026-12-26-zoat-beyond-context-engineering.md" target="_blank">Edit this page</a>
+
+<br>
+<nav class="translation-controls" aria-label="Article language">
+  <a class="translation-button" href="https://enogrob-github-io.translate.goog/artificial-intelligence/software-engineering/ruby/ai-native/2026/11/26/zoat-beyond-context-engineering.html?_x_tr_sl=en&_x_tr_tl=pt&_x_tr_hl=en&_x_tr_pto=wapp" target="_blank" rel="noopener noreferrer noopener noreferrer" title="Ler este post em português" aria-label="Ler este post em português">
+    <span aria-hidden="true">🇧🇷</span>
+  </a>
+  <a id="english-button" class="translation-button" href="https://enogrob.github.io/artificial-intelligence/software-engineering/ruby/ai-native/2026/11/26/zoat-beyond-context-engineering.html" title="Read this post in English" aria-label="Read this post in English">
+    <span aria-hidden="true">🇺🇸</span>
+  </a>
+</nav>
+<br>
+<br>
+<article class="post">
+  <link rel="stylesheet" href="/assets/css/semantic-blocks.css">
+
+<link rel="stylesheet" href="/assets/css/zoat-results.css">
+
+<figure class="post-figure" style="margin:1.5rem 0;">
+<a href="https://github.com/ezoatworks/zoat" target="_blank" rel="noopener noreferrer">
+<img src="/assets/images/posts/zoat-ai-native-language/cover.webp" alt="ZOAT: intention, inquiry, evolving understanding, evidence, and realization." width="1672" height="941" loading="eager" decoding="async" style="width:100%;height:auto;display:block;object-fit:contain;">
+</a>
+<figcaption>ZOAT explores how intention, inquiry, evidence, and understanding can guide AI-native work. Illustration: Zoatworks.</figcaption>
+</figure>
+
+<blockquote>
+  <p><strong>What if AI-native programming could carry an intention through inquiry and revision—not just produce another output?</strong></p>
+</blockquote>
+
+<p>Prompt engineering improves the instructions we give a model. Context engineering improves the information and tools available to it. Both matter. ZOAT explores a further question: how might an LLM keep the user’s intention central while developing, qualifying, and expressing an understanding?</p>
+
+<p>ZOAT is an experimental, LLM-interpreted semantic language expressed in Ruby-shaped notation. Its name expands to <strong>LLM-Native, Ruby-Powered, Intent-Driven</strong>. “Ruby-powered” describes the human-readable form; it does not mean that the examples below execute as Ruby programs. A host supplies actual source access, tools, permissions, persistence, and observable actions. A ZOAT expression alone supplies none of these.</p>
+
+<p>The language’s IOP foundation and HOLOFLUX are related but distinct. <strong>IOP</strong> places intention at the center of inquiry and understanding. <strong>HOLOFLUX</strong> is an optional, specialized approach for intent-guided investigation and explicit sufficiency judgment. It does not automatically apply to every IOP conversation. Both remain semantic proposals interpreted by an LLM, not a released parser, runtime, scheduler, or guarantee of model behavior.</p>
+
+<aside class="semantic-block semantic-block--insight" data-semantic-role="insight" aria-label="Key idea">
+  <strong><span aria-hidden="true">💡</span> Key idea</strong>
+  <p>Context helps a model respond. IOP asks how the response remains answerable to an intention as evidence and understanding change.</p>
+</aside>
+
+<h2 id="from-intention-to-a-qualified-understanding">From intention to a qualified understanding</h2>
+
+<p>An IOP inquiry begins with the purpose, not a fixed sequence of commands. The following is a small candidate expression for exploring David Bohm’s <em>Thought as a System</em>:</p>
+
+<div class="language-ruby highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">intention</span> <span class="s2">"Understand the organization of Thought as a System and examine its first session, Friday Evening"</span>
+
+<span class="n">source</span> <span class="ss">:ebook</span><span class="p">,</span> <span class="ss">file: </span><span class="s2">"thought-as-a-system.pdf"</span><span class="p">,</span> <span class="ss">path: </span><span class="s2">"src"</span><span class="p">,</span> <span class="ss">attached: </span><span class="kp">true</span>
+
+<span class="n">inquire</span> <span class="ss">:book_structure</span>
+<span class="n">inquire</span> <span class="ss">:first_session</span>
+
+<span class="n">understand</span> <span class="ss">:ebook</span>
+<span class="n">assess</span> <span class="ss">:understanding</span><span class="p">,</span> <span class="ss">for: :intention</span>
+<span class="n">explain</span> <span class="ss">:understanding</span><span class="p">,</span> <span class="ss">as: :outline</span>
+</code></pre></div></div>
+
+<p>These lines represent a request to an LLM. They do not prove the book was available or read. A source declaration can identify an intended input, but only the host can locate and expose the file; the resulting claims still need evidence and provenance.</p>
+
+<h3 id="a-bounded-example">A bounded example</h3>
+
+<p>The local exploration behind this article concerned the book’s organization and its first session, <strong>“Friday Evening.”</strong> The source was a local PDF at <code class="language-plaintext highlighter-rouge">src/thought-as-a-system.pdf</code>. Its table of contents listed five sessions. Selected passages and session openings were inspected through text extraction; the PDF pages were not visually checked. Readers need their own accessible copy. This local inspection does not establish complete coverage of the book or chapter.</p>
+
+<p>The outline and concepts below are editorial representations of that partial inspection, not a transcript or a verified account of every passage.</p>
+
+<details class="zoat-result">
+  <summary><strong>Chapter 1 outline</strong><br><span class="zoat-result__description">Editorial structure · Friday Evening · partial inspection</span></summary>
+  <div class="zoat-result__body">
+
+    <ol>
+      <li>Thought’s participation in human problems</li>
+      <li>Fragmentation and the limits of useful distinctions</li>
+      <li>Thought, emotion, and memory</li>
+      <li>Present thinking and accumulated responses</li>
+      <li>Intention, consequences, and incoherence</li>
+      <li>Recognizing thought’s own effects</li>
+      <li>Resistance to revision</li>
+      <li>Questioning assumptions and facing uncertainty</li>
+    </ol>
+
+  </div>
+</details>
+
+<p>An illustrative expression for investigating a source and expressing its key concepts as a diagram might be:</p>
+
+<div class="language-ruby highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">intention</span> <span class="s2">"Understand the core of the teachings and express its key concepts as a diagram."</span>
+
+<span class="n">source</span> <span class="ss">:core</span><span class="p">,</span> <span class="ss">uri: </span><span class="s2">"https://kfoundation.org/core-of-the-teachings/"</span>
+
+<span class="n">inquire</span> <span class="ss">:key_concepts</span>
+
+<span class="n">understand</span> <span class="ss">:core</span>
+
+<span class="n">assess</span> <span class="ss">:understanding</span><span class="p">,</span> <span class="ss">for: :intention</span>
+<span class="n">explain</span> <span class="ss">:understanding</span><span class="p">,</span> <span class="ss">as: :mermaid</span>
+</code></pre></div></div>
+
+<p>That request does not establish that the concepts are supported. It should be grounded in inspected passages and qualified by what remains unknown. In this partial reading, the concepts selected for the editorial summary were fragmentation, interdependence, thought, memory, emotion, conditioned responses, intention, consequences, incoherence, self-observation, resistance to change, uncertainty, inquiry, and openness to revision.</p>
+
+<p>One provisional synthesis is that thought can participate in the problems it seeks to solve. An intended outcome may conflict with assumptions and habitual responses whose consequences run in another direction. Examining that mismatch calls for attention to how thought frames a problem, how distinctions can obscure relationships, and how thought may resist revision. This is an interpretation of the inspected material, not a claim that the chapter was read in full.</p>
+
+<h2 id="holoflux-as-an-optional-inquiry-guide">HOLOFLUX as an optional inquiry guide</h2>
+
+<p>When an intention calls for a more explicit investigation, HOLOFLUX provides candidate semantic guidance. Its current interface begins from one evolving understanding and applies HOLOFLUX to the contained inquiry. It then assesses that understanding against the intention before offering a qualified explanation:</p>
+
+<div class="language-ruby highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">intention</span> <span class="s2">"Understand how thought participates in the problems it seeks to solve"</span>
+<span class="n">understand</span> <span class="ss">:thought_as_a_system</span>
+
+<span class="n">inquire</span> <span class="ss">:thoughts_consequences</span><span class="p">,</span> <span class="ss">with: :holoflux</span>
+
+<span class="n">assess</span> <span class="ss">:understanding</span><span class="p">,</span> <span class="ss">for: :intention</span>
+<span class="n">explicate</span> <span class="ss">:understanding</span><span class="p">,</span> <span class="ss">as: :synthesis</span>
+</code></pre></div></div>
+
+<p>The block represents the scope of an inquiry; it is not executable control flow. HOLOFLUX’s more explicit investigation paths, named inquiries, and sufficiency assessment belong to its separate semantic contract. They should be used when that level of investigation is appropriate, not silently assumed as part of base IOP.</p>
+
+<p>HOLOFLUX also distinguishes evidence-supported change from the appearance of progress. Its candidate evaluation vocabulary can compare earlier and current understanding when traceable checkpoints are available:</p>
+
+<div class="language-ruby highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">evaluate</span> <span class="ss">:understanding</span><span class="p">,</span>
+  <span class="ss">with: :evolution</span><span class="p">,</span>
+  <span class="ss">from: :previous</span><span class="p">,</span>
+  <span class="ss">to: :current</span>
+</code></pre></div></div>
+
+<p>This asks for a read-only semantic comparison. It does not create or persist checkpoints, verify sources, prove noninterference, or establish that a person learned. An evaluation should distinguish whether understanding improved, remained unchanged, regressed, or cannot be judged from whether particular claims are supported, mixed, or insufficiently supported. More text or smoother coherence is not by itself evidence of improvement.</p>
+
+<h2 id="one-understanding-several-expressions">One understanding, several expressions</h2>
+
+<p>An outline, a concept list, and a synthesis are different ways to express an understanding. They do not need to become separate understandings or mandatory stages in a pipeline. If a new inquiry finds a supported correction, the understanding may change; if it finds no material change, it may remain as it is. Claims that lose support should remain marked as corrected or unresolved rather than silently returning as current conclusions.</p>
+
+<p>The intent of an expression such as <code class="language-plaintext highlighter-rouge">explain :understanding, as: :outline</code> is to request a form for the current qualified understanding. It does not by itself write a file, publish an artifact, or establish that the form is faithful. A human or host process still needs to review the result against its sources and intended purpose.</p>
+
+<h2 id="beyond-better-prompts">Beyond better prompts</h2>
+
+<p>Context engineering asks: <em>What does the model need to know to do this well?</em></p>
+
+<p>IOP adds a research question: <em>How can the user’s intention guide inquiry, and how can the resulting understanding remain qualified as it changes?</em> HOLOFLUX explores one optional way to make that investigation and its sufficiency limits more explicit.</p>
+
+<p>These are active design questions, not settled product claims. ZOAT’s published specifications describe candidate LLM-interpreted semantics. They do not establish a working Ruby runtime, parser, automatic source retrieval, durable memory, or universal model compliance. Research reports and conversational examples support only the behaviors actually examined in their stated settings.</p>
+
+<aside class="semantic-block semantic-block--projection" data-semantic-role="projection" aria-label="Takeaway">
+  <strong><span aria-hidden="true">📄</span> Takeaway</strong>
+  <p>AI-native work may need more than better generation: it may need ways to keep intention, evidence, uncertainty, and revision visible together.</p>
+</aside>
+
+<h2 id="references">References</h2>
+
+<ul>
+  <li><a href="https://github.com/ezoatworks/zoat/blob/main/docs/iop/zoat-language-overview.md" target="_blank" rel="noopener noreferrer">ZOAT Language Overview</a></li>
+  <li><a href="https://github.com/ezoatworks/zoat/blob/main/docs/iop/zoat-lang-iop.md" target="_blank" rel="noopener noreferrer">IOP-first Living Specification</a></li>
+  <li><a href="https://github.com/ezoatworks/zoat/blob/main/docs/iop/zoat-lang-iop-guide.md" target="_blank" rel="noopener noreferrer">ZOAT Interactive Guide</a></li>
+  <li><a href="https://github.com/ezoatworks/zoat/blob/main/docs/iop/v0.1-semantic-contract.md" target="_blank" rel="noopener noreferrer">IOP Semantic Contract v0.1</a></li>
+  <li><a href="https://github.com/enogrob/project-skills/blob/main/zoat-holoflux/holoflux.zoat" target="_blank" rel="noopener noreferrer">HOLOFLUX semantic source</a></li>
+  <li><a href="https://github.com/enogrob/project-skills/blob/main/zoat-holoflux/holoflux.md" target="_blank" rel="noopener noreferrer">HOLOFLUX documentation</a></li>
+  <li><a href="https://github.com/ezoatworks/zoat" target="_blank" rel="noopener noreferrer">Project ZOAT</a></li>
+  <li><a href="https://github.com/enogrob/project-holoflux" target="_blank" rel="noopener noreferrer">Project HOLOFLUX</a></li>
+</ul>
+
+<p><em>Zoatworks — Turning Complexity into Understanding.</em></p>
+
+</article>
+
+<style>
+  .translation-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 2.25rem;
+    height: 2rem;
+    padding: 0;
+    border: 1px solid #16803c;
+    border-radius: 4px;
+    color: #0b5d29;
+    font-weight: 600;
+    text-decoration: none;
+  }
+
+  .translation-controls {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin-top: 0.5rem;
+  }
+
+  .translation-button:hover,
+  .translation-button:focus-visible {
+    background-color: #e8f5e9;
+    color: #073d1b;
+  }
+</style>
+
+<script>
+  if (window.location.hostname === 'enogrob-github-io.translate.goog') {
+    const englishButton = document.getElementById('english-button');
+    const originalUrl = 'https://enogrob.github.io' + window.location.pathname;
+
+    englishButton.href = originalUrl;
+  }
+</script>
+
+<script src="https://giscus.app/client.js" data-repo="enogrob/enogrob.github.io" data-repo-id="R_kgDONhUXxA" data-category="General" data-category-id="DIC_kwDONhUXxM4Copi9" data-mapping="pathname" data-strict="0" data-reactions-enabled="1" data-emit-metadata="0" data-input-position="top" data-theme="light" data-lang="en" data-loading="lazy" crossorigin="anonymous" async>
+</script>
+
+<script>
+  document.addEventListener("DOMContentLoaded", () => {
+    document.querySelectorAll("pre").forEach((pre) => {
+      const button = document.createElement("button");
+      button.innerText = "Copy";
+      button.className = "copy-button";
+      pre.style.position = "relative";
+      pre.appendChild(button);
+      button.addEventListener("click", () => {
+        const code = pre.querySelector("code");
+        if (!code) return;
+        navigator.clipboard.writeText(code.innerText)
+          .then(() => {
+            button.innerText = "Copied!";
+            setTimeout(() => button.innerText = "Copy", 2000);
+          })
+          .catch((err) => console.error("Failed to copy code:", err));
+      });
+    });
+  });
+</script>
+<style>
+  .copy-button {
+    position: absolute;
+    top: 8px;
+    right: 8px;
+    padding: 4px 8px;
+    font-size: 12px;
+    cursor: pointer;
+  }
+</style>
+<script>
+  document.addEventListener("DOMContentLoaded", () => {
+    document.querySelectorAll(".post img, .featured-project-image, .home-featured-image").forEach((img) => {
+      img.classList.add("zoomable-image");
+      img.style.setProperty("--zoom-scale", img.dataset.zoomScale || "1.8");
+      img.addEventListener("click", (event) => {
+        if (img.closest("a") && !event.metaKey && !event.ctrlKey) {
+          event.preventDefault();
+        }
+        img.classList.toggle("zoomed-image");
+      });
+    });
+  });
+</script>
+<style>
+  .zoomable-image {
+    cursor: zoom-in;
+    transition: transform 0.3s ease;
+  }
+  .zoomable-image.zoomed-image {
+    cursor: zoom-out;
+    position: relative;
+    z-index: 1000;
+    transform: scale(var(--zoom-scale));
+  }
+</style>
+
+      </div>
+    </main><footer class="site-footer h-card">
+  <data class="u-url" href="/"></data>
+
+  <div class="wrapper">
+
+    <h2 class="footer-heading">enogrob - Roberto Nogueira's blog</h2>
+
+    <div class="footer-col-wrapper">
+      <div class="footer-col footer-col-1">
+        <ul class="contact-list">
+          <li class="p-name">enogrob - Roberto Nogueira's blog</li>
+<li><a class="u-email" href="mailto:enogrob@gmail.com">enogrob@gmail.com</a></li>
+</ul>
+      </div>
+
+      <div class="footer-col footer-col-2">
+<ul class="social-media-list">
+<li><a href="https://github.com/enogrob" target="_blank" rel="noopener noreferrer"><svg class="svg-icon"><use xlink:href="/assets/minima-social-icons.svg#github"></use></svg> <span class="username">enogrob</span></a></li>
+<li><a href="https://www.twitter.com/enogrob" target="_blank" rel="noopener noreferrer"><svg class="svg-icon"><use xlink:href="/assets/minima-social-icons.svg#twitter"></use></svg> <span class="username">enogrob</span></a></li>
+</ul>
+</div>
+
+      <div class="footer-col footer-col-3">
+        <p>Software/Telecommunications Engineer</p>
+      </div>
+    </div>
+
+  </div>
+
+</footer>
+</body>
+
+</html>
