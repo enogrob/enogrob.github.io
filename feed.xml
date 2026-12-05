@@ -1,4 +1,141 @@
-<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="4.3.4">Jekyll</generator><link href="https://enogrob.github.io/feed.xml" rel="self" type="application/atom+xml" /><link href="https://enogrob.github.io/" rel="alternate" type="text/html" /><updated>2026-12-04T13:08:34+00:00</updated><id>https://enogrob.github.io/feed.xml</id><title type="html">enogrob - Roberto Nogueira’s blog</title><subtitle>Software/Telecommunications Engineer</subtitle><entry><title type="html">Intent-Oriented Programming</title><link href="https://enogrob.github.io/artificial-intelligence/software-engineering/ruby/architecture/2026/11/28/intent-oriented-programming.html" rel="alternate" type="text/html" title="Intent-Oriented Programming" /><published>2026-11-28T08:00:00+00:00</published><updated>2026-11-28T08:00:00+00:00</updated><id>https://enogrob.github.io/artificial-intelligence/software-engineering/ruby/architecture/2026/11/28/intent-oriented-programming</id><content type="html" xml:base="https://enogrob.github.io/artificial-intelligence/software-engineering/ruby/architecture/2026/11/28/intent-oriented-programming.html"><![CDATA[<figure class="post-figure" style="margin:1.5rem 0;">
+<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="4.3.4">Jekyll</generator><link href="https://enogrob.github.io/feed.xml" rel="self" type="application/atom+xml" /><link href="https://enogrob.github.io/" rel="alternate" type="text/html" /><updated>2026-12-05T14:03:51+00:00</updated><id>https://enogrob.github.io/feed.xml</id><title type="html">enogrob - Roberto Nogueira’s blog</title><subtitle>Software/Telecommunications Engineer</subtitle><entry><title type="html">Wait… Are We Still Programming?</title><link href="https://enogrob.github.io/software-engineering/artificial-intelligence/ai-native/2026/12/05/wait-are-we-still-programming.html" rel="alternate" type="text/html" title="Wait… Are We Still Programming?" /><published>2026-12-05T00:00:00+00:00</published><updated>2026-12-05T00:00:00+00:00</updated><id>https://enogrob.github.io/software-engineering/artificial-intelligence/ai-native/2026/12/05/wait-are-we-still-programming</id><content type="html" xml:base="https://enogrob.github.io/software-engineering/artificial-intelligence/ai-native/2026/12/05/wait-are-we-still-programming.html"><![CDATA[<figure class="post-figure">
+  <img src="/assets/images/posts/wait-are-we-still-programming/cover.webp" alt="Wait… Are We Still Programming?" loading="eager" style="width:100%;height:auto;" />
+</figure>
+
+<blockquote>
+  <p><strong>Pencils down. Programming over?</strong> Not even close.</p>
+</blockquote>
+
+<p>In <a href="https://enogrob.github.io/ruby/rails/artificial-intelligence/software-engineering/2026/09/29/pencils-down-intent-up.html">Pencils Down, Intent Up</a>, we explored an unsettling possibility: <strong>AI may be becoming the abstraction closest to human intent.</strong></p>
+
+<p>But if AI writes the code, what exactly are <em>we</em> programming?</p>
+
+<p>Hold that thought.</p>
+
+<h2 id="one-idea-many-runtimes">One idea. Many runtimes.</h2>
+
+<p>Imagine saying:</p>
+
+<blockquote>
+  <p>Build a reliable order service. Never charge a customer twice for the same payment event.</p>
+</blockquote>
+
+<p>A Ruby application? An Elixir service? A Rust component?</p>
+
+<p>Potentially all three—with different trade-offs, designs, and operating environments.</p>
+
+<p><strong>One intention. Multiple possible implementations.</strong></p>
+
+<p>No magic translator guarantees equivalence across languages. Business rules, concurrency, error handling, performance, and tests still matter.</p>
+
+<p>But the interesting shift is this: <strong>the language may become one destination for an idea, rather than where the idea must begin.</strong></p>
+
+<!-- PENDING ILLUSTRATED POSTER 01: One Intention, Many Runtimes. Do not publish until asset is approved and inserted. -->
+
+<h2 id="but-dont-delete-the-source-code">But don’t delete the source code!</h2>
+
+<p>Absolutely not.</p>
+
+<p>Generated code can look convincing and still be wrong.</p>
+
+<p>We need to <strong>read, debug, verify, maintain, and understand</strong> it. That is why readable languages still matter. Ruby’s human-centered design is a reminder that source code is also a medium for understanding.</p>
+
+<p>AI can change who types the code. It does not eliminate the need to know what the code does.</p>
+
+<p><strong>Source code may stop being the first expression of an idea. It remains an important place to inspect what that idea became.</strong></p>
+
+<!-- PENDING ILLUSTRATED POSTER 02: Source Code Still Matters. -->
+
+<h2 id="weve-traveled-a-long-way">We’ve traveled a long way.</h2>
+
+<p>Think about it.</p>
+
+<p><strong>Imperative:</strong> Tell the computer what to do.</p>
+
+<p><strong>Structured:</strong> Organize control flow.</p>
+
+<p><strong>Object-oriented:</strong> Give software objects with state and behavior.</p>
+
+<p><strong>Functional:</strong> Compose functions and transformations.</p>
+
+<p><strong>Declarative:</strong> Describe what should hold.</p>
+
+<p>These are overlapping ways of thinking, not a simple succession in which one replaces the others. Yet each expanded how we express computation.</p>
+
+<p>And now the next question is staring at us.</p>
+
+<p><strong>What if the primary expression of a program is no longer its implementation?</strong></p>
+
+<!-- PENDING ILLUSTRATED POSTER 03: The Long Journey of Programming. -->
+
+<h2 id="which-language-comes-next">Which language comes next?</h2>
+
+<p>Ruby? Python? Something generated by AI?</p>
+
+<p>Or perhaps the language closest to <strong>our own way of expressing what we want</strong>.</p>
+
+<p>Careful: natural language alone is not enough.</p>
+
+<p><strong>Developer:</strong> Build me a fast application.</p>
+
+<p><strong>AI:</strong> How fast?</p>
+
+<p><strong>Developer:</strong> Really fast.</p>
+
+<p><strong>AI:</strong> For whom? Under what load? With which constraints?</p>
+
+<p><strong>Developer:</strong> …Right.</p>
+
+<p>There it is.</p>
+
+<p><strong>Intent is not yet understanding.</strong></p>
+
+<p>To turn a desire into dependable software, we need context, relationships, constraints, evidence, and ways to tell whether the result actually meets the purpose.</p>
+
+<h2 id="objects-taught-us-something-whats-next">Objects taught us something. What’s next?</h2>
+
+<p>Object-oriented programming invited us to organize software around <strong>objects, state, and behavior</strong>.</p>
+
+<p>What if another approach organizes computation around <strong>intent and understanding</strong>?</p>
+
+<p>Not just <em>what I want</em>.</p>
+
+<p>But <em>what I mean, what I know, what remains uncertain, and what would count as a successful realization</em>.</p>
+
+<!-- PENDING ILLUSTRATED POSTER 04: Objects vs. What Comes Next? -->
+
+<p>Is this a new programming paradigm?</p>
+
+<p><strong>Perhaps.</strong> But a paradigm needs more than a compelling slogan. It needs useful semantics, practical examples, reliable implementations, and evidence that it changes engineering practice.</p>
+
+<p>For now, it gives us a powerful question.</p>
+
+<h2 id="what-are-we-actually-programming">What are we actually programming?</h2>
+
+<p>For decades, we learned to translate human ideas into instructions machines could execute.</p>
+
+<p>Now machines are getting better at helping us translate human intentions into software.</p>
+
+<p>That does not make human judgment obsolete. It makes <strong>understanding</strong> more important.</p>
+
+<p>Maybe the next paradigm will not begin with a new syntax.</p>
+
+<p>Maybe it begins with a different question:</p>
+
+<p><strong>Not merely, “How do I program this?”</strong></p>
+
+<p><strong>But, “What do I truly intend—and what must I understand to realize it?”</strong></p>
+
+<p><em>Pencils down. Intent up. Understanding forward.</em></p>
+
+<hr />
+
+<h3 id="related-reading">Related reading</h3>
+
+<ul>
+  <li><a href="https://enogrob.github.io/ruby/rails/artificial-intelligence/software-engineering/2026/09/29/pencils-down-intent-up.html">Pencils Down, Intent Up</a></li>
+  <li><a href="https://enogrob.github.io/software-engineering/ai-native/2026/10/10/the-ai-native-engineering-journey.html">The AI-Native Engineering Journey</a></li>
+</ul>]]></content><author><name></name></author><category term="software-engineering" /><category term="artificial-intelligence" /><category term="ai-native" /><category term="programming-paradigms" /><category term="software-engineering" /><category term="ai" /><category term="agents" /><category term="ruby" /><category term="elixir" /><category term="rust" /><category term="intent" /><category term="understanding" /><summary type="html"><![CDATA[From writing instructions to expressing intent: could AI be pointing toward a new programming paradigm?]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="https://enogrob.github.io/assets/images/posts/wait-are-we-still-programming/cover.webp" /><media:content medium="image" url="https://enogrob.github.io/assets/images/posts/wait-are-we-still-programming/cover.webp" xmlns:media="http://search.yahoo.com/mrss/" /></entry><entry><title type="html">Intent-Oriented Programming</title><link href="https://enogrob.github.io/artificial-intelligence/software-engineering/ruby/architecture/2026/11/28/intent-oriented-programming.html" rel="alternate" type="text/html" title="Intent-Oriented Programming" /><published>2026-11-28T08:00:00+00:00</published><updated>2026-11-28T08:00:00+00:00</updated><id>https://enogrob.github.io/artificial-intelligence/software-engineering/ruby/architecture/2026/11/28/intent-oriented-programming</id><content type="html" xml:base="https://enogrob.github.io/artificial-intelligence/software-engineering/ruby/architecture/2026/11/28/intent-oriented-programming.html"><![CDATA[<figure class="post-figure" style="margin:1.5rem 0;">
   <img src="/assets/images/posts/intent-oriented-programming/cover.webp" alt="Intent-Oriented Programming — a symbolic human form reaches toward a red holoflux of intent, connecting evidence, constraints, outcomes, policies, verification, observation, feedback, agents, architecture, code, tests, and runtime evidence" loading="eager" style="width:100%;height:auto;display:block;object-fit:contain;" />
   <figcaption>Intent as the organizing semantic center: human purpose unfolds through evidence, constraints, coordinated agency, implementation, verification, observation, and feedback.</figcaption>
 </figure>
@@ -5856,514 +5993,4 @@ flowchart TD
   <li><a href="https://www.jcf.org/works/titles/the-hero-with-a-thousand-faces">Joseph Campbell, <em>The Hero with a Thousand Faces</em></a> and <a href="https://mwp.com/product/the-writers-journey-25th-anniversary-edition-mythic-structure-for-writers/">Christopher Vogler, <em>The Writer’s Journey</em></a> — narrative frameworks used only as literary inspiration.</li>
 </ul>
 
-<p><em>Editorial note: The Fool’s Journey and the associations between the Major Arcana and software engineering are original interpretive metaphors. The article does not present AI-Assisted, AI-Driven, and AI-Native as standardized maturity levels.</em></p>]]></content><author><name></name></author><category term="software-engineering" /><category term="ai-native" /><category term="ai-assisted" /><category term="prompting" /><category term="vibe-coding" /><category term="workflows" /><category term="mcp" /><category term="agents" /><category term="skills" /><category term="ai-native" /><category term="evolving-understanding" /><summary type="html"><![CDATA[A developer's map through AI-assisted coding, prompts, vibe coding, tools, agents, skills, and AI-native engineering—told through the Fool's Journey and the evolving nature of understanding.]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="https://enogrob.github.io/assets/images/posts/developers-ai-journey/cover.webp" /><media:content medium="image" url="https://enogrob.github.io/assets/images/posts/developers-ai-journey/cover.webp" xmlns:media="http://search.yahoo.com/mrss/" /></entry><entry><title type="html">From Ericsson Use Cases to AI-Native Systems</title><link href="https://enogrob.github.io/artificial-intelligence/software-engineering/telecom/architecture/2026/10/05/from-ericsson-use-cases-to-ai-native-systems.html" rel="alternate" type="text/html" title="From Ericsson Use Cases to AI-Native Systems" /><published>2026-10-05T15:00:00+00:00</published><updated>2026-10-05T15:00:00+00:00</updated><id>https://enogrob.github.io/artificial-intelligence/software-engineering/telecom/architecture/2026/10/05/from-ericsson-use-cases-to-ai-native-systems</id><content type="html" xml:base="https://enogrob.github.io/artificial-intelligence/software-engineering/telecom/architecture/2026/10/05/from-ericsson-use-cases-to-ai-native-systems.html"><![CDATA[<style>
-.mermaid-diagram img,
-.mermaid-diagram svg {
-  display: block;
-  width: 100%;
-  max-width: 520px;
-  height: auto;
-  margin: 1.1rem auto;
-}
-
-.mermaid-diagram--compact img,
-.mermaid-diagram--compact svg {
-  max-width: 480px;
-}
-
-.mermaid-diagram--large img,
-.mermaid-diagram--large svg {
-  max-width: 640px;
-}
-</style>
-
-<p><img src="/assets/images/posts/from-ericsson-use-cases-to-ai-native-systems/use-case-ai-native-cover.webp" alt="From Ericsson Use Cases to AI-Native Systems" /></p>
-
-<blockquote>
-  <p><strong>The use case is the boundary that transforms human intention into a distributed AI architecture.</strong></p>
-</blockquote>
-
-<h2 id="contents">Contents</h2>
-
-<ul>
-  <li><a href="#the-ai-native-question">The AI-Native question</a></li>
-  <li><a href="#ivar-jacobson-and-ericsson">Ivar Jacobson and Ericsson</a></li>
-  <li><a href="#axe-plex-and-function-blocks">AXE, PLEX and Function Blocks</a></li>
-  <li><a href="#hlplex-processes-and-forlopp">HLPLEX, processes and FORLOPP</a></li>
-  <li><a href="#from-ericsson-languages-to-concurrent-systems">From Ericsson languages to concurrent systems</a></li>
-  <li><a href="#from-function-blocks-to-ai-building-blocks">From function blocks to AI building blocks</a></li>
-  <li><a href="#one-use-case-decomposed-end-to-end">One use case, decomposed end to end</a></li>
-  <li><a href="#the-use-case-as-an-ai-boundary">The use case as an AI boundary</a></li>
-  <li><a href="#when-context-becomes-a-layer-above-the-function">When context becomes a layer above the function</a></li>
-  <li><a href="#conclusion">Conclusion</a></li>
-</ul>
-
-<h2 id="the-ai-native-question">The AI-Native question</h2>
-
-<p>The AI industry often presents intention-driven systems as something entirely new. But an AI-Native system does not simply receive an intention and autonomously invent the entire solution.</p>
-
-<p>It must understand what the intention means, determine what the system is responsible for, identify the participating actors, decompose the business process and select the appropriate capabilities.</p>
-
-<p>The real starting point is not the agent.</p>
-
-<p>It is the use case.</p>
-
-<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>Actor
-  → Intent
-    → Use Case
-      → Business Process
-        → Responsibilities
-          → AI Building Blocks
-            → Outcome
-</code></pre></div></div>
-
-<p>The use case turns an intention into a bounded responsibility. It tells the system who participates, what must happen, what is allowed, what is outside the boundary, what counts as success and what evidence must be produced.</p>
-
-<blockquote>
-  <p><strong>A requirement states what should happen. A use case defines the bounded process through which it can happen.</strong></p>
-</blockquote>
-
-<h2 id="ivar-jacobson-and-ericsson">Ivar Jacobson and Ericsson</h2>
-
-<p>Before use cases became widely associated with UML, Objectory and the Rational Unified Process, Ivar Jacobson was working at Ericsson on large, real-time telecom systems such as AKE and AXE, including PLEX.</p>
-
-<p>Jacobson is widely credited with introducing use cases in 1986 as a way to specify functional software requirements. The idea emerged from a practical problem: how to understand systems whose behaviour was distributed across software units, processes, signals and hardware.</p>
-
-<p>The historical connection matters because the use case was not created as a decorative documentation technique. It was a way to reason about responsibility:</p>
-
-<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>Who interacts with the system?
-What does the actor need to accomplish?
-What functions are required?
-Where does each responsibility live?
-How do the units cooperate?
-</code></pre></div></div>
-
-<h2 id="axe-plex-and-function-blocks">AXE, PLEX and Function Blocks</h2>
-
-<p>The AXE system gives this history a concrete form. PLEX-C was used to produce software for the central processor of the AXE control system. Functional blocks could also involve hardware and regional software running in regional processors.</p>
-
-<p>This meant that a system function was not necessarily located in one place:</p>
-
-<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>Central Software
-  + Regional Software
-    + Hardware
-      + Functional Blocks
-        + Signals
-</code></pre></div></div>
-
-<p>The conceptual decomposition was:</p>
-
-<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>Actor
-  → Use Case
-    → System Function
-      → Function Block
-        → Software Unit
-          → Process
-            → Signal / Event
-</code></pre></div></div>
-
-<p>A Function Block was not simply a source-code file. It represented a function within a larger application system, potentially combining software, local data, signal interfaces, associated hardware and regional software.</p>
-
-<div class="mermaid-diagram mermaid-diagram--compact">
-
-  <figure class="mermaid-static">
-  <img src="/assets/generated/mermaid/f985c4e2765ac5e37fad.svg" alt="Mermaid diagram" loading="lazy" decoding="async" />
-</figure>
-
-  <p><strong>Legend:</strong> the Function Block is the unit of composition within the application system; it brings together software, data, interfaces and physical or regional resources.</p>
-
-</div>
-
-<p>The use case gave the function its reason for existing. The Function Block gave the function an architectural home.</p>
-
-<h2 id="hlplex-processes-and-forlopp">HLPLEX, processes and FORLOPP</h2>
-
-<p>HLPLEX made active execution and concurrency more explicit. Modules could contain processes; processes could execute concurrently, have multiple instances and communicate through event paths.</p>
-
-<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>Function Block
-  └── Module
-       ├── Process A
-       ├── Process B
-       └── Process C
-</code></pre></div></div>
-
-<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>Process A
-  → Event
-    → Process B
-</code></pre></div></div>
-
-<p>The unit was no longer only a container of functionality. It became an active participant in a larger process.</p>
-
-<p>The AXE documentation also describes FORLOPP as a sequence of events. When multiple Function Blocks participated in the same call, records could be linked into a chain with a Forlopp Identity, or FID.</p>
-
-<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>Call
-  → Record in Block A
-    → Record in Block B
-      → Record in Block C
-        → Record in Block D
-
-FID = identity of the distributed call
-</code></pre></div></div>
-
-<p>The FID allowed the system to identify and release a specific call in the event of a software failure. This is not identical to a modern trace ID or agent run ID, but the architectural question is related:</p>
-
-<blockquote>
-  <p><strong>How does one preserve the identity of an operation while it crosses multiple units?</strong></p>
-</blockquote>
-
-<h2 id="from-ericsson-languages-to-concurrent-systems">From Ericsson languages to concurrent systems</h2>
-
-<p>The historical arc can be read as:</p>
-
-<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>PLEX
-  → HLPLEX
-    → Erlang
-      → Elixir
-</code></pre></div></div>
-
-<p>This should not be understood as a direct succession of compilers or language versions. PLEX and HLPLEX were Ericsson languages and execution environments for telecom systems; Erlang emerged later from the same Ericsson context and addressed related problems at a broader level.</p>
-
-<p>The important continuity is architectural:</p>
-
-<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>PLEX / HLPLEX
-  → Function Blocks
-  → Processes
-  → Events and Signals
-  → Distributed Execution
-
-Erlang / Elixir
-  → Processes
-  → Message Passing
-  → Isolation
-  → Supervision
-  → Fault Tolerance
-</code></pre></div></div>
-
-<p>Erlang and Elixir therefore belong to a longer Ericsson tradition of decomposing complex systems into interacting, concurrent and recoverable units. The lineage is not only syntactic. It is a lineage of architectural concerns: decomposition, communication, concurrency, isolation, supervision and composition.</p>
-
-<p>AI-Native systems extend this lineage with another layer:</p>
-
-<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>Distributed Execution
-  → Intent
-    → Context
-      → Adaptive Feedback
-</code></pre></div></div>
-
-<p>The function is still distributed, but its participation can now be directed by an intention and the context in which that intention is being pursued.</p>
-
-<h2 id="from-function-blocks-to-ai-building-blocks">From function blocks to AI building blocks</h2>
-
-<p>The history of software paradigms is also a history of changing answers to one question:</p>
-
-<blockquote>
-  <p><strong>What is the right unit for realizing a responsibility?</strong></p>
-</blockquote>
-
-<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>OOP
-  → Object = data + behaviour
-
-PLEX
-  → Function Block = function + software + hardware
-
-HLPLEX
-  → Process = state + behaviour + events
-
-Erlang / Elixir
-  → Process = isolation + messages + supervision
-
-Ruby / Ractors
-  → Unit = isolation + parallel execution
-
-AI-Native
-  → Agent = state + behaviour + intent + feedback
-</code></pre></div></div>
-
-<p>The paradigms are not identical and do not form a simple chain of direct inheritance. They respond to related pressures: decomposition, encapsulation, communication, concurrency, recovery, composition and responsibility.</p>
-
-<p><img src="/assets/images/posts/from-ericsson-use-cases-to-ai-native-systems/use-case-decomposition.webp" alt="From Use Case to AI Building Blocks" /></p>
-
-<p>An AI-Native system is not composed only of agents. It is composed of different building blocks, each with a distinct role:</p>
-
-<table>
-  <thead>
-    <tr>
-      <th>Responsibility</th>
-      <th>Building block</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td>Specialized knowledge</td>
-      <td>Skill / RAG</td>
-    </tr>
-    <tr>
-      <td>Concrete execution</td>
-      <td>Tool</td>
-    </tr>
-    <tr>
-      <td>External integration</td>
-      <td>MCP</td>
-    </tr>
-    <tr>
-      <td>Known sequence</td>
-      <td>Workflow</td>
-    </tr>
-    <tr>
-      <td>Adaptive judgment</td>
-      <td>Agent</td>
-    </tr>
-    <tr>
-      <td>Persistent context</td>
-      <td>Memory</td>
-    </tr>
-    <tr>
-      <td>Lifecycle control</td>
-      <td>Hook</td>
-    </tr>
-    <tr>
-      <td>Sensitive authorization</td>
-      <td>Human actor</td>
-    </tr>
-  </tbody>
-</table>
-
-<p>The use case determines which of these are necessary.</p>
-
-<h2 id="one-use-case-decomposed-end-to-end">One use case, decomposed end to end</h2>
-
-<p>Begin with a bounded objective:</p>
-
-<blockquote>
-  <p><strong>🧭 INTENT</strong></p>
-
-  <p>Investigate a production incident and produce a verified report.</p>
-</blockquote>
-
-<p>Before decomposing this intention into AI building blocks, we can express it as a classic use case: an authorized engineer interacts with an incident-investigation system to obtain a verified report and, when necessary, approve a risky change.</p>
-
-<div class="mermaid-diagram mermaid-diagram--compact">
-
-  <figure class="mermaid-static">
-  <img src="/assets/generated/mermaid/1810bef5c68cddd6c27d.svg" alt="Mermaid diagram" loading="lazy" decoding="async" />
-</figure>
-
-  <p><strong>Legend:</strong> the use case diagram identifies the actor, the system boundary, the goal and the controlled extension requiring authorization.</p>
-
-</div>
-
-<p>This is not yet an architecture. We first turn it into a bounded use case:</p>
-
-<blockquote>
-  <p>An authorized engineer requests an investigation. The system gathers relevant documentation and telemetry, forms and tests hypotheses, records evidence, produces a report and requests human approval before any risky production change.</p>
-</blockquote>
-
-<p>The use case diagram defines the goal and the system boundary. The sequence below shows how that goal is realized over time, with context directing which capabilities participate at each stage.</p>
-
-<div class="mermaid-diagram mermaid-diagram--medium">
-
-  <figure class="mermaid-static">
-  <img src="/assets/generated/mermaid/4572f32974fd22b25548.svg" alt="Mermaid diagram" loading="lazy" decoding="async" />
-</figure>
-
-  <p><strong>Legend:</strong> the sequence shows context as an active participant in execution, not merely as information loaded before the agent starts.</p>
-
-</div>
-
-<p>The distributed business process becomes visible:</p>
-
-<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>Incident Investigation
-  ├── receive the request
-  ├── identify the affected service
-  ├── retrieve relevant documentation
-  ├── inspect logs and metrics
-  ├── form hypotheses
-  ├── run safe verification steps
-  ├── evaluate evidence
-  ├── produce a report
-  └── request approval for risky action
-</code></pre></div></div>
-
-<p>Each responsibility can now be assigned to an appropriate participant:</p>
-
-<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>Receive and classify request       → Coordinator Agent
-Retrieve runbooks and documentation → RAG
-Apply incident procedure           → Skill
-Query logs and metrics             → Tool
-Connect to observability systems   → MCP
-Compare hypotheses                 → Investigation Agent
-Execute standard checks            → Workflow
-Preserve findings and context      → Memory
-Block unsafe operations            → Hook / Policy
-Approve production changes         → Human Actor
-</code></pre></div></div>
-
-<div class="mermaid-diagram mermaid-diagram--large">
-
-  <figure class="mermaid-static">
-  <img src="/assets/generated/mermaid/649a4af1613549a9e5a6.svg" alt="Mermaid diagram" loading="lazy" decoding="async" />
-</figure>
-
-  <p><strong>Legend:</strong> the diagram separates context, execution and governance; the use case routes the intention through bounded capabilities toward evidence and human-verified completion.</p>
-
-</div>
-
-<p>The diagram does not show one super-agent performing everything. It shows a distributed process in which each building block has a bounded responsibility.</p>
-
-<h2 id="the-use-case-as-an-ai-boundary">The use case as an AI boundary</h2>
-
-<p>The use case is the boundary that transforms intention into AI architecture:</p>
-
-<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>Use Case
-  → defines purpose
-    → assigns responsibility
-      → restricts authority
-        → selects building blocks
-          → defines completion
-</code></pre></div></div>
-
-<p>For every agent, skill, tool or workflow, we should be able to ask:</p>
-
-<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>Which use case requires this?
-Which responsibility does it realize?
-What authority does it have?
-What does it communicate?
-What evidence does it produce?
-When must it stop?
-</code></pre></div></div>
-
-<p>This prevents common category errors:</p>
-
-<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>Agent ≠ Skill
-Skill ≠ Tool
-Tool ≠ MCP
-MCP ≠ RAG
-RAG ≠ Memory
-Hook ≠ Workflow
-</code></pre></div></div>
-
-<p>Not every responsibility needs to become an agent. Not every capability needs autonomy. Not every document needs to become memory. Not every integration needs to become an MCP server.</p>
-
-<p>The use case must decide.</p>
-
-<p>Intention should not be confused with a prompt. A prompt is one possible interface to an AI model; an intention is the human or business purpose that gives the system direction.</p>
-
-<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>Intention ≠ Prompt
-Intention → Use Case → Context → AI Execution
-</code></pre></div></div>
-
-<p>The use case also defines what must not happen: actions outside the scope, capabilities without authority, data that cannot be used, decisions that require human approval and conditions under which execution must stop. This negative space is part of the architecture.</p>
-
-<h2 id="when-context-becomes-a-layer-above-the-function">When context becomes a layer above the function</h2>
-
-<p>In a traditional distributed system, the main architectural question was often where a function should execute:</p>
-
-<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>Use Case
-  → System Function
-    → Function Block
-      → Process
-        → Signal
-</code></pre></div></div>
-
-<p>In an AI-Native system, the functions still exist, but a contextual layer helps decide which ones should participate in the current situation:</p>
-
-<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>Intent
-  → Use Case
-    → Context
-      → Responsibilities
-        → Functions and AI Building Blocks
-          → Action and Evidence
-</code></pre></div></div>
-
-<p>Consider the same production incident under two different contexts:</p>
-
-<table>
-  <thead>
-    <tr>
-      <th>Context</th>
-      <th>Directed execution</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td>A service is degraded, but no data loss is detected</td>
-      <td>Retrieve runbooks, inspect metrics and perform safe diagnostics</td>
-    </tr>
-    <tr>
-      <td>The same service shows possible data corruption</td>
-      <td>Retrieve recovery procedures, increase evidence requirements and require human approval before changes</td>
-    </tr>
-  </tbody>
-</table>
-
-<p>The underlying functions may be similar, but the context changes their order, authority and level of caution. In the first situation, a diagnostic workflow may be enough. In the second, the system may need additional RAG sources, a specialized skill, an investigation agent, stronger hooks and a human checkpoint.</p>
-
-<p>This is the additional layer introduced by AI-Native systems:</p>
-
-<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>Function = what can be done
-Context  = what matters now
-Use Case = why it is being done and where it must stop
-</code></pre></div></div>
-
-<p>The use case therefore does not replace the distributed function. It gives direction to the function through context, throughout execution.</p>
-
-<p>In this sense, intention becomes an architectural input:</p>
-
-<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>Intent
-  → Use Case
-    → Context
-      → System Boundary
-        → Responsibilities
-          → AI Building Blocks
-</code></pre></div></div>
-
-<p>The use case is the bridge between human intention and system design. It turns intention into a bounded context in which AI can reason, act, produce evidence and stop.</p>
-
-<h2 id="conclusion">Conclusion</h2>
-
-<p><img src="/assets/images/posts/from-ericsson-use-cases-to-ai-native-systems/use-case-loop.webp" alt="The Use Case Loop" /></p>
-
-<p>The history of software composition can be read as a history of changing units:</p>
-
-<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>Object
-  → Function Block
-    → Process
-      → Supervised Application
-        → Ractor
-          → Agent
-</code></pre></div></div>
-
-<p>Each unit addressed a different aspect of complexity:</p>
-
-<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>Object           → encapsulation
-Function Block   → functional composition
-Process          → active execution
-Message          → communication
-Supervision      → recovery
-Ractor           → isolation and parallelism
-Agent            → intention and adaptive action
-</code></pre></div></div>
-
-<p>But the unit alone is never enough. A system also needs purpose, responsibility, authority, context, constraints, evidence and completion.</p>
-
-<p>The use case provides that definition. It is where a human intention becomes a system responsibility, where a business process becomes an architectural boundary and where the system decides what belongs inside the solution and what must remain outside it.</p>
-
-<blockquote>
-  <p><strong>📄 TAKEAWAY</strong></p>
-
-  <p>AI-Native systems do not begin with agents. They begin with intentions that become use cases, use cases that become responsibilities, and responsibilities that become carefully chosen building blocks.</p>
-</blockquote>
-
-<p>The use case is where intention becomes architecture. It does not remove the need for system modeling; it gives system modeling a more direct starting point.</p>
-
-<h2 id="references">References</h2>
-
-<ul>
-  <li><a href="https://en.wikipedia.org/wiki/Ivar_Jacobson">Ivar Jacobson — biography and work</a></li>
-  <li><a href="https://www.ivarjacobson.com/">Ivar Jacobson International</a></li>
-  <li><a href="https://www.omg.org/uml/">Object Management Group — UML</a></li>
-  <li><a href="https://docs.ruby-lang.org/en/master/Ractor.html">Ruby Ractor documentation</a></li>
-  <li><a href="https://modelcontextprotocol.io/">Model Context Protocol</a></li>
-  <li><a href="https://docs.cloud.google.com/architecture/agentic-ai-orchestrate-security-ops-workflows">Google Cloud — Agentic AI security operations workflow</a></li>
-</ul>
-
-<p>The AXE, PLEX and HLPLEX historical details in this article were checked against Ericsson training manuals supplied as research material. The article paraphrases those materials and does not reproduce their proprietary diagrams or code.</p>]]></content><author><name></name></author><category term="artificial-intelligence" /><category term="software-engineering" /><category term="telecom" /><category term="architecture" /><category term="use-cases" /><category term="AI-native" /><category term="PLEX" /><category term="HLPLEX" /><category term="AXE" /><category term="Erlang" /><category term="Elixir" /><category term="Ruby" /><category term="Ractors" /><category term="MCP" /><category term="RAG" /><category term="agents" /><summary type="html"><![CDATA[]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="https://enogrob.github.io/assets/images/posts/from-ericsson-use-cases-to-ai-native-systems/use-case-ai-native-cover.webp" /><media:content medium="image" url="https://enogrob.github.io/assets/images/posts/from-ericsson-use-cases-to-ai-native-systems/use-case-ai-native-cover.webp" xmlns:media="http://search.yahoo.com/mrss/" /></entry></feed>
+<p><em>Editorial note: The Fool’s Journey and the associations between the Major Arcana and software engineering are original interpretive metaphors. The article does not present AI-Assisted, AI-Driven, and AI-Native as standardized maturity levels.</em></p>]]></content><author><name></name></author><category term="software-engineering" /><category term="ai-native" /><category term="ai-assisted" /><category term="prompting" /><category term="vibe-coding" /><category term="workflows" /><category term="mcp" /><category term="agents" /><category term="skills" /><category term="ai-native" /><category term="evolving-understanding" /><summary type="html"><![CDATA[A developer's map through AI-assisted coding, prompts, vibe coding, tools, agents, skills, and AI-native engineering—told through the Fool's Journey and the evolving nature of understanding.]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="https://enogrob.github.io/assets/images/posts/developers-ai-journey/cover.webp" /><media:content medium="image" url="https://enogrob.github.io/assets/images/posts/developers-ai-journey/cover.webp" xmlns:media="http://search.yahoo.com/mrss/" /></entry></feed>
