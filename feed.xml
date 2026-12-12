@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="4.3.4">Jekyll</generator><link href="https://enogrob.github.io/feed.xml" rel="self" type="application/atom+xml" /><link href="https://enogrob.github.io/" rel="alternate" type="text/html" /><updated>2026-12-12T13:50:47+00:00</updated><id>https://enogrob.github.io/feed.xml</id><title type="html">enogrob - Roberto Nogueira’s blog</title><subtitle>Software/Telecommunications Engineer</subtitle><entry><title type="html">What Happens When AI Replaces Experience?</title><link href="https://enogrob.github.io/artificial-intelligence/software-engineering/philosophy/2026/12/12/what-happens-when-ai-replaces-experience.html" rel="alternate" type="text/html" title="What Happens When AI Replaces Experience?" /><published>2026-12-12T00:00:00+00:00</published><updated>2026-12-12T00:00:00+00:00</updated><id>https://enogrob.github.io/artificial-intelligence/software-engineering/philosophy/2026/12/12/what-happens-when-ai-replaces-experience</id><content type="html" xml:base="https://enogrob.github.io/artificial-intelligence/software-engineering/philosophy/2026/12/12/what-happens-when-ai-replaces-experience.html"><![CDATA[<figure class="post-figure" style="margin:1rem 0">
+<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="4.3.4">Jekyll</generator><link href="https://enogrob.github.io/feed.xml" rel="self" type="application/atom+xml" /><link href="https://enogrob.github.io/" rel="alternate" type="text/html" /><updated>2026-12-12T14:11:16+00:00</updated><id>https://enogrob.github.io/feed.xml</id><title type="html">enogrob - Roberto Nogueira’s blog</title><subtitle>Software/Telecommunications Engineer</subtitle><entry><title type="html">What Happens When AI Replaces Experience?</title><link href="https://enogrob.github.io/artificial-intelligence/software-engineering/philosophy/2026/12/12/what-happens-when-ai-replaces-experience.html" rel="alternate" type="text/html" title="What Happens When AI Replaces Experience?" /><published>2026-12-12T00:00:00+00:00</published><updated>2026-12-12T00:00:00+00:00</updated><id>https://enogrob.github.io/artificial-intelligence/software-engineering/philosophy/2026/12/12/what-happens-when-ai-replaces-experience</id><content type="html" xml:base="https://enogrob.github.io/artificial-intelligence/software-engineering/philosophy/2026/12/12/what-happens-when-ai-replaces-experience.html"><![CDATA[<figure class="post-figure" style="margin:1rem 0">
 <img style="width:100%;height:auto;display:block" src="/assets/images/posts/what-happens-when-ai-replaces-experience/cover.webp" alt="What Happens When AI Replaces Experience? Michio Kushi and two engineers reviewing a payment." width="1600" height="900" />
 <figcaption>Cover illustration adapted from a photograph of <a href="https://commons.wikimedia.org/wiki/File:Michio_Kushi.jpg">Michio Kushi</a> by KushiInstitute, 2007. <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>.</figcaption>
 </figure>
@@ -10,6 +10,16 @@
 <p>One friend had spent years asking how to replace a vital function when the body could no longer perform it. Michio Kushi had spent those years asking what allowed the body to sustain that function in the first place. If someone I loved needed an artificial organ tomorrow, I know how grateful I would be for the work of Kushi’s friend.</p>
 
 <p>What stayed with me after watching <a href="https://www.youtube.com/watch?v=DK3OkAGqI_0">the account of their reunion</a> was a question about success. Once we become very good at replacing a human capacity, how much attention do we still give to the conditions that allow it to develop?</p>
+
+<h2 id="contents">Contents</h2>
+
+<ul>
+  <li><a href="#from-the-body-to-the-mind">From the body to the mind</a></li>
+  <li><a href="#why-2033">Why 2033?</a></li>
+  <li><a href="#the-job-that-never-opens">The job that never opens</a></li>
+  <li><a href="#back-in-boston">Back in Boston</a></li>
+  <li><a href="#references">References</a></li>
+</ul>
 
 <h2 id="from-the-body-to-the-mind">From the body to the mind</h2>
 
@@ -63,7 +73,23 @@
 
 <p>When I think about 2033, it’s that empty chair I see.</p>
 
-<p><strong>If the next person never gets to sit there, where will she acquire the experience we still count on?</strong></p>]]></content><author><name></name></author><category term="artificial-intelligence" /><category term="software-engineering" /><category term="philosophy" /><category term="michio-kushi" /><category term="employment" /><category term="unemployment" /><category term="future-of-work" /><category term="automation" /><summary type="html"><![CDATA[Michio Kushi imagined two human futures. If AI allows fewer people to do the same work, what happens to those still looking for a job?]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="https://enogrob.github.io/assets/images/posts/what-happens-when-ai-replaces-experience/cover.webp" /><media:content medium="image" url="https://enogrob.github.io/assets/images/posts/what-happens-when-ai-replaces-experience/cover.webp" xmlns:media="http://search.yahoo.com/mrss/" /></entry><entry><title type="html">When Understanding Becomes a Computational Objective</title><link href="https://enogrob.github.io/ai-native/software-engineering/philosophy/2026/12/12/when-understanding-becomes-a-computational-objective.html" rel="alternate" type="text/html" title="When Understanding Becomes a Computational Objective" /><published>2026-12-12T00:00:00+00:00</published><updated>2026-12-12T00:00:00+00:00</updated><id>https://enogrob.github.io/ai-native/software-engineering/philosophy/2026/12/12/when-understanding-becomes-a-computational-objective</id><content type="html" xml:base="https://enogrob.github.io/ai-native/software-engineering/philosophy/2026/12/12/when-understanding-becomes-a-computational-objective.html"><![CDATA[<figure class="post-figure">
+<p><strong>If the next person never gets to sit there, where will she acquire the experience we still count on?</strong></p>
+
+<h2 id="references">References</h2>
+
+<h3 id="michio-kushi">Michio Kushi</h3>
+
+<ul>
+  <li><a href="https://www.youtube.com/watch?v=DK3OkAGqI_0">The reunion in Boston (video)</a> · The story of the two friends that opens this essay.</li>
+  <li><a href="https://michiokushi.substack.com/p/rise-of-the-new-human-race-a-1984">Michio Kushi’s 1984 lecture (transcript)</a> · Kushi’s account of <em>Bionation</em> and the projection he describes for 2033.</li>
+</ul>
+
+<h3 id="ai-employment-and-learning-on-the-job">AI, employment and learning on the job</h3>
+
+<ul>
+  <li>International Labour Organization (2025). <a href="https://www.ilo.org/publications/generative-ai-and-jobs-refined-global-index-occupational-exposure">Generative AI and Jobs: A Refined Global Index of Occupational Exposure</a>. The index measures which tasks AI could affect. How many vacancies employers leave unfilled remains a separate question.</li>
+  <li>Erik Brynjolfsson, Danielle Li and Lindsey R. Raymond (2023). <a href="https://www.nber.org/papers/w31161">Generative AI at Work</a>. NBER Working Paper 31161. In a study of customer support agents, less experienced workers saw the largest productivity gains from AI assistance.</li>
+</ul>]]></content><author><name></name></author><category term="artificial-intelligence" /><category term="software-engineering" /><category term="philosophy" /><category term="michio-kushi" /><category term="employment" /><category term="unemployment" /><category term="future-of-work" /><category term="automation" /><summary type="html"><![CDATA[Michio Kushi imagined two human futures. If AI allows fewer people to do the same work, what happens to those still looking for a job?]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="https://enogrob.github.io/assets/images/posts/what-happens-when-ai-replaces-experience/cover.webp" /><media:content medium="image" url="https://enogrob.github.io/assets/images/posts/what-happens-when-ai-replaces-experience/cover.webp" xmlns:media="http://search.yahoo.com/mrss/" /></entry><entry><title type="html">When Understanding Becomes a Computational Objective</title><link href="https://enogrob.github.io/ai-native/software-engineering/philosophy/2026/12/12/when-understanding-becomes-a-computational-objective.html" rel="alternate" type="text/html" title="When Understanding Becomes a Computational Objective" /><published>2026-12-12T00:00:00+00:00</published><updated>2026-12-12T00:00:00+00:00</updated><id>https://enogrob.github.io/ai-native/software-engineering/philosophy/2026/12/12/when-understanding-becomes-a-computational-objective</id><content type="html" xml:base="https://enogrob.github.io/ai-native/software-engineering/philosophy/2026/12/12/when-understanding-becomes-a-computational-objective.html"><![CDATA[<figure class="post-figure">
   <img src="/assets/images/posts/when-understanding-becomes-a-computational-objective/01-cover.webp" alt="Illustrated cover exploring Krishnamurti, David Bohm, inquiry, meaning, and understanding in AI-native software" loading="eager" style="width:100%;height:auto;" />
 </figure>
 
