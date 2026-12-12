@@ -1,158 +1,81 @@
-<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="4.3.4">Jekyll</generator><link href="https://enogrob.github.io/feed.xml" rel="self" type="application/atom+xml" /><link href="https://enogrob.github.io/" rel="alternate" type="text/html" /><updated>2026-12-12T12:48:33+00:00</updated><id>https://enogrob.github.io/feed.xml</id><title type="html">enogrob - Roberto Nogueira’s blog</title><subtitle>Software/Telecommunications Engineer</subtitle><entry><title type="html">What Happens When AI Replaces Experience?</title><link href="https://enogrob.github.io/artificial-intelligence/software-engineering/philosophy/2026/12/12/what-happens-when-ai-replaces-experience.html" rel="alternate" type="text/html" title="What Happens When AI Replaces Experience?" /><published>2026-12-12T00:00:00+00:00</published><updated>2026-12-12T00:00:00+00:00</updated><id>https://enogrob.github.io/artificial-intelligence/software-engineering/philosophy/2026/12/12/what-happens-when-ai-replaces-experience</id><content type="html" xml:base="https://enogrob.github.io/artificial-intelligence/software-engineering/philosophy/2026/12/12/what-happens-when-ai-replaces-experience.html"><![CDATA[<figure class="post-figure" style="margin:1rem 0">
+<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="4.3.4">Jekyll</generator><link href="https://enogrob.github.io/feed.xml" rel="self" type="application/atom+xml" /><link href="https://enogrob.github.io/" rel="alternate" type="text/html" /><updated>2026-12-12T13:31:06+00:00</updated><id>https://enogrob.github.io/feed.xml</id><title type="html">enogrob - Roberto Nogueira’s blog</title><subtitle>Software/Telecommunications Engineer</subtitle><entry><title type="html">What Happens When AI Replaces Experience?</title><link href="https://enogrob.github.io/artificial-intelligence/software-engineering/philosophy/2026/12/12/what-happens-when-ai-replaces-experience.html" rel="alternate" type="text/html" title="What Happens When AI Replaces Experience?" /><published>2026-12-12T00:00:00+00:00</published><updated>2026-12-12T00:00:00+00:00</updated><id>https://enogrob.github.io/artificial-intelligence/software-engineering/philosophy/2026/12/12/what-happens-when-ai-replaces-experience</id><content type="html" xml:base="https://enogrob.github.io/artificial-intelligence/software-engineering/philosophy/2026/12/12/what-happens-when-ai-replaces-experience.html"><![CDATA[<figure class="post-figure" style="margin:1rem 0">
 <img style="width:100%;height:auto;display:block" src="/assets/images/posts/what-happens-when-ai-replaces-experience/cover.webp" alt="What Happens When AI Replaces Experience? Michio Kushi and two engineers reviewing a payment." width="1600" height="900" />
 <figcaption>Cover illustration adapted from a photograph of <a href="https://commons.wikimedia.org/wiki/File:Michio_Kushi.jpg">Michio Kushi</a> by KushiInstitute, 2007. <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>.</figcaption>
 </figure>
 
-<blockquote>
-  <p><strong>If AI can do the work we once gave beginners, where will tomorrow’s experts learn to recognize a mistake?</strong></p>
-</blockquote>
+<p>Two old friends meet again in Boston. They studied together in Japan. In the years since, one has devoted his life to macrobiotics. The other has become an executive in an industry that makes artificial organs.</p>
 
-<p>Imagine a Friday morning on a payroll team. A Rails background job sends a payment request. Thirty seconds pass. The connection times out.</p>
+<p>I keep thinking about how much they must have had to say to each other.</p>
 
-<p>A developer asks a coding agent to retry the job. It produces a small patch and a test. The test makes the first call raise a timeout and the second succeed. Everything passes.</p>
+<p>One friend had spent years asking how to replace a vital function when the body could no longer perform it. Michio Kushi had spent those years asking what allowed the body to sustain that function in the first place. If someone I loved needed an artificial organ tomorrow, I know how grateful I would be for the work of Kushi’s friend.</p>
 
-<p>During review, someone asks a question.</p>
+<p>What stayed with me after watching <a href="https://www.youtube.com/watch?v=DK3OkAGqI_0">the account of their reunion</a> was a question about success. Once we become very good at replacing a human capacity, how much attention do we still give to the conditions that allow it to develop?</p>
 
-<p><em>Where did the first payment go?</em></p>
+<h2 id="from-the-body-to-the-mind">From the body to the mind</h2>
 
-<p>The test assumes the bank never received the request. The application knows only that it never received an answer. The bank could have transferred the money while the reply was on its way back.</p>
+<p>In <a href="https://michiokushi.substack.com/p/rise-of-the-new-human-race-a-1984">a published transcript of his 1984 lecture</a>, Kushi gave that question a chronology. He looked back to <strong>1950</strong>, the beginning of what he called the electronic age. By <strong>1980</strong>, he believed humanity had crossed a threshold. A machine could now take over a function inside a living body. He called this <em>Bionation</em>.</p>
 
-<p>I’m interested in the person who asked that question. What happened earlier in their career that made them think to ask it? And what happens to the next person if we decide that fixing a retry is too small a job to hire someone for?</p>
+<p>Then he looked ahead. What would happen when the intervention moved from the body to the mind?</p>
 
-<h2 id="two-friends-in-boston">Two friends in Boston</h2>
+<p>For <strong>2000</strong>, he imagined <em>Psychonation</em>, an age in which technology could influence attention, emotion and behavior. For <strong>2020</strong>, he imagined something more radical. Under <em>Ultra-Psychonation</em>, even a person’s memories and convictions might become things someone else could deliberately alter.</p>
 
-<p>The part of <a href="https://www.youtube.com/watch?v=DK3OkAGqI_0&amp;t=184s">a video about Michio Kushi</a> that stayed with me was a reunion.</p>
+<p>These were Kushi’s own terms and speculative dates. What interests me about the sequence is how the question of consent changes along the way. I can ask for a device to help my heart keep its rhythm. How would I know to ask for help if the intervention itself shaped what I wanted?</p>
 
-<p>Two friends who had studied together in Japan meet again decades later. One has devoted his life to macrobiotics. The other has become an executive in an industry developing artificial organs. Both believe they are helping people. They remain friends.</p>
+<h2 id="why-2033">Why 2033?</h2>
 
-<p>I like that detail. It makes it harder to settle the argument by choosing a hero.</p>
+<p>Kushi told his audience that a group of scientists had used some 12,000 years of human history to project the course of civilization. In his telling, the computer produced results year by year until it reached <strong>2033</strong>. Then it stopped.</p>
 
-<p>The engineer asks what we can do for a person whose body can no longer perform a vital function. Kushi asks what conditions help a person develop and sustain their capacities in the first place. There are good reasons to care about both questions. The difference becomes important when the success of one makes the other easy to forget.</p>
+<p>He said the researchers had taken that silence to mean that civilization as they knew it might end. I could find no identifiable model or published results in the account that would let us check the story. A computer reaching the end of its output tells us very little about when a civilization might reach the end of its own.</p>
 
-<p>The narration gives three names to an expanding ambition. <a href="https://www.youtube.com/watch?v=DK3OkAGqI_0&amp;t=302s">Bionation</a> concerns replacing bodily functions. <a href="https://www.youtube.com/watch?v=DK3OkAGqI_0&amp;t=439s">Psychonation</a> concerns influencing attention, emotion and behavior. <a href="https://www.youtube.com/watch?v=DK3OkAGqI_0&amp;t=592s">Ultra-psychonation</a> imagines the deliberate rewriting of memories and convictions.</p>
+<p>Kushi also imagined humanity dividing into what he called two species. One would cultivate its natural capacities and its relationship with the living world. The other would depend increasingly on artificial substitutes.</p>
 
-<p>That last possibility is speculative. An AI assistant can influence which explanation I consider first. That observation gives me no grounds to say it can rewrite my memory.</p>
+<p>I find his division hard to accept literally. Think of someone who regains independence through a prosthetic hand. Which of Kushi’s two futures does that person belong to?</p>
 
-<blockquote>
-  <p><strong>A note on the source</strong><br />
-The video presents a retrospective account of a talk attributed to Kushi in 1984. I have not verified the original wording or the computer model said to have stopped at 2033. <a href="https://www.youtube.com/watch?v=DK3OkAGqI_0&amp;t=878s">The narration itself acknowledges the limits of that story</a>. I see no basis here for treating 2033 as a scientific deadline.</p>
-</blockquote>
+<p>That difficulty is what brought me back to the two friends. A technology can give someone more freedom. The question I want to carry into the age of artificial intelligence is <strong>whose freedom grows when a machine takes over the work</strong>.</p>
 
-<p>The distinction I want to carry into the workplace comes at <a href="https://www.youtube.com/watch?v=DK3OkAGqI_0&amp;t=532s">8:52</a>. When does helping someone reach a decision turn into making it for them?</p>
+<h2 id="the-job-that-never-opens">The job that never opens</h2>
 
-<h2 id="a-job-can-disappear-before-anyone-gets-fired">A job can disappear before anyone gets fired</h2>
+<p>Imagine a woman who has spent twenty years handling insurance claims. She can tell when two perfectly ordinary sentences in a file contradict each other. She knows which question to ask a family that has already explained a loss three times.</p>
 
-<p>Suppose a team of six has budgeted for a seventh engineer. The team adopts an agent. By the next budget review, the six are keeping up with the backlog. The manager releases the hiring budget.</p>
+<p>Her employer introduces an AI assistant. It reads the file, assembles a chronology and drafts a reply. For the first time in years, she can finish her calls without staying late to catch up on paperwork.</p>
 
-<p>Everyone who worked there on Monday still works there on Friday.</p>
+<p>Then a colleague retires. Management looks at the number of claims the team now handles and decides to leave the position vacant.</p>
 
-<p>For the person looking for a first job, the change is substantial. A vacancy they might have filled will never appear. The company also loses a future colleague who might have learned its systems over several years. Whether the company will miss that colleague depends on what happens next.</p>
+<p>Somewhere else, another experienced claims examiner is looking for work.</p>
 
-<p>This is a hypothetical hiring decision. Three studies help separate the parts of it we can measure.</p>
+<p>The first woman gained an hour a day. The second lost a chance to earn a living. She will never get a rejection letter from this company. There was no vacancy to apply for.</p>
 
-<table>
-  <thead>
-    <tr>
-      <th>Question</th>
-      <th>What the evidence says</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td>Which jobs include tasks AI could affect?</td>
-      <td>The [ILO’s 2025 global assessment](https://www.ilo.org/sites/default/files/2025-05/Research%20brief_GenAI%202025%20Update.pdf) estimates that one in four workers is in an occupation with some exposure to generative AI. Exposure measures potential for change. It cannot tell us how many jobs were lost.</td>
-    </tr>
-    <tr>
-      <td>Who is getting hired?</td>
-      <td>In an [August 2026 working paper](https://digitaleconomylab.stanford.edu/publication/canaries-in-the-coal-mine-six-facts-about-the-recent-employment-effects-of-artificial-intelligence/), Stanford researchers found that employment among US workers aged 22–25 in AI-exposed occupations was 19% below the level implied by the trend among less-exposed peers. Reduced hiring accounted for most of the gap. They found no evidence of widespread displacement across the economy.</td>
-    </tr>
-    <tr>
-      <td>What happens to beginners who get access?</td>
-      <td>In [a study of 5,172 customer support agents](https://doi.org/10.1093/qje/qjae044), AI assistance increased issues resolved per hour by 15% on average. Less experienced workers gained the most.</td>
-    </tr>
-  </tbody>
-</table>
+<p>This is where unemployment enters the story for me. People can spend longer looking for work even in an industry where nobody announces a round of layoffs. And someone can have all the experience a job requires and still find that fewer employers are willing to pay for it.</p>
 
-<p>The Stanford figure is a relative gap. It does not mean that 19% of young workers lost their jobs. Age is also an imperfect way to identify a beginner. A 48-year-old changing careers can be a junior developer. US payroll data cannot tell us how many Brazilian developers have lost opportunities to AI.</p>
+<h2 id="how-much-is-already-happening">How much is already happening?</h2>
 
-<p>The customer support study makes me reconsider the opening question. A beginner who gets the job may have access to better guidance than any previous generation. <strong>Who gets through the door to benefit from it?</strong></p>
+<p>When you are looking for work, a quiet month can feel like a turning point. An empty inbox cannot tell you how much of that silence comes from AI, a hiring freeze or a change in the economy. I want to know what we can actually measure.</p>
 
-<h2 id="experience-has-two-meanings">Experience has two meanings</h2>
+<p>In 2025, the <a href="https://www.ilo.org/node/706776">International Labour Organization</a> estimated that one in four workers worldwide held an occupation with some exposure to generative AI. It expected most affected jobs to change while continuing to require people. That estimate measures the tasks technology could affect. It cannot tell us how many vacancies an employer will fill.</p>
 
-<p>When I read a job description asking for five years of experience, I wonder which part of those years the employer wants to buy.</p>
+<p>A <a href="https://digitaleconomy.stanford.edu/publication/canaries-in-the-coal-mine-six-facts-about-the-recent-employment-effects-of-artificial-intelligence/">Stanford study of US employment</a> found a more uneven picture. Among 22- to 25-year-olds in occupations exposed to AI, employment stood 19% below the level it would have reached had it kept pace with employment among less exposed peers. The researchers found no comparable gap for experienced workers.</p>
 
-<p>Perhaps it wants familiarity with a framework. An assistant can help someone unfamiliar with Rails find the right method in seconds. Perhaps it wants the habit of asking what the bank did before retrying a transfer. That habit is harder to see in a résumé.</p>
+<p>That distinction matters. The study gives us reason to worry about people trying to enter the workforce. It leaves open the question that worries me about the experienced examiner in my example. Once she loses a job, how long will it take her to find another at a similar wage?</p>
 
-<p>A person can acquire it without ever causing a duplicate payment. A colleague can build a simulation, ask for a prediction, and let the result surprise them. An AI assistant can help build that simulation. It can even play the part of a skeptical reviewer.</p>
+<h2 id="what-will-take-its-place">What will take its place?</h2>
 
-<p>What matters is whether the learner has to commit to an explanation while there is still a chance of being wrong.</p>
+<p>People often say that new occupations will emerge. I can imagine several in that insurance office alone. Someone has to investigate errors across thousands of claims. Someone has to hear appeals from families whose circumstances the system misunderstood.</p>
 
-<p>Here are two ways to assign the same ticket.</p>
+<p>But how many people will the company hire for those roles? Will it train the people whose work it automated? And will the first paycheck arrive before their savings run out?</p>
 
-<figure class="mermaid-static">
-  <img src="/assets/generated/mermaid/dc8ec7a4f146d7a39d09.svg" alt="Mermaid diagram" loading="lazy" decoding="async" />
-</figure>
+<p>There is another possibility. The company could use the hours it saves to shorten the working week while maintaining pay. It could give examiners more time to visit families after a disaster. It could also keep the entire saving and let the team shrink. The same software would support each decision.</p>
 
-<p><em>Both teams can ship a correct patch. Only the second assignment gives the mentor direct evidence of how the learner reasoned about the failure.</em></p>
+<p>Even a shorter week for everyone inside that office would leave the woman outside it looking for work. If paid employment becomes harder to find, we will have to ask how people can share in the wealth their former work helped create.</p>
 
-<p>For an experienced engineer, there is a different risk. I can review a polished explanation, recognize every term in it and mistake that feeling of familiarity for an independent judgment. A useful check is to close the suggestion and describe the failure I would expect if the proposed fix were wrong.</p>
+<h2 id="back-in-boston">Back in Boston</h2>
 
-<h2 id="who-supplied-the-intent">Who supplied the intent?</h2>
+<p>I imagine the two friends meeting again today. I would like to sit down with them and tell them about the two women.</p>
 
-<p>In <a href="https://enogrob.github.io/software-engineering/artificial-intelligence/ai-native/2026/11/28/wait-are-we-still-programming.html">Wait… Are We Still Programming?</a>, I asked what programmers are doing when a machine can generate the implementation. In <a href="https://enogrob.github.io/artificial-intelligence/software-engineering/ruby/architecture/2026/12/05/intent-oriented-programming.html">Intent-Oriented Programming</a>, I explored how to make goals, constraints and evidence explicit.</p>
+<p>One gets home in time to have dinner with her family. The other spends the evening searching for a position that, a year earlier, she might have filled. Both have the same skill. Both could make good use of the same technology.</p>
 
-<p>The payroll example exposes a problem I left open.</p>
+<p>I have no idea what the world will look like in 2033. I do know what I would like us to be able to tell the second woman by then.</p>
 
-<p><strong>How do I discover the constraint I forgot to express?</strong></p>
-
-<p>“Retry failed payments” sounds precise. It quietly classifies a timeout as a failure. Once we hear from the bank, we may need a third state. The outcome is unknown.</p>
-
-<p>In the language of my HOLOFLUX project, the meaning of <em>failed</em> changes as we bring the surrounding relationships into view. The employee sees no deposit yet, the application sees a timeout, and the bank may see a completed transfer. Each has access to a different part of the same event.</p>
-
-<p>That is where David Bohm’s concern with fragmentation becomes practical for me. And a question I associate with reading Krishnamurti comes close behind. Can I look at what actually happened while holding my own explanation lightly enough to question it?</p>
-
-<p>These are my connections to their work. Neither thinker needs to have predicted a coding agent for those questions to matter.</p>
-
-<h2 id="give-the-next-engineer-the-interesting-part">Give the next engineer the interesting part</h2>
-
-<p>Here is an exercise I would give a new team member. It uses a fake bank and a local ledger. No real payments are involved.</p>
-
-<ol>
-  <li><strong>Predict.</strong> Draw the sequence of events if the bank records the transfer and the connection drops before the reply arrives. Write down what each system knows.</li>
-  <li><strong>Break the test.</strong> Let the fake bank append a transfer to its ledger before raising the timeout. Run the original retry. Count transfers, including the one the application never saw.</li>
-  <li><strong>Change the design.</strong> Give the payment a stable identifier. Simulate a bank that recognizes repeat requests with the same key. Then remove that guarantee. Decide when the worker should stop and request reconciliation.</li>
-  <li><strong>Switch domains.</strong> A warehouse accepts a shipment request and loses the reply. Ask the engineer to explain what carries over and what they would need to learn about the warehouse.</li>
-</ol>
-
-<p>Let the agent generate the fake bank. Give the engineer responsibility for deciding what would count as proof of a single payment. Ask the mentor to listen for the moment the engineer distinguishes an unknown outcome from a failed one.</p>
-
-<p>The fourth step is the one I would keep if time were short. It tells me whether an idea survived the trip from payroll to a warehouse.</p>
-
-<h2 id="two-futures-in-the-same-office">Two futures in the same office</h2>
-
-<p>At <a href="https://www.youtube.com/watch?v=DK3OkAGqI_0&amp;t=983s">16:23</a>, the narration describes two directions for human development. I can imagine both happening in the same office, with the same people using the same software.</p>
-
-<p>On Monday, the assistant makes a recommendation and I accept it because the queue is long. On Tuesday, I ask it to construct a case that would prove my recommendation wrong. On Wednesday, a colleague and I discover that neither of us knows what the bank guarantees.</p>
-
-<p>That Wednesday conversation costs money. Someone has to make time for it. Someone also has to hire the person who will ask the question next year.</p>
-
-<p>When a team tells me an agent saved ten hours a week, I want to know where those hours went. Some could go back to workers. Some could pay for a better service. One could buy a junior engineer an hour with somebody who remembers what happened the last time a payment went missing.</p>
-
-<p><a href="https://www.youtube.com/watch?v=DK3OkAGqI_0&amp;t=1580s">The video ends</a> by asking what we would have preserved if we could replace almost every function of the body and forgot what made life meaningful.</p>
-
-<p>I keep returning to a smaller version of that question.</p>
-
-<p>If the next payroll run goes perfectly and the senior engineer leaves on Friday, <strong>who will know what to ask on Monday?</strong></p>
-
-<h2 id="references-and-further-reading">References and further reading</h2>
-
-<ul>
-  <li><a href="https://www.youtube.com/watch?v=DK3OkAGqI_0">Michio Kushi Warned About 2033 — And Two Types of Humans (1984)</a>. Video narration and supplied transcript. The dates in the title are part of the source’s framing.</li>
-  <li>International Labour Organization. <a href="https://www.ilo.org/sites/default/files/2025-05/Research%20brief_GenAI%202025%20Update.pdf">Generative AI and jobs, 2025 update</a>.</li>
-  <li>Erik Brynjolfsson, Bharat Chandar and Ruyu Chen. <a href="https://digitaleconomylab.stanford.edu/publication/canaries-in-the-coal-mine-six-facts-about-the-recent-employment-effects-of-artificial-intelligence/">Canaries in the Coal Mine?</a>, working paper revised August 2026.</li>
-  <li>Erik Brynjolfsson, Danielle Li and Lindsey Raymond. <a href="https://doi.org/10.1093/qje/qjae044">Generative AI at Work</a>, <em>The Quarterly Journal of Economics</em>, 2025.</li>
-  <li>David Bohm, <em>Wholeness and the Implicate Order</em>, chapter 1, “Fragmentation and Wholeness.” J. Krishnamurti, <em>Freedom from the Known</em>. Background reading for the author’s interpretation.</li>
-</ul>]]></content><author><name></name></author><category term="artificial-intelligence" /><category term="software-engineering" /><category term="philosophy" /><category term="michio-kushi" /><category term="employment" /><category term="mentoring" /><category term="intent-oriented-programming" /><category term="holoflux" /><category term="ruby-on-rails" /><summary type="html"><![CDATA[When AI takes the first assignment, where does the next engineer learn to question its answer?]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="https://enogrob.github.io/assets/images/posts/what-happens-when-ai-replaces-experience/cover.webp" /><media:content medium="image" url="https://enogrob.github.io/assets/images/posts/what-happens-when-ai-replaces-experience/cover.webp" xmlns:media="http://search.yahoo.com/mrss/" /></entry><entry><title type="html">When Understanding Becomes a Computational Objective</title><link href="https://enogrob.github.io/ai-native/software-engineering/philosophy/2026/12/12/when-understanding-becomes-a-computational-objective.html" rel="alternate" type="text/html" title="When Understanding Becomes a Computational Objective" /><published>2026-12-12T00:00:00+00:00</published><updated>2026-12-12T00:00:00+00:00</updated><id>https://enogrob.github.io/ai-native/software-engineering/philosophy/2026/12/12/when-understanding-becomes-a-computational-objective</id><content type="html" xml:base="https://enogrob.github.io/ai-native/software-engineering/philosophy/2026/12/12/when-understanding-becomes-a-computational-objective.html"><![CDATA[<figure class="post-figure">
+<p><strong>If her work still gets done and the company still gets paid, what happens to her share of the income?</strong></p>]]></content><author><name></name></author><category term="artificial-intelligence" /><category term="software-engineering" /><category term="philosophy" /><category term="michio-kushi" /><category term="employment" /><category term="unemployment" /><category term="future-of-work" /><category term="automation" /><summary type="html"><![CDATA[Michio Kushi imagined two human futures. If AI allows fewer people to do the same work, what happens to those still looking for a job?]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="https://enogrob.github.io/assets/images/posts/what-happens-when-ai-replaces-experience/cover.webp" /><media:content medium="image" url="https://enogrob.github.io/assets/images/posts/what-happens-when-ai-replaces-experience/cover.webp" xmlns:media="http://search.yahoo.com/mrss/" /></entry><entry><title type="html">When Understanding Becomes a Computational Objective</title><link href="https://enogrob.github.io/ai-native/software-engineering/philosophy/2026/12/12/when-understanding-becomes-a-computational-objective.html" rel="alternate" type="text/html" title="When Understanding Becomes a Computational Objective" /><published>2026-12-12T00:00:00+00:00</published><updated>2026-12-12T00:00:00+00:00</updated><id>https://enogrob.github.io/ai-native/software-engineering/philosophy/2026/12/12/when-understanding-becomes-a-computational-objective</id><content type="html" xml:base="https://enogrob.github.io/ai-native/software-engineering/philosophy/2026/12/12/when-understanding-becomes-a-computational-objective.html"><![CDATA[<figure class="post-figure">
   <img src="/assets/images/posts/when-understanding-becomes-a-computational-objective/01-cover.webp" alt="Illustrated cover exploring Krishnamurti, David Bohm, inquiry, meaning, and understanding in AI-native software" loading="eager" style="width:100%;height:auto;" />
 </figure>
 
