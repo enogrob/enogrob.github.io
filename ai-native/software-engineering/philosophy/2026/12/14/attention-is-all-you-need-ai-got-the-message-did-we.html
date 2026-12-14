@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+  <meta charset="utf-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- Begin Jekyll SEO tag v2.8.0 -->
+<title>Attention Is All You Need | enogrob - Roberto Nogueira’s blog</title>
+<meta name="generator" content="Jekyll v4.3.4">
+<meta property="og:title" content="Attention Is All You Need">
+<meta property="og:locale" content="en_US">
+<meta name="description" content="We made attention central to the Transformer. What would change if we took the same care with the way we listen to one another?">
+<meta property="og:description" content="We made attention central to the Transformer. What would change if we took the same care with the way we listen to one another?">
+<link rel="canonical" href="https://enogrob.github.io/ai-native/software-engineering/philosophy/2026/12/14/attention-is-all-you-need-ai-got-the-message-did-we.html">
+<meta property="og:url" content="https://enogrob.github.io/ai-native/software-engineering/philosophy/2026/12/14/attention-is-all-you-need-ai-got-the-message-did-we.html">
+<meta property="og:site_name" content="enogrob - Roberto Nogueira’s blog">
+<meta property="og:image" content="https://enogrob.github.io/assets/images/posts/attention-is-all-you-need-ai-got-the-message-did-we/01-cover.webp">
+<meta property="og:type" content="article">
+<meta property="article:published_time" content="2026-12-14T00:00:00+00:00">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="twitter:image" content="https://enogrob.github.io/assets/images/posts/attention-is-all-you-need-ai-got-the-message-did-we/01-cover.webp">
+<meta property="twitter:title" content="Attention Is All You Need">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BlogPosting","dateModified":"2026-12-14T00:00:00+00:00","datePublished":"2026-12-14T00:00:00+00:00","description":"We made attention central to the Transformer. What would change if we took the same care with the way we listen to one another?","headline":"Attention Is All You Need","image":"https://enogrob.github.io/assets/images/posts/attention-is-all-you-need-ai-got-the-message-did-we/01-cover.webp","mainEntityOfPage":{"@type":"WebPage","@id":"https://enogrob.github.io/ai-native/software-engineering/philosophy/2026/12/14/attention-is-all-you-need-ai-got-the-message-did-we.html"},"url":"https://enogrob.github.io/ai-native/software-engineering/philosophy/2026/12/14/attention-is-all-you-need-ai-got-the-message-did-we.html"}</script>
+<!-- End Jekyll SEO tag -->
+<link rel="stylesheet" href="/assets/main.css">
+<link type="application/atom+xml" rel="alternate" href="https://enogrob.github.io/feed.xml" title="enogrob - Roberto Nogueira's blog">
+</head>
+<body>
+<header class="site-header" role="banner">
+
+  <div class="wrapper">
+<a class="site-title" rel="author" href="/">enogrob - Roberto Nogueira's blog</a><nav class="site-nav">
+        <input type="checkbox" id="nav-trigger" class="nav-trigger">
+        <label for="nav-trigger">
+          <span class="menu-icon">
+            <svg viewbox="0 0 18 15" width="18px" height="15px">
+              <path d="M18,1.484c0,0.82-0.665,1.484-1.484,1.484H1.484C0.665,2.969,0,2.304,0,1.484l0,0C0,0.665,0.665,0,1.484,0 h15.032C17.335,0,18,0.665,18,1.484L18,1.484z M18,7.516C18,8.335,17.335,9,16.516,9H1.484C0.665,9,0,8.335,0,7.516l0,0 c0-0.82,0.665-1.484,1.484-1.484h15.032C17.335,6.031,18,6.696,18,7.516L18,7.516z M18,13.516C18,14.335,17.335,15,16.516,15H1.484 C0.665,15,0,14.335,0,13.516l0,0c0-0.82,0.665-1.483,1.484-1.483h15.032C17.335,12.031,18,12.695,18,13.516L18,13.516z"></path>
+            </svg>
+          </span>
+        </label>
+
+        <div class="trigger">
+<a class="page-link" href="/newsletter/">Newsletter</a><a class="page-link" href="/projects/">Projects</a><a class="page-link" href="/about/">About</a>
+</div>
+      </nav>
+</div>
+</header>
+<main class="page-content" aria-label="Content">
+      <div class="wrapper">
+        
+<link rel="stylesheet" href="/assets/css/static-mermaid.css">
+
+<a href="_posts/2026-12-14-attention-is-all-you-need-ai-got-the-message-did-we.md" target="_blank">Edit this page</a>
+
+<br>
+<nav class="translation-controls" aria-label="Article language">
+  <a class="translation-button" href="https://enogrob-github-io.translate.goog/ai-native/software-engineering/philosophy/2026/12/14/attention-is-all-you-need-ai-got-the-message-did-we.html?_x_tr_sl=en&_x_tr_tl=pt&_x_tr_hl=en&_x_tr_pto=wapp" target="_blank" rel="noopener noreferrer noopener noreferrer" title="Ler este post em português" aria-label="Ler este post em português">
+    <span aria-hidden="true">🇧🇷</span>
+  </a>
+  <a id="english-button" class="translation-button" href="https://enogrob.github.io/ai-native/software-engineering/philosophy/2026/12/14/attention-is-all-you-need-ai-got-the-message-did-we.html" title="Read this post in English" aria-label="Read this post in English">
+    <span aria-hidden="true">🇺🇸</span>
+  </a>
+</nav>
+<br>
+<br>
+<article class="post">
+  <figure class="post-figure">
+  <img src="/assets/images/posts/attention-is-all-you-need-ai-got-the-message-did-we/01-cover.webp" alt="A luminous network connects a sunlit stone window to a woman looking upward" loading="eager" style="width:100%;height:auto;">
+</figure>
+
+<p>Imagine inheriting a temple. You know the dimensions of every stone. You can reproduce the building down to the last millimeter. There is just one thing nobody can tell you.</p>
+
+<p><em>Why is the window there?</em></p>
+
+<p>That question stayed with me after listening to a Portuguese reconstruction of a talk attributed to Michio Kushi. The narrator imagines a craftsperson passing knowledge to a single apprentice. Break that link and the building can outlive the last person who understood it.</p>
+
+<p>As a software engineer, I know this building. I’ve walked through it many times.</p>
+
+<p>We call it a legacy system.</p>
+
+<h2 id="the-technology-we-lost">The technology we lost</h2>
+
+<p>Near the end of the <a href="https://www.youtube.com/watch?v=wjCRS1sXb_o&t=854s" target="_blank" rel="noopener noreferrer">recording</a>, the narrator asks us to imagine people observing the sky night after night, watching plants grow and noticing changes in their own bodies. Someone notices a pattern. Someone else learns where to look. The observation continues beyond a single lifetime.</p>
+
+<p>Then comes a line I had to play again.</p>
+
+<blockquote>
+  <p>Essa é a verdadeira tecnologia perdida. A atenção.</p>
+
+  <p><em>That is the real lost technology. Attention.</em></p>
+</blockquote>
+
+<p>I take the story as a thought experiment. We can leave the recording’s speculations about ancient civilizations open and still try something it suggests. Visit an old place. Give it five minutes before taking a photograph.</p>
+
+<p>Five minutes sounds like very little time until you stand there with the phone in your hand.</p>
+
+<p>What would you do with those minutes? Would you look at the window? Would you notice where the light falls? How long before you reached for an explanation?</p>
+
+<p>In 2017, a group of researchers gave a paper a title that now sounds like a reply to the recording.</p>
+
+<p><a href="https://arxiv.org/abs/1706.03762" target="_blank" rel="noopener noreferrer"><em>Attention Is All You Need</em></a>.</p>
+
+<h2 id="what-made-the-difference-in-ai">What made the difference in AI?</h2>
+
+<p>Imagine translating a long sentence. As you choose each new word, it helps to look back at different parts of the original. A name near the beginning may suddenly matter again near the end.</p>
+
+<p>In 2014, <a href="https://arxiv.org/abs/1409.0473" target="_blank" rel="noopener noreferrer">Bahdanau, Cho and Bengio</a> proposed a way for a translation model to do something like that. The model could draw on different parts of the source sentence as it generated each word. This relieved the pressure to compress the entire sentence into a single fixed-length vector.</p>
+
+<p>Three years later, Vaswani and his colleagues took the idea further. They built the Transformer around attention, dispensing with the recurrent and convolutional layers that had been common in sequence models. This allowed much more of the work during training to happen in parallel.</p>
+
+<p>Consider these two sentences.</p>
+
+<blockquote>
+  <p>The stone wouldn’t fit through the window because <strong>it</strong> was so small.</p>
+
+  <p>The stone wouldn’t fit through the window because <strong>it</strong> was so large.</p>
+</blockquote>
+
+<p>Change one word and the likely meaning of <em>it</em> shifts from the window to the stone.</p>
+
+<p>In self-attention, each token produces a query, a key and a value. The model compares a query with the keys available to it. The resulting scores determine how much each value contributes to a weighted sum. Across multiple heads and layers, the model can build representations sensitive to relationships like the ones in those sentences.</p>
+
+<p>That example illustrates the problem. To know how a particular model resolved the pronoun, we’d have to investigate the model itself.</p>
+
+<p>So when I say <strong>AI got the message</strong>, I’m taking a little poetic license. Human researchers saw the promise of a mathematical operation and reorganized an architecture around it.</p>
+
+<p>What interests me is how willing we were to reconsider the architecture.</p>
+
+<p>Have we shown the same willingness to reconsider the way we listen?</p>
+
+<h2 id="the-answer-i-am-already-preparing">The answer I am already preparing</h2>
+
+<p>In <a href="https://kfoundation.org/transcript/public-talk-5-paris-14-september-1961/" target="_blank" rel="noopener noreferrer">Paris in 1961</a>, Jiddu Krishnamurti drew a distinction that complicates the comparison.</p>
+
+<blockquote>
+  <p>Concentration is exclusion, narrowing down, cutting out, whereas attention takes everything in.</p>
+</blockquote>
+
+<p>Try observing what happens the next time somebody tells you that a decision you made was wrong.</p>
+
+<p>You may remember the deadline. You may recall who approved the decision. You may even catch yourself composing a particularly good reply while the other person is still speaking.</p>
+
+<p>At what point did you stop listening?</p>
+
+<p>And if you notice the impulse to defend yourself, can you listen to the other person and be aware of that impulse at the same time?</p>
+
+<p>This is where the analogy with a Transformer reaches its limit. A mathematical account of how a model weights information tells us nothing by itself about the experience of hearing criticism or becoming aware of our own defensiveness.</p>
+
+<p>There’s a tension here even between the two human accounts of attention. The craftsperson wants the apprentice to remember what generations have learned. Krishnamurti invites us to see how easily what we already know can interfere with what we see.</p>
+
+<p>I want an apprentice who knows where the sunlight fell last year. I also want one who will notice if, this year, it falls somewhere else.</p>
+
+<h2 id="the-window-in-the-code">The window in the code</h2>
+
+<p>Consider a fictional payroll system. A developer finds a condition buried in an old Rails application.</p>
+
+<div class="language-ruby highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="k">return</span> <span class="k">if</span> <span class="n">payment</span><span class="p">.</span><span class="nf">submitted?</span>
+</code></pre></div></div>
+
+<p>A new integration promises to reject duplicate requests. An AI assistant identifies the guard as redundant. The tests pass without it. The pull request is ready.</p>
+
+<p>Then someone from payroll says, “Sometimes the bank accepts the file and we never get the acknowledgment.”</p>
+
+<p>Suddenly the word <em>submitted</em> deserves our full attention.</p>
+
+<p>Does it mean we sent the file? That the bank received it? That the bank confirmed it? Does a retry use the same identifier after a worker restarts?</p>
+
+<p>The developer opens the integration tests. Every example ends with a response from the bank. Nobody has represented the case in which the bank accepts the file and the connection drops before the application receives confirmation.</p>
+
+<p>The most valuable contribution the assistant can make now is to help us reproduce that missing case. We can simulate a lost acknowledgment, restart the worker and check whether the same payroll can be paid twice.</p>
+
+<p>We still don’t know whether the guard should stay. We now know what evidence would help us decide.</p>
+
+<p>In <a href="/ai-native/software-engineering/philosophy/2026/12/12/when-understanding-becomes-a-computational-objective.html">When Understanding Becomes a Computational Objective</a>, I explored what it would mean for software to preserve an unresolved question. This example takes me one step earlier.</p>
+
+<p><strong>How does the question get noticed in the first place?</strong></p>
+
+<p>In my work on Intent-Oriented Programming, I would want to preserve the difference between the instruction <em>remove the redundant guard</em> and the intention <em>make retries safe for every employee</em>. In HOLOFLUX, what interests me is the movement of meaning as a single observation changes our understanding of the whole situation.</p>
+
+<p>The person from payroll gave us that observation. We had to leave enough room in the conversation to hear it.</p>
+
+<h2 id="what-about-humanity">What about humanity?</h2>
+
+<p>It’s tempting to say that humanity missed the message. Yet the people who developed the Transformer are part of humanity. So are the craftsperson, the apprentice and the person who remembers what happens when the bank goes silent.</p>
+
+<p>Perhaps a better question is <em>which kinds of attention do we reward?</em></p>
+
+<p>Imagine measuring the productivity of that engineering team. We could count the minutes it took to generate the patch. We could count the lines removed and the tests that passed.</p>
+
+<p>Where would we record the value of the interruption?</p>
+
+<p>If the conversation prevents a duplicate payroll, the most important event of the day will be something that never happens.</p>
+
+<p>As engineers, we have considerable influence over what happens to other people’s attention. We decide which events interrupt a working day, which uncertainties disappear from a summary and whether a person reviewing a proposed change can see the assumptions behind it.</p>
+
+<p>Those decisions are part of the architecture too.</p>
+
+<figure class="post-figure">
+  <img src="/assets/images/posts/attention-is-all-you-need-ai-got-the-message-did-we/02-conclusion.webp" alt="What do we notice? Observe — Where does the light fall? Question — What are we assuming? Listen — What did someone else notice?" loading="lazy" style="width:100%;height:auto;">
+</figure>
+
+<h2 id="five-minutes-at-the-window">Five minutes at the window</h2>
+
+<p>Let’s go back to the temple.</p>
+
+<p>Suppose we put the phone away. For a while, nothing happens. Then a narrow band of sunlight moves across the sill and touches a small mark in the stone.</p>
+
+<p>It would be easy to announce that we’ve discovered an ancient calendar. The narrator of the recording warns us about this very temptation to fill a gap in our knowledge with a story.</p>
+
+<p>So we write down the time. We sketch the mark. We come back tomorrow.</p>
+
+<p>And perhaps we bring someone who sees something we missed.</p>
+
+<p>We took attention seriously enough to change the architecture of our machines.</p>
+
+<p><strong>What are we willing to change in the way we live and work so that we can give one another our full attention?</strong></p>
+
+<hr>
+
+<h3 id="sources-and-listening-notes">Sources and listening notes</h3>
+
+<ul>
+  <li>
+<a href="https://www.youtube.com/watch?v=wjCRS1sXb_o" target="_blank" rel="noopener noreferrer"><em>A Civilização Perdida que a História Esqueceu</em></a>, a Portuguese dubbed reconstruction attributed to Michio Kushi and labeled 1983. The window appears at <a href="https://www.youtube.com/watch?v=wjCRS1sXb_o&t=185s" target="_blank" rel="noopener noreferrer">03:05</a>, the invitation to stand quietly at <a href="https://www.youtube.com/watch?v=wjCRS1sXb_o&t=753s" target="_blank" rel="noopener noreferrer">12:33</a>, and the warning about speculation at <a href="https://www.youtube.com/watch?v=wjCRS1sXb_o&t=829s" target="_blank" rel="noopener noreferrer">13:49</a>. The quotation and my translation follow the reconstruction. I haven’t verified the wording against an original 1983 recording.</li>
+  <li>Jiddu Krishnamurti, <a href="https://kfoundation.org/transcript/public-talk-5-paris-14-september-1961/" target="_blank" rel="noopener noreferrer">Fifth Public Talk, Paris, 14 September 1961</a>.</li>
+  <li>Dzmitry Bahdanau, Kyunghyun Cho and Yoshua Bengio, <a href="https://arxiv.org/abs/1409.0473" target="_blank" rel="noopener noreferrer"><em>Neural Machine Translation by Jointly Learning to Align and Translate</em></a>, 2014.</li>
+  <li>Ashish Vaswani et al., <a href="https://arxiv.org/abs/1706.03762" target="_blank" rel="noopener noreferrer"><em>Attention Is All You Need</em></a>, 2017.</li>
+</ul>
+
+</article>
+
+<style>
+  .translation-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 2.25rem;
+    height: 2rem;
+    padding: 0;
+    border: 1px solid #16803c;
+    border-radius: 4px;
+    color: #0b5d29;
+    font-weight: 600;
+    text-decoration: none;
+  }
+
+  .translation-controls {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin-top: 0.5rem;
+  }
+
+  .translation-button:hover,
+  .translation-button:focus-visible {
+    background-color: #e8f5e9;
+    color: #073d1b;
+  }
+</style>
+
+<script>
+  if (window.location.hostname === 'enogrob-github-io.translate.goog') {
+    const englishButton = document.getElementById('english-button');
+    const originalUrl = 'https://enogrob.github.io' + window.location.pathname;
+
+    englishButton.href = originalUrl;
+  }
+</script>
+
+<script src="https://giscus.app/client.js" data-repo="enogrob/enogrob.github.io" data-repo-id="R_kgDONhUXxA" data-category="General" data-category-id="DIC_kwDONhUXxM4Copi9" data-mapping="pathname" data-strict="0" data-reactions-enabled="1" data-emit-metadata="0" data-input-position="top" data-theme="light" data-lang="en" data-loading="lazy" crossorigin="anonymous" async>
+</script>
+
+<script>
+  document.addEventListener("DOMContentLoaded", () => {
+    document.querySelectorAll("pre").forEach((pre) => {
+      const button = document.createElement("button");
+      button.innerText = "Copy";
+      button.className = "copy-button";
+      pre.style.position = "relative";
+      pre.appendChild(button);
+      button.addEventListener("click", () => {
+        const code = pre.querySelector("code");
+        if (!code) return;
+        navigator.clipboard.writeText(code.innerText)
+          .then(() => {
+            button.innerText = "Copied!";
+            setTimeout(() => button.innerText = "Copy", 2000);
+          })
+          .catch((err) => console.error("Failed to copy code:", err));
+      });
+    });
+  });
+</script>
+<style>
+  .copy-button {
+    position: absolute;
+    top: 8px;
+    right: 8px;
+    padding: 4px 8px;
+    font-size: 12px;
+    cursor: pointer;
+  }
+</style>
+<script>
+  document.addEventListener("DOMContentLoaded", () => {
+    document.querySelectorAll(".post img, .featured-project-image, .home-featured-image").forEach((img) => {
+      img.classList.add("zoomable-image");
+      img.style.setProperty("--zoom-scale", img.dataset.zoomScale || "1.8");
+      img.addEventListener("click", (event) => {
+        if (img.closest("a") && !event.metaKey && !event.ctrlKey) {
+          event.preventDefault();
+        }
+        img.classList.toggle("zoomed-image");
+      });
+    });
+  });
+</script>
+<style>
+  .zoomable-image {
+    cursor: zoom-in;
+    transition: transform 0.3s ease;
+  }
+  .zoomable-image.zoomed-image {
+    cursor: zoom-out;
+    position: relative;
+    z-index: 1000;
+    transform: scale(var(--zoom-scale));
+  }
+</style>
+
+      </div>
+    </main><footer class="site-footer h-card">
+  <data class="u-url" href="/"></data>
+
+  <div class="wrapper">
+
+    <h2 class="footer-heading">enogrob - Roberto Nogueira's blog</h2>
+
+    <div class="footer-col-wrapper">
+      <div class="footer-col footer-col-1">
+        <ul class="contact-list">
+          <li class="p-name">enogrob - Roberto Nogueira's blog</li>
+<li><a class="u-email" href="mailto:enogrob@gmail.com">enogrob@gmail.com</a></li>
+</ul>
+      </div>
+
+      <div class="footer-col footer-col-2">
+<ul class="social-media-list">
+<li><a href="https://github.com/enogrob" target="_blank" rel="noopener noreferrer"><svg class="svg-icon"><use xlink:href="/assets/minima-social-icons.svg#github"></use></svg> <span class="username">enogrob</span></a></li>
+<li><a href="https://www.twitter.com/enogrob" target="_blank" rel="noopener noreferrer"><svg class="svg-icon"><use xlink:href="/assets/minima-social-icons.svg#twitter"></use></svg> <span class="username">enogrob</span></a></li>
+</ul>
+</div>
+
+      <div class="footer-col footer-col-3">
+        <p>Software/Telecommunications Engineer</p>
+      </div>
+    </div>
+
+  </div>
+
+</footer>
+</body>
+
+</html>

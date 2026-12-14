@@ -1,4 +1,164 @@
-<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="4.3.4">Jekyll</generator><link href="https://enogrob.github.io/feed.xml" rel="self" type="application/atom+xml" /><link href="https://enogrob.github.io/" rel="alternate" type="text/html" /><updated>2026-12-13T20:20:21+00:00</updated><id>https://enogrob.github.io/feed.xml</id><title type="html">enogrob - Roberto Nogueira’s blog</title><subtitle>Software/Telecommunications Engineer</subtitle><entry><title type="html">What Happens When AI Replaces Experience?</title><link href="https://enogrob.github.io/artificial-intelligence/software-engineering/philosophy/2026/12/12/what-happens-when-ai-replaces-experience.html" rel="alternate" type="text/html" title="What Happens When AI Replaces Experience?" /><published>2026-12-12T00:00:00+00:00</published><updated>2026-12-12T00:00:00+00:00</updated><id>https://enogrob.github.io/artificial-intelligence/software-engineering/philosophy/2026/12/12/what-happens-when-ai-replaces-experience</id><content type="html" xml:base="https://enogrob.github.io/artificial-intelligence/software-engineering/philosophy/2026/12/12/what-happens-when-ai-replaces-experience.html"><![CDATA[<figure class="post-figure" style="margin:1rem 0">
+<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="4.3.4">Jekyll</generator><link href="https://enogrob.github.io/feed.xml" rel="self" type="application/atom+xml" /><link href="https://enogrob.github.io/" rel="alternate" type="text/html" /><updated>2026-12-14T11:03:56+00:00</updated><id>https://enogrob.github.io/feed.xml</id><title type="html">enogrob - Roberto Nogueira’s blog</title><subtitle>Software/Telecommunications Engineer</subtitle><entry><title type="html">Attention Is All You Need</title><link href="https://enogrob.github.io/ai-native/software-engineering/philosophy/2026/12/14/attention-is-all-you-need-ai-got-the-message-did-we.html" rel="alternate" type="text/html" title="Attention Is All You Need" /><published>2026-12-14T00:00:00+00:00</published><updated>2026-12-14T00:00:00+00:00</updated><id>https://enogrob.github.io/ai-native/software-engineering/philosophy/2026/12/14/attention-is-all-you-need-ai-got-the-message-did-we</id><content type="html" xml:base="https://enogrob.github.io/ai-native/software-engineering/philosophy/2026/12/14/attention-is-all-you-need-ai-got-the-message-did-we.html"><![CDATA[<figure class="post-figure">
+  <img src="/assets/images/posts/attention-is-all-you-need-ai-got-the-message-did-we/01-cover.webp" alt="A luminous network connects a sunlit stone window to a woman looking upward" loading="eager" style="width:100%;height:auto;" />
+</figure>
+
+<p>Imagine inheriting a temple. You know the dimensions of every stone. You can reproduce the building down to the last millimeter. There is just one thing nobody can tell you.</p>
+
+<p><em>Why is the window there?</em></p>
+
+<p>That question stayed with me after listening to a Portuguese reconstruction of a talk attributed to Michio Kushi. The narrator imagines a craftsperson passing knowledge to a single apprentice. Break that link and the building can outlive the last person who understood it.</p>
+
+<p>As a software engineer, I know this building. I’ve walked through it many times.</p>
+
+<p>We call it a legacy system.</p>
+
+<h2 id="the-technology-we-lost">The technology we lost</h2>
+
+<p>Near the end of the <a href="https://www.youtube.com/watch?v=wjCRS1sXb_o&amp;t=854s">recording</a>, the narrator asks us to imagine people observing the sky night after night, watching plants grow and noticing changes in their own bodies. Someone notices a pattern. Someone else learns where to look. The observation continues beyond a single lifetime.</p>
+
+<p>Then comes a line I had to play again.</p>
+
+<blockquote>
+  <p>Essa é a verdadeira tecnologia perdida. A atenção.</p>
+
+  <p><em>That is the real lost technology. Attention.</em></p>
+</blockquote>
+
+<p>I take the story as a thought experiment. We can leave the recording’s speculations about ancient civilizations open and still try something it suggests. Visit an old place. Give it five minutes before taking a photograph.</p>
+
+<p>Five minutes sounds like very little time until you stand there with the phone in your hand.</p>
+
+<p>What would you do with those minutes? Would you look at the window? Would you notice where the light falls? How long before you reached for an explanation?</p>
+
+<p>In 2017, a group of researchers gave a paper a title that now sounds like a reply to the recording.</p>
+
+<p><a href="https://arxiv.org/abs/1706.03762"><em>Attention Is All You Need</em></a>.</p>
+
+<h2 id="what-made-the-difference-in-ai">What made the difference in AI?</h2>
+
+<p>Imagine translating a long sentence. As you choose each new word, it helps to look back at different parts of the original. A name near the beginning may suddenly matter again near the end.</p>
+
+<p>In 2014, <a href="https://arxiv.org/abs/1409.0473">Bahdanau, Cho and Bengio</a> proposed a way for a translation model to do something like that. The model could draw on different parts of the source sentence as it generated each word. This relieved the pressure to compress the entire sentence into a single fixed-length vector.</p>
+
+<p>Three years later, Vaswani and his colleagues took the idea further. They built the Transformer around attention, dispensing with the recurrent and convolutional layers that had been common in sequence models. This allowed much more of the work during training to happen in parallel.</p>
+
+<p>Consider these two sentences.</p>
+
+<blockquote>
+  <p>The stone wouldn’t fit through the window because <strong>it</strong> was so small.</p>
+
+  <p>The stone wouldn’t fit through the window because <strong>it</strong> was so large.</p>
+</blockquote>
+
+<p>Change one word and the likely meaning of <em>it</em> shifts from the window to the stone.</p>
+
+<p>In self-attention, each token produces a query, a key and a value. The model compares a query with the keys available to it. The resulting scores determine how much each value contributes to a weighted sum. Across multiple heads and layers, the model can build representations sensitive to relationships like the ones in those sentences.</p>
+
+<p>That example illustrates the problem. To know how a particular model resolved the pronoun, we’d have to investigate the model itself.</p>
+
+<p>So when I say <strong>AI got the message</strong>, I’m taking a little poetic license. Human researchers saw the promise of a mathematical operation and reorganized an architecture around it.</p>
+
+<p>What interests me is how willing we were to reconsider the architecture.</p>
+
+<p>Have we shown the same willingness to reconsider the way we listen?</p>
+
+<h2 id="the-answer-i-am-already-preparing">The answer I am already preparing</h2>
+
+<p>In <a href="https://kfoundation.org/transcript/public-talk-5-paris-14-september-1961/">Paris in 1961</a>, Jiddu Krishnamurti drew a distinction that complicates the comparison.</p>
+
+<blockquote>
+  <p>Concentration is exclusion, narrowing down, cutting out, whereas attention takes everything in.</p>
+</blockquote>
+
+<p>Try observing what happens the next time somebody tells you that a decision you made was wrong.</p>
+
+<p>You may remember the deadline. You may recall who approved the decision. You may even catch yourself composing a particularly good reply while the other person is still speaking.</p>
+
+<p>At what point did you stop listening?</p>
+
+<p>And if you notice the impulse to defend yourself, can you listen to the other person and be aware of that impulse at the same time?</p>
+
+<p>This is where the analogy with a Transformer reaches its limit. A mathematical account of how a model weights information tells us nothing by itself about the experience of hearing criticism or becoming aware of our own defensiveness.</p>
+
+<p>There’s a tension here even between the two human accounts of attention. The craftsperson wants the apprentice to remember what generations have learned. Krishnamurti invites us to see how easily what we already know can interfere with what we see.</p>
+
+<p>I want an apprentice who knows where the sunlight fell last year. I also want one who will notice if, this year, it falls somewhere else.</p>
+
+<h2 id="the-window-in-the-code">The window in the code</h2>
+
+<p>Consider a fictional payroll system. A developer finds a condition buried in an old Rails application.</p>
+
+<div class="language-ruby highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="k">return</span> <span class="k">if</span> <span class="n">payment</span><span class="p">.</span><span class="nf">submitted?</span>
+</code></pre></div></div>
+
+<p>A new integration promises to reject duplicate requests. An AI assistant identifies the guard as redundant. The tests pass without it. The pull request is ready.</p>
+
+<p>Then someone from payroll says, “Sometimes the bank accepts the file and we never get the acknowledgment.”</p>
+
+<p>Suddenly the word <em>submitted</em> deserves our full attention.</p>
+
+<p>Does it mean we sent the file? That the bank received it? That the bank confirmed it? Does a retry use the same identifier after a worker restarts?</p>
+
+<p>The developer opens the integration tests. Every example ends with a response from the bank. Nobody has represented the case in which the bank accepts the file and the connection drops before the application receives confirmation.</p>
+
+<p>The most valuable contribution the assistant can make now is to help us reproduce that missing case. We can simulate a lost acknowledgment, restart the worker and check whether the same payroll can be paid twice.</p>
+
+<p>We still don’t know whether the guard should stay. We now know what evidence would help us decide.</p>
+
+<p>In <a href="/ai-native/software-engineering/philosophy/2026/12/12/when-understanding-becomes-a-computational-objective.html">When Understanding Becomes a Computational Objective</a>, I explored what it would mean for software to preserve an unresolved question. This example takes me one step earlier.</p>
+
+<p><strong>How does the question get noticed in the first place?</strong></p>
+
+<p>In my work on Intent-Oriented Programming, I would want to preserve the difference between the instruction <em>remove the redundant guard</em> and the intention <em>make retries safe for every employee</em>. In HOLOFLUX, what interests me is the movement of meaning as a single observation changes our understanding of the whole situation.</p>
+
+<p>The person from payroll gave us that observation. We had to leave enough room in the conversation to hear it.</p>
+
+<h2 id="what-about-humanity">What about humanity?</h2>
+
+<p>It’s tempting to say that humanity missed the message. Yet the people who developed the Transformer are part of humanity. So are the craftsperson, the apprentice and the person who remembers what happens when the bank goes silent.</p>
+
+<p>Perhaps a better question is <em>which kinds of attention do we reward?</em></p>
+
+<p>Imagine measuring the productivity of that engineering team. We could count the minutes it took to generate the patch. We could count the lines removed and the tests that passed.</p>
+
+<p>Where would we record the value of the interruption?</p>
+
+<p>If the conversation prevents a duplicate payroll, the most important event of the day will be something that never happens.</p>
+
+<p>As engineers, we have considerable influence over what happens to other people’s attention. We decide which events interrupt a working day, which uncertainties disappear from a summary and whether a person reviewing a proposed change can see the assumptions behind it.</p>
+
+<p>Those decisions are part of the architecture too.</p>
+
+<figure class="post-figure">
+  <img src="/assets/images/posts/attention-is-all-you-need-ai-got-the-message-did-we/02-conclusion.webp" alt="What do we notice? Observe — Where does the light fall? Question — What are we assuming? Listen — What did someone else notice?" loading="lazy" style="width:100%;height:auto;" />
+</figure>
+
+<h2 id="five-minutes-at-the-window">Five minutes at the window</h2>
+
+<p>Let’s go back to the temple.</p>
+
+<p>Suppose we put the phone away. For a while, nothing happens. Then a narrow band of sunlight moves across the sill and touches a small mark in the stone.</p>
+
+<p>It would be easy to announce that we’ve discovered an ancient calendar. The narrator of the recording warns us about this very temptation to fill a gap in our knowledge with a story.</p>
+
+<p>So we write down the time. We sketch the mark. We come back tomorrow.</p>
+
+<p>And perhaps we bring someone who sees something we missed.</p>
+
+<p>We took attention seriously enough to change the architecture of our machines.</p>
+
+<p><strong>What are we willing to change in the way we live and work so that we can give one another our full attention?</strong></p>
+
+<hr />
+
+<h3 id="sources-and-listening-notes">Sources and listening notes</h3>
+
+<ul>
+  <li><a href="https://www.youtube.com/watch?v=wjCRS1sXb_o"><em>A Civilização Perdida que a História Esqueceu</em></a>, a Portuguese dubbed reconstruction attributed to Michio Kushi and labeled 1983. The window appears at <a href="https://www.youtube.com/watch?v=wjCRS1sXb_o&amp;t=185s">03:05</a>, the invitation to stand quietly at <a href="https://www.youtube.com/watch?v=wjCRS1sXb_o&amp;t=753s">12:33</a>, and the warning about speculation at <a href="https://www.youtube.com/watch?v=wjCRS1sXb_o&amp;t=829s">13:49</a>. The quotation and my translation follow the reconstruction. I haven’t verified the wording against an original 1983 recording.</li>
+  <li>Jiddu Krishnamurti, <a href="https://kfoundation.org/transcript/public-talk-5-paris-14-september-1961/">Fifth Public Talk, Paris, 14 September 1961</a>.</li>
+  <li>Dzmitry Bahdanau, Kyunghyun Cho and Yoshua Bengio, <a href="https://arxiv.org/abs/1409.0473"><em>Neural Machine Translation by Jointly Learning to Align and Translate</em></a>, 2014.</li>
+  <li>Ashish Vaswani et al., <a href="https://arxiv.org/abs/1706.03762"><em>Attention Is All You Need</em></a>, 2017.</li>
+</ul>]]></content><author><name></name></author><category term="ai-native" /><category term="software-engineering" /><category term="philosophy" /><category term="attention" /><category term="transformers" /><category term="krishnamurti" /><category term="michio-kushi" /><category term="understanding" /><category term="IOP" /><category term="HOLOFLUX" /><summary type="html"><![CDATA[We made attention central to the Transformer. What would change if we took the same care with the way we listen to one another?]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="https://enogrob.github.io/assets/images/posts/attention-is-all-you-need-ai-got-the-message-did-we/01-cover.webp" /><media:content medium="image" url="https://enogrob.github.io/assets/images/posts/attention-is-all-you-need-ai-got-the-message-did-we/01-cover.webp" xmlns:media="http://search.yahoo.com/mrss/" /></entry><entry><title type="html">What Happens When AI Replaces Experience?</title><link href="https://enogrob.github.io/artificial-intelligence/software-engineering/philosophy/2026/12/12/what-happens-when-ai-replaces-experience.html" rel="alternate" type="text/html" title="What Happens When AI Replaces Experience?" /><published>2026-12-12T00:00:00+00:00</published><updated>2026-12-12T00:00:00+00:00</updated><id>https://enogrob.github.io/artificial-intelligence/software-engineering/philosophy/2026/12/12/what-happens-when-ai-replaces-experience</id><content type="html" xml:base="https://enogrob.github.io/artificial-intelligence/software-engineering/philosophy/2026/12/12/what-happens-when-ai-replaces-experience.html"><![CDATA[<figure class="post-figure" style="margin:1rem 0">
 <img style="width:100%;height:auto;display:block" src="/assets/images/posts/what-happens-when-ai-replaces-experience/cover.webp" alt="What Happens When AI Replaces Experience? Michio Kushi and two engineers reviewing a payment." width="1600" height="900" />
 <figcaption>Cover illustration adapted from a photograph of <a href="https://commons.wikimedia.org/wiki/File:Michio_Kushi.jpg">Michio Kushi</a> by KushiInstitute, 2007. <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>.</figcaption>
 </figure>
@@ -4623,363 +4783,4 @@ Which incidents changed our understanding of it?
 
 <p><em>Source note: the ten responsibilities and symbolic bridges are editorial interpretations. Technical sources support the described architectural functions, rather than the number assignments.</em></p>
 
-<script src="/assets/js/rich-visual.js" defer=""></script>]]></content><author><name></name></author><category term="philosophy" /><category term="ai-native" /><category term="visual-learning" /><category term="ai" /><category term="agents" /><category term="symbolism" /><category term="numbers" /><category term="geometry" /><category term="inquiry" /><category term="krishnamurti" /><category term="david-bohm" /><category term="hermetism" /><category term="tarot" /><summary type="html"><![CDATA[From patterns in nature to ideas and creations: a friendly journey through number, geometry, human inquiry, and ten responsibilities for AI.]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="https://enogrob.github.io/assets/images/posts/ai-a-universe-in-ten-movements/cover.webp" /><media:content medium="image" url="https://enogrob.github.io/assets/images/posts/ai-a-universe-in-ten-movements/cover.webp" xmlns:media="http://search.yahoo.com/mrss/" /></entry><entry><title type="html">The AI-Native Engineering Journey: From Understanding to Evidence-Driven Software Evolution</title><link href="https://enogrob.github.io/software-engineering/ai-native/2026/10/10/the-ai-native-engineering-journey.html" rel="alternate" type="text/html" title="The AI-Native Engineering Journey: From Understanding to Evidence-Driven Software Evolution" /><published>2026-10-10T00:00:00+00:00</published><updated>2026-10-10T00:00:00+00:00</updated><id>https://enogrob.github.io/software-engineering/ai-native/2026/10/10/the-ai-native-engineering-journey</id><content type="html" xml:base="https://enogrob.github.io/software-engineering/ai-native/2026/10/10/the-ai-native-engineering-journey.html"><![CDATA[<figure>
-  <img src="/assets/images/posts/the-ai-native-engineering-journey/cover.webp" alt="Zoat and Nina Rosa beside a multicolored network of understanding, agentic engineering, evidence and continuous software evolution." style="width:100%;height:auto;" />
-  <figcaption>A conceptual synthesis of understanding, bounded action, evidence and evolution—not an executed system or verified production outcome.</figcaption>
-</figure>
-
-<h2 id="contents">Contents</h2>
-
-<ul>
-  <li><a href="#introduction">From understanding to accountable engineering</a></li>
-  <li><a href="#chapter-1">1. Engineering Judgment Beyond Prompts</a></li>
-  <li><a href="#chapter-2">2. Context, Architecture and Understanding</a></li>
-  <li><a href="#chapter-3">3. AI Assets and Bounded Agentic Workflows</a></li>
-  <li><a href="#chapter-4">4. Evidence, Verification and Engineering Risk</a></li>
-  <li><a href="#chapter-5">5. Evolving Existing Software Through Integrated Workflows</a></li>
-  <li><a href="#chapter-6">6. AI-Native Products Versus AI-Native Engineering</a></li>
-  <li><a href="#transfer">Transfer</a></li>
-  <li><a href="#conclusion">Conclusion</a></li>
-  <li><a href="#related-reading">Related reading</a></li>
-  <li><a href="#references">References</a></li>
-</ul>
-
-<h2 id="introduction">From understanding to accountable engineering</h2>
-
-<p><strong>AI-Native Engineering is not merely about building software with AI. It is about transforming software engineering itself into an intent-driven, understanding-centered, and evidence-grounded process.</strong> Engineers increasingly coordinate agents, tools, and integrated workflows to investigate, plan, implement, test, and evolve systems while retaining responsibility for judgment, governance, and outcomes.</p>
-
-<p>This changes the <em>interface to engineering work</em>: beyond editing code directly, the engineer can express intent, supply context, authorize bounded actions, inspect evidence, and revise understanding. The code remains essential, and direct programming remains appropriate whenever it is safer, simpler, or more precise. The shift is in how capabilities are orchestrated, not in handing accountability to a model.</p>
-
-<p>The engineering environment can span ChatGPT, GitHub, IDEs, CI/CD, Skills, Hooks, MCP integrations, and SDKs, depending on the actual tools and permissions available. These are examples of potential components—not proof that a single platform supports every capability, nor a mandatory architecture. This standalone article develops the engineering practice without reproducing the symbolic narrative of <em>The Developer’s AI Journey</em>.</p>
-
-<blockquote>
-  <p><strong>🧭 Reader question — role, process, or product?</strong></p>
-
-  <p>Before choosing a label, ask what it describes: the developer’s role, the engineering workflow, or the capabilities of the software being built.</p>
-</blockquote>
-
-<p><strong>Predict before reading:</strong> If a team builds an LLM-powered support assistant using conventional pull requests, while another team uses coding agents to maintain an ordinary Rails app, which team is practicing “AI-Native Engineering”? The answer depends on what the phrase describes: <strong>the product</strong> or <strong>the way the product is engineered</strong>. We will separate these dimensions before the end.</p>
-
-<p>For now, focus on a less fashionable and more useful question: <strong>What do we need to know before we allow an intelligent tool to change a working system?</strong></p>
-
-<p>We will follow a fictional Rails application that processes payment events in Sidekiq. A worker occasionally receives the same logical event twice. The business requirement is not “make the job run once”; it is “prevent duplicate financial effects while preserving legitimate retries and an audit trail.”</p>
-
-<p>This is a deliberate choice. The safest solution to this problem might be deterministic code and a database constraint, not an LLM in production. AI can still help investigate, propose and review the change. The difference between <em>using AI</em> and <em>depending on AI for correctness</em> is the heart of this journey.</p>
-
-<h2 id="chapter-1">1. Engineering Judgment Beyond Prompts</h2>
-<p><em>The suggestion looks good. Would you ship it?</em></p>
-
-<p>Imagine a coding assistant proposing the following change to a payment job:</p>
-
-<div class="language-ruby highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="c1"># Illustrative pseudocode — not production-ready or executed.</span>
-<span class="k">def</span> <span class="nf">perform</span><span class="p">(</span><span class="n">event_id</span><span class="p">)</span>
-  <span class="k">return</span> <span class="k">if</span> <span class="no">PaymentEvent</span><span class="p">.</span><span class="nf">exists?</span><span class="p">(</span><span class="ss">external_id: </span><span class="n">event_id</span><span class="p">)</span>
-  <span class="no">PaymentEvent</span><span class="p">.</span><span class="nf">create!</span><span class="p">(</span><span class="ss">external_id: </span><span class="n">event_id</span><span class="p">)</span>
-  <span class="c1"># Apply the payment effect...</span>
-<span class="k">end</span>
-</code></pre></div></div>
-
-<p>It looks reasonable. But two workers could check <code class="language-plaintext highlighter-rouge">exists?</code> before either creates the record. Depending on the effect’s location and persistence guarantees, both could perform it. The method’s readability says little about its concurrency behavior.</p>
-
-<p><strong>Predict:</strong> Does a passing unit test with one invocation establish the “no duplicate effect” requirement? No. The test has not explored simultaneous calls, crash/retry windows, or partial external effects.</p>
-
-<p>The engineering work is to specify the invariant, locate its authoritative enforcement boundary, identify failure paths and design evidence. Generated code is a <em>candidate</em>. Your review must answer whether the candidate protects the real business rule.</p>
-
-<p>This matters beyond payment systems. AI-assisted development can make an initial solution easier to obtain without eliminating review cost. Research on AI and productivity is mixed and context-sensitive. For example, the <a href="https://metr.org/blog/2025-07-10-early-2025-ai-experienced-os-dev-study/">METR study of experienced open-source developers in early 2025</a> examined a particular set of tasks, developers and tools; its findings should not be generalized to every developer or present-day model. <a href="https://dora.dev/research/2025/dora-report/">DORA 2025</a> examines AI adoption in a broader organizational context, not the same experimental question. Verify exact numerical statements against their original methods before inserting them here.</p>
-
-<p><strong>Try this:</strong> Take a generated refactor from a test-backed Rails method. List one assumption about domain behavior, one untested failure path, and one observation that would change your assessment.</p>
-
-<p><strong>Checkpoint:</strong> Can you name a claim made by the suggested implementation and the evidence still missing to accept it?</p>
-
-<h2 id="chapter-2">2. Context, Architecture and Understanding</h2>
-<p><em>Why did the model miss the invariant?</em></p>
-
-<p>“Fix duplicate payments” is an instruction. It is not yet sufficient context. An investigation needs to ask what counts as the same logical event, whether duplicate deliveries are expected, how events are persisted, when external calls occur, and what must remain observable when a retry fails.</p>
-
-<p><a href="https://github.com/sidekiq/sidekiq/wiki/Best-Practices">Sidekiq’s official best-practices guidance</a> explains why jobs should be idempotent: job execution is at least once, not an exactly-once guarantee. That property is easy to say but demanding to implement at the correct business boundary.</p>
-
-<p>Write down the Use Case:</p>
-
-<table>
-  <thead>
-    <tr>
-      <th>Field</th>
-      <th>Hypothetical payment scenario</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td>Actor / trigger</td>
-      <td>Event delivery or job retry</td>
-    </tr>
-    <tr>
-      <td>Goal</td>
-      <td>Apply one legitimate business effect per event</td>
-    </tr>
-    <tr>
-      <td>Exception flow</td>
-      <td>Duplicate delivery, concurrent processing, timeout or crash</td>
-    </tr>
-    <tr>
-      <td>Constraint</td>
-      <td>Audit the decision without discarding legitimate work</td>
-    </tr>
-    <tr>
-      <td>Evidence needed</td>
-      <td>Persistence invariant, concurrency test, trace of side-effect boundaries</td>
-    </tr>
-  </tbody>
-</table>
-
-<p>The Use Case describes a situation and its outcomes. <strong>Intent</strong> says what must hold. <strong>Inquiry</strong> uncovers unknowns. <strong>Engineering</strong> tests and implements bounded changes. Evidence supports specific claims; understanding may change as new observations arrive. These are complementary roles, not synonyms.</p>
-
-<p><strong>Context map — a model needs more than the job body</strong></p>
-
-<figure class="mermaid-static">
-  <img src="/assets/generated/mermaid/f7db8e8031e83a4bd6c0.svg" alt="Mermaid diagram" loading="lazy" decoding="async" />
-</figure>
-
-<p><em>Conceptual investigation map, not a diagram of executed tool calls. Files and logs provide candidate evidence; they do not certify a business invariant by themselves.</em></p>
-
-<p><strong>Try this:</strong> Compare the prompts “fix retry duplicates” and “inspect the job, database uniqueness rules, transaction boundary and tests in read-only mode; report unknowns before recommending changes.” What new questions become visible?</p>
-
-<p><strong>Checkpoint:</strong> Repository files and logs are useful sources. Which of their contents are actual observations, and which are interpretations not yet verified?</p>
-
-<h2 id="chapter-3">3. AI Assets and Bounded Agentic Workflows</h2>
-<p><em>It can run commands. Should we let it?</em></p>
-
-<p>An assistant that drafts code and an agent that can invoke tools are not the same engineering capability. Permission to read, write, execute, publish or spend resources requires deliberate boundaries.</p>
-
-<p>A useful mental model groups the supporting assets into three complementary lenses:</p>
-
-<table>
-  <thead>
-    <tr>
-      <th>Understanding</th>
-      <th>Execution</th>
-      <th>Trust</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td>Repository instructions, documented conventions, reusable Skills and domain context</td>
-      <td>Agents, tool workflows, MCP connections and orchestration SDKs</td>
-      <td>Permissions, Hooks where supported, tests, Evals, CI, auditability and observability</td>
-    </tr>
-    <tr>
-      <td>What does the assistant need to know?</td>
-      <td>What bounded action may it perform?</td>
-      <td>What has actually been checked, and who decides what happens next?</td>
-    </tr>
-  </tbody>
-</table>
-
-<figure>
-  <img src="/assets/images/posts/the-ai-native-engineering-journey/03-understanding-execution-trust.webp" alt="Three complementary lenses of understanding, bounded execution and trust, connected by contextual and evidence relationships." loading="lazy" style="width:100%;height:auto;" />
-  <figcaption>Understanding, Execution and Trust are complementary lenses, not mandatory execution stages or proof that a system is safe.</figcaption>
-</figure>
-
-<p>These are <strong>editorial categories</strong>, not a formal vendor specification. <a href="https://modelcontextprotocol.io/specification/2026-07-28">MCP</a> concerns integration and protocol contracts, not automatic authorization or correctness. <a href="https://docs.github.com/en/copilot/how-tos/copilot-in-your-ide/use-copilot-agents/use-agent-mode">GitHub Copilot agent mode documentation</a> describes product capabilities; exact availability and controls depend on versions and settings and must be rechecked for the target host before publication.</p>
-
-<p>For the Rails scenario, start narrow:</p>
-
-<blockquote>
-  <p>Inspect the worker, relevant models, migrations and specs. Do not edit files or run deployment commands. Identify the business idempotency key, possible duplicate side effects and unverified assumptions. Return a proposed change and tests for human review.</p>
-</blockquote>
-
-<p>Once the inquiry is reviewed, a separate, explicitly authorized step may produce a diff. A test runner’s exit code is one observation, not evidence that <em>every relevant</em> case was covered.</p>
-
-<blockquote>
-  <p><strong>🧰 Try this — permission boundary</strong></p>
-
-  <p><strong>Read:</strong> inspect jobs, migrations, specs and logs. <strong>Propose:</strong> report hypotheses and a reviewable plan. <strong>Write:</strong> only after approval. <strong>Release:</strong> a distinct human-authorized decision. The boundaries are examples to adapt to your actual environment.</p>
-</blockquote>
-
-<p><strong>Try this:</strong> Design one read-only task, one write-capable task and a separate human release gate. Which tool calls would be refused in each state?</p>
-
-<p><strong>Checkpoint:</strong> A tool call completed successfully. Which additional checks would establish whether the action was appropriate and the output reliable?</p>
-
-<h2 id="chapter-4">4. Evidence, Verification and Engineering Risk</h2>
-<p><em>The tests passed. What exactly do we know?</em></p>
-
-<p>Rails transactions can make a group of <strong>database</strong> operations atomic within the transaction’s scope. They cannot reverse an already delivered HTTP request or other external effect simply because the database rolls back. See the <a href="https://api.rubyonrails.org/classes/ActiveRecord/Transactions/ClassMethods.html">Active Record transaction documentation</a>.</p>
-
-<p>Consider a proposed remedy: define a stable business idempotency key and enforce its uniqueness at the authoritative persistence boundary. Review how an external payment call, a database commit and the Sidekiq acknowledgment interact. An outbox-style design might help a particular integration, but it should be presented as a <strong>candidate architecture</strong>, not a solution established by this article.</p>
-
-<blockquote>
-  <p><strong>🔎 Claim ≠ Evidence ≠ Understanding</strong></p>
-
-  <p><strong>Claim:</strong> “Retries cannot duplicate the business effect.”<br />
-<strong>Evidence required:</strong> database guarantees plus executed failure-seeking tests in the relevant environment.<br />
-<strong>Unknown:</strong> external service semantics, crash windows, concurrency assumptions.<br />
-<strong>Understanding:</strong> the provisional interpretation that can be revised when observations disagree.</p>
-</blockquote>
-
-<p>A useful evidence ledger distinguishes:</p>
-
-<table>
-  <thead>
-    <tr>
-      <th>Claim</th>
-      <th>Possible evidence</th>
-      <th>Still unknown</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td>Two simultaneous jobs cannot create duplicate ledger entries</td>
-      <td>A verified database constraint and a successfully executed concurrent test</td>
-      <td>Real transaction isolation, production schema and external effects</td>
-    </tr>
-    <tr>
-      <td>Failed work can be retried safely</td>
-      <td>Executed retry and recovery scenarios</td>
-      <td>Every crash window and downstream response</td>
-    </tr>
-    <tr>
-      <td>The change is safe to release</td>
-      <td>Reviewed PR, CI results and rollout plan</td>
-      <td>Real production behavior after deployment</td>
-    </tr>
-  </tbody>
-</table>
-
-<p>No tests have been executed for this illustrative case in this manuscript. Any future RSpec snippet should be run in a reproducible fixture and accompanied by the actual versions, commands and results.</p>
-
-<p><strong>Try this:</strong> Specify a test that starts two workers with the same event key. What should be asserted about database records <em>and</em> actual business effects? Which assertion would fail if the implementation used check-then-create without atomic protection?</p>
-
-<p><strong>Checkpoint:</strong> Identify one verified observation, one claim it supports and one risk that still requires investigation.</p>
-
-<h2 id="chapter-5">5. Evolving Existing Software Through Integrated Workflows</h2>
-<p><em>What changes when AI joins the engineering workflow?</em></p>
-
-<p>Nothing about the Rails product itself needs to become “an AI application” for its engineering workflow to incorporate useful AI capabilities. The consequential change is the engineer’s role in <em>directing the workflow</em>: from mainly implementing a requested change by hand toward shaping the intent, orchestrating authorized capabilities, testing their results, and integrating what has been learned. The engineer may still write the critical code or reject automation altogether.</p>
-
-<p>A practical environment might combine IDE or ChatGPT-based inquiry, GitHub repository and PR workflows, project instructions and Skills for conventions, MCP-connected tools for scoped system access, Hooks where supported for checks, SDKs for specialized orchestration, and CI/CD for reproducible verification. These elements are not inherently trusted or universally compatible. Permissions and evidence are separate from tool connectivity; each configuration must be reviewed in its real environment.</p>
-
-<p>For the hypothetical payment-retry problem, a disciplined flow could connect:</p>
-
-<ol>
-  <li><strong>Intent:</strong> report the duplicate-effect risk and acceptance criteria.</li>
-  <li><strong>Inquiry:</strong> inspect repository state and relevant evidence with read-only tools.</li>
-  <li><strong>Plan:</strong> propose one bounded design change, negative tests and failure handling.</li>
-  <li><strong>Implementation:</strong> create a reviewable diff under approved permissions.</li>
-  <li><strong>Verification:</strong> run appropriate tests, review CI findings and record unknowns.</li>
-  <li><strong>Human decision:</strong> approve or reject the PR and a controlled release.</li>
-  <li><strong>Feedback:</strong> observe retry rates and unexpected effects, then revise the understanding.</li>
-</ol>
-
-<p>This sequence is a <strong>proposed workflow</strong>, not a report of a completed deployment. The actions may form loops; a failed test or unexpected production observation should return the investigation to an earlier decision. <a href="https://airc.nist.gov/airmf-resources/airmf/5-sec-core/">NIST’s AI Risk Management Framework</a> offers relevant Govern, Map, Measure and Manage perspectives, but it does not mandate the workflow above.</p>
-
-<p><strong>Proposed interaction sequence — not an executed deployment</strong></p>
-
-<figure class="mermaid-static">
-  <img src="/assets/generated/mermaid/c360eb5157e6f8003b79.svg" alt="Mermaid diagram" loading="lazy" decoding="async" />
-</figure>
-
-<p><em>The sequence shows intended authority and evidence handoffs. It does not assert that any agent, CI job, or release ran for the hypothetical payment example.</em></p>
-
-<figure>
-  <img src="/assets/images/posts/the-ai-native-engineering-journey/05-evolving-existing-software.webp" alt="Conceptual evolution of an existing codebase through inquiry, agent-assisted proposals, CI, human review and feedback." loading="lazy" style="width:100%;height:auto;" />
-  <figcaption>A proposed evolution workflow for an existing codebase, not evidence of an executed deployment.</figcaption>
-</figure>
-
-<p>An agent could prepare the investigation and propose tests; CI could execute predetermined checks; the engineer still owns the decision about coverage, business impact and release authority. Integrating tools does not eliminate system boundaries or responsibility.</p>
-
-<p><strong>Try this:</strong> Sketch the developer–agent–repository–CI–reviewer sequence. Mark where read-only access becomes write access, where evidence is produced, and where a human must approve a consequential change.</p>
-
-<p><strong>Checkpoint:</strong> Which parts of this workflow are automated actions, and which are engineering judgments that cannot be inferred from an agent’s self-report?</p>
-
-<h2 id="chapter-6">6. AI-Native Products Versus AI-Native Engineering</h2>
-<p><em>Are we building an AI-Native product, or practicing AI-Native engineering?</em></p>
-
-<p>It helps to ask two independent questions:</p>
-
-<table>
-  <thead>
-    <tr>
-      <th>Question</th>
-      <th>Example</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td>**What are we building?**</td>
-      <td>An application where model-backed reasoning is a core product capability</td>
-    </tr>
-    <tr>
-      <td>**How are we building and evolving it?**</td>
-      <td>A conventional Rails service maintained through integrated, reviewable AI-assisted workflows</td>
-    </tr>
-  </tbody>
-</table>
-
-<p><strong>Two-axis thought experiment</strong></p>
-
-<table>
-  <thead>
-    <tr>
-      <th> </th>
-      <th>Conventional engineering workflow</th>
-      <th>AI-integrated engineering workflow</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td>**Non-AI product**</td>
-      <td>Rails service developed conventionally</td>
-      <td>Rails service evolved with bounded agents, tests and review</td>
-    </tr>
-    <tr>
-      <td>**Model-powered product**</td>
-      <td>LLM feature built with ordinary development processes</td>
-      <td>LLM feature built with integrated and governed agentic workflows</td>
-    </tr>
-  </tbody>
-</table>
-
-<p><em>This matrix is an editorial distinction, not a maturity ranking or a standardized taxonomy.</em></p>
-
-<p>These dimensions can intersect, but neither implies the other. A product may rely on an LLM while its development process remains conventional. A deterministic application may be built through agent-supported workflows without adopting any model in production.</p>
-
-<p><strong>AI-Native Engineering</strong> is our working editorial framing for a process that connects human intent, system context, bounded agentic work, verification, operational feedback and revisable understanding throughout software’s evolution. Public usage varies; it is <strong>not</strong> a single industry-wide standard or a badge awarded once an agent can run commands.</p>
-
-<p>Nor does every problem benefit from an LLM. An explicit idempotency invariant is generally a deterministic engineering problem. Contrast it with ambiguous natural-language support-ticket classification: a probabilistic model might be useful there, but only after comparison with simpler baselines, error evaluation, human escalation and an operating plan. This second case is a thought experiment, not a measured result.</p>
-
-<p><strong>Try this:</strong> Classify these two axes for your team’s most recent feature. Which parts need intelligence, and which need straightforward, testable behavior?</p>
-
-<p><strong>Checkpoint:</strong> Can you explain why AI-enabled development does not automatically turn the resulting software into an AI-Native product?</p>
-
-<h2 id="transfer">Transfer — What would you do differently on Monday?</h2>
-
-<p>Choose one existing repository and a low-risk change. Write down its Use Case, desired outcome, known constraints, unknowns and source-of-truth files. Delegate only read-only inquiry first. Request a proposed diff and targeted tests. Record the evidence, note what remains unverified, and keep normal human review and deployment permissions.</p>
-
-<p>Do this for a traditional software feature before choosing more complex multi-agent arrangements. The goal is not to install the largest toolkit: it is to make one engineering decision more informed and one change more verifiable.</p>
-
-<h2 id="conclusion">Conclusion — Understanding in action</h2>
-
-<p>AI-Native Engineering, as framed here, is a change in the <strong>operating model of engineering</strong>, not merely a faster code-generation technique or a property of an AI-powered product. Intent defines what matters; inquiry and context establish what is understood and unknown; appropriately bounded tools and agents help carry out work; tests, reviews, and operational observations provide evidence; and the resulting understanding remains revisable.</p>
-
-<p>The engineer increasingly acts as an <strong>orchestrator of engineering processes</strong>—connecting IDEs, ChatGPT, GitHub, Skills, Hooks, MCP, SDKs, and CI/CD where suitable—without surrendering direct coding skills, release authority, or accountability. Success means more than an agent completing a task: it means knowing why the change is warranted, what the evidence actually supports, what remains uncertain, and who is responsible for the next decision.</p>
-
-<p>The approach applies both to new model-powered products and to established deterministic software, including systems already in production. <strong>The essential movement is from isolated prompts and implementations toward continuously informed, governed, and verifiable software evolution.</strong></p>
-
-<p><strong>Next practical article (proposed):</strong> <em>Building an AI-Native Engineering Environment with GitHub Copilot — From an Existing Rails Repository to Integrated Agentic Workflows.</em> That practical tutorial can cover IDE setup, Instructions, Skills, MCP, permissions, PR/CI and release gates with executable examples. This article intentionally establishes the conceptual model first.</p>
-
-<h2 id="related-reading">Related reading</h2>
-
-<p>For a separate, symbolic exploration of the developer’s changing relationship with AI and evolving understanding, see <a href="/software-engineering/ai-native/2026/10/08/the-developers-ai-journey.html"><em>The Developer’s AI Journey: From Prompts to AI-Native Engineering</em></a>.</p>
-
-<h2 id="references">References and status</h2>
-
-<ul>
-  <li><a href="https://github.com/sidekiq/sidekiq/wiki/Best-Practices">Sidekiq — Best Practices</a></li>
-  <li><a href="https://api.rubyonrails.org/classes/ActiveRecord/Transactions/ClassMethods.html">Ruby on Rails — Active Record Transactions</a></li>
-  <li><a href="https://metr.org/blog/2025-07-10-early-2025-ai-experienced-os-dev-study/">METR — Early-2025 AI and experienced open-source developers</a></li>
-  <li><a href="https://dora.dev/research/2025/dora-report/">DORA — 2025 State of AI-assisted Software Development</a></li>
-  <li><a href="https://modelcontextprotocol.io/specification/2026-07-28">Model Context Protocol — specification (2026-07-28)</a></li>
-  <li><a href="https://docs.github.com/en/copilot/how-tos/copilot-in-your-ide/use-copilot-agents/use-agent-mode">GitHub Docs — Copilot agent mode</a></li>
-  <li><a href="https://airc.nist.gov/airmf-resources/airmf/5-sec-core/">NIST — AI Risk Management Framework Core</a></li>
-</ul>
-
-<p><strong>Editorial verification still pending:</strong> precise statistics if added, host-specific GitHub Copilot support, independent Sidekiq/RSpec test execution, claim-level reference review, Jekyll assembly and image QA. No claim in this manuscript should be mistaken for an executed lab result.</p>]]></content><author><name></name></author><category term="software-engineering" /><category term="ai-native" /><category term="ai-native" /><category term="agentic-workflows" /><category term="rails" /><category term="sidekiq" /><category term="evidence" /><category term="governance" /><summary type="html"><![CDATA[A practical engineering perspective on understanding, bounded agents, evidence, and evolving existing software responsibly.]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="https://enogrob.github.io/assets/images/posts/the-ai-native-engineering-journey/cover.webp" /><media:content medium="image" url="https://enogrob.github.io/assets/images/posts/the-ai-native-engineering-journey/cover.webp" xmlns:media="http://search.yahoo.com/mrss/" /></entry></feed>
+<script src="/assets/js/rich-visual.js" defer=""></script>]]></content><author><name></name></author><category term="philosophy" /><category term="ai-native" /><category term="visual-learning" /><category term="ai" /><category term="agents" /><category term="symbolism" /><category term="numbers" /><category term="geometry" /><category term="inquiry" /><category term="krishnamurti" /><category term="david-bohm" /><category term="hermetism" /><category term="tarot" /><summary type="html"><![CDATA[From patterns in nature to ideas and creations: a friendly journey through number, geometry, human inquiry, and ten responsibilities for AI.]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="https://enogrob.github.io/assets/images/posts/ai-a-universe-in-ten-movements/cover.webp" /><media:content medium="image" url="https://enogrob.github.io/assets/images/posts/ai-a-universe-in-ten-movements/cover.webp" xmlns:media="http://search.yahoo.com/mrss/" /></entry></feed>
