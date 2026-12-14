@@ -1,22 +1,100 @@
-<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="4.3.4">Jekyll</generator><link href="https://enogrob.github.io/feed.xml" rel="self" type="application/atom+xml" /><link href="https://enogrob.github.io/" rel="alternate" type="text/html" /><updated>2026-12-14T11:16:06+00:00</updated><id>https://enogrob.github.io/feed.xml</id><title type="html">enogrob - Roberto Nogueira’s blog</title><subtitle>Software/Telecommunications Engineer</subtitle><entry><title type="html">Attention Is All You Need</title><link href="https://enogrob.github.io/ai-native/software-engineering/philosophy/2026/12/14/attention-is-all-you-need-ai-got-the-message-did-we.html" rel="alternate" type="text/html" title="Attention Is All You Need" /><published>2026-12-14T00:00:00+00:00</published><updated>2026-12-14T00:00:00+00:00</updated><id>https://enogrob.github.io/ai-native/software-engineering/philosophy/2026/12/14/attention-is-all-you-need-ai-got-the-message-did-we</id><content type="html" xml:base="https://enogrob.github.io/ai-native/software-engineering/philosophy/2026/12/14/attention-is-all-you-need-ai-got-the-message-did-we.html"><![CDATA[<figure class="post-figure">
+<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="4.3.4">Jekyll</generator><link href="https://enogrob.github.io/feed.xml" rel="self" type="application/atom+xml" /><link href="https://enogrob.github.io/" rel="alternate" type="text/html" /><updated>2026-12-14T11:58:25+00:00</updated><id>https://enogrob.github.io/feed.xml</id><title type="html">enogrob - Roberto Nogueira’s blog</title><subtitle>Software/Telecommunications Engineer</subtitle><entry><title type="html">Attention Is All You Need</title><link href="https://enogrob.github.io/ai-native/software-engineering/philosophy/2026/12/14/attention-is-all-you-need-ai-got-the-message-did-we.html" rel="alternate" type="text/html" title="Attention Is All You Need" /><published>2026-12-14T00:00:00+00:00</published><updated>2026-12-14T00:00:00+00:00</updated><id>https://enogrob.github.io/ai-native/software-engineering/philosophy/2026/12/14/attention-is-all-you-need-ai-got-the-message-did-we</id><content type="html" xml:base="https://enogrob.github.io/ai-native/software-engineering/philosophy/2026/12/14/attention-is-all-you-need-ai-got-the-message-did-we.html"><![CDATA[<figure class="post-figure">
   <img src="/assets/images/posts/attention-is-all-you-need-ai-got-the-message-did-we/01-cover.webp" alt="A luminous network connects a sunlit stone window to a digital portrait of Michio Kushi" loading="eager" style="width:100%;height:auto;" />
 </figure>
 
-<p>Imagine inheriting a temple. You know the dimensions of every stone. You can reproduce the building down to the last millimeter. There is just one thing nobody can tell you.</p>
+<p>What if the pyramids were the last page of a book?</p>
+
+<p>Imagine finding that page centuries later. You can read a few lines. You recognize some of the names. The paper is older than anything else in your library, so you place it at the beginning of your history.</p>
+
+<p>What would lead you to suspect that you were reading the end?</p>
+
+<h2 id="the-last-page">The last page</h2>
+
+<p>Michio Kushi opens with a challenge to the way we tell the story of civilization. We start with a few simple tools, pass through agriculture and the great cities of antiquity, and arrive, rather conveniently, at ourselves. Draw a line through those points and it seems to rise all the way to the present.</p>
+
+<p>Kushi looks at the precision of the Great Pyramid and wonders how many attempts preceded it. Where, he asks, was the school in which the builders learned their craft?</p>
+
+<p>I know that rising line well. I draw it every time I tell the story of computing. Punched cards, terminals, personal computers, the internet, artificial intelligence. Each generation can do something the previous one could barely imagine.</p>
+
+<p>Ask me what each generation stopped doing and I have to think a little longer.</p>
+
+<p>Kushi draws a spiral. He starts close to home, with the expansion and contraction of a breath. He follows the tide out and back, watches the moon wax and wane, then asks why human affairs should be exempt from the rhythms we see everywhere else.</p>
+
+<p>The image I keep coming back to is a tree in winter. The leaves that caught last summer’s sunlight are gone. In Kushi’s telling, the roots remember.</p>
+
+<p><strong>Where does a civilization keep its memory?</strong></p>
+
+<h2 id="what-survives-the-teacher">What survives the teacher</h2>
+
+<p>A craftsperson knows why a temple window faces a particular direction. An apprentice learns by standing beside the teacher, looking through the same opening at the same time of year.</p>
+
+<p>Then a war takes the apprentice.</p>
+
+<p>A thousand years later, the wall is still standing. We can measure the opening more precisely than either of them could. We may even have the means to reproduce the entire building. Yet we have to ask a question that either of them could have answered in a moment.</p>
 
 <p><em>Why is the window there?</em></p>
 
-<p>The craftsperson who built the window explained its purpose to just one apprentice. Break that link and the building can outlive the last person who understood it.</p>
+<p>Kushi brings the distance between those generations down to the length of a family conversation. Think of something your grandmother knew how to do. Could you teach it to someone tomorrow?</p>
 
-<p>As a software engineer, I know this building. I’ve walked through it many times.</p>
+<p>I find that question more unsettling than the prospect of a lost civilization. I can see how little time it takes.</p>
 
-<p>We call it a legacy system.</p>
+<h2 id="where-would-you-look-for-the-beginning">Where would you look for the beginning?</h2>
 
-<h2 id="the-technology-we-lost">The technology we lost</h2>
+<p>The story now travels by water. Kushi moves from Noah to the flood stories of Mesopotamia and India, then to Plato’s Atlantis. What catches his attention is the burden carried by the survivors. Along with their lives, they have to save enough knowledge to begin again.</p>
 
-<p>Near the end of the <a href="https://www.youtube.com/watch?v=wjCRS1sXb_o&amp;t=854s">recording</a>, the narrator asks us to imagine people observing the sky night after night, watching plants grow and noticing changes in their own bodies. Someone notices a pattern. Someone else learns where to look. The observation continues beyond a single lifetime.</p>
+<p>Then he asks a question about geography. If people had settled near river mouths and the coast, and the sea had risen as the ice retreated, where would we look for traces of their lives today?</p>
 
-<p>Then comes a line I had to play again.</p>
+<p>I like the way this question turns the map around. The coastline we use to orient ourselves might be the very thing that leads us away from the places we’re looking for.</p>
+
+<p>In Japan, Kushi listens to stories told about unusually regular mountains. Village elders speak of people shaping the slopes, gathering on the heights and watching the sky. A flat stone facing the summer sunrise becomes an invitation to look again. Perhaps, he muses, the first pyramid was a mountain with a little help from human hands.</p>
+
+<p>A familiar shape can suggest a question. Establishing who shaped a hillside, or whether anyone did, takes evidence of a different kind. The same is true of the flood stories. Their resemblance alone cannot establish a common origin.</p>
+
+<h2 id="twenty-nights-with-a-spiral">Twenty nights with a spiral</h2>
+
+<p>The most curious story in the talk begins with a complaint about scientific equipment.</p>
+
+<p>In the mountains near Kobe, shortly after the war, an engineer named Narasaki is taking electrical measurements. An old man comes to his hut and asks him to stop. His instruments, the visitor says, are disturbing the animals.</p>
+
+<p>In Kushi’s telling, the visitor eventually shows the engineer a set of scrolls his family has guarded for generations. There are circles, lines and small marks arranged in spirals winding toward the center. For twenty nights Narasaki copies them. Then the visitor disappears.</p>
+
+<p>Twenty nights to copy the signs. The rest of a lifetime trying to read them.</p>
+
+<p>The writings are known as <em>Katakamuna</em>. Narasaki interpreted them as eighty songs describing how a visible world emerges from an invisible source. Two movements, one outward and one inward, turn around each other. From their interplay come the spirals of creation, from the stars to the human body.</p>
+
+<p>Kushi recognizes the language of his own teaching here. Yin and yang. Expansion and contraction. The breath with which he began has grown to the scale of the cosmos.</p>
+
+<p>He also acknowledges doubts about the origin of the writings and Narasaki’s interpretation. I find the distinction important. A spiral carved into stone in Ireland and another drawn in Japan might tell us something about what human beings notice in nature. They cannot, on their own, tell us that the people who made them shared a cosmology.</p>
+
+<h2 id="try-reading-this-aloud">Try reading this aloud</h2>
+
+<p>Open your mouth and let out a long <em>ah</em>. Now bring your lips together and let the sound become a hum.</p>
+
+<p>The movement that took us from the tides to the stars is suddenly right here, in the space of a single breath.</p>
+
+<p>Kushi hears that passage from openness to closure in the chanting of <em>Om</em>. He asks us to consider language as music. You can hear a prayer in a language you have never learned and feel yourself grow quiet before you understand a single word.</p>
+
+<p>A transcript can preserve the syllables. How much of the experience would survive if I gave you only the text?</p>
+
+<p>From sound, Kushi returns to stone. At Stonehenge, among the rows of stones at Carnac, and at the stone circles of northern Japan, he asks why anyone would go to such trouble. If all you needed was a calendar, he jokes, a few sticks would do.</p>
+
+<p>His own image is of acupuncture for the Earth. He imagines a standing stone as a needle connecting earth and sky, a circle as a gathering place for prayer and dreams. He readily concedes that he cannot demonstrate this idea in a laboratory. What he asks of the listener is much simpler. Spend five quiet minutes in such a place.</p>
+
+<p>Then he lets centuries pass. A community disperses. Stones end up in houses, churches and fences. An explanation becomes a folk tale. The tale becomes a joke. The joke falls out of use.</p>
+
+<p>One day a scholar arrives, measures everything and writes down two words.</p>
+
+<p><em>Function unknown.</em></p>
+
+<h2 id="the-lost-technology">The lost technology</h2>
+
+<p>There is a moment <a href="https://www.youtube.com/watch?v=wjCRS1sXb_o&amp;t=829s">late in the talk</a> when Kushi turns on the very temptation his story has created. Once we admit that we have lost part of the past, we are free to put almost anything in the gap. Giants. Visitors from other planets. Powers beyond our comprehension.</p>
+
+<p>What an extraordinary way to underestimate our ancestors.</p>
+
+<p>Give ordinary people the same sky every night of their lives. Let them watch where a plant thrives, how the body responds to the seasons, where the sun first appears behind a ridge. Let each generation show the next what it has learned and where it is still puzzled.</p>
+
+<p>Then, at <a href="https://www.youtube.com/watch?v=wjCRS1sXb_o&amp;t=871s">14:31</a>, the whole argument comes down to a word.</p>
 
 <blockquote>
   <p>Essa é a verdadeira tecnologia perdida. A atenção.</p>
@@ -24,141 +102,91 @@
   <p><em>That is the real lost technology. Attention.</em></p>
 </blockquote>
 
-<p>I take the story as a thought experiment. We can leave the recording’s speculations about ancient civilizations open and still try something it suggests. Visit an old place. Give it five minutes before taking a photograph.</p>
+<p>That phrase brings me back to a paper on machine translation.</p>
 
-<p>Five minutes sounds like very little time until you stand there with the phone in your hand.</p>
+<h2 id="ai-got-the-message">AI got the message</h2>
 
-<p>What would you do with those minutes? Would you look at the window? Would you notice where the light falls? How long before you reached for an explanation?</p>
+<p>In 2014, <a href="https://arxiv.org/abs/1409.0473">Bahdanau, Cho and Bengio</a> addressed a difficulty in translation. An encoder had to compress a whole sentence into a single fixed-length representation. Imagine translating a long paragraph from memory after somebody has taken the page away.</p>
 
-<p>In 2017, a group of researchers gave a paper a title that now sounds like a reply to the recording.</p>
+<p>Their model could consult different parts of the source as it produced each word. In a sense, the translator got the page back.</p>
 
-<p><a href="https://arxiv.org/abs/1706.03762"><em>Attention Is All You Need</em></a>.</p>
+<p>In 2017, Vaswani and his colleagues published <a href="https://arxiv.org/abs/1706.03762"><em>Attention Is All You Need</em></a>. They made attention central to a new architecture, the Transformer. In self-attention, each position in a sequence can draw on information from other available positions, weighting their contributions according to the context. The design also let researchers perform much more of the work in parallel during training.</p>
 
-<h2 id="what-made-the-difference-in-ai">What made the difference in AI?</h2>
+<p>The title still makes me smile. Read it alongside a story about ancient stones and it sounds like an answer.</p>
 
-<p>Imagine translating a long sentence. As you choose each new word, it helps to look back at different parts of the original. A name near the beginning may suddenly matter again near the end.</p>
+<p>Of course, the people who got the message were researchers. They identified a constraint, tested an idea and changed the architecture. Their success tells us what a particular computation can accomplish. The question of what happens when a human being pays attention remains wide open.</p>
 
-<p>In 2014, <a href="https://arxiv.org/abs/1409.0473">Bahdanau, Cho and Bengio</a> proposed a way for a translation model to do something like that. The model could draw on different parts of the source sentence as it generated each word. This relieved the pressure to compress the entire sentence into a single fixed-length vector.</p>
+<h2 id="did-we">Did we?</h2>
 
-<p>Three years later, Vaswani and his colleagues took the idea further. They built the Transformer around attention, dispensing with the recurrent and convolutional layers that had been common in sequence models. This allowed much more of the work during training to happen in parallel.</p>
-
-<p>Consider these two sentences.</p>
-
-<blockquote>
-  <p>The stone wouldn’t fit through the window because <strong>it</strong> was so small.</p>
-
-  <p>The stone wouldn’t fit through the window because <strong>it</strong> was so large.</p>
-</blockquote>
-
-<p>Change one word and the likely meaning of <em>it</em> shifts from the window to the stone.</p>
-
-<p>In self-attention, each token produces a query, a key and a value. The model compares a query with the keys available to it. The resulting scores determine how much each value contributes to a weighted sum. Across multiple heads and layers, the model can build representations sensitive to relationships like the ones in those sentences.</p>
-
-<p>That example illustrates the problem. To know how a particular model resolved the pronoun, we’d have to investigate the model itself.</p>
-
-<p>So when I say <strong>AI got the message</strong>, I’m taking a little poetic license. Human researchers saw the promise of a mathematical operation and reorganized an architecture around it.</p>
-
-<p>What interests me is how willing we were to reconsider the architecture.</p>
-
-<p>Have we shown the same willingness to reconsider the way we listen?</p>
-
-<h2 id="the-answer-i-am-already-preparing">The answer I am already preparing</h2>
-
-<p>In <a href="https://kfoundation.org/transcript/public-talk-5-paris-14-september-1961/">Paris in 1961</a>, Jiddu Krishnamurti drew a distinction that complicates the comparison.</p>
+<p>In <a href="https://kfoundation.org/transcript/public-talk-5-paris-14-september-1961/">Paris in 1961</a>, Jiddu Krishnamurti put it this way.</p>
 
 <blockquote>
   <p>Concentration is exclusion, narrowing down, cutting out, whereas attention takes everything in.</p>
 </blockquote>
 
-<p>Try observing what happens the next time somebody tells you that a decision you made was wrong.</p>
+<p>Imagine the apprentice returning to the window one morning. The teacher has explained exactly where to look. The apprentice concentrates on the mark in the stone and waits for the light to reach it.</p>
 
-<p>You may remember the deadline. You may recall who approved the decision. You may even catch yourself composing a particularly good reply while the other person is still speaking.</p>
+<p>What else is happening in that room?</p>
 
-<p>At what point did you stop listening?</p>
+<p>There is the sound of a bird outside. There is the teacher’s impatience. There is the apprentice’s desire to see precisely what the teacher has promised. Can the apprentice be aware of all of that, including the desire to please?</p>
 
-<p>And if you notice the impulse to defend yourself, can you listen to the other person and be aware of that impulse at the same time?</p>
+<p>Now the two inquiries meet. Kushi asks how one generation can pass on what it has seen. Krishnamurti asks whether what we have been taught can interfere with seeing for ourselves.</p>
 
-<p>This is where the analogy with a Transformer reaches its limit. A mathematical account of how a model weights information tells us nothing by itself about the experience of hearing criticism or becoming aware of our own defensiveness.</p>
+<p><strong>How do you teach someone where to look while leaving them free to see something you missed?</strong></p>
 
-<p>There’s a tension here even between the two human accounts of attention. The craftsperson wants the apprentice to remember what generations have learned. Krishnamurti invites us to see how easily what we already know can interfere with what we see.</p>
+<h2 id="the-season-we-are-in">The season we are in</h2>
 
-<p>I want an apprentice who knows where the sunlight fell last year. I also want one who will notice if, this year, it falls somewhere else.</p>
+<p>I think about that question whenever I ask an AI assistant to explain an unfamiliar codebase. In minutes I can have a map of the services, a diagram of the data flow and a plausible explanation for every unusual decision. I may be looking at the finest survey ever made of the temple.</p>
 
-<h2 id="the-window-in-the-code">The window in the code</h2>
+<p>Then I speak to someone who was there.</p>
 
-<p>Consider a fictional payroll system. A developer finds a condition buried in an old Rails application.</p>
+<p>“We added that check because one Friday the bank accepted the payroll file and the acknowledgment never came back.”</p>
 
-<div class="language-ruby highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="k">return</span> <span class="k">if</span> <span class="n">payment</span><span class="p">.</span><span class="nf">submitted?</span>
-</code></pre></div></div>
+<p>Suddenly I know what to investigate. Can a retry pay somebody twice? I can ask the assistant to trace that path, help me reproduce the failure and preserve what we learn in a test. The conversation changes the work I give the machine.</p>
 
-<p>A new integration promises to reject duplicate requests. An AI assistant identifies the guard as redundant. The tests pass without it. The pull request is ready.</p>
+<p>In <a href="/ai-native/software-engineering/philosophy/2026/12/12/when-understanding-becomes-a-computational-objective.html">When Understanding Becomes a Computational Objective</a>, I asked how software might preserve an unresolved question. Kushi leaves me wondering what happens to the people who know enough to ask it.</p>
 
-<p>Then someone from payroll says, “Sometimes the bank accepts the file and we never get the acknowledgment.”</p>
+<p>In his account of the rise and decline of civilizations, prosperity brings a peculiar danger. People grow comfortable. Their food changes. They lose touch with the land that feeds them. Eventually they come to believe they own the very processes on which their lives depend.</p>
 
-<p>Suddenly the word <em>submitted</em> deserves our full attention.</p>
+<p>He brings us back to the sky with a wonderfully uncomfortable observation. We can travel to the moon, yet we struggle to sleep at night.</p>
 
-<p>Does it mean we sent the file? That the bank received it? That the bank confirmed it? Does a retry use the same identifier after a worker restarts?</p>
-
-<p>The developer opens the integration tests. Every example ends with a response from the bank. Nobody has represented the case in which the bank accepts the file and the connection drops before the application receives confirmation.</p>
-
-<p>The most valuable contribution the assistant can make now is to help us reproduce that missing case. We can simulate a lost acknowledgment, restart the worker and check whether the same payroll can be paid twice.</p>
-
-<p>We still don’t know whether the guard should stay. We now know what evidence would help us decide.</p>
-
-<p>In <a href="/ai-native/software-engineering/philosophy/2026/12/12/when-understanding-becomes-a-computational-objective.html">When Understanding Becomes a Computational Objective</a>, I explored what it would mean for software to preserve an unresolved question. This example takes me one step earlier.</p>
-
-<p><strong>How does the question get noticed in the first place?</strong></p>
-
-<p>In my work on Intent-Oriented Programming, I would want to preserve the difference between the instruction <em>remove the redundant guard</em> and the intention <em>make retries safe for every employee</em>. In HOLOFLUX, what interests me is the movement of meaning as a single observation changes our understanding of the whole situation.</p>
-
-<p>The person from payroll gave us that observation. We had to leave enough room in the conversation to hear it.</p>
-
-<h2 id="what-about-humanity">What about humanity?</h2>
-
-<p>It’s tempting to say that humanity missed the message. Yet the people who developed the Transformer are part of humanity. So are the craftsperson, the apprentice and the person who remembers what happens when the bank goes silent.</p>
-
-<p>Perhaps a better question is <em>which kinds of attention do we reward?</em></p>
-
-<p>Imagine measuring the productivity of that engineering team. We could count the minutes it took to generate the patch. We could count the lines removed and the tests that passed.</p>
-
-<p>Where would we record the value of the interruption?</p>
-
-<p>If the conversation prevents a duplicate payroll, the most important event of the day will be something that never happens.</p>
-
-<p>As engineers, we have considerable influence over what happens to other people’s attention. We decide which events interrupt a working day, which uncertainties disappear from a summary and whether a person reviewing a proposed change can see the assumptions behind it.</p>
-
-<p>Those decisions are part of the architecture too.</p>
+<p><em>Which season are we in?</em></p>
 
 <figure class="post-figure">
   <img src="/assets/images/posts/attention-is-all-you-need-ai-got-the-message-did-we/02-conclusion.webp" alt="What do we notice? Observe — Where does the light fall? Question — What are we assuming? Listen — What did someone else notice?" loading="lazy" style="width:100%;height:auto;" />
 </figure>
 
-<h2 id="five-minutes-at-the-window">Five minutes at the window</h2>
+<h2 id="five-minutes">Five minutes</h2>
 
-<p>Let’s go back to the temple.</p>
+<p>Earlier in the talk, Kushi offers a small experiment. The next time you visit an ancient place, wait five minutes before taking a photograph. Stand there quietly.</p>
 
-<p>Suppose we put the phone away. For a while, nothing happens. Then a narrow band of sunlight moves across the sill and touches a small mark in the stone.</p>
+<p>Let’s try it at the window.</p>
 
-<p>It would be easy to announce that we’ve discovered an ancient calendar. The narrator of the recording warns us about this very temptation to fill a gap in our knowledge with a story.</p>
+<p>A patch of sunlight moves across the sill. It touches a mark in the stone. Already I have a theory about an ancient calendar. Already I’m reaching for my phone to find someone who agrees.</p>
 
-<p>So we write down the time. We sketch the mark. We come back tomorrow.</p>
+<p>For once, I let the theory wait.</p>
 
-<p>And perhaps we bring someone who sees something we missed.</p>
+<p>Tomorrow I might come back at the same hour. I might bring someone along. I’m curious what they’ll see if I say nothing about the mark.</p>
+
+<p>At the end of the talk, Kushi returns to the stones. The people who placed them are gone. Even their names have disappeared. The stones can wait a little longer for somebody to understand them again.</p>
+
+<p>And then the spiral turns once more. Perhaps the civilization we have been looking for behind us is still ahead of us.</p>
 
 <p>We took attention seriously enough to change the architecture of our machines.</p>
 
-<p><strong>What are we willing to change in the way we live and work so that we can give one another our full attention?</strong></p>
+<p><strong>What would change in the way we live together if we took our own attention just as seriously?</strong></p>
 
 <hr />
 
 <h3 id="sources-and-listening-notes">Sources and listening notes</h3>
 
 <ul>
-  <li><a href="https://www.youtube.com/watch?v=wjCRS1sXb_o"><em>A Civilização Perdida que a História Esqueceu</em></a>, a Portuguese dubbed reconstruction attributed to Michio Kushi and labeled 1983. The window appears at <a href="https://www.youtube.com/watch?v=wjCRS1sXb_o&amp;t=185s">03:05</a>, the invitation to stand quietly at <a href="https://www.youtube.com/watch?v=wjCRS1sXb_o&amp;t=753s">12:33</a>, and the warning about speculation at <a href="https://www.youtube.com/watch?v=wjCRS1sXb_o&amp;t=829s">13:49</a>. The quotation and my translation follow the reconstruction. I haven’t verified the wording against an original 1983 recording.</li>
+  <li><a href="https://www.youtube.com/watch?v=wjCRS1sXb_o"><em>A Civilização Perdida que a História Esqueceu</em></a>, a Portuguese dubbed reconstruction attributed to Michio Kushi and labeled 1983. The English rendering of the passage on attention follows the Portuguese audio. The original wording and date remain unverified.</li>
+  <li>Listening guide — <a href="https://www.youtube.com/watch?v=wjCRS1sXb_o&amp;t=27s">The missing pages</a> · <a href="https://www.youtube.com/watch?v=wjCRS1sXb_o&amp;t=185s">The temple</a> · <a href="https://www.youtube.com/watch?v=wjCRS1sXb_o&amp;t=243s">Flood stories</a> · <a href="https://www.youtube.com/watch?v=wjCRS1sXb_o&amp;t=420s">Katakamuna</a> · <a href="https://www.youtube.com/watch?v=wjCRS1sXb_o&amp;t=594s">Sound</a> · <a href="https://www.youtube.com/watch?v=wjCRS1sXb_o&amp;t=671s">Standing stones</a> · <a href="https://www.youtube.com/watch?v=wjCRS1sXb_o&amp;t=854s">Attention</a> · <a href="https://www.youtube.com/watch?v=wjCRS1sXb_o&amp;t=950s">The return</a>.</li>
   <li>Jiddu Krishnamurti, <a href="https://kfoundation.org/transcript/public-talk-5-paris-14-september-1961/">Fifth Public Talk, Paris, 14 September 1961</a>.</li>
   <li>Dzmitry Bahdanau, Kyunghyun Cho and Yoshua Bengio, <a href="https://arxiv.org/abs/1409.0473"><em>Neural Machine Translation by Jointly Learning to Align and Translate</em></a>, 2014.</li>
   <li>Ashish Vaswani et al., <a href="https://arxiv.org/abs/1706.03762"><em>Attention Is All You Need</em></a>, 2017.</li>
-</ul>]]></content><author><name></name></author><category term="ai-native" /><category term="software-engineering" /><category term="philosophy" /><category term="attention" /><category term="transformers" /><category term="krishnamurti" /><category term="michio-kushi" /><category term="understanding" /><category term="IOP" /><category term="HOLOFLUX" /><summary type="html"><![CDATA[We made attention central to the Transformer. What would change if we took the same care with the way we listen to one another?]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="https://enogrob.github.io/assets/images/posts/attention-is-all-you-need-ai-got-the-message-did-we/01-cover.webp" /><media:content medium="image" url="https://enogrob.github.io/assets/images/posts/attention-is-all-you-need-ai-got-the-message-did-we/01-cover.webp" xmlns:media="http://search.yahoo.com/mrss/" /></entry><entry><title type="html">What Happens When AI Replaces Experience?</title><link href="https://enogrob.github.io/artificial-intelligence/software-engineering/philosophy/2026/12/12/what-happens-when-ai-replaces-experience.html" rel="alternate" type="text/html" title="What Happens When AI Replaces Experience?" /><published>2026-12-12T00:00:00+00:00</published><updated>2026-12-12T00:00:00+00:00</updated><id>https://enogrob.github.io/artificial-intelligence/software-engineering/philosophy/2026/12/12/what-happens-when-ai-replaces-experience</id><content type="html" xml:base="https://enogrob.github.io/artificial-intelligence/software-engineering/philosophy/2026/12/12/what-happens-when-ai-replaces-experience.html"><![CDATA[<figure class="post-figure" style="margin:1rem 0">
+</ul>]]></content><author><name></name></author><category term="ai-native" /><category term="software-engineering" /><category term="philosophy" /><category term="attention" /><category term="transformers" /><category term="krishnamurti" /><category term="michio-kushi" /><category term="understanding" /><category term="katakamuna" /><category term="civilization" /><summary type="html"><![CDATA[From Michio Kushi’s lost civilization and the spirals of Katakamuna to Krishnamurti and the Transformer, what do we lose when we forget how to look?]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="https://enogrob.github.io/assets/images/posts/attention-is-all-you-need-ai-got-the-message-did-we/01-cover.webp" /><media:content medium="image" url="https://enogrob.github.io/assets/images/posts/attention-is-all-you-need-ai-got-the-message-did-we/01-cover.webp" xmlns:media="http://search.yahoo.com/mrss/" /></entry><entry><title type="html">What Happens When AI Replaces Experience?</title><link href="https://enogrob.github.io/artificial-intelligence/software-engineering/philosophy/2026/12/12/what-happens-when-ai-replaces-experience.html" rel="alternate" type="text/html" title="What Happens When AI Replaces Experience?" /><published>2026-12-12T00:00:00+00:00</published><updated>2026-12-12T00:00:00+00:00</updated><id>https://enogrob.github.io/artificial-intelligence/software-engineering/philosophy/2026/12/12/what-happens-when-ai-replaces-experience</id><content type="html" xml:base="https://enogrob.github.io/artificial-intelligence/software-engineering/philosophy/2026/12/12/what-happens-when-ai-replaces-experience.html"><![CDATA[<figure class="post-figure" style="margin:1rem 0">
 <img style="width:100%;height:auto;display:block" src="/assets/images/posts/what-happens-when-ai-replaces-experience/cover.webp" alt="What Happens When AI Replaces Experience? Michio Kushi and two engineers reviewing a payment." width="1600" height="900" />
 <figcaption>Cover illustration adapted from a photograph of <a href="https://commons.wikimedia.org/wiki/File:Michio_Kushi.jpg">Michio Kushi</a> by KushiInstitute, 2007. <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>.</figcaption>
 </figure>
