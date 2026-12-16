@@ -1,4 +1,242 @@
-<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="4.3.4">Jekyll</generator><link href="https://enogrob.github.io/feed.xml" rel="self" type="application/atom+xml" /><link href="https://enogrob.github.io/" rel="alternate" type="text/html" /><updated>2026-12-14T13:31:43+00:00</updated><id>https://enogrob.github.io/feed.xml</id><title type="html">enogrob - Roberto Nogueira’s blog</title><subtitle>Software/Telecommunications Engineer</subtitle><entry><title type="html">Attention Is All You Need</title><link href="https://enogrob.github.io/ai-native/software-engineering/philosophy/2026/12/14/attention-is-all-you-need-ai-got-the-message-did-we.html" rel="alternate" type="text/html" title="Attention Is All You Need" /><published>2026-12-14T00:00:00+00:00</published><updated>2026-12-14T00:00:00+00:00</updated><id>https://enogrob.github.io/ai-native/software-engineering/philosophy/2026/12/14/attention-is-all-you-need-ai-got-the-message-did-we</id><content type="html" xml:base="https://enogrob.github.io/ai-native/software-engineering/philosophy/2026/12/14/attention-is-all-you-need-ai-got-the-message-did-we.html"><![CDATA[<figure class="post-figure">
+<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="4.3.4">Jekyll</generator><link href="https://enogrob.github.io/feed.xml" rel="self" type="application/atom+xml" /><link href="https://enogrob.github.io/" rel="alternate" type="text/html" /><updated>2026-12-16T03:20:00+00:00</updated><id>https://enogrob.github.io/feed.xml</id><title type="html">enogrob - Roberto Nogueira’s blog</title><subtitle>Software/Telecommunications Engineer</subtitle><entry><title type="html">When AI Finds Its Voice</title><link href="https://enogrob.github.io/ai-native/software-engineering/future-of-work/philosophy/2026/12/16/when-ai-finds-its-voice-the-next-wave-of-automation-and-the-future-of-work.html" rel="alternate" type="text/html" title="When AI Finds Its Voice" /><published>2026-12-16T00:00:00+00:00</published><updated>2026-12-16T00:00:00+00:00</updated><id>https://enogrob.github.io/ai-native/software-engineering/future-of-work/philosophy/2026/12/16/when-ai-finds-its-voice-the-next-wave-of-automation-and-the-future-of-work</id><content type="html" xml:base="https://enogrob.github.io/ai-native/software-engineering/future-of-work/philosophy/2026/12/16/when-ai-finds-its-voice-the-next-wave-of-automation-and-the-future-of-work.html"><![CDATA[<figure class="post-figure">
+  <img src="/assets/images/posts/when-ai-finds-its-voice-the-next-wave-of-automation-and-the-future-of-work/01-cover.webp" alt="A luminous voice waveform connects people, digital workstations and branching paths" loading="eager" style="width:100%;height:auto;" />
+</figure>
+
+<p>When generative AI entered the mainstream, it changed how we write, research, program, and solve problems. People discovered that they could interact with intelligent systems using everyday language.</p>
+
+<p>Now I believe we are approaching another turning point.</p>
+
+<p><strong>What happens when voice becomes the natural interface for delegating work to AI?</strong></p>
+
+<p>I had already been exploring this possibility in my own software engineering workflow. The recent announcement of OpenAI’s Skydive has made the question even more compelling.</p>
+
+<h2 id="contents">Contents</h2>
+
+<ul>
+  <li><a href="#the-first-wave-of-ai">The first wave of AI</a></li>
+  <li><a href="#when-voice-becomes-action">When voice becomes action</a></li>
+  <li><a href="#rethinking-the-software-development-environment">Rethinking the software development environment</a></li>
+  <li><a href="#call-centers-and-the-employment-question">Call centers and the employment question</a></li>
+  <li><a href="#the-economic-consequences">The economic consequences</a></li>
+  <li><a href="#a-personal-perspective">A personal perspective</a></li>
+  <li><a href="#conclusion">Conclusion</a></li>
+  <li><a href="#references">References</a></li>
+</ul>
+
+<h2 id="the-first-wave-of-ai">The first wave of AI</h2>
+
+<p>The mainstream adoption of generative AI made computational intelligence accessible through conversation.</p>
+
+<p>A person could ask for an explanation, generate a document, review code, or analyze information without learning a specialized interface.</p>
+
+<p>Much of that interaction still depended on typing, submitting a request, waiting, and reviewing the response.</p>
+
+<p>Voice introduces a different rhythm of collaboration. We can explain an idea as it develops, interrupt the system, clarify a requirement, and redirect the work while it is happening.</p>
+
+<p>I see this as an important step toward making AI-assisted work accessible to a much broader population.</p>
+
+<h2 id="when-voice-becomes-action">When voice becomes action</h2>
+
+<p>On December 14, OpenAI introduced <strong>Skydive</strong>, an interface for interacting with a computer through speech or text.</p>
+
+<p>According to OpenAI, Skydive can observe the desktop continuously, interact with applications, and begin working while the user is still describing the request. Its initial rollout is limited to eligible plans on macOS. OpenAI also describes ways to interrupt the agent and review certain consequential actions. <a href="https://openai.com/pt-BR/index/meet-skydive/">Read the announcement</a>.</p>
+
+<p>The significance, in my view, lies in the combination of several capabilities.</p>
+
+<figure class="mermaid-static">
+  <img src="/assets/generated/mermaid/4743133c2f806ba50c5a.svg" alt="Mermaid diagram" loading="lazy" decoding="async" />
+</figure>
+
+<p>Voice can become the starting point for a continuous working relationship with an agent.</p>
+
+<p>Imagine saying</p>
+
+<blockquote>
+  <p>Analyze this repository, identify the cause of the failing tests, propose a fix, and explain the architectural implications before making changes.</p>
+</blockquote>
+
+<p>An agent with access to the development environment can investigate the project, run tests where permitted, and present the results for review. The engineer remains responsible for decisions and approval.</p>
+
+<h2 id="rethinking-the-software-development-environment">Rethinking the software development environment</h2>
+
+<p>I had already recognized advantages in working through ChatGPT with GitHub connections.</p>
+
+<p>As a software engineer, I find it valuable to discuss the intent of a change, explore architectural alternatives, and delegate implementation while maintaining a conversation about the project.</p>
+
+<p>This changes how I think about the development environment.</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Editor-centered workflow</th>
+      <th>Conversational agent workflow</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Navigate source files</td>
+      <td>Describe the desired behavior</td>
+    </tr>
+    <tr>
+      <td>Edit individual components</td>
+      <td>Delegate a coordinated change</td>
+    </tr>
+    <tr>
+      <td>Run commands directly</td>
+      <td>Ask the agent to run and interpret tests</td>
+    </tr>
+    <tr>
+      <td>Inspect implementation details</td>
+      <td>Review changes and their rationale</td>
+    </tr>
+    <tr>
+      <td>Coordinate each step</td>
+      <td>Guide the work through conversation</td>
+    </tr>
+  </tbody>
+</table>
+
+<p>These workflows can coexist.</p>
+
+<p>VS Code already supports agent conversations through its experimental <strong>Voice Mode</strong>, alongside dictation, GitHub integrations, and Codex support. Availability depends on configuration and account eligibility. <a href="https://code.visualstudio.com/docs/configure/accessibility/voice">VS Code voice documentation</a> · <a href="https://code.visualstudio.com/docs/agents/run/agent-harnesses">Agent integrations</a>.</p>
+
+<p>The competitive question is becoming increasingly interesting.</p>
+
+<p><strong>Will the IDE remain the primary workspace, or will the conversational agent become the main interface through which we access development tools?</strong></p>
+
+<p>My expectation is that both approaches will converge. The editor, debugger, terminal, and version control system will continue to matter. Their relationship with the engineer may increasingly be mediated by agents.</p>
+
+<h2 id="call-centers-and-the-employment-question">Call centers and the employment question</h2>
+
+<p>This is where the discussion becomes more consequential.</p>
+
+<p>Consider the many interactions handled by customer service operations across banking, telecommunications, retail, insurance, and other industries.</p>
+
+<p>Many follow recognizable patterns.</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Customer request</th>
+      <th>Potential AI capability</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Request a duplicate invoice</td>
+      <td>Retrieve and deliver the document</td>
+    </tr>
+    <tr>
+      <td>Check an order</td>
+      <td>Query the order management system</td>
+    </tr>
+    <tr>
+      <td>Report a connection problem</td>
+      <td>Run authorized diagnostic checks</td>
+    </tr>
+    <tr>
+      <td>Update a registration</td>
+      <td>Validate and process the request</td>
+    </tr>
+    <tr>
+      <td>Negotiate an overdue payment</td>
+      <td>Present approved options</td>
+    </tr>
+    <tr>
+      <td>Escalate a complaint</td>
+      <td>Summarize the case for a human specialist</td>
+    </tr>
+  </tbody>
+</table>
+
+<p>Voice agents integrated with enterprise systems could handle a growing share of these interactions.</p>
+
+<p>The World Bank has identified the potential for automation to reduce demand for basic contact center jobs while increasing the importance of experienced workers handling complex cases. <a href="https://documents1.worldbank.org/curated/en/099112525160528750/pdf/P505350-7fe90098-b82b-47a4-9f4f-7048c70ead40.pdf">World Bank report</a>.</p>
+
+<h3 id="the-employment-impact-may-begin-with-fewer-openings">The employment impact may begin with fewer openings</h3>
+
+<p>Imagine a contact center employing 1,000 people.</p>
+
+<p>Suppose, hypothetically, that voice agents resolve 60% of its existing workload. If demand and human productivity remain unchanged, the remaining workload could correspond to roughly 400 full-time positions.</p>
+
+<p>This is a simplified scenario. Actual staffing would depend on service levels, call complexity, peak demand, and the quality of automated resolution.</p>
+
+<p>The transition could begin through</p>
+
+<ul>
+  <li>Fewer new hires.</li>
+  <li>Hiring freezes.</li>
+  <li>Reduced replacement of departing employees.</li>
+  <li>Consolidation of operations.</li>
+  <li>Higher qualifications for remaining positions.</li>
+</ul>
+
+<p>For countries such as Brazil, where telemarketing and customer service can provide access to a first job, this possibility deserves serious attention.</p>
+
+<h2 id="the-economic-consequences">The economic consequences</h2>
+
+<p>Research offers reasons to take the issue seriously while remaining cautious about predictions.</p>
+
+<p>A study of more than 5,000 customer support agents found an average productivity increase of 15% with AI assistance. The gains varied substantially across workers. <a href="https://digitaleconomy.stanford.edu/publication/generative-ai-at-work/">Stanford research</a>.</p>
+
+<p>The International Labour Organization also finds substantial occupational exposure to generative AI, while emphasizing that many jobs are likely to undergo transformation. <a href="https://www.ilo.org/publications/generative-ai-and-jobs-2025-update">ILO report</a>.</p>
+
+<p>Productivity gains can produce different outcomes.</p>
+
+<p>Companies may serve more customers, improve service, reduce operating costs, or operate with fewer employees. The outcome will depend on demand, implementation costs, competition, and economic policy.</p>
+
+<h3 id="the-challenge-of-transition">The challenge of transition</h3>
+
+<p>New occupations may emerge around AI integration, evaluation, governance, and operations.</p>
+
+<p>However, a displaced customer service worker may face significant barriers to entering those occupations. Training takes time. New opportunities may require different qualifications or be located in different regions.</p>
+
+<p>This creates a question that deserves more attention.</p>
+
+<p><strong>Who will support workers during the transition between declining occupations and emerging ones?</strong></p>
+
+<h2 id="a-personal-perspective">A personal perspective</h2>
+
+<p>My background spans telecommunications, software engineering, enterprise integration, and AI-assisted development.</p>
+
+<p>These experiences have shaped my interest in systems that connect human intentions with computational execution.</p>
+
+<p>I have been exploring this direction through my work on IOP, ZOAT, and HOLOFLUX, particularly the relationship between intention, understanding, and the execution of work.</p>
+
+<p>Voice adds another dimension to that exploration.</p>
+
+<p>As an engineer, I see opportunities to build better interfaces, automate repetitive operations, and make complex systems accessible to more people.</p>
+
+<p>I also recognize the uncertainty facing workers whose livelihoods depend on tasks that agents may increasingly perform. Both perspectives matter.</p>
+
+<h2 id="conclusion">Conclusion</h2>
+
+<figure class="post-figure">
+  <img src="/assets/images/posts/when-ai-finds-its-voice-the-next-wave-of-automation-and-the-future-of-work/02-conclusion.webp" alt="Voice AI connects to possible outcomes including better services, fewer openings and new skills" loading="lazy" style="width:100%;height:auto;" />
+</figure>
+
+<p>The first wave of mainstream generative AI made intelligent conversation widely accessible.</p>
+
+<p>The next wave may make delegation through voice equally accessible.</p>
+
+<p>Skydive is one example of this emerging direction. Its broader employment effects remain uncertain, and its launch alone cannot establish how many jobs will change.</p>
+
+<p>Still, I believe we should examine the implications early.</p>
+
+<p>If speaking becomes enough to delegate increasingly complex digital work, the consequences could extend far beyond software engineering and customer service.</p>
+
+<p><strong>When AI finds its voice, how will society distribute the benefits of the work it can perform?</strong></p>
+
+<h2 id="references">References</h2>
+
+<ul>
+  <li>OpenAI, <a href="https://openai.com/pt-BR/index/meet-skydive/">Meet Skydive</a>, December 14, 2026.</li>
+  <li>Microsoft, <a href="https://code.visualstudio.com/docs/configure/accessibility/voice">VS Code Voice Support</a>.</li>
+  <li>OpenAI, <a href="https://help.openai.com/en/articles/11369540-using-codex-with-your-chatgpt-plan">Using Codex with your ChatGPT plan</a>.</li>
+  <li>Brynjolfsson, Li and Raymond, <a href="https://digitaleconomy.stanford.edu/publication/generative-ai-at-work/">Generative AI at Work</a>.</li>
+  <li>World Bank, <a href="https://documents1.worldbank.org/curated/en/099112525160528750/pdf/P505350-7fe90098-b82b-47a4-9f4f-7048c70ead40.pdf">Digital Progress and Trends Report, contact center case study</a>.</li>
+  <li>International Labour Organization, <a href="https://www.ilo.org/publications/generative-ai-and-jobs-2025-update">Generative AI and Jobs: A 2025 Update</a>.</li>
+</ul>]]></content><author><name></name></author><category term="ai-native" /><category term="software-engineering" /><category term="future-of-work" /><category term="philosophy" /><category term="voice-ai" /><category term="skydive" /><category term="employment" /><category term="contact-centers" /><category term="codex" /><category term="vscode" /><category term="automation" /><summary type="html"><![CDATA[Voice agents are changing how we delegate digital work. What could this mean for software engineering, contact centers, and employment?]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="https://enogrob.github.io/assets/images/posts/when-ai-finds-its-voice-the-next-wave-of-automation-and-the-future-of-work/01-cover.webp" /><media:content medium="image" url="https://enogrob.github.io/assets/images/posts/when-ai-finds-its-voice-the-next-wave-of-automation-and-the-future-of-work/01-cover.webp" xmlns:media="http://search.yahoo.com/mrss/" /></entry><entry><title type="html">Attention Is All You Need</title><link href="https://enogrob.github.io/ai-native/software-engineering/philosophy/2026/12/14/attention-is-all-you-need-ai-got-the-message-did-we.html" rel="alternate" type="text/html" title="Attention Is All You Need" /><published>2026-12-14T00:00:00+00:00</published><updated>2026-12-14T00:00:00+00:00</updated><id>https://enogrob.github.io/ai-native/software-engineering/philosophy/2026/12/14/attention-is-all-you-need-ai-got-the-message-did-we</id><content type="html" xml:base="https://enogrob.github.io/ai-native/software-engineering/philosophy/2026/12/14/attention-is-all-you-need-ai-got-the-message-did-we.html"><![CDATA[<figure class="post-figure">
   <img src="/assets/images/posts/attention-is-all-you-need-ai-got-the-message-did-we/01-cover.webp" alt="A luminous network connects a sunlit stone window to a digital portrait of Michio Kushi" loading="eager" style="width:100%;height:auto;" />
 </figure>
 
@@ -4199,632 +4437,4 @@ Which incidents changed our understanding of it?
 
 <p><em>Editorial note: economic pathways shown in the figures are possible scenarios, not historical data or quantified forecasts. Personal GitHub estimates are self-reported and should not be mistaken for a benchmark.</em></p>
 
-<script src="/assets/js/rich-visual.js" defer=""></script>]]></content><author><name></name></author><category term="philosophy" /><category term="ai-native" /><category term="society" /><category term="artificial-intelligence" /><category term="productivity" /><category term="employment" /><category term="economy" /><category term="intention" /><category term="krishnamurti" /><category term="automation" /><category term="future-of-work" /><summary type="html"><![CDATA[When AI makes almost anyone a creator, who will be left to work, earn and consume? A personal inquiry into intention, illusion, productivity and economic participation.]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="https://enogrob.github.io/assets/images/posts/ai-the-illusion-of-infinite-creation/cover.webp" /><media:content medium="image" url="https://enogrob.github.io/assets/images/posts/ai-the-illusion-of-infinite-creation/cover.webp" xmlns:media="http://search.yahoo.com/mrss/" /></entry><entry xml:lang="en"><title type="html">AI: A Guide to Constructing a Universe — A Journey from 0 to 9</title><link href="https://enogrob.github.io/philosophy/ai-native/visual-learning/2026/10/11/ai-a-universe-in-ten-movements.html" rel="alternate" type="text/html" title="AI: A Guide to Constructing a Universe — A Journey from 0 to 9" /><published>2026-10-11T15:40:00+00:00</published><updated>2026-10-11T15:40:00+00:00</updated><id>https://enogrob.github.io/philosophy/ai-native/visual-learning/2026/10/11/ai-a-universe-in-ten-movements</id><content type="html" xml:base="https://enogrob.github.io/philosophy/ai-native/visual-learning/2026/10/11/ai-a-universe-in-ten-movements.html"><![CDATA[<link rel="stylesheet" href="/assets/css/rich-visual.css" />
-
-<link rel="stylesheet" href="/assets/css/ai-a-universe-in-ten-movements.css?v=folded-inquiry-3" />
-
-<figure class="ai-universe-illustration">
-  <a href="/assets/images/posts/ai-a-universe-in-ten-movements/cover.webp">
-    <img src="/assets/images/posts/ai-a-universe-in-ten-movements/cover.webp" alt="Human and digital hands shape an open world of ideas and creations surrounded by ten numbered responsibilities and a revisable inquiry." width="1600" height="900" loading="eager" decoding="async" />
-  </a>
-</figure>
-
-<h2 id="contents">Contents</h2>
-
-<ul>
-  <li><a href="#what-can-a-flower-teach-you-about-building-a-universe">What can a flower teach you about building a universe?</a></li>
-  <li><a href="#outside-within-and-outward-again">Outside, within, and outward again</a></li>
-  <li><a href="#numbers-can-tell-you-more-than-how-many">Numbers can tell you more than “how many”</a></li>
-  <li><a href="#a-universe-in-ten-movements">A universe in ten movements</a></li>
-  <li><a href="#responsibilities-records-and-tools">Responsibilities, records, and tools</a></li>
-  <li><a href="#try-it-with-a-learning-companion">Try it with a learning companion</a></li>
-  <li><a href="#the-macro-reflected-in-the-micro">The macro reflected in the micro</a></li>
-  <li><a href="#what-universe-will-you-construct">What universe will you construct?</a></li>
-  <li><a href="#references-and-further-reading">References and further reading</a></li>
-</ul>
-
-<h2 id="what-can-a-flower-teach-you-about-building-a-universe">What can a flower teach you about building a universe?</h2>
-
-<p>Put a flower, a drawing, and a piece of software side by side. What could they have in common?</p>
-
-<p>Start with something you can see: <strong>parts arranged into a whole</strong>. Petals have an arrangement. A drawing gives relationships a shape. Software brings separate contributions into something people can use.</p>
-
-<p>Michael S. Schneider’s <em>A Beginner’s Guide to Constructing the Universe</em> invites a journey through number and geometry in nature, art, and science. We’ll borrow that spirit of exploration to ask: <strong>how do we turn a world we encounter into a world we understand—and then into something we create?</strong></p>
-
-<p>The cover’s human and digital hands surround a world of ideas and creations. Imagine the numbers around it as invitations to look again: at unity, relationships, structure, change, and renewal.</p>
-
-<p>Our journey uses <strong>0–9 as ten responsibilities for inquiry</strong>. These are our design choices, not ten built-in AI modules or a claim that AI experiences the world as we do.</p>
-
-<p><em>Follow the story first. Open the deck and diagrams when you want a closer look.</em></p>
-
-<h2 id="outside-within-and-outward-again">Outside, within, and outward again</h2>
-
-<p>Imagine finding a seed. You watch it grow, sketch what you notice, and use that sketch to plan a garden. The garden gives you something new to observe.</p>
-
-<p>You’ve moved through three connected worlds: <strong>what you encounter outside, what it means to you within, and what you give form to outwardly</strong>. A drawing, story, calendar, or tool can carry an understanding beyond the moment that produced it.</p>
-
-<p><strong>Encounter → interpretation → expression → renewed encounter.</strong> The movement returns: what you make changes what you meet, and what you already believe shapes what you notice.</p>
-
-<details class="ai-universe-source">
-  <summary>See how encounter, interpretation, and expression connect</summary>
-
-  <figure class="mermaid-static">
-  <img src="/assets/generated/mermaid/120ba5c31286a28b45c6.svg" alt="Mermaid diagram" loading="lazy" decoding="async" />
-</figure>
-
-  <p><em>An editorial relationship model, not a mechanism of consciousness.</em></p>
-
-</details>
-
-<figure class="ai-universe-illustration">
-  <a href="/assets/images/posts/ai-a-universe-in-ten-movements/01-outside-within-outward.webp">
-    <img src="/assets/images/posts/ai-a-universe-in-ten-movements/01-outside-within-outward.webp" alt="An organic spiral passes through a symbolic human interpretation lens into a geometric creation, while a ribbon returns toward a renewed encounter." width="1600" height="900" loading="lazy" decoding="async" />
-  </a>
-  <figcaption>An editorial metaphor for encounter, interpretation, expression and renewed encounter. The profile represents inward interpretation; it is not a model of neural anatomy or AI consciousness.</figcaption>
-</figure>
-
-<h2 id="numbers-can-tell-you-more-than-how-many">Numbers can tell you more than “how many”</h2>
-
-<p>Try a tiny drawing experiment. Make one dot, then another. Join them. Add a third dot away from the line and connect all three.</p>
-
-<p>You haven’t merely counted to three. You’ve moved from <strong>a focus, to a relationship, to a form</strong>. Close a circle around the drawing and ask which parts belong together. Geometry gives your thinking something you can see and examine.</p>
-
-<p>Number tells you <strong>how many</strong>; Schneider also invites you to consider <strong>what kind of relationship</strong> a pattern expresses—wholeness, polarity, structure, balance, or growth. His <a href="https://www.constructingtheuniverse.com/bookinfo.htm">introduction</a> connects that exploration to nature and human expression. That is the curiosity we want to carry into this article.</p>
-
-<aside class="ai-universe-callout ai-universe-callout--context ai-universe-book" data-semantic-role="reference" aria-labelledby="schneider-book-reference">
-  <a class="ai-universe-book__cover" href="https://books.google.com/books/about/A_Beginner_s_Guide_to_Constructing_the_U.html?id=3JwMAwAAQBAJ">
-    <img src="/assets/images/posts/ai-a-universe-in-ten-movements/schneider-book-cover.jpg" alt="Cover of A Beginner’s Guide to Constructing the Universe by Michael S. Schneider" width="128" height="165" loading="lazy" />
-  </a>
-  <div class="ai-universe-book__text">
-    <header class="semantic-block__title" id="schneider-book-reference"><span aria-hidden="true">📚</span> <strong>Reference · Number as quality</strong></header>
-    <div class="semantic-block__body">
-      <p><em>A Beginner’s Guide to Constructing the Universe</em> invites us to read number through geometric patterns in nature, art, and science. Its cover introduces the visual language that inspires this chapter’s inquiry into relationships.</p>
-      <p class="ai-universe-book__credit">Michael S. Schneider · Cover thumbnail via <a href="https://books.google.com/books/about/A_Beginner_s_Guide_to_Constructing_the_U.html?id=3JwMAwAAQBAJ">Google Books</a>.</p>
-    </div>
-  </div>
-</aside>
-
-<p>The <a href="https://books.google.com/books/about/A_Beginner_s_Guide_to_Constructing_the_U.html?id=3JwMAwAAQBAJ">book’s journey</a> follows <strong>1–10</strong>, connecting numerical qualities with geometric forms and their appearances in nature, art, and science. Its later chapter themes include regeneration, organization, renewal, and a horizon beyond what has already been formed.</p>
-
-<p>We take that invitation into AI design. A shared goal gives work unity. Sources introduce relationships. Interpretation gives those relationships meaning. A plan gives them structure. Action changes the situation, and review asks what that change revealed.</p>
-
-<p><strong>Our map is 0–9, not a renumbered summary of Schneider’s chapters.</strong> We add 0 for the openness before a question takes shape. The geometric bridges are memory aids and design metaphors; resemblance alone does not prove a shared meaning across cultures or a law of computation.</p>
-
-<h3 id="where-the-inspiration-comes-from">Where the inspiration comes from</h3>
-
-<p><a href="https://revivalofwisdom.com/"><em>The Book of Wisdom</em></a> sparked the symbolic exploration; Krishnamurti’s <a href="https://kfoundation.org/core-of-the-teachings/">observation and conditioning</a> invites questioning assumptions; Bohm’s <a href="https://www.davidbohmsociety.org/library/on-dialogue/"><em>On Dialogue</em></a> encourages shared meaning. They inspire our interpretation. From <a href="https://enogrob.github.io/knowledge-management/symbolism/visual-learning/2026/09/14/the-secret-of-the-sphinx.html"><em>Secret of the Sphinx</em></a>, keep three questions: <strong>what needs to change, what did we overlook, and what happens when we act?</strong> Human attention, task focus, and neural attention remain distinct.</p>
-
-<h2 id="a-universe-in-ten-movements">A universe in ten movements</h2>
-
-<p>Now picture constructing a small world of your own: a garden, a story, or a learning tool. Before choosing software components, follow the movement of the idea:</p>
-
-<ul>
-  <li><strong>0–3 · Let a possibility become meaningful.</strong> Leave room for the unknown, choose a direction, find relationships, and ask what they mean.</li>
-  <li><strong>4–6 · Give it form and let it change.</strong> Plan a structure, act, and bring the resulting pieces together.</li>
-  <li><strong>7–9 · Examine what you made.</strong> Check its support, make a result available, and carry what you learned toward the next question.</li>
-</ul>
-
-<p>These are questions to revisit, not a required execution order. Open the illustrated deck to explore how each quality becomes a human question and an AI responsibility. One participant can serve several responsibilities.</p>
-
-<details class="ai-universe-source">
-  <summary>Explore the ten illustrated responsibilities · 0–9</summary>
-
-  <ol class="ai-inquiry-deck" start="0" aria-label="Ten persistent inquiry responsibilities">
-<li>
-<article class="ai-inquiry-card" id="inquiry-card-0" style="--card-accent:#1276c5" aria-labelledby="inquiry-card-title-0">
-  <div class="ai-inquiry-card-art"><img src="/assets/images/posts/ai-a-universe-in-ten-movements/deck/00-openness.webp" alt="Conceptual illustration of openness, responsibility 0" width="100" height="150" loading="lazy" decoding="async" /></div>
-  <div class="ai-inquiry-card-content">
-  <div class="ai-inquiry-card-heading"><span class="ai-inquiry-card-number" aria-label="Responsibility 0">0</span><h4 id="inquiry-card-title-0">Openness</h4></div>
-  <p class="ai-inquiry-card-question">What is unknown or possible?</p>
-  <p>Before the first mark on the page, there is room for something you haven’t imagined yet.</p>
-  <details class="ai-inquiry-card-detail">
-    <summary>Explore details</summary>
-    <div class="ai-inquiry-card-body">
-      <p>List unknowns, possible starting points, and available capabilities.</p>
-      <dl>
-        <dt>Resources</dt><dd>Questions · Capability registry · Limits</dd>
-        <dt>Actors</dt><dd>Explorer</dd>
-      </dl>
-      <p><strong>Limit.</strong> An available tool may be unsuitable or wrong. Preserve uncertainty.</p>
-    </div>
-  </details>
-  </div>
-</article>
-</li>
-<li>
-<article class="ai-inquiry-card" id="inquiry-card-1" style="--card-accent:#d73635" aria-labelledby="inquiry-card-title-1">
-  <div class="ai-inquiry-card-art"><img src="/assets/images/posts/ai-a-universe-in-ten-movements/deck/01-unity-direction.webp" alt="Conceptual illustration of unity &amp; direction, responsibility 1" width="100" height="150" loading="lazy" decoding="async" /></div>
-  <div class="ai-inquiry-card-content">
-  <div class="ai-inquiry-card-heading"><span class="ai-inquiry-card-number" aria-label="Responsibility 1">1</span><h4 id="inquiry-card-title-1">Unity &amp; Direction</h4></div>
-  <p class="ai-inquiry-card-question">What are we trying to create?</p>
-  <p>A circle holds parts together; a shared purpose gives an inquiry its unity.</p>
-  <details class="ai-inquiry-card-detail">
-    <summary>Explore details</summary>
-    <div class="ai-inquiry-card-body">
-      <p>Agree on the goal, scope, constraints, and success criteria.</p>
-      <dl>
-        <dt>Resources</dt><dd>Goals · Instructions · Success criteria</dd>
-        <dt>Actors</dt><dd>Human + Clarifier</dd>
-      </dl>
-      <p><strong>Limit.</strong> Revise the goal if you discover you chose the wrong problem.</p>
-    </div>
-  </details>
-  </div>
-</article>
-</li>
-<li>
-<article class="ai-inquiry-card" id="inquiry-card-2" style="--card-accent:#16845a" aria-labelledby="inquiry-card-title-2">
-  <div class="ai-inquiry-card-art"><img src="/assets/images/posts/ai-a-universe-in-ten-movements/deck/02-relation-context.webp" alt="Conceptual illustration of relation &amp; context, responsibility 2" width="100" height="150" loading="lazy" decoding="async" /></div>
-  <div class="ai-inquiry-card-content">
-  <div class="ai-inquiry-card-heading"><span class="ai-inquiry-card-number" aria-label="Responsibility 2">2</span><h4 id="inquiry-card-title-2">Relation &amp; Context</h4></div>
-  <p class="ai-inquiry-card-question">What does this depend on?</p>
-  <p>Two points invite a connection. Context asks what that connection depends on.</p>
-  <details class="ai-inquiry-card-detail">
-    <summary>Explore details</summary>
-    <div class="ai-inquiry-card-body">
-      <p>Gather relevant sources and history. RAG supplies retrieved context; provenance records its origin.</p>
-      <dl>
-        <dt>Resources</dt><dd>RAG · Search · Sources · Provenance</dd>
-        <dt>Actors</dt><dd>Researcher</dd>
-      </dl>
-      <p><strong>Limit.</strong> Check relevance, freshness, and reliability.</p>
-    </div>
-  </details>
-  </div>
-</article>
-</li>
-<li>
-<article class="ai-inquiry-card" id="inquiry-card-3" style="--card-accent:#8236b6" aria-labelledby="inquiry-card-title-3">
-  <div class="ai-inquiry-card-art"><img src="/assets/images/posts/ai-a-universe-in-ten-movements/deck/03-meaning.webp" alt="Conceptual illustration of meaning, responsibility 3" width="100" height="150" loading="lazy" decoding="async" /></div>
-  <div class="ai-inquiry-card-content">
-  <div class="ai-inquiry-card-heading"><span class="ai-inquiry-card-number" aria-label="Responsibility 3">3</span><h4 id="inquiry-card-title-3">Meaning</h4></div>
-  <p class="ai-inquiry-card-question">How do the ideas connect?</p>
-  <p>A third point can turn a line into a triangle. Interpretation gives relationships a form you can examine.</p>
-  <details class="ai-inquiry-card-detail">
-    <summary>Explore details</summary>
-    <div class="ai-inquiry-card-body">
-      <p>Propose interpretations. Embeddings find similar material; semantic graphs record explicit relationships.</p>
-      <dl>
-        <dt>Resources</dt><dd>LLM · Embeddings · Semantic graph</dd>
-        <dt>Actors</dt><dd>Interpreter</dd>
-      </dl>
-      <p><strong>Limit.</strong> Similarity does not establish meaning or truth.</p>
-    </div>
-  </details>
-  </div>
-</article>
-</li>
-<li>
-<article class="ai-inquiry-card" id="inquiry-card-4" style="--card-accent:#975006" aria-labelledby="inquiry-card-title-4">
-  <div class="ai-inquiry-card-art"><img src="/assets/images/posts/ai-a-universe-in-ten-movements/deck/04-structure.webp" alt="Conceptual illustration of structure, responsibility 4" width="100" height="150" loading="lazy" decoding="async" /></div>
-  <div class="ai-inquiry-card-content">
-  <div class="ai-inquiry-card-heading"><span class="ai-inquiry-card-number" aria-label="Responsibility 4">4</span><h4 id="inquiry-card-title-4">Structure</h4></div>
-  <p class="ai-inquiry-card-question">What form and plan will support it?</p>
-  <p>A boundary makes room for a construction. A plan gives your idea somewhere to stand.</p>
-  <details class="ai-inquiry-card-detail">
-    <summary>Explore details</summary>
-    <div class="ai-inquiry-card-body">
-      <p>Define data shapes, expectations, work steps, and allowed transitions.</p>
-      <dl>
-        <dt>Resources</dt><dd>Schemas · State machines · Workflow plans</dd>
-        <dt>Actors</dt><dd>Planner</dd>
-      </dl>
-      <p><strong>Limit.</strong> A required field can contain a wrong answer. Review the plan.</p>
-    </div>
-  </details>
-  </div>
-</article>
-</li>
-<li>
-<article class="ai-inquiry-card" id="inquiry-card-5" style="--card-accent:#d73660" aria-labelledby="inquiry-card-title-5">
-  <div class="ai-inquiry-card-art"><img src="/assets/images/posts/ai-a-universe-in-ten-movements/deck/05-transformation.webp" alt="Conceptual illustration of transformation, responsibility 5" width="100" height="150" loading="lazy" decoding="async" /></div>
-  <div class="ai-inquiry-card-content">
-  <div class="ai-inquiry-card-heading"><span class="ai-inquiry-card-number" aria-label="Responsibility 5">5</span><h4 id="inquiry-card-title-5">Transformation</h4></div>
-  <p class="ai-inquiry-card-question">What happens when we act?</p>
-  <p>An idea changes when it meets the world. Action lets the world answer back.</p>
-  <details class="ai-inquiry-card-detail">
-    <summary>Explore details</summary>
-    <div class="ai-inquiry-card-body">
-      <p>Use authorized tools to act and observe; a sandbox bounds the experiment.</p>
-      <dl>
-        <dt>Resources</dt><dd>Tools · APIs · MCP · Sandbox</dd>
-        <dt>Actors</dt><dd>Executor</dd>
-      </dl>
-      <p><strong>Limit.</strong> A successful call does not prove the problem was solved.</p>
-    </div>
-  </details>
-  </div>
-</article>
-</li>
-<li>
-<article class="ai-inquiry-card" id="inquiry-card-6" style="--card-accent:#16845a" aria-labelledby="inquiry-card-title-6">
-  <div class="ai-inquiry-card-art"><img src="/assets/images/posts/ai-a-universe-in-ten-movements/deck/06-organization-integration.webp" alt="Conceptual illustration of organization &amp; integration, responsibility 6" width="100" height="150" loading="lazy" decoding="async" /></div>
-  <div class="ai-inquiry-card-content">
-  <div class="ai-inquiry-card-heading"><span class="ai-inquiry-card-number" aria-label="Responsibility 6">6</span><h4 id="inquiry-card-title-6">Organization &amp; Integration</h4></div>
-  <p class="ai-inquiry-card-question">How do the parts work together?</p>
-  <p>Pieces become a working whole through their relationships. Integration keeps those relationships visible.</p>
-  <details class="ai-inquiry-card-detail">
-    <summary>Explore details</summary>
-    <div class="ai-inquiry-card-body">
-      <p>Coordinate dependencies and connect contributions into a working account.</p>
-      <dl>
-        <dt>Resources</dt><dd>Orchestration · Evidence links · Synthesis</dd>
-        <dt>Actors</dt><dd>Coordinator + Synthesizer</dd>
-      </dl>
-      <p><strong>Limit.</strong> Keep disagreements visible. Agent agreement is not independent evidence.</p>
-    </div>
-  </details>
-  </div>
-</article>
-</li>
-<li>
-<article class="ai-inquiry-card" id="inquiry-card-7" style="--card-accent:#3c53b8" aria-labelledby="inquiry-card-title-7">
-  <div class="ai-inquiry-card-art"><img src="/assets/images/posts/ai-a-universe-in-ten-movements/deck/07-discernment.webp" alt="Conceptual illustration of discernment, responsibility 7" width="100" height="150" loading="lazy" decoding="async" /></div>
-  <div class="ai-inquiry-card-content">
-  <div class="ai-inquiry-card-heading"><span class="ai-inquiry-card-number" aria-label="Responsibility 7">7</span><h4 id="inquiry-card-title-7">Discernment</h4></div>
-  <p class="ai-inquiry-card-question">What is supported, uncertain, or missing?</p>
-  <p>Step back from the pattern you prefer. Discernment asks what actually supports it.</p>
-  <details class="ai-inquiry-card-detail">
-    <summary>Explore details</summary>
-    <div class="ai-inquiry-card-body">
-      <p>Assess claims against criteria with tests, evaluations, and human review.</p>
-      <dl>
-        <dt>Resources</dt><dd>Validators · Tests · Evals · Human review</dd>
-        <dt>Actors</dt><dd>Verifier</dd>
-      </dl>
-      <p><strong>Limit.</strong> Checks have limits. More investigation or a pause may be appropriate.</p>
-    </div>
-  </details>
-  </div>
-</article>
-</li>
-<li>
-<article class="ai-inquiry-card" id="inquiry-card-8" style="--card-accent:#8236b6" aria-labelledby="inquiry-card-title-8">
-  <div class="ai-inquiry-card-art"><img src="/assets/images/posts/ai-a-universe-in-ten-movements/deck/08-realization-renewal.webp" alt="Conceptual illustration of realization &amp; renewal, responsibility 8" width="100" height="150" loading="lazy" decoding="async" /></div>
-  <div class="ai-inquiry-card-content">
-  <div class="ai-inquiry-card-heading"><span class="ai-inquiry-card-number" aria-label="Responsibility 8">8</span><h4 id="inquiry-card-title-8">Realization &amp; Renewal</h4></div>
-  <p class="ai-inquiry-card-question">What can we deliver and improve?</p>
-  <p>Give the idea outward form, then notice what use reveals. Realization opens the possibility of renewal.</p>
-  <details class="ai-inquiry-card-detail">
-    <summary>Explore details</summary>
-    <div class="ai-inquiry-card-body">
-      <p>Deliver an inspectable artifact and observe feedback from use.</p>
-      <dl>
-        <dt>Resources</dt><dd>Artifacts · Authorized actions · Feedback</dd>
-        <dt>Actors</dt><dd>Producer</dd>
-      </dl>
-      <p><strong>Limit.</strong> Live changes need authorization. An artifact is not the intended outcome.</p>
-    </div>
-  </details>
-  </div>
-</article>
-</li>
-<li>
-<article class="ai-inquiry-card" id="inquiry-card-9" style="--card-accent:#96520a" aria-labelledby="inquiry-card-title-9">
-  <div class="ai-inquiry-card-art"><img src="/assets/images/posts/ai-a-universe-in-ten-movements/deck/09-synthesis-horizon.webp" alt="Conceptual illustration of synthesis &amp; horizon, responsibility 9" width="100" height="150" loading="lazy" decoding="async" /></div>
-  <div class="ai-inquiry-card-content">
-  <div class="ai-inquiry-card-heading"><span class="ai-inquiry-card-number" aria-label="Responsibility 9">9</span><h4 id="inquiry-card-title-9">Synthesis &amp; Horizon</h4></div>
-  <p class="ai-inquiry-card-question">What have we learned; what remains open?</p>
-  <p>A finished page can open another question. The horizon carries understanding beyond this attempt.</p>
-  <details class="ai-inquiry-card-detail">
-    <summary>Explore details</summary>
-    <div class="ai-inquiry-card-body">
-      <p>Record findings, limits, and open questions for the next inquiry.</p>
-      <dl>
-        <dt>Resources</dt><dd>Completion review · Revision · Next inquiry</dd>
-        <dt>Actors</dt><dd>Reviewer</dd>
-      </dl>
-      <p><strong>Limit.</strong> Recorded feedback does not automatically retrain a model.</p>
-    </div>
-  </details>
-  </div>
-</article>
-</li>
-</ol>
-
-</details>
-
-<p><em>The illustrations are conceptual aids, not implemented systems or verified results.</em></p>
-
-<p><strong>Pause and try it:</strong> an agent finds a relevant lesson. Which responsibility retrieves it? Which checks whether it supports the proposed exercise?</p>
-
-<h2 id="responsibilities-records-and-tools">Responsibilities, records, and tools</h2>
-
-<p>You can now see the workshop behind the metaphor. <strong>The responsibilities stay available while the creation changes.</strong> Sources bring something of the outside world into view; interpretations connect it to a working account; tools give decisions outward form. An inquiry record preserves the goal, observations, decisions, and questions between visits.</p>
-
-<figure class="ai-universe-illustration">
-  <a href="/assets/images/posts/ai-a-universe-in-ten-movements/02-persistent-responsibilities.webp">
-    <img src="/assets/images/posts/ai-a-universe-in-ten-movements/02-persistent-responsibilities.webp" alt="A luminous inquiry capsule moves among a stable workbench of sources, tools, memory and review responsibilities." width="1600" height="900" loading="lazy" decoding="async" />
-  </a>
-  <figcaption>The workbench remains available while the inquiry changes. Sources, tools, memory and review contribute at different moments; the scene illustrates responsibilities, not a runtime topology or ten mandatory agents.</figcaption>
-</figure>
-
-<p><strong>Semantics asks what the account means; epistemic responsibility asks what supports it.</strong> Humans provide intention and judgment. Tools supply operations, memory supplies continuity, and permissions and budgets bound the work.</p>
-
-<details class="ai-universe-source">
-  <summary>Explore the inquiry record, tools, and three perspectives</summary>
-
-  <table>
-    <thead>
-      <tr>
-        <th>Part of the record</th>
-        <th>What to keep</th>
-      </tr>
-    </thead>
-    <tbody>
-      <tr>
-        <td>Intent</td>
-        <td>Goal, scope, constraints, success criteria</td>
-      </tr>
-      <tr>
-        <td>Context</td>
-        <td>Sources, provenance, relevant history</td>
-      </tr>
-      <tr>
-        <td>Questions</td>
-        <td>Known gaps and remaining unknowns</td>
-      </tr>
-      <tr>
-        <td>Interpretations</td>
-        <td>Candidate meanings and explanations</td>
-      </tr>
-      <tr>
-        <td>Evidence</td>
-        <td>Observations linked to claims they support or challenge</td>
-      </tr>
-      <tr>
-        <td>Decisions</td>
-        <td>Actions, reasons, permissions, reviews</td>
-      </tr>
-      <tr>
-        <td>Results</td>
-        <td>Artifacts, consequences, limits, follow-up questions</td>
-      </tr>
-    </tbody>
-  </table>
-
-  <p>The record can span repositories, services, and logs; every model call need not receive its whole history.</p>
-
-  <table>
-    <thead>
-      <tr>
-        <th>Resource</th>
-        <th>Useful role and limit</th>
-      </tr>
-    </thead>
-    <tbody>
-      <tr>
-        <td>Memory</td>
-        <td>Keeps history; check for stale or mistaken records</td>
-      </tr>
-      <tr>
-        <td>Skills, SDKs, hooks</td>
-        <td>Reuse procedures and connect components; define task fit and scope</td>
-      </tr>
-      <tr>
-        <td>Security</td>
-        <td>Bounds actions; tool access does not grant authorization</td>
-      </tr>
-      <tr>
-        <td>Observability</td>
-        <td>Exposes behavior; traces do not prove conclusions</td>
-      </tr>
-      <tr>
-        <td>Budgets</td>
-        <td>Bounds resources; limits may require a pause</td>
-      </tr>
-    </tbody>
-  </table>
-
-  <p><a href="https://modelcontextprotocol.io/introduction">MCP</a> connects external capabilities; tools and APIs perform operations, while RAG supplies retrieved context.</p>
-
-  <section class="rv" aria-label="Three distinct architectural roles">
-  <h3 class="rv__heading">Three distinct architectural roles</h3>
-  <div class="rv-grid">
-    <article class="rv-card"><h4 class="rv-card__title">Responsibility</h4><p class="rv-card__body">A persistent obligation, such as checking support for a conclusion. It remains available when an inquiry returns or branches.</p></article><article class="rv-card"><h4 class="rv-card__title">Participant</h4><p class="rv-card__body">A human, agent or component contributes within a scope. One agent can serve several responsibilities; a number does not require a separate agent.</p></article><article class="rv-card"><h4 class="rv-card__title">Inquiry state</h4><p class="rv-card__body">The evolving account of intention, context, questions, interpretations, evidence, decisions and results.</p></article>
-  </div>
-</section>
-
-  <section class="rv rv-perspective" data-rv-perspective="" data-rv-label="One inquiry, three perspectives">
-  <h3 class="rv__heading">One inquiry, three perspectives</h3>
-  
-    <section class="rv-perspective__panel" data-rv-panel="" data-rv-title="Semantic view" id="rv-ai-universe-inquiry-views-1">
-      <h4>Semantic view</h4><p>What does the request mean? Preserve relevant entities, concepts and relationships, and keep interpretations revisable as context changes.</p>
-    </section>
-  
-    <section class="rv-perspective__panel" data-rv-panel="" data-rv-title="Epistemic view" id="rv-ai-universe-inquiry-views-2">
-      <h4>Epistemic view</h4><p>What supports the account? Link observations to claims, retain provenance, and make uncertainties, conflicts and limits inspectable.</p>
-    </section>
-  
-    <section class="rv-perspective__panel" data-rv-panel="" data-rv-title="Operational view" id="rv-ai-universe-inquiry-views-3">
-      <h4>Operational view</h4><p>What may the system do? Coordinate appropriate capabilities, permissions and budgets, then inspect the consequences of actions.</p>
-    </section>
-  
-</section>
-
-</details>
-
-<details class="ai-universe-source">
-  <summary>Explore the proposed inquiry architecture</summary>
-
-  <p><a href="https://arxiv.org/abs/2309.02427">CoALA</a> describes memory, action spaces, and decision-making. <a href="https://www.anthropic.com/engineering/building-effective-agents">Building Effective Agents</a> distinguishes workflows from agents directing tool use. Choose components for the actual task; a classifier may need no agent loop.</p>
-
-  <figure class="mermaid-static">
-  <img src="/assets/generated/mermaid/d43f7bd0089049e04adf.svg" alt="Mermaid diagram" loading="lazy" decoding="async" />
-</figure>
-
-  <p><em>Components update the inquiry; memory and traces preserve continuity. A central drawing does not require a central database.</em></p>
-
-</details>
-
-<p>A responsibility asks <strong>“What needs attention?”</strong> A state asks <strong>“Where does the investigation stand?”</strong> Missing evidence can reopen investigation; missing access can require a pause.</p>
-
-<details class="ai-universe-source">
-  <summary>Explore the inquiry lifecycle</summary>
-
-  <figure class="mermaid-static">
-  <img src="/assets/generated/mermaid/9c03772fbe9374c8207f.svg" alt="Mermaid diagram" loading="lazy" decoding="async" />
-</figure>
-
-  <p><em>States describe the investigation’s condition; numbers on transitions identify contributing responsibilities, not a mandatory order. Preserve the reason for a pause.</em></p>
-
-</details>
-
-<h2 id="try-it-with-a-learning-companion">Try it with a learning companion</h2>
-
-<p>Let’s give the journey a concrete creation: <strong>a learning companion that helps a student practice fractions</strong>. A student’s answer is something encountered; an explanation of the difficulty is an interpretation; a new exercise is an outward creation. Its use brings another encounter.</p>
-
-<p>This is a design scenario, not a tested educational system. Start with authorized materials, a few candidate exercises, educator review, and a simple interface.</p>
-
-<p>An <strong>orchestrator</strong> tracks dependencies, permissions, and pending decisions. It routes work to suitable participants; it isn’t an eleventh responsibility or a requirement for ten separate agents. Software tests check behavior; educator review checks content. Neither alone proves improved learning.</p>
-
-<details class="ai-universe-source">
-  <summary>Follow the responsibilities through discovery and delivery</summary>
-
-  <table>
-    <thead>
-      <tr>
-        <th>Responsibility</th>
-        <th>Example contribution</th>
-      </tr>
-    </thead>
-    <tbody>
-      <tr>
-        <td>**0 · Openness**</td>
-        <td>List unknowns about the student, materials, and possible approaches</td>
-      </tr>
-      <tr>
-        <td>**1 · Direction**</td>
-        <td>Agree on the learning objective, scope, boundaries, and success criteria</td>
-      </tr>
-      <tr>
-        <td>**2 · Context**</td>
-        <td>Find authorized materials and record sources and permissions</td>
-      </tr>
-      <tr>
-        <td>**3 · Meaning**</td>
-        <td>Consider competing explanations of an observed wrong answer</td>
-      </tr>
-      <tr>
-        <td>**4 · Structure**</td>
-        <td>Plan a small lesson, component contracts, and review criteria</td>
-      </tr>
-      <tr>
-        <td>**5 · Transformation**</td>
-        <td>Build a bounded prototype and candidate exercises with permitted tools</td>
-      </tr>
-      <tr>
-        <td>**6 · Integration**</td>
-        <td>Connect sources, versions, contributions, and disagreements</td>
-      </tr>
-      <tr>
-        <td>**7 · Discernment**</td>
-        <td>Check factual support, curriculum alignment, accessibility, and behavior</td>
-      </tr>
-      <tr>
-        <td>**8 · Realization**</td>
-        <td>Present a reviewed activity after release authorization; gather consented feedback</td>
-      </tr>
-      <tr>
-        <td>**9 · Horizon**</td>
-        <td>Record findings, unproven assumptions, and the next question</td>
-      </tr>
-    </tbody>
-  </table>
-
-  <p>Before building, check accessible materials and keep explanations of difficulty provisional. Ask the human to review a narrow scope. A planner defines inputs, contracts, and review criteria before concurrent work begins. Link versions to observations and decisions; publication needs authorization and feedback needs appropriate consent.</p>
-
-</details>
-
-<details class="ai-universe-source">
-  <summary>Explore the multi-agent orchestration</summary>
-
-  <figure class="mermaid-static">
-  <img src="/assets/generated/mermaid/c4518220c4f24a4f2bbf.svg" alt="Mermaid diagram" loading="lazy" decoding="async" />
-</figure>
-
-  <p><em>Illustrative exchange, not an execution trace. The orchestrator follows a changing inquiry, not just the next agent call.</em></p>
-
-</details>
-
-<h3 id="let-evidence-change-the-plan">Let evidence change the plan</h3>
-
-<p>Suppose the software tests pass, but an educator finds that the exercises require advanced reading skills. That suggests a design mismatch, not necessarily weak mathematical understanding. Review at <strong>7</strong> reopens interpretation at <strong>3</strong> and planning at <strong>4</strong>; the affected exercises are revised and reviewed again.</p>
-
-<p><strong>A wrong answer is an observation. “The student doesn’t understand fractions” is a claim that needs support.</strong></p>
-
-<figure class="ai-universe-illustration">
-  <a href="/assets/images/posts/ai-a-universe-in-ten-movements/03-evidence-and-open-questions.webp">
-    <img src="/assets/images/posts/ai-a-universe-in-ten-movements/03-evidence-and-open-questions.webp" alt="Sources and observations, a candidate claim and relevant evidence meet at a review lens beside a provisional account and open questions." width="1600" height="900" loading="lazy" decoding="async" />
-  </a>
-  <figcaption>A claim and its supporting observations must be examined together. The unfinished account keeps limits and open questions visible. This is an epistemic illustration, not an observed test result.</figcaption>
-</figure>
-
-<details class="ai-universe-source">
-  <summary>See how observations support or challenge a claim</summary>
-
-  <figure class="mermaid-static">
-  <img src="/assets/generated/mermaid/46e65eebd01ac74cbcb1.svg" alt="Mermaid diagram" loading="lazy" decoding="async" />
-</figure>
-
-  <p><em>Relevant observations bear on a claim; incomplete or conflicting support keeps the question open. Agent agreement alone does not validate it.</em></p>
-
-</details>
-
-<p><strong>Try it:</strong> what would help distinguish a mathematical difficulty from a confusingly worded question? Educational effectiveness still needs appropriate evaluation, informed participation, and care with student information.</p>
-
-<h2 id="the-macro-reflected-in-the-micro">The macro reflected in the micro</h2>
-
-<p>Think of the garden and its seed again: one whole can contain smaller worlds to examine. Building the learning companion can include an inquiry into a single exercise, with its own question, observations, and result. That smaller account should carry evidence back to the larger one.</p>
-
-<p>This is our practical use of the macro–micro analogy: a responsibility pattern can recur at different scopes. Whether every scope needs all ten distinctions remains open.</p>
-
-<figure class="ai-universe-illustration">
-  <a href="/assets/images/posts/ai-a-universe-in-ten-movements/04-macro-and-micro.webp">
-    <img src="/assets/images/posts/ai-a-universe-in-ten-movements/04-macro-and-micro.webp" alt="Nested inquiry lenses distinguish project, task and agent contributions, linked by evidence and shared memory." width="1600" height="900" loading="lazy" decoding="async" />
-  </a>
-  <figcaption>A larger inquiry can contain smaller investigations. Their results remain connected to the larger question through evidence and memory. Recurring scopes are a proposed architectural analogy, not proof of a universal law.</figcaption>
-</figure>
-
-<h2 id="what-universe-will-you-construct">What universe will you construct?</h2>
-
-<p>Choose something you want to understand or make. Start with one observation, draw its relationships, and give a possible interpretation a form you can test. Ask: <strong>what changed between the world I encountered and the world I created?</strong></p>
-
-<p>That is the thread connecting this exploration to Schneider’s invitation: number and geometry can help us notice, relate, and express. Our AI map carries the invitation into a workshop of questions, evidence, tools, and human judgment.</p>
-
-<p>Keep sources distinct from claims and artifacts from outcomes. A useful map leaves room for uncertainty and stopping. Its value is what it helps you see—and the better question it lets you ask next.</p>
-
-<h2 id="references-and-further-reading">References and further reading</h2>
-
-<h3 id="symbolism-and-number">Symbolism and number</h3>
-
-<ul>
-  <li>Harry B. Joseph / Revival of Wisdom: <a href="https://revivalofwisdom.com/">official platform</a>, the contemporary starting point for our discussion.</li>
-  <li>Michael S. Schneider: <a href="https://www.constructingtheuniverse.com/bookinfo.htm">A Beginner’s Guide to Constructing the Universe—author’s introduction</a>; <a href="https://books.google.com/books/about/A_Beginner_s_Guide_to_Constructing_the_U.html?id=3JwMAwAAQBAJ">book preview and contents</a>.</li>
-</ul>
-
-<h3 id="observation-and-shared-meaning">Observation and shared meaning</h3>
-
-<ul>
-  <li>J. Krishnamurti: <a href="https://kfoundation.org/core-of-the-teachings/">The Core of the Teachings</a>, written in 1980.</li>
-  <li>David Bohm: <a href="https://www.davidbohmsociety.org/library/on-dialogue/">On Dialogue</a>.</li>
-</ul>
-
-<h3 id="ai-architecture">AI architecture</h3>
-
-<ul>
-  <li>Sumers et al.: <a href="https://arxiv.org/abs/2309.02427">Cognitive Architectures for Language Agents</a>.</li>
-  <li>Anthropic: <a href="https://www.anthropic.com/engineering/building-effective-agents">Building Effective Agents</a>.</li>
-  <li>Model Context Protocol: <a href="https://modelcontextprotocol.io/introduction">official introduction</a>.</li>
-</ul>
-
-<h3 id="related-explorations">Related explorations</h3>
-
-<ul>
-  <li><a href="https://enogrob.github.io/philosophy/consciousness/visual-learning/ruby/2026/09/08/architecture-of-the-mind-krishnamurti.html">Architecture of the Mind: A Visual Model Through Ruby and Systems Thinking</a>.</li>
-  <li><a href="https://enogrob.github.io/knowledge-management/symbolism/visual-learning/2026/09/14/the-secret-of-the-sphinx.html">Secret of the Sphinx</a>.</li>
-</ul>
-
-<p><em>Source note: the ten responsibilities and symbolic bridges are editorial interpretations. Technical sources support the described architectural functions, rather than the number assignments.</em></p>
-
-<script src="/assets/js/rich-visual.js" defer=""></script>]]></content><author><name></name></author><category term="philosophy" /><category term="ai-native" /><category term="visual-learning" /><category term="ai" /><category term="agents" /><category term="symbolism" /><category term="numbers" /><category term="geometry" /><category term="inquiry" /><category term="krishnamurti" /><category term="david-bohm" /><category term="hermetism" /><category term="tarot" /><summary type="html"><![CDATA[From patterns in nature to ideas and creations: a friendly journey through number, geometry, human inquiry, and ten responsibilities for AI.]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="https://enogrob.github.io/assets/images/posts/ai-a-universe-in-ten-movements/cover.webp" /><media:content medium="image" url="https://enogrob.github.io/assets/images/posts/ai-a-universe-in-ten-movements/cover.webp" xmlns:media="http://search.yahoo.com/mrss/" /></entry></feed>
+<script src="/assets/js/rich-visual.js" defer=""></script>]]></content><author><name></name></author><category term="philosophy" /><category term="ai-native" /><category term="society" /><category term="artificial-intelligence" /><category term="productivity" /><category term="employment" /><category term="economy" /><category term="intention" /><category term="krishnamurti" /><category term="automation" /><category term="future-of-work" /><summary type="html"><![CDATA[When AI makes almost anyone a creator, who will be left to work, earn and consume? A personal inquiry into intention, illusion, productivity and economic participation.]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="https://enogrob.github.io/assets/images/posts/ai-the-illusion-of-infinite-creation/cover.webp" /><media:content medium="image" url="https://enogrob.github.io/assets/images/posts/ai-the-illusion-of-infinite-creation/cover.webp" xmlns:media="http://search.yahoo.com/mrss/" /></entry></feed>
