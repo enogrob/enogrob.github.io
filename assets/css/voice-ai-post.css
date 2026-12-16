@@ -24,6 +24,7 @@
   max-width: 520px;
   height: auto;
 }
+.voice-ai-agent-flow .mermaid-static img { max-width: 360px; }
 .voice-ai-outcomes .mermaid-static img { max-width: 700px; }
 .voice-ai-diagram-note, .post-figure figcaption {
   font-size: .9rem;
