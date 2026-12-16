@@ -1,0 +1,54 @@
+/* Styles for When AI Finds Its Voice only. */
+.voice-ai-sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+.voice-ai-diagram {
+  margin: 1.5rem 0;
+  padding: .75rem;
+  border: 1px solid #d7dce2;
+  border-radius: 12px;
+  background: #fff;
+  color: #303a45;
+}
+.voice-ai-diagram .mermaid-static { margin: .5rem auto; }
+.voice-ai-diagram .mermaid-static img {
+  width: 100%;
+  max-width: 520px;
+  height: auto;
+}
+.voice-ai-outcomes .mermaid-static img { max-width: 700px; }
+.voice-ai-diagram-note, .post-figure figcaption {
+  font-size: .9rem;
+  line-height: 1.5;
+  color: #465363;
+  margin: .6rem 0 0;
+}
+.voice-ai-diagram-note { text-align: center; }
+.voice-ai-note {
+  --note-fill: #d9eaf7;
+  --note-line: #7aa6c2;
+  color: #303a45;
+  background: var(--note-fill);
+  border-left: 4px solid var(--note-line);
+  border-radius: 6px;
+  padding: .9rem 1rem;
+  margin: 1.2rem 0;
+}
+.voice-ai-note strong { display: block; margin-bottom: .35rem; }
+.voice-ai-note p { margin: .4rem 0 0; }
+.voice-ai-note a { color: #174e76; text-decoration: underline; }
+.voice-ai-evidence { --note-fill: #e8ddf5; --note-line: #a68bc4; }
+.voice-ai-hypothesis { --note-fill: #f8dfc4; --note-line: #c9986d; }
+.voice-ai-question { --note-fill: #f6d6dd; --note-line: #bf7c89; }
+.post-figure img { max-width: 100%; height: auto; }
+@media (max-width: 480px) {
+  .voice-ai-diagram { padding: .35rem; }
+}

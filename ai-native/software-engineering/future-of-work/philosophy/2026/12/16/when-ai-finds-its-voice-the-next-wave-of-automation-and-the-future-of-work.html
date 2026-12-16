@@ -66,8 +66,17 @@
 <br>
 <br>
 <article class="post">
-  <figure class="post-figure">
-  <img src="/assets/images/posts/when-ai-finds-its-voice-the-next-wave-of-automation-and-the-future-of-work/01-cover.webp" alt="A luminous voice waveform connects people, digital workstations and branching paths" loading="eager" style="width:100%;height:auto;">
+  <link rel="stylesheet" href="/assets/css/voice-ai-post.css">
+
+<link rel="stylesheet" href="/assets/css/rich-visual.css">
+
+<header class="voice-ai-sr-only">
+  <h1>When AI Finds Its Voice</h1>
+  <p>The Next Wave of Automation and the Future of Work</p>
+</header>
+
+<figure class="post-figure">
+  <img src="/assets/images/posts/when-ai-finds-its-voice-the-next-wave-of-automation-and-the-future-of-work/01-cover.webp" alt="A voice waveform connects software engineering and contact-center workstations, including an empty chair" loading="eager" style="width:100%;height:auto;">
 </figure>
 
 <p>When generative AI entered the mainstream, it changed how we write, research, program, and solve problems. People discovered that they could interact with intelligent systems using everyday language.</p>
@@ -111,9 +120,14 @@
 
 <p>The significance, in my view, lies in the combination of several capabilities.</p>
 
-<figure class="mermaid-static">
-  <img src="/assets/generated/mermaid/4743133c2f806ba50c5a.svg" alt="Mermaid diagram" loading="lazy" decoding="async">
+<div class="voice-ai-diagram voice-ai-agent-flow">
+
+  <figure class="mermaid-static">
+  <img src="/assets/generated/mermaid/3554f95b133b408e5f55.svg" alt="Mermaid diagram" loading="lazy" decoding="async">
 </figure>
+
+  <p class="voice-ai-diagram-note">Illustrative workflow. A person voices an intention, the agent interprets and acts, and the reviewer requests refinement or approves the work.</p>
+</div>
 
 <p>Voice can become the starting point for a continuous working relationship with an agent.</p>
 
@@ -133,36 +147,14 @@
 
 <p>This changes how I think about the development environment.</p>
 
-<table>
-  <thead>
-    <tr>
-      <th>Editor-centered workflow</th>
-      <th>Conversational agent workflow</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td>Navigate source files</td>
-      <td>Describe the desired behavior</td>
-    </tr>
-    <tr>
-      <td>Edit individual components</td>
-      <td>Delegate a coordinated change</td>
-    </tr>
-    <tr>
-      <td>Run commands directly</td>
-      <td>Ask the agent to run and interpret tests</td>
-    </tr>
-    <tr>
-      <td>Inspect implementation details</td>
-      <td>Review changes and their rationale</td>
-    </tr>
-    <tr>
-      <td>Coordinate each step</td>
-      <td>Guide the work through conversation</td>
-    </tr>
-  </tbody>
-</table>
+<section class="rv" aria-label="Two ways to guide development">
+  <h3 class="rv__heading">Two ways to guide development</h3>
+  <div class="rv-grid">
+    <article class="rv-card"><h4 class="rv-card__title">Editor-centered workflow</h4>
+<p class="rv-card__body">Navigate source files, edit components, run commands and inspect implementation details directly.</p></article><article class="rv-card"><h4 class="rv-card__title">Conversational agent workflow</h4>
+<p class="rv-card__body">Describe the desired behavior, delegate coordinated changes, review test results and guide revisions through conversation.</p></article>
+  </div>
+</section>
 
 <p>These workflows can coexist.</p>
 
@@ -221,13 +213,25 @@
 
 <p>The World Bank has identified the potential for automation to reduce demand for basic contact center jobs while increasing the importance of experienced workers handling complex cases. <a href="https://documents1.worldbank.org/curated/en/099112525160528750/pdf/P505350-7fe90098-b82b-47a4-9f4f-7048c70ead40.pdf" target="_blank" rel="noopener noreferrer">World Bank report</a>.</p>
 
+<div class="voice-ai-diagram voice-ai-outcomes">
+
+  <figure class="mermaid-static">
+  <img src="/assets/generated/mermaid/cc9efb920d3839cd3a79.svg" alt="Mermaid diagram" loading="lazy" decoding="async">
+</figure>
+
+  <p class="voice-ai-diagram-note">If voice agents reduce routine work, an operation may improve service, hire fewer people or invest in training. These possibilities can coexist and do not predict staffing changes.</p>
+</div>
+
 <h3 id="the-employment-impact-may-begin-with-fewer-openings">The employment impact may begin with fewer openings</h3>
 
 <p>Imagine a contact center employing 1,000 people.</p>
 
 <p>Suppose, hypothetically, that voice agents resolve 60% of its existing workload. If demand and human productivity remain unchanged, the remaining workload could correspond to roughly 400 full-time positions.</p>
 
-<p>This is a simplified scenario. Actual staffing would depend on service levels, call complexity, peak demand, and the quality of automated resolution.</p>
+<aside class="voice-ai-note voice-ai-hypothesis" aria-label="Hypothetical scenario">
+  <strong>Hypothetical scenario</strong>
+  <p>The 60% figure is an assumption for illustration. Actual staffing depends on service levels, call complexity, peak demand, and the quality of automated resolution.</p>
+</aside>
 
 <p>The transition could begin through</p>
 
@@ -245,7 +249,11 @@
 
 <p>Research offers reasons to take the issue seriously while remaining cautious about predictions.</p>
 
-<p>A study of more than 5,000 customer support agents found an average productivity increase of 15% with AI assistance. The gains varied substantially across workers. <a href="https://digitaleconomy.stanford.edu/publication/generative-ai-at-work/" target="_blank" rel="noopener noreferrer">Stanford research</a>.</p>
+<aside class="voice-ai-note voice-ai-evidence" aria-label="Research evidence">
+  <strong>Research evidence</strong>
+  <p>A study of more than 5,000 customer support agents found an average productivity increase of 15% with AI assistance. The gains varied substantially across workers. <a href="https://digitaleconomy.stanford.edu/publication/generative-ai-at-work/" target="_blank" rel="noopener noreferrer">Stanford research</a>.</p>
+  <p>This study measured assistance to workers. It does not establish the share of jobs that autonomous voice agents could replace.</p>
+</aside>
 
 <p>The International Labour Organization also finds substantial occupational exposure to generative AI, while emphasizing that many jobs are likely to undergo transformation. <a href="https://www.ilo.org/publications/generative-ai-and-jobs-2025-update" target="_blank" rel="noopener noreferrer">ILO report</a>.</p>
 
@@ -261,7 +269,10 @@
 
 <p>This creates a question that deserves more attention.</p>
 
-<p><strong>Who will support workers during the transition between declining occupations and emerging ones?</strong></p>
+<aside class="voice-ai-note voice-ai-question" aria-label="Open question">
+  <strong>Open question</strong>
+  <p>Who will support workers during the transition between declining occupations and emerging ones?</p>
+</aside>
 
 <h2 id="a-personal-perspective">A personal perspective</h2>
 
@@ -281,6 +292,7 @@
 
 <figure class="post-figure">
   <img src="/assets/images/posts/when-ai-finds-its-voice-the-next-wave-of-automation-and-the-future-of-work/02-conclusion.webp" alt="Voice AI connects to possible outcomes including better services, fewer openings and new skills" loading="lazy" style="width:100%;height:auto;">
+  <figcaption>Possible outcomes include better service, fewer openings and new training needs. Their distribution depends on organizational choices.</figcaption>
 </figure>
 
 <p>The first wave of mainstream generative AI made intelligent conversation widely accessible.</p>
