@@ -1,456 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="4.3.4">Jekyll</generator><link href="https://enogrob.github.io/feed.xml" rel="self" type="application/atom+xml" /><link href="https://enogrob.github.io/" rel="alternate" type="text/html" /><updated>2026-12-19T03:54:03+00:00</updated><id>https://enogrob.github.io/feed.xml</id><title type="html">enogrob - Roberto Nogueira’s blog</title><subtitle>Software/Telecommunications Engineer</subtitle><entry><title type="html">When AI Finds Its Voice</title><link href="https://enogrob.github.io/ai-native/software-engineering/future-of-work/philosophy/2026/12/16/when-ai-finds-its-voice-the-next-wave-of-automation-and-the-future-of-work.html" rel="alternate" type="text/html" title="When AI Finds Its Voice" /><published>2026-12-16T00:00:00+00:00</published><updated>2026-12-16T00:00:00+00:00</updated><id>https://enogrob.github.io/ai-native/software-engineering/future-of-work/philosophy/2026/12/16/when-ai-finds-its-voice-the-next-wave-of-automation-and-the-future-of-work</id><content type="html" xml:base="https://enogrob.github.io/ai-native/software-engineering/future-of-work/philosophy/2026/12/16/when-ai-finds-its-voice-the-next-wave-of-automation-and-the-future-of-work.html"><![CDATA[<link rel="stylesheet" href="/assets/css/voice-ai-post.css?v=4" />
-
-<link rel="stylesheet" href="/assets/css/rich-visual.css" />
-
-<header class="voice-ai-sr-only">
-  <h1>When AI Finds Its Voice</h1>
-  <p>The Next Wave of Automation and the Future of Work</p>
-</header>
-
-<figure class="post-figure">
-  <img src="/assets/images/posts/when-ai-finds-its-voice-the-next-wave-of-automation-and-the-future-of-work/01-cover.webp" alt="A voice waveform connects software engineering and contact-center workstations, including an empty chair" loading="eager" style="width:100%;height:auto;" />
-</figure>
-
-<p>When generative AI entered the mainstream, it changed how we write, research, program, and solve problems. People discovered that they could interact with intelligent systems using everyday language.</p>
-
-<p>Now I believe we are approaching another turning point.</p>
-
-<p><strong>What happens when voice becomes the natural interface for delegating work to AI?</strong></p>
-
-<p>I had already been exploring this possibility in my own software engineering workflow. The recent announcement of OpenAI’s Skydive has made the question even more compelling.</p>
-
-<h2 id="contents">Contents</h2>
-
-<ul>
-  <li><a href="#the-first-wave-of-ai">The first wave of AI</a></li>
-  <li><a href="#when-voice-becomes-action">When voice becomes action</a></li>
-  <li><a href="#rethinking-the-software-development-environment">Rethinking the software development environment</a></li>
-  <li><a href="#call-centers-and-the-employment-question">Call centers and the employment question</a></li>
-  <li><a href="#the-economic-consequences">The economic consequences</a></li>
-  <li><a href="#a-personal-perspective">A personal perspective</a></li>
-  <li><a href="#conclusion">Conclusion</a></li>
-  <li><a href="#references">References</a></li>
-</ul>
-
-<h2 id="the-first-wave-of-ai">The first wave of AI</h2>
-
-<p>The mainstream adoption of generative AI made computational intelligence accessible through conversation.</p>
-
-<p>A person could ask for an explanation, generate a document, review code, or analyze information without learning a specialized interface.</p>
-
-<p>Much of that interaction still depended on typing, submitting a request, waiting, and reviewing the response.</p>
-
-<p>Voice introduces a different rhythm of collaboration. We can explain an idea as it develops, interrupt the system, clarify a requirement, and redirect the work while it is happening.</p>
-
-<p>I see this as an important step toward making AI-assisted work accessible to a much broader population.</p>
-
-<h2 id="when-voice-becomes-action">When voice becomes action</h2>
-
-<p>On December 14, OpenAI introduced <strong>Skydive</strong>, an interface for interacting with a computer through speech or text.</p>
-
-<p>According to OpenAI, Skydive can observe the desktop continuously, interact with applications, and begin working while the user is still describing the request. Its initial rollout is limited to eligible plans on macOS. OpenAI also describes ways to interrupt the agent and review certain consequential actions. <a href="https://openai.com/pt-BR/index/meet-skydive/">Read the announcement</a>.</p>
-
-<p>The significance, in my view, lies in the combination of several capabilities.</p>
-
-<div class="voice-ai-diagram voice-ai-agent-flow">
-
-  <figure class="mermaid-static">
-  <img src="/assets/generated/mermaid/3ded8be6e6289c83154d.svg" alt="Mermaid diagram" loading="lazy" decoding="async" />
-</figure>
-
-  <p class="voice-ai-diagram-note">Illustrative workflow. A person voices an intention, the agent interprets and acts, and the reviewer requests refinement or approves the work.</p>
-</div>
-
-<p>Voice can become the starting point for a continuous working relationship with an agent.</p>
-
-<p>Imagine saying</p>
-
-<blockquote>
-  <p>Analyze this repository, identify the cause of the failing tests, propose a fix, and explain the architectural implications before making changes.</p>
-</blockquote>
-
-<p>An agent with access to the development environment can investigate the project, run tests where permitted, and present the results for review. The engineer remains responsible for decisions and approval.</p>
-
-<h2 id="rethinking-the-software-development-environment">Rethinking the software development environment</h2>
-
-<p>I had already recognized advantages in working through ChatGPT with GitHub connections.</p>
-
-<p>As a software engineer, I find it valuable to discuss the intent of a change, explore architectural alternatives, and delegate implementation while maintaining a conversation about the project.</p>
-
-<p>This changes how I think about the development environment.</p>
-
-<section class="rv" aria-label="Two ways to guide development">
-  <h3 class="rv__heading">Two ways to guide development</h3>
-  <div class="rv-grid">
-    <article class="rv-card"><h4 class="rv-card__title">Editor-centered workflow</h4><p class="rv-card__body">Navigate source files, edit components, run commands and inspect implementation details directly.</p></article><article class="rv-card"><h4 class="rv-card__title">Conversational agent workflow</h4><p class="rv-card__body">Describe the desired behavior, delegate coordinated changes, review test results and guide revisions through conversation.</p></article>
-  </div>
-</section>
-
-<p>These workflows can coexist.</p>
-
-<p>VS Code already supports agent conversations through its experimental <strong>Voice Mode</strong>, alongside dictation, GitHub integrations, and Codex support. Availability depends on configuration and account eligibility. <a href="https://code.visualstudio.com/docs/configure/accessibility/voice">VS Code voice documentation</a> · <a href="https://code.visualstudio.com/docs/agents/run/agent-harnesses">Agent integrations</a>.</p>
-
-<p>The competitive question is becoming increasingly interesting.</p>
-
-<p><strong>Will the IDE remain the primary workspace, or will the conversational agent become the main interface through which we access development tools?</strong></p>
-
-<p>My expectation is that both approaches will converge. The editor, debugger, terminal, and version control system will continue to matter. Their relationship with the engineer may increasingly be mediated by agents.</p>
-
-<h2 id="call-centers-and-the-employment-question">Call centers and the employment question</h2>
-
-<p>This is where the discussion becomes more consequential.</p>
-
-<p>Consider the many interactions handled by customer service operations across banking, telecommunications, retail, insurance, and other industries.</p>
-
-<p>Many follow recognizable patterns.</p>
-
-<table>
-  <thead>
-    <tr>
-      <th>Customer request</th>
-      <th>Potential AI capability</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td>Request a duplicate invoice</td>
-      <td>Retrieve and deliver the document</td>
-    </tr>
-    <tr>
-      <td>Check an order</td>
-      <td>Query the order management system</td>
-    </tr>
-    <tr>
-      <td>Report a connection problem</td>
-      <td>Run authorized diagnostic checks</td>
-    </tr>
-    <tr>
-      <td>Update a registration</td>
-      <td>Validate and process the request</td>
-    </tr>
-    <tr>
-      <td>Negotiate an overdue payment</td>
-      <td>Present approved options</td>
-    </tr>
-    <tr>
-      <td>Escalate a complaint</td>
-      <td>Summarize the case for a human specialist</td>
-    </tr>
-  </tbody>
-</table>
-
-<p>Voice agents integrated with enterprise systems could handle a growing share of these interactions.</p>
-
-<p>The World Bank has identified the potential for automation to reduce demand for basic contact center jobs while increasing the importance of experienced workers handling complex cases. <a href="https://documents1.worldbank.org/curated/en/099112525160528750/pdf/P505350-7fe90098-b82b-47a4-9f4f-7048c70ead40.pdf">World Bank report</a>.</p>
-
-<div class="voice-ai-diagram voice-ai-outcomes">
-
-  <figure class="mermaid-static">
-  <img src="/assets/generated/mermaid/cc9efb920d3839cd3a79.svg" alt="Mermaid diagram" loading="lazy" decoding="async" />
-</figure>
-
-  <p class="voice-ai-diagram-note">If voice agents reduce routine work, an operation may improve service, hire fewer people or invest in training. These possibilities can coexist and do not predict staffing changes.</p>
-</div>
-
-<h3 id="the-employment-impact-may-begin-with-fewer-openings">The employment impact may begin with fewer openings</h3>
-
-<p>Imagine a contact center employing 1,000 people.</p>
-
-<p>Suppose, hypothetically, that voice agents resolve 60% of its existing workload. If demand and human productivity remain unchanged, the remaining workload could correspond to roughly 400 full-time positions.</p>
-
-<aside class="voice-ai-note voice-ai-hypothesis" aria-label="Hypothetical scenario">
-  <strong>Hypothetical scenario</strong>
-  <p>The 60% figure is an assumption for illustration. Actual staffing depends on service levels, call complexity, peak demand, and the quality of automated resolution.</p>
-</aside>
-
-<p>The transition could begin through</p>
-
-<ul>
-  <li>Fewer new hires.</li>
-  <li>Hiring freezes.</li>
-  <li>Reduced replacement of departing employees.</li>
-  <li>Consolidation of operations.</li>
-  <li>Higher qualifications for remaining positions.</li>
-</ul>
-
-<p>For countries such as Brazil, where telemarketing and customer service can provide access to a first job, this possibility deserves serious attention.</p>
-
-<h2 id="the-economic-consequences">The economic consequences</h2>
-
-<p>Research offers reasons to take the issue seriously while remaining cautious about predictions.</p>
-
-<aside class="voice-ai-note voice-ai-evidence" aria-label="Research evidence">
-  <strong>Research evidence</strong>
-  <p>A study of more than 5,000 customer support agents found an average productivity increase of 15% with AI assistance. The gains varied substantially across workers. <a href="https://digitaleconomy.stanford.edu/publication/generative-ai-at-work/">Stanford research</a>.</p>
-  <p>This study measured assistance to workers. It does not establish the share of jobs that autonomous voice agents could replace.</p>
-</aside>
-
-<p>The International Labour Organization also finds substantial occupational exposure to generative AI, while emphasizing that many jobs are likely to undergo transformation. <a href="https://www.ilo.org/publications/generative-ai-and-jobs-2025-update">ILO report</a>.</p>
-
-<p>Productivity gains can produce different outcomes.</p>
-
-<p>Companies may serve more customers, improve service, reduce operating costs, or operate with fewer employees. The outcome will depend on demand, implementation costs, competition, and economic policy.</p>
-
-<h3 id="the-challenge-of-transition">The challenge of transition</h3>
-
-<p>New occupations may emerge around AI integration, evaluation, governance, and operations.</p>
-
-<p>However, a displaced customer service worker may face significant barriers to entering those occupations. Training takes time. New opportunities may require different qualifications or be located in different regions.</p>
-
-<p>This creates a question that deserves more attention.</p>
-
-<aside class="voice-ai-note voice-ai-question" aria-label="Open question">
-  <strong>Open question</strong>
-  <p>Who will support workers during the transition between declining occupations and emerging ones?</p>
-</aside>
-
-<h2 id="a-personal-perspective">A personal perspective</h2>
-
-<p>My background spans telecommunications, software engineering, enterprise integration, and AI-assisted development.</p>
-
-<p>These experiences have shaped my interest in systems that connect human intentions with computational execution.</p>
-
-<p>I have been exploring this direction through my work on IOP, ZOAT, and HOLOFLUX, particularly the relationship between intention, understanding, and the execution of work.</p>
-
-<p>Voice adds another dimension to that exploration.</p>
-
-<p>As an engineer, I see opportunities to build better interfaces, automate repetitive operations, and make complex systems accessible to more people.</p>
-
-<p>I also recognize the uncertainty facing workers whose livelihoods depend on tasks that agents may increasingly perform. Both perspectives matter.</p>
-
-<h2 id="conclusion">Conclusion</h2>
-
-<figure class="post-figure">
-  <img src="/assets/images/posts/when-ai-finds-its-voice-the-next-wave-of-automation-and-the-future-of-work/02-conclusion.webp" alt="Voice AI connects to possible outcomes including better services, fewer openings and new skills" loading="lazy" style="width:100%;height:auto;" />
-  <figcaption>Possible outcomes include better service, fewer openings and new training needs. Their distribution depends on organizational choices.</figcaption>
-</figure>
-
-<p>The first wave of mainstream generative AI made intelligent conversation widely accessible.</p>
-
-<p>The next wave may make delegation through voice equally accessible.</p>
-
-<p>Skydive is one example of this emerging direction. Its broader employment effects remain uncertain, and its launch alone cannot establish how many jobs will change.</p>
-
-<p>Still, I believe we should examine the implications early.</p>
-
-<p>If speaking becomes enough to delegate increasingly complex digital work, the consequences could extend far beyond software engineering and customer service.</p>
-
-<p><strong>When AI finds its voice, how will society distribute the benefits of the work it can perform?</strong></p>
-
-<h2 id="references">References</h2>
-
-<ul>
-  <li>OpenAI, <a href="https://openai.com/pt-BR/index/meet-skydive/">Meet Skydive</a>, December 14, 2026.</li>
-  <li>Microsoft, <a href="https://code.visualstudio.com/docs/configure/accessibility/voice">VS Code Voice Support</a>.</li>
-  <li>OpenAI, <a href="https://help.openai.com/en/articles/11369540-using-codex-with-your-chatgpt-plan">Using Codex with your ChatGPT plan</a>.</li>
-  <li>Brynjolfsson, Li and Raymond, <a href="https://digitaleconomy.stanford.edu/publication/generative-ai-at-work/">Generative AI at Work</a>.</li>
-  <li>World Bank, <a href="https://documents1.worldbank.org/curated/en/099112525160528750/pdf/P505350-7fe90098-b82b-47a4-9f4f-7048c70ead40.pdf">Digital Progress and Trends Report, contact center case study</a>.</li>
-  <li>International Labour Organization, <a href="https://www.ilo.org/publications/generative-ai-and-jobs-2025-update">Generative AI and Jobs: A 2025 Update</a>.</li>
-</ul>]]></content><author><name></name></author><category term="ai-native" /><category term="software-engineering" /><category term="future-of-work" /><category term="philosophy" /><category term="voice-ai" /><category term="skydive" /><category term="employment" /><category term="contact-centers" /><category term="codex" /><category term="vscode" /><category term="automation" /><summary type="html"><![CDATA[Voice agents are changing how we delegate digital work. What could this mean for software engineering, contact centers, and employment?]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="https://enogrob.github.io/assets/images/posts/when-ai-finds-its-voice-the-next-wave-of-automation-and-the-future-of-work/01-cover.webp" /><media:content medium="image" url="https://enogrob.github.io/assets/images/posts/when-ai-finds-its-voice-the-next-wave-of-automation-and-the-future-of-work/01-cover.webp" xmlns:media="http://search.yahoo.com/mrss/" /></entry><entry><title type="html">Attention Is All You Need</title><link href="https://enogrob.github.io/ai-native/software-engineering/philosophy/2026/12/14/attention-is-all-you-need-ai-got-the-message-did-we.html" rel="alternate" type="text/html" title="Attention Is All You Need" /><published>2026-12-14T00:00:00+00:00</published><updated>2026-12-14T00:00:00+00:00</updated><id>https://enogrob.github.io/ai-native/software-engineering/philosophy/2026/12/14/attention-is-all-you-need-ai-got-the-message-did-we</id><content type="html" xml:base="https://enogrob.github.io/ai-native/software-engineering/philosophy/2026/12/14/attention-is-all-you-need-ai-got-the-message-did-we.html"><![CDATA[<figure class="post-figure">
-  <img src="/assets/images/posts/attention-is-all-you-need-ai-got-the-message-did-we/01-cover.webp" alt="A luminous network connects a sunlit stone window to a digital portrait of Michio Kushi" loading="eager" style="width:100%;height:auto;" />
-</figure>
-
-<p>What if the pyramids were the last page of a book?</p>
-
-<p>Imagine finding that page centuries later. You can read a few lines. You recognize some of the names. The paper is older than anything else in your library, so you place it at the beginning of your history.</p>
-
-<p>What would lead you to suspect that you were reading the end?</p>
-
-<h2 id="contents">Contents</h2>
-
-<ul>
-  <li><a href="#the-last-page">The last page</a></li>
-  <li><a href="#what-survives-the-teacher">What survives the teacher</a></li>
-  <li><a href="#where-would-you-look-for-the-beginning">Where would you look for the beginning?</a></li>
-  <li><a href="#twenty-nights-with-a-spiral">Twenty nights with a spiral</a></li>
-  <li><a href="#try-reading-this-aloud">Try reading this aloud</a></li>
-  <li><a href="#the-lost-technology">The lost technology</a></li>
-  <li><a href="#ai-got-the-message">AI got the message</a></li>
-  <li><a href="#did-we">Did we?</a></li>
-  <li><a href="#the-season-we-are-in">The season we are in</a></li>
-  <li><a href="#five-minutes">Five minutes</a></li>
-  <li><a href="#sources-and-listening-notes">Sources and listening notes</a></li>
-</ul>
-
-<h2 id="the-last-page">The last page</h2>
-
-<p>Michio Kushi opens with a challenge to the way we tell the story of civilization. We start with a few simple tools, pass through agriculture and the great cities of antiquity, and arrive, rather conveniently, at ourselves. Draw a line through those points and it seems to rise all the way to the present.</p>
-
-<p>Kushi looks at the precision of the Great Pyramid and wonders how many attempts preceded it. Where, he asks, was the school in which the builders learned their craft?</p>
-
-<p>I know that rising line well. I draw it every time I tell the story of computing. Punched cards, terminals, personal computers, the internet, artificial intelligence. Each generation can do something the previous one could barely imagine.</p>
-
-<p>Ask me what each generation stopped doing and I have to think a little longer.</p>
-
-<p>Kushi draws a spiral. He starts close to home, with the expansion and contraction of a breath. He follows the tide out and back, watches the moon wax and wane, then asks why human affairs should be exempt from the rhythms we see everywhere else.</p>
-
-<p>The image I keep coming back to is a tree in winter. The leaves that caught last summer’s sunlight are gone. In Kushi’s telling, the roots remember.</p>
-
-<p><strong>Where does a civilization keep its memory?</strong></p>
-
-<h2 id="what-survives-the-teacher">What survives the teacher</h2>
-
-<p>A craftsperson knows why a temple window faces a particular direction. An apprentice learns by standing beside the teacher, looking through the same opening at the same time of year.</p>
-
-<p>Then a war takes the apprentice.</p>
-
-<p>A thousand years later, the wall is still standing. We can measure the opening more precisely than either of them could. We may even have the means to reproduce the entire building. Yet we have to ask a question that either of them could have answered in a moment.</p>
-
-<p><em>Why is the window there?</em></p>
-
-<p>Kushi brings the distance between those generations down to the length of a family conversation. Think of something your grandmother knew how to do. Could you teach it to someone tomorrow?</p>
-
-<p>I find that question more unsettling than the prospect of a lost civilization. I can see how little time it takes.</p>
-
-<h2 id="where-would-you-look-for-the-beginning">Where would you look for the beginning?</h2>
-
-<p>The story now travels by water. Kushi moves from Noah to the flood stories of Mesopotamia and India, then to Plato’s Atlantis. What catches his attention is the burden carried by the survivors. Along with their lives, they have to save enough knowledge to begin again.</p>
-
-<p>Then he asks a question about geography. If people had settled near river mouths and the coast, and the sea had risen as the ice retreated, where would we look for traces of their lives today?</p>
-
-<p>I like the way this question turns the map around. The coastline we use to orient ourselves might be the very thing that leads us away from the places we’re looking for.</p>
-
-<p>In Japan, Kushi listens to stories told about unusually regular mountains. Village elders speak of people shaping the slopes, gathering on the heights and watching the sky. A flat stone facing the summer sunrise becomes an invitation to look again. Perhaps, he muses, the first pyramid was a mountain with a little help from human hands.</p>
-
-<p>A familiar shape can suggest a question. Establishing who shaped a hillside, or whether anyone did, takes evidence of a different kind. The same is true of the flood stories. Their resemblance alone cannot establish a common origin.</p>
-
-<h2 id="twenty-nights-with-a-spiral">Twenty nights with a spiral</h2>
-
-<p>The most curious story in the talk begins with a complaint about scientific equipment.</p>
-
-<p>In the mountains near Kobe, shortly after the war, an engineer named Narasaki is taking electrical measurements. An old man comes to his hut and asks him to stop. His instruments, the visitor says, are disturbing the animals.</p>
-
-<p>In Kushi’s telling, the visitor eventually shows the engineer a set of scrolls his family has guarded for generations. There are circles, lines and small marks arranged in spirals winding toward the center. For twenty nights Narasaki copies them. Then the visitor disappears.</p>
-
-<p>Twenty nights to copy the signs. The rest of a lifetime trying to read them.</p>
-
-<p>The writings are known as <em>Katakamuna</em>. Narasaki interpreted them as eighty songs describing how a visible world emerges from an invisible source. Two movements, one outward and one inward, turn around each other. From their interplay come the spirals of creation, from the stars to the human body.</p>
-
-<p>Kushi recognizes the language of his own teaching here. Yin and yang. Expansion and contraction. The breath with which he began has grown to the scale of the cosmos.</p>
-
-<p>He also acknowledges doubts about the origin of the writings and Narasaki’s interpretation. I find the distinction important. A spiral carved into stone in Ireland and another drawn in Japan might tell us something about what human beings notice in nature. They cannot, on their own, tell us that the people who made them shared a cosmology.</p>
-
-<h2 id="try-reading-this-aloud">Try reading this aloud</h2>
-
-<p>Open your mouth and let out a long <em>ah</em>. Now bring your lips together and let the sound become a hum.</p>
-
-<p>The movement that took us from the tides to the stars is suddenly right here, in the space of a single breath.</p>
-
-<p>Kushi hears that passage from openness to closure in the chanting of <em>Om</em>. He asks us to consider language as music. You can hear a prayer in a language you have never learned and feel yourself grow quiet before you understand a single word.</p>
-
-<p>A transcript can preserve the syllables. How much of the experience would survive if I gave you only the text?</p>
-
-<p>From sound, Kushi returns to stone. At Stonehenge, among the rows of stones at Carnac, and at the stone circles of northern Japan, he asks why anyone would go to such trouble. If all you needed was a calendar, he jokes, a few sticks would do.</p>
-
-<p>His own image is of acupuncture for the Earth. He imagines a standing stone as a needle connecting earth and sky, a circle as a gathering place for prayer and dreams. He readily concedes that he cannot demonstrate this idea in a laboratory. What he asks of the listener is much simpler. Spend five quiet minutes in such a place.</p>
-
-<p>Then he lets centuries pass. A community disperses. Stones end up in houses, churches and fences. An explanation becomes a folk tale. The tale becomes a joke. The joke falls out of use.</p>
-
-<p>One day a scholar arrives, measures everything and writes down two words.</p>
-
-<p><em>Function unknown.</em></p>
-
-<h2 id="the-lost-technology">The lost technology</h2>
-
-<p>There is a moment <a href="https://www.youtube.com/watch?v=wjCRS1sXb_o&amp;t=829s">late in the talk</a> when Kushi turns on the very temptation his story has created. Once we admit that we have lost part of the past, we are free to put almost anything in the gap. Giants. Visitors from other planets. Powers beyond our comprehension.</p>
-
-<p>What an extraordinary way to underestimate our ancestors.</p>
-
-<p>Give ordinary people the same sky every night of their lives. Let them watch where a plant thrives, how the body responds to the seasons, where the sun first appears behind a ridge. Let each generation show the next what it has learned and where it is still puzzled.</p>
-
-<p>Then, at <a href="https://www.youtube.com/watch?v=wjCRS1sXb_o&amp;t=871s">14:31</a>, the whole argument comes down to a word.</p>
-
-<blockquote>
-  <p>Essa é a verdadeira tecnologia perdida. A atenção.</p>
-
-  <p><em>That is the real lost technology. Attention.</em></p>
-</blockquote>
-
-<p>That phrase brings me back to a paper on machine translation.</p>
-
-<h2 id="ai-got-the-message">AI got the message</h2>
-
-<p>In 2014, <a href="https://arxiv.org/abs/1409.0473">Bahdanau, Cho and Bengio</a> addressed a difficulty in translation. An encoder had to compress a whole sentence into a single fixed-length representation. Imagine translating a long paragraph from memory after somebody has taken the page away.</p>
-
-<p>Their model could consult different parts of the source as it produced each word. In a sense, the translator got the page back.</p>
-
-<p>In 2017, Vaswani and his colleagues published <a href="https://arxiv.org/abs/1706.03762"><em>Attention Is All You Need</em></a>. They made attention central to a new architecture, the Transformer. In self-attention, each position in a sequence can draw on information from other available positions, weighting their contributions according to the context. The design also let researchers perform much more of the work in parallel during training.</p>
-
-<p>The title still makes me smile. Read it alongside a story about ancient stones and it sounds like an answer.</p>
-
-<p>Of course, the people who got the message were researchers. They identified a constraint, tested an idea and changed the architecture. Their success tells us what a particular computation can accomplish. The question of what happens when a human being pays attention remains wide open.</p>
-
-<h2 id="did-we">Did we?</h2>
-
-<p>In <a href="https://kfoundation.org/transcript/public-talk-5-paris-14-september-1961/">Paris in 1961</a>, Jiddu Krishnamurti put it this way.</p>
-
-<blockquote>
-  <p>Concentration is exclusion, narrowing down, cutting out, whereas attention takes everything in.</p>
-</blockquote>
-
-<p>Imagine the apprentice returning to the window one morning. The teacher has explained exactly where to look. The apprentice concentrates on the mark in the stone and waits for the light to reach it.</p>
-
-<p>What else is happening in that room?</p>
-
-<p>There is the sound of a bird outside. There is the teacher’s impatience. There is the apprentice’s desire to see precisely what the teacher has promised. Can the apprentice be aware of all of that, including the desire to please?</p>
-
-<p>Now the two inquiries meet. Kushi asks how one generation can pass on what it has seen. Krishnamurti asks whether what we have been taught can interfere with seeing for ourselves.</p>
-
-<p><strong>How do you teach someone where to look while leaving them free to see something you missed?</strong></p>
-
-<h2 id="the-season-we-are-in">The season we are in</h2>
-
-<p>I think about that question whenever I ask an AI assistant to explain an unfamiliar codebase. In minutes I can have a map of the services, a diagram of the data flow and a plausible explanation for every unusual decision. I may be looking at the finest survey ever made of the temple.</p>
-
-<p>Then I speak to someone who was there.</p>
-
-<p>“We added that check because one Friday the bank accepted the payroll file and the acknowledgment never came back.”</p>
-
-<p>Suddenly I know what to investigate. Can a retry pay somebody twice? I can ask the assistant to trace that path, help me reproduce the failure and preserve what we learn in a test. The conversation changes the work I give the machine.</p>
-
-<p>In <a href="/ai-native/software-engineering/philosophy/2026/12/12/when-understanding-becomes-a-computational-objective.html">When Understanding Becomes a Computational Objective</a>, I asked how software might preserve an unresolved question. Kushi leaves me wondering what happens to the people who know enough to ask it.</p>
-
-<p>In his account of the rise and decline of civilizations, prosperity brings a peculiar danger. People grow comfortable. Their food changes. They lose touch with the land that feeds them. Eventually they come to believe they own the very processes on which their lives depend.</p>
-
-<p>He brings us back to the sky with a wonderfully uncomfortable observation. We can travel to the moon, yet we struggle to sleep at night.</p>
-
-<p><em>Which season are we in?</em></p>
-
-<figure class="post-figure">
-  <img src="/assets/images/posts/attention-is-all-you-need-ai-got-the-message-did-we/02-conclusion.webp" alt="What do we notice? Observe — Where does the light fall? Question — What are we assuming? Listen — What did someone else notice?" loading="lazy" style="width:100%;height:auto;" />
-</figure>
-
-<h2 id="five-minutes">Five minutes</h2>
-
-<p>Earlier in the talk, Kushi offers a small experiment. The next time you visit an ancient place, wait five minutes before taking a photograph. Stand there quietly.</p>
-
-<p>Let’s try it at the window.</p>
-
-<p>A patch of sunlight moves across the sill. It touches a mark in the stone. Already I have a theory about an ancient calendar. Already I’m reaching for my phone to find someone who agrees.</p>
-
-<p>For once, I let the theory wait.</p>
-
-<p>Tomorrow I might come back at the same hour. I might bring someone along. I’m curious what they’ll see if I say nothing about the mark.</p>
-
-<p>At the end of the talk, Kushi returns to the stones. The people who placed them are gone. Even their names have disappeared. The stones can wait a little longer for somebody to understand them again.</p>
-
-<p>And then the spiral turns once more. Perhaps the civilization we have been looking for behind us is still ahead of us.</p>
-
-<p>We took attention seriously enough to change the architecture of our machines.</p>
-
-<p><strong>What would change in the way we live together if we took our own attention just as seriously?</strong></p>
-
-<hr />
-
-<h3 id="sources-and-listening-notes">Sources and listening notes</h3>
-
-<ul>
-  <li><a href="https://www.youtube.com/watch?v=wjCRS1sXb_o"><em>A Civilização Perdida que a História Esqueceu</em></a>, a Portuguese dubbed reconstruction attributed to Michio Kushi and labeled 1983. The English rendering of the passage on attention follows the Portuguese audio. The original wording and date remain unverified.</li>
-  <li>Listening guide — <a href="https://www.youtube.com/watch?v=wjCRS1sXb_o&amp;t=27s">The missing pages</a> · <a href="https://www.youtube.com/watch?v=wjCRS1sXb_o&amp;t=185s">The temple</a> · <a href="https://www.youtube.com/watch?v=wjCRS1sXb_o&amp;t=243s">Flood stories</a> · <a href="https://www.youtube.com/watch?v=wjCRS1sXb_o&amp;t=420s">Katakamuna</a> · <a href="https://www.youtube.com/watch?v=wjCRS1sXb_o&amp;t=594s">Sound</a> · <a href="https://www.youtube.com/watch?v=wjCRS1sXb_o&amp;t=671s">Standing stones</a> · <a href="https://www.youtube.com/watch?v=wjCRS1sXb_o&amp;t=854s">Attention</a> · <a href="https://www.youtube.com/watch?v=wjCRS1sXb_o&amp;t=950s">The return</a>.</li>
-  <li>Jiddu Krishnamurti, <a href="https://kfoundation.org/transcript/public-talk-5-paris-14-september-1961/">Fifth Public Talk, Paris, 14 September 1961</a>.</li>
-  <li>Dzmitry Bahdanau, Kyunghyun Cho and Yoshua Bengio, <a href="https://arxiv.org/abs/1409.0473"><em>Neural Machine Translation by Jointly Learning to Align and Translate</em></a>, 2014.</li>
-  <li>Ashish Vaswani et al., <a href="https://arxiv.org/abs/1706.03762"><em>Attention Is All You Need</em></a>, 2017.</li>
-</ul>]]></content><author><name></name></author><category term="ai-native" /><category term="software-engineering" /><category term="philosophy" /><category term="attention" /><category term="transformers" /><category term="krishnamurti" /><category term="michio-kushi" /><category term="understanding" /><category term="katakamuna" /><category term="civilization" /><summary type="html"><![CDATA[From Michio Kushi’s lost civilization and the spirals of Katakamuna to Krishnamurti and the Transformer, what do we lose when we forget how to look?]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="https://enogrob.github.io/assets/images/posts/attention-is-all-you-need-ai-got-the-message-did-we/01-cover.webp" /><media:content medium="image" url="https://enogrob.github.io/assets/images/posts/attention-is-all-you-need-ai-got-the-message-did-we/01-cover.webp" xmlns:media="http://search.yahoo.com/mrss/" /></entry><entry><title type="html">Holoflux: A Semantic and Visual Language for Expressing the Whole in Motion</title><link href="https://enogrob.github.io/artificial-intelligence/software-engineering/ruby/visual-learning/philosophy/2026/12/14/holoflux-a-semantic-and-visual-language.html" rel="alternate" type="text/html" title="Holoflux: A Semantic and Visual Language for Expressing the Whole in Motion" /><published>2026-12-14T00:00:00+00:00</published><updated>2026-12-14T00:00:00+00:00</updated><id>https://enogrob.github.io/artificial-intelligence/software-engineering/ruby/visual-learning/philosophy/2026/12/14/holoflux-a-semantic-and-visual-language</id><content type="html" xml:base="https://enogrob.github.io/artificial-intelligence/software-engineering/ruby/visual-learning/philosophy/2026/12/14/holoflux-a-semantic-and-visual-language.html"><![CDATA[<p><img src="/assets/images/posts/holoflux-a-semantic-and-visual-language/cover.webp" alt="Holoflux — a semantic and visual language for expressing the whole in motion" /></p>
+<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="4.3.4">Jekyll</generator><link href="https://enogrob.github.io/feed.xml" rel="self" type="application/atom+xml" /><link href="https://enogrob.github.io/" rel="alternate" type="text/html" /><updated>2026-12-19T04:11:53+00:00</updated><id>https://enogrob.github.io/feed.xml</id><title type="html">enogrob - Roberto Nogueira’s blog</title><subtitle>Software/Telecommunications Engineer</subtitle><entry><title type="html">Holoflux: A Semantic and Visual Language for Expressing the Whole in Motion</title><link href="https://enogrob.github.io/artificial-intelligence/software-engineering/ruby/visual-learning/philosophy/2026/12/19/holoflux-a-semantic-and-visual-language.html" rel="alternate" type="text/html" title="Holoflux: A Semantic and Visual Language for Expressing the Whole in Motion" /><published>2026-12-19T00:00:00+00:00</published><updated>2026-12-19T00:00:00+00:00</updated><id>https://enogrob.github.io/artificial-intelligence/software-engineering/ruby/visual-learning/philosophy/2026/12/19/holoflux-a-semantic-and-visual-language</id><content type="html" xml:base="https://enogrob.github.io/artificial-intelligence/software-engineering/ruby/visual-learning/philosophy/2026/12/19/holoflux-a-semantic-and-visual-language.html"><![CDATA[<p><img src="/assets/images/posts/holoflux-a-semantic-and-visual-language/cover.webp" alt="Holoflux — a semantic and visual language for expressing the whole in motion" /></p>
 
 <blockquote>
   <p>What if a domain could be expressed in a form that is <strong>human-readable, machine-interpretable, grounded in evidence, executable, and visual</strong>?</p>
@@ -1467,7 +1015,459 @@ Mermaid Renderer
   <li><a href="https://github.com/microsoft/graphrag/blob/main/docs/index.md">Microsoft GraphRAG — documentation</a></li>
   <li><a href="https://github.com/microsoft/graphrag/blob/main/docs/index/architecture.md">Microsoft GraphRAG — indexing architecture</a></li>
   <li><a href="https://github.com/microsoft/graphrag/blob/main/docs/visualization_guide.md">Microsoft GraphRAG — visualization guide</a></li>
-</ul>]]></content><author><name></name></author><category term="artificial-intelligence" /><category term="software-engineering" /><category term="ruby" /><category term="visual-learning" /><category term="philosophy" /><category term="holoflux" /><category term="semantic-language" /><category term="domain-modeling" /><category term="ruby" /><category term="ai" /><category term="rag" /><category term="knowledge-graphs" /><category term="visual-language" /><category term="krishnamurti" /><category term="david-bohm" /><summary type="html"><![CDATA[A proposal for Holoflux: a human-governed semantic domain language that combines AI, Ruby, evidence, knowledge graphs, and visual grammar to make complex domains explicit and explorable.]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="https://enogrob.github.io/assets/images/posts/holoflux-a-semantic-and-visual-language/cover.webp" /><media:content medium="image" url="https://enogrob.github.io/assets/images/posts/holoflux-a-semantic-and-visual-language/cover.webp" xmlns:media="http://search.yahoo.com/mrss/" /></entry><entry><title type="html">What Happens When AI Replaces Experience?</title><link href="https://enogrob.github.io/artificial-intelligence/software-engineering/philosophy/2026/12/12/what-happens-when-ai-replaces-experience.html" rel="alternate" type="text/html" title="What Happens When AI Replaces Experience?" /><published>2026-12-12T00:00:00+00:00</published><updated>2026-12-12T00:00:00+00:00</updated><id>https://enogrob.github.io/artificial-intelligence/software-engineering/philosophy/2026/12/12/what-happens-when-ai-replaces-experience</id><content type="html" xml:base="https://enogrob.github.io/artificial-intelligence/software-engineering/philosophy/2026/12/12/what-happens-when-ai-replaces-experience.html"><![CDATA[<figure class="post-figure" style="margin:1rem 0">
+</ul>]]></content><author><name></name></author><category term="artificial-intelligence" /><category term="software-engineering" /><category term="ruby" /><category term="visual-learning" /><category term="philosophy" /><category term="holoflux" /><category term="semantic-language" /><category term="domain-modeling" /><category term="ruby" /><category term="ai" /><category term="rag" /><category term="knowledge-graphs" /><category term="visual-language" /><category term="krishnamurti" /><category term="david-bohm" /><summary type="html"><![CDATA[A proposal for Holoflux: a human-governed semantic domain language that combines AI, Ruby, evidence, knowledge graphs, and visual grammar to make complex domains explicit and explorable.]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="https://enogrob.github.io/assets/images/posts/holoflux-a-semantic-and-visual-language/cover.webp" /><media:content medium="image" url="https://enogrob.github.io/assets/images/posts/holoflux-a-semantic-and-visual-language/cover.webp" xmlns:media="http://search.yahoo.com/mrss/" /></entry><entry><title type="html">When AI Finds Its Voice</title><link href="https://enogrob.github.io/ai-native/software-engineering/future-of-work/philosophy/2026/12/16/when-ai-finds-its-voice-the-next-wave-of-automation-and-the-future-of-work.html" rel="alternate" type="text/html" title="When AI Finds Its Voice" /><published>2026-12-16T00:00:00+00:00</published><updated>2026-12-16T00:00:00+00:00</updated><id>https://enogrob.github.io/ai-native/software-engineering/future-of-work/philosophy/2026/12/16/when-ai-finds-its-voice-the-next-wave-of-automation-and-the-future-of-work</id><content type="html" xml:base="https://enogrob.github.io/ai-native/software-engineering/future-of-work/philosophy/2026/12/16/when-ai-finds-its-voice-the-next-wave-of-automation-and-the-future-of-work.html"><![CDATA[<link rel="stylesheet" href="/assets/css/voice-ai-post.css?v=4" />
+
+<link rel="stylesheet" href="/assets/css/rich-visual.css" />
+
+<header class="voice-ai-sr-only">
+  <h1>When AI Finds Its Voice</h1>
+  <p>The Next Wave of Automation and the Future of Work</p>
+</header>
+
+<figure class="post-figure">
+  <img src="/assets/images/posts/when-ai-finds-its-voice-the-next-wave-of-automation-and-the-future-of-work/01-cover.webp" alt="A voice waveform connects software engineering and contact-center workstations, including an empty chair" loading="eager" style="width:100%;height:auto;" />
+</figure>
+
+<p>When generative AI entered the mainstream, it changed how we write, research, program, and solve problems. People discovered that they could interact with intelligent systems using everyday language.</p>
+
+<p>Now I believe we are approaching another turning point.</p>
+
+<p><strong>What happens when voice becomes the natural interface for delegating work to AI?</strong></p>
+
+<p>I had already been exploring this possibility in my own software engineering workflow. The recent announcement of OpenAI’s Skydive has made the question even more compelling.</p>
+
+<h2 id="contents">Contents</h2>
+
+<ul>
+  <li><a href="#the-first-wave-of-ai">The first wave of AI</a></li>
+  <li><a href="#when-voice-becomes-action">When voice becomes action</a></li>
+  <li><a href="#rethinking-the-software-development-environment">Rethinking the software development environment</a></li>
+  <li><a href="#call-centers-and-the-employment-question">Call centers and the employment question</a></li>
+  <li><a href="#the-economic-consequences">The economic consequences</a></li>
+  <li><a href="#a-personal-perspective">A personal perspective</a></li>
+  <li><a href="#conclusion">Conclusion</a></li>
+  <li><a href="#references">References</a></li>
+</ul>
+
+<h2 id="the-first-wave-of-ai">The first wave of AI</h2>
+
+<p>The mainstream adoption of generative AI made computational intelligence accessible through conversation.</p>
+
+<p>A person could ask for an explanation, generate a document, review code, or analyze information without learning a specialized interface.</p>
+
+<p>Much of that interaction still depended on typing, submitting a request, waiting, and reviewing the response.</p>
+
+<p>Voice introduces a different rhythm of collaboration. We can explain an idea as it develops, interrupt the system, clarify a requirement, and redirect the work while it is happening.</p>
+
+<p>I see this as an important step toward making AI-assisted work accessible to a much broader population.</p>
+
+<h2 id="when-voice-becomes-action">When voice becomes action</h2>
+
+<p>On December 14, OpenAI introduced <strong>Skydive</strong>, an interface for interacting with a computer through speech or text.</p>
+
+<p>According to OpenAI, Skydive can observe the desktop continuously, interact with applications, and begin working while the user is still describing the request. Its initial rollout is limited to eligible plans on macOS. OpenAI also describes ways to interrupt the agent and review certain consequential actions. <a href="https://openai.com/pt-BR/index/meet-skydive/">Read the announcement</a>.</p>
+
+<p>The significance, in my view, lies in the combination of several capabilities.</p>
+
+<div class="voice-ai-diagram voice-ai-agent-flow">
+
+  <figure class="mermaid-static">
+  <img src="/assets/generated/mermaid/3ded8be6e6289c83154d.svg" alt="Mermaid diagram" loading="lazy" decoding="async" />
+</figure>
+
+  <p class="voice-ai-diagram-note">Illustrative workflow. A person voices an intention, the agent interprets and acts, and the reviewer requests refinement or approves the work.</p>
+</div>
+
+<p>Voice can become the starting point for a continuous working relationship with an agent.</p>
+
+<p>Imagine saying</p>
+
+<blockquote>
+  <p>Analyze this repository, identify the cause of the failing tests, propose a fix, and explain the architectural implications before making changes.</p>
+</blockquote>
+
+<p>An agent with access to the development environment can investigate the project, run tests where permitted, and present the results for review. The engineer remains responsible for decisions and approval.</p>
+
+<h2 id="rethinking-the-software-development-environment">Rethinking the software development environment</h2>
+
+<p>I had already recognized advantages in working through ChatGPT with GitHub connections.</p>
+
+<p>As a software engineer, I find it valuable to discuss the intent of a change, explore architectural alternatives, and delegate implementation while maintaining a conversation about the project.</p>
+
+<p>This changes how I think about the development environment.</p>
+
+<section class="rv" aria-label="Two ways to guide development">
+  <h3 class="rv__heading">Two ways to guide development</h3>
+  <div class="rv-grid">
+    <article class="rv-card"><h4 class="rv-card__title">Editor-centered workflow</h4><p class="rv-card__body">Navigate source files, edit components, run commands and inspect implementation details directly.</p></article><article class="rv-card"><h4 class="rv-card__title">Conversational agent workflow</h4><p class="rv-card__body">Describe the desired behavior, delegate coordinated changes, review test results and guide revisions through conversation.</p></article>
+  </div>
+</section>
+
+<p>These workflows can coexist.</p>
+
+<p>VS Code already supports agent conversations through its experimental <strong>Voice Mode</strong>, alongside dictation, GitHub integrations, and Codex support. Availability depends on configuration and account eligibility. <a href="https://code.visualstudio.com/docs/configure/accessibility/voice">VS Code voice documentation</a> · <a href="https://code.visualstudio.com/docs/agents/run/agent-harnesses">Agent integrations</a>.</p>
+
+<p>The competitive question is becoming increasingly interesting.</p>
+
+<p><strong>Will the IDE remain the primary workspace, or will the conversational agent become the main interface through which we access development tools?</strong></p>
+
+<p>My expectation is that both approaches will converge. The editor, debugger, terminal, and version control system will continue to matter. Their relationship with the engineer may increasingly be mediated by agents.</p>
+
+<h2 id="call-centers-and-the-employment-question">Call centers and the employment question</h2>
+
+<p>This is where the discussion becomes more consequential.</p>
+
+<p>Consider the many interactions handled by customer service operations across banking, telecommunications, retail, insurance, and other industries.</p>
+
+<p>Many follow recognizable patterns.</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Customer request</th>
+      <th>Potential AI capability</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Request a duplicate invoice</td>
+      <td>Retrieve and deliver the document</td>
+    </tr>
+    <tr>
+      <td>Check an order</td>
+      <td>Query the order management system</td>
+    </tr>
+    <tr>
+      <td>Report a connection problem</td>
+      <td>Run authorized diagnostic checks</td>
+    </tr>
+    <tr>
+      <td>Update a registration</td>
+      <td>Validate and process the request</td>
+    </tr>
+    <tr>
+      <td>Negotiate an overdue payment</td>
+      <td>Present approved options</td>
+    </tr>
+    <tr>
+      <td>Escalate a complaint</td>
+      <td>Summarize the case for a human specialist</td>
+    </tr>
+  </tbody>
+</table>
+
+<p>Voice agents integrated with enterprise systems could handle a growing share of these interactions.</p>
+
+<p>The World Bank has identified the potential for automation to reduce demand for basic contact center jobs while increasing the importance of experienced workers handling complex cases. <a href="https://documents1.worldbank.org/curated/en/099112525160528750/pdf/P505350-7fe90098-b82b-47a4-9f4f-7048c70ead40.pdf">World Bank report</a>.</p>
+
+<div class="voice-ai-diagram voice-ai-outcomes">
+
+  <figure class="mermaid-static">
+  <img src="/assets/generated/mermaid/cc9efb920d3839cd3a79.svg" alt="Mermaid diagram" loading="lazy" decoding="async" />
+</figure>
+
+  <p class="voice-ai-diagram-note">If voice agents reduce routine work, an operation may improve service, hire fewer people or invest in training. These possibilities can coexist and do not predict staffing changes.</p>
+</div>
+
+<h3 id="the-employment-impact-may-begin-with-fewer-openings">The employment impact may begin with fewer openings</h3>
+
+<p>Imagine a contact center employing 1,000 people.</p>
+
+<p>Suppose, hypothetically, that voice agents resolve 60% of its existing workload. If demand and human productivity remain unchanged, the remaining workload could correspond to roughly 400 full-time positions.</p>
+
+<aside class="voice-ai-note voice-ai-hypothesis" aria-label="Hypothetical scenario">
+  <strong>Hypothetical scenario</strong>
+  <p>The 60% figure is an assumption for illustration. Actual staffing depends on service levels, call complexity, peak demand, and the quality of automated resolution.</p>
+</aside>
+
+<p>The transition could begin through</p>
+
+<ul>
+  <li>Fewer new hires.</li>
+  <li>Hiring freezes.</li>
+  <li>Reduced replacement of departing employees.</li>
+  <li>Consolidation of operations.</li>
+  <li>Higher qualifications for remaining positions.</li>
+</ul>
+
+<p>For countries such as Brazil, where telemarketing and customer service can provide access to a first job, this possibility deserves serious attention.</p>
+
+<h2 id="the-economic-consequences">The economic consequences</h2>
+
+<p>Research offers reasons to take the issue seriously while remaining cautious about predictions.</p>
+
+<aside class="voice-ai-note voice-ai-evidence" aria-label="Research evidence">
+  <strong>Research evidence</strong>
+  <p>A study of more than 5,000 customer support agents found an average productivity increase of 15% with AI assistance. The gains varied substantially across workers. <a href="https://digitaleconomy.stanford.edu/publication/generative-ai-at-work/">Stanford research</a>.</p>
+  <p>This study measured assistance to workers. It does not establish the share of jobs that autonomous voice agents could replace.</p>
+</aside>
+
+<p>The International Labour Organization also finds substantial occupational exposure to generative AI, while emphasizing that many jobs are likely to undergo transformation. <a href="https://www.ilo.org/publications/generative-ai-and-jobs-2025-update">ILO report</a>.</p>
+
+<p>Productivity gains can produce different outcomes.</p>
+
+<p>Companies may serve more customers, improve service, reduce operating costs, or operate with fewer employees. The outcome will depend on demand, implementation costs, competition, and economic policy.</p>
+
+<h3 id="the-challenge-of-transition">The challenge of transition</h3>
+
+<p>New occupations may emerge around AI integration, evaluation, governance, and operations.</p>
+
+<p>However, a displaced customer service worker may face significant barriers to entering those occupations. Training takes time. New opportunities may require different qualifications or be located in different regions.</p>
+
+<p>This creates a question that deserves more attention.</p>
+
+<aside class="voice-ai-note voice-ai-question" aria-label="Open question">
+  <strong>Open question</strong>
+  <p>Who will support workers during the transition between declining occupations and emerging ones?</p>
+</aside>
+
+<h2 id="a-personal-perspective">A personal perspective</h2>
+
+<p>My background spans telecommunications, software engineering, enterprise integration, and AI-assisted development.</p>
+
+<p>These experiences have shaped my interest in systems that connect human intentions with computational execution.</p>
+
+<p>I have been exploring this direction through my work on IOP, ZOAT, and HOLOFLUX, particularly the relationship between intention, understanding, and the execution of work.</p>
+
+<p>Voice adds another dimension to that exploration.</p>
+
+<p>As an engineer, I see opportunities to build better interfaces, automate repetitive operations, and make complex systems accessible to more people.</p>
+
+<p>I also recognize the uncertainty facing workers whose livelihoods depend on tasks that agents may increasingly perform. Both perspectives matter.</p>
+
+<h2 id="conclusion">Conclusion</h2>
+
+<figure class="post-figure">
+  <img src="/assets/images/posts/when-ai-finds-its-voice-the-next-wave-of-automation-and-the-future-of-work/02-conclusion.webp" alt="Voice AI connects to possible outcomes including better services, fewer openings and new skills" loading="lazy" style="width:100%;height:auto;" />
+  <figcaption>Possible outcomes include better service, fewer openings and new training needs. Their distribution depends on organizational choices.</figcaption>
+</figure>
+
+<p>The first wave of mainstream generative AI made intelligent conversation widely accessible.</p>
+
+<p>The next wave may make delegation through voice equally accessible.</p>
+
+<p>Skydive is one example of this emerging direction. Its broader employment effects remain uncertain, and its launch alone cannot establish how many jobs will change.</p>
+
+<p>Still, I believe we should examine the implications early.</p>
+
+<p>If speaking becomes enough to delegate increasingly complex digital work, the consequences could extend far beyond software engineering and customer service.</p>
+
+<p><strong>When AI finds its voice, how will society distribute the benefits of the work it can perform?</strong></p>
+
+<h2 id="references">References</h2>
+
+<ul>
+  <li>OpenAI, <a href="https://openai.com/pt-BR/index/meet-skydive/">Meet Skydive</a>, December 14, 2026.</li>
+  <li>Microsoft, <a href="https://code.visualstudio.com/docs/configure/accessibility/voice">VS Code Voice Support</a>.</li>
+  <li>OpenAI, <a href="https://help.openai.com/en/articles/11369540-using-codex-with-your-chatgpt-plan">Using Codex with your ChatGPT plan</a>.</li>
+  <li>Brynjolfsson, Li and Raymond, <a href="https://digitaleconomy.stanford.edu/publication/generative-ai-at-work/">Generative AI at Work</a>.</li>
+  <li>World Bank, <a href="https://documents1.worldbank.org/curated/en/099112525160528750/pdf/P505350-7fe90098-b82b-47a4-9f4f-7048c70ead40.pdf">Digital Progress and Trends Report, contact center case study</a>.</li>
+  <li>International Labour Organization, <a href="https://www.ilo.org/publications/generative-ai-and-jobs-2025-update">Generative AI and Jobs: A 2025 Update</a>.</li>
+</ul>]]></content><author><name></name></author><category term="ai-native" /><category term="software-engineering" /><category term="future-of-work" /><category term="philosophy" /><category term="voice-ai" /><category term="skydive" /><category term="employment" /><category term="contact-centers" /><category term="codex" /><category term="vscode" /><category term="automation" /><summary type="html"><![CDATA[Voice agents are changing how we delegate digital work. What could this mean for software engineering, contact centers, and employment?]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="https://enogrob.github.io/assets/images/posts/when-ai-finds-its-voice-the-next-wave-of-automation-and-the-future-of-work/01-cover.webp" /><media:content medium="image" url="https://enogrob.github.io/assets/images/posts/when-ai-finds-its-voice-the-next-wave-of-automation-and-the-future-of-work/01-cover.webp" xmlns:media="http://search.yahoo.com/mrss/" /></entry><entry><title type="html">Attention Is All You Need</title><link href="https://enogrob.github.io/ai-native/software-engineering/philosophy/2026/12/14/attention-is-all-you-need-ai-got-the-message-did-we.html" rel="alternate" type="text/html" title="Attention Is All You Need" /><published>2026-12-14T00:00:00+00:00</published><updated>2026-12-14T00:00:00+00:00</updated><id>https://enogrob.github.io/ai-native/software-engineering/philosophy/2026/12/14/attention-is-all-you-need-ai-got-the-message-did-we</id><content type="html" xml:base="https://enogrob.github.io/ai-native/software-engineering/philosophy/2026/12/14/attention-is-all-you-need-ai-got-the-message-did-we.html"><![CDATA[<figure class="post-figure">
+  <img src="/assets/images/posts/attention-is-all-you-need-ai-got-the-message-did-we/01-cover.webp" alt="A luminous network connects a sunlit stone window to a digital portrait of Michio Kushi" loading="eager" style="width:100%;height:auto;" />
+</figure>
+
+<p>What if the pyramids were the last page of a book?</p>
+
+<p>Imagine finding that page centuries later. You can read a few lines. You recognize some of the names. The paper is older than anything else in your library, so you place it at the beginning of your history.</p>
+
+<p>What would lead you to suspect that you were reading the end?</p>
+
+<h2 id="contents">Contents</h2>
+
+<ul>
+  <li><a href="#the-last-page">The last page</a></li>
+  <li><a href="#what-survives-the-teacher">What survives the teacher</a></li>
+  <li><a href="#where-would-you-look-for-the-beginning">Where would you look for the beginning?</a></li>
+  <li><a href="#twenty-nights-with-a-spiral">Twenty nights with a spiral</a></li>
+  <li><a href="#try-reading-this-aloud">Try reading this aloud</a></li>
+  <li><a href="#the-lost-technology">The lost technology</a></li>
+  <li><a href="#ai-got-the-message">AI got the message</a></li>
+  <li><a href="#did-we">Did we?</a></li>
+  <li><a href="#the-season-we-are-in">The season we are in</a></li>
+  <li><a href="#five-minutes">Five minutes</a></li>
+  <li><a href="#sources-and-listening-notes">Sources and listening notes</a></li>
+</ul>
+
+<h2 id="the-last-page">The last page</h2>
+
+<p>Michio Kushi opens with a challenge to the way we tell the story of civilization. We start with a few simple tools, pass through agriculture and the great cities of antiquity, and arrive, rather conveniently, at ourselves. Draw a line through those points and it seems to rise all the way to the present.</p>
+
+<p>Kushi looks at the precision of the Great Pyramid and wonders how many attempts preceded it. Where, he asks, was the school in which the builders learned their craft?</p>
+
+<p>I know that rising line well. I draw it every time I tell the story of computing. Punched cards, terminals, personal computers, the internet, artificial intelligence. Each generation can do something the previous one could barely imagine.</p>
+
+<p>Ask me what each generation stopped doing and I have to think a little longer.</p>
+
+<p>Kushi draws a spiral. He starts close to home, with the expansion and contraction of a breath. He follows the tide out and back, watches the moon wax and wane, then asks why human affairs should be exempt from the rhythms we see everywhere else.</p>
+
+<p>The image I keep coming back to is a tree in winter. The leaves that caught last summer’s sunlight are gone. In Kushi’s telling, the roots remember.</p>
+
+<p><strong>Where does a civilization keep its memory?</strong></p>
+
+<h2 id="what-survives-the-teacher">What survives the teacher</h2>
+
+<p>A craftsperson knows why a temple window faces a particular direction. An apprentice learns by standing beside the teacher, looking through the same opening at the same time of year.</p>
+
+<p>Then a war takes the apprentice.</p>
+
+<p>A thousand years later, the wall is still standing. We can measure the opening more precisely than either of them could. We may even have the means to reproduce the entire building. Yet we have to ask a question that either of them could have answered in a moment.</p>
+
+<p><em>Why is the window there?</em></p>
+
+<p>Kushi brings the distance between those generations down to the length of a family conversation. Think of something your grandmother knew how to do. Could you teach it to someone tomorrow?</p>
+
+<p>I find that question more unsettling than the prospect of a lost civilization. I can see how little time it takes.</p>
+
+<h2 id="where-would-you-look-for-the-beginning">Where would you look for the beginning?</h2>
+
+<p>The story now travels by water. Kushi moves from Noah to the flood stories of Mesopotamia and India, then to Plato’s Atlantis. What catches his attention is the burden carried by the survivors. Along with their lives, they have to save enough knowledge to begin again.</p>
+
+<p>Then he asks a question about geography. If people had settled near river mouths and the coast, and the sea had risen as the ice retreated, where would we look for traces of their lives today?</p>
+
+<p>I like the way this question turns the map around. The coastline we use to orient ourselves might be the very thing that leads us away from the places we’re looking for.</p>
+
+<p>In Japan, Kushi listens to stories told about unusually regular mountains. Village elders speak of people shaping the slopes, gathering on the heights and watching the sky. A flat stone facing the summer sunrise becomes an invitation to look again. Perhaps, he muses, the first pyramid was a mountain with a little help from human hands.</p>
+
+<p>A familiar shape can suggest a question. Establishing who shaped a hillside, or whether anyone did, takes evidence of a different kind. The same is true of the flood stories. Their resemblance alone cannot establish a common origin.</p>
+
+<h2 id="twenty-nights-with-a-spiral">Twenty nights with a spiral</h2>
+
+<p>The most curious story in the talk begins with a complaint about scientific equipment.</p>
+
+<p>In the mountains near Kobe, shortly after the war, an engineer named Narasaki is taking electrical measurements. An old man comes to his hut and asks him to stop. His instruments, the visitor says, are disturbing the animals.</p>
+
+<p>In Kushi’s telling, the visitor eventually shows the engineer a set of scrolls his family has guarded for generations. There are circles, lines and small marks arranged in spirals winding toward the center. For twenty nights Narasaki copies them. Then the visitor disappears.</p>
+
+<p>Twenty nights to copy the signs. The rest of a lifetime trying to read them.</p>
+
+<p>The writings are known as <em>Katakamuna</em>. Narasaki interpreted them as eighty songs describing how a visible world emerges from an invisible source. Two movements, one outward and one inward, turn around each other. From their interplay come the spirals of creation, from the stars to the human body.</p>
+
+<p>Kushi recognizes the language of his own teaching here. Yin and yang. Expansion and contraction. The breath with which he began has grown to the scale of the cosmos.</p>
+
+<p>He also acknowledges doubts about the origin of the writings and Narasaki’s interpretation. I find the distinction important. A spiral carved into stone in Ireland and another drawn in Japan might tell us something about what human beings notice in nature. They cannot, on their own, tell us that the people who made them shared a cosmology.</p>
+
+<h2 id="try-reading-this-aloud">Try reading this aloud</h2>
+
+<p>Open your mouth and let out a long <em>ah</em>. Now bring your lips together and let the sound become a hum.</p>
+
+<p>The movement that took us from the tides to the stars is suddenly right here, in the space of a single breath.</p>
+
+<p>Kushi hears that passage from openness to closure in the chanting of <em>Om</em>. He asks us to consider language as music. You can hear a prayer in a language you have never learned and feel yourself grow quiet before you understand a single word.</p>
+
+<p>A transcript can preserve the syllables. How much of the experience would survive if I gave you only the text?</p>
+
+<p>From sound, Kushi returns to stone. At Stonehenge, among the rows of stones at Carnac, and at the stone circles of northern Japan, he asks why anyone would go to such trouble. If all you needed was a calendar, he jokes, a few sticks would do.</p>
+
+<p>His own image is of acupuncture for the Earth. He imagines a standing stone as a needle connecting earth and sky, a circle as a gathering place for prayer and dreams. He readily concedes that he cannot demonstrate this idea in a laboratory. What he asks of the listener is much simpler. Spend five quiet minutes in such a place.</p>
+
+<p>Then he lets centuries pass. A community disperses. Stones end up in houses, churches and fences. An explanation becomes a folk tale. The tale becomes a joke. The joke falls out of use.</p>
+
+<p>One day a scholar arrives, measures everything and writes down two words.</p>
+
+<p><em>Function unknown.</em></p>
+
+<h2 id="the-lost-technology">The lost technology</h2>
+
+<p>There is a moment <a href="https://www.youtube.com/watch?v=wjCRS1sXb_o&amp;t=829s">late in the talk</a> when Kushi turns on the very temptation his story has created. Once we admit that we have lost part of the past, we are free to put almost anything in the gap. Giants. Visitors from other planets. Powers beyond our comprehension.</p>
+
+<p>What an extraordinary way to underestimate our ancestors.</p>
+
+<p>Give ordinary people the same sky every night of their lives. Let them watch where a plant thrives, how the body responds to the seasons, where the sun first appears behind a ridge. Let each generation show the next what it has learned and where it is still puzzled.</p>
+
+<p>Then, at <a href="https://www.youtube.com/watch?v=wjCRS1sXb_o&amp;t=871s">14:31</a>, the whole argument comes down to a word.</p>
+
+<blockquote>
+  <p>Essa é a verdadeira tecnologia perdida. A atenção.</p>
+
+  <p><em>That is the real lost technology. Attention.</em></p>
+</blockquote>
+
+<p>That phrase brings me back to a paper on machine translation.</p>
+
+<h2 id="ai-got-the-message">AI got the message</h2>
+
+<p>In 2014, <a href="https://arxiv.org/abs/1409.0473">Bahdanau, Cho and Bengio</a> addressed a difficulty in translation. An encoder had to compress a whole sentence into a single fixed-length representation. Imagine translating a long paragraph from memory after somebody has taken the page away.</p>
+
+<p>Their model could consult different parts of the source as it produced each word. In a sense, the translator got the page back.</p>
+
+<p>In 2017, Vaswani and his colleagues published <a href="https://arxiv.org/abs/1706.03762"><em>Attention Is All You Need</em></a>. They made attention central to a new architecture, the Transformer. In self-attention, each position in a sequence can draw on information from other available positions, weighting their contributions according to the context. The design also let researchers perform much more of the work in parallel during training.</p>
+
+<p>The title still makes me smile. Read it alongside a story about ancient stones and it sounds like an answer.</p>
+
+<p>Of course, the people who got the message were researchers. They identified a constraint, tested an idea and changed the architecture. Their success tells us what a particular computation can accomplish. The question of what happens when a human being pays attention remains wide open.</p>
+
+<h2 id="did-we">Did we?</h2>
+
+<p>In <a href="https://kfoundation.org/transcript/public-talk-5-paris-14-september-1961/">Paris in 1961</a>, Jiddu Krishnamurti put it this way.</p>
+
+<blockquote>
+  <p>Concentration is exclusion, narrowing down, cutting out, whereas attention takes everything in.</p>
+</blockquote>
+
+<p>Imagine the apprentice returning to the window one morning. The teacher has explained exactly where to look. The apprentice concentrates on the mark in the stone and waits for the light to reach it.</p>
+
+<p>What else is happening in that room?</p>
+
+<p>There is the sound of a bird outside. There is the teacher’s impatience. There is the apprentice’s desire to see precisely what the teacher has promised. Can the apprentice be aware of all of that, including the desire to please?</p>
+
+<p>Now the two inquiries meet. Kushi asks how one generation can pass on what it has seen. Krishnamurti asks whether what we have been taught can interfere with seeing for ourselves.</p>
+
+<p><strong>How do you teach someone where to look while leaving them free to see something you missed?</strong></p>
+
+<h2 id="the-season-we-are-in">The season we are in</h2>
+
+<p>I think about that question whenever I ask an AI assistant to explain an unfamiliar codebase. In minutes I can have a map of the services, a diagram of the data flow and a plausible explanation for every unusual decision. I may be looking at the finest survey ever made of the temple.</p>
+
+<p>Then I speak to someone who was there.</p>
+
+<p>“We added that check because one Friday the bank accepted the payroll file and the acknowledgment never came back.”</p>
+
+<p>Suddenly I know what to investigate. Can a retry pay somebody twice? I can ask the assistant to trace that path, help me reproduce the failure and preserve what we learn in a test. The conversation changes the work I give the machine.</p>
+
+<p>In <a href="/ai-native/software-engineering/philosophy/2026/12/12/when-understanding-becomes-a-computational-objective.html">When Understanding Becomes a Computational Objective</a>, I asked how software might preserve an unresolved question. Kushi leaves me wondering what happens to the people who know enough to ask it.</p>
+
+<p>In his account of the rise and decline of civilizations, prosperity brings a peculiar danger. People grow comfortable. Their food changes. They lose touch with the land that feeds them. Eventually they come to believe they own the very processes on which their lives depend.</p>
+
+<p>He brings us back to the sky with a wonderfully uncomfortable observation. We can travel to the moon, yet we struggle to sleep at night.</p>
+
+<p><em>Which season are we in?</em></p>
+
+<figure class="post-figure">
+  <img src="/assets/images/posts/attention-is-all-you-need-ai-got-the-message-did-we/02-conclusion.webp" alt="What do we notice? Observe — Where does the light fall? Question — What are we assuming? Listen — What did someone else notice?" loading="lazy" style="width:100%;height:auto;" />
+</figure>
+
+<h2 id="five-minutes">Five minutes</h2>
+
+<p>Earlier in the talk, Kushi offers a small experiment. The next time you visit an ancient place, wait five minutes before taking a photograph. Stand there quietly.</p>
+
+<p>Let’s try it at the window.</p>
+
+<p>A patch of sunlight moves across the sill. It touches a mark in the stone. Already I have a theory about an ancient calendar. Already I’m reaching for my phone to find someone who agrees.</p>
+
+<p>For once, I let the theory wait.</p>
+
+<p>Tomorrow I might come back at the same hour. I might bring someone along. I’m curious what they’ll see if I say nothing about the mark.</p>
+
+<p>At the end of the talk, Kushi returns to the stones. The people who placed them are gone. Even their names have disappeared. The stones can wait a little longer for somebody to understand them again.</p>
+
+<p>And then the spiral turns once more. Perhaps the civilization we have been looking for behind us is still ahead of us.</p>
+
+<p>We took attention seriously enough to change the architecture of our machines.</p>
+
+<p><strong>What would change in the way we live together if we took our own attention just as seriously?</strong></p>
+
+<hr />
+
+<h3 id="sources-and-listening-notes">Sources and listening notes</h3>
+
+<ul>
+  <li><a href="https://www.youtube.com/watch?v=wjCRS1sXb_o"><em>A Civilização Perdida que a História Esqueceu</em></a>, a Portuguese dubbed reconstruction attributed to Michio Kushi and labeled 1983. The English rendering of the passage on attention follows the Portuguese audio. The original wording and date remain unverified.</li>
+  <li>Listening guide — <a href="https://www.youtube.com/watch?v=wjCRS1sXb_o&amp;t=27s">The missing pages</a> · <a href="https://www.youtube.com/watch?v=wjCRS1sXb_o&amp;t=185s">The temple</a> · <a href="https://www.youtube.com/watch?v=wjCRS1sXb_o&amp;t=243s">Flood stories</a> · <a href="https://www.youtube.com/watch?v=wjCRS1sXb_o&amp;t=420s">Katakamuna</a> · <a href="https://www.youtube.com/watch?v=wjCRS1sXb_o&amp;t=594s">Sound</a> · <a href="https://www.youtube.com/watch?v=wjCRS1sXb_o&amp;t=671s">Standing stones</a> · <a href="https://www.youtube.com/watch?v=wjCRS1sXb_o&amp;t=854s">Attention</a> · <a href="https://www.youtube.com/watch?v=wjCRS1sXb_o&amp;t=950s">The return</a>.</li>
+  <li>Jiddu Krishnamurti, <a href="https://kfoundation.org/transcript/public-talk-5-paris-14-september-1961/">Fifth Public Talk, Paris, 14 September 1961</a>.</li>
+  <li>Dzmitry Bahdanau, Kyunghyun Cho and Yoshua Bengio, <a href="https://arxiv.org/abs/1409.0473"><em>Neural Machine Translation by Jointly Learning to Align and Translate</em></a>, 2014.</li>
+  <li>Ashish Vaswani et al., <a href="https://arxiv.org/abs/1706.03762"><em>Attention Is All You Need</em></a>, 2017.</li>
+</ul>]]></content><author><name></name></author><category term="ai-native" /><category term="software-engineering" /><category term="philosophy" /><category term="attention" /><category term="transformers" /><category term="krishnamurti" /><category term="michio-kushi" /><category term="understanding" /><category term="katakamuna" /><category term="civilization" /><summary type="html"><![CDATA[From Michio Kushi’s lost civilization and the spirals of Katakamuna to Krishnamurti and the Transformer, what do we lose when we forget how to look?]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="https://enogrob.github.io/assets/images/posts/attention-is-all-you-need-ai-got-the-message-did-we/01-cover.webp" /><media:content medium="image" url="https://enogrob.github.io/assets/images/posts/attention-is-all-you-need-ai-got-the-message-did-we/01-cover.webp" xmlns:media="http://search.yahoo.com/mrss/" /></entry><entry><title type="html">What Happens When AI Replaces Experience?</title><link href="https://enogrob.github.io/artificial-intelligence/software-engineering/philosophy/2026/12/12/what-happens-when-ai-replaces-experience.html" rel="alternate" type="text/html" title="What Happens When AI Replaces Experience?" /><published>2026-12-12T00:00:00+00:00</published><updated>2026-12-12T00:00:00+00:00</updated><id>https://enogrob.github.io/artificial-intelligence/software-engineering/philosophy/2026/12/12/what-happens-when-ai-replaces-experience</id><content type="html" xml:base="https://enogrob.github.io/artificial-intelligence/software-engineering/philosophy/2026/12/12/what-happens-when-ai-replaces-experience.html"><![CDATA[<figure class="post-figure" style="margin:1rem 0">
 <img style="width:100%;height:auto;display:block" src="/assets/images/posts/what-happens-when-ai-replaces-experience/cover.webp" alt="What Happens When AI Replaces Experience? Michio Kushi and two engineers reviewing a payment." width="1600" height="900" />
 <figcaption>Cover illustration adapted from a photograph of <a href="https://commons.wikimedia.org/wiki/File:Michio_Kushi.jpg">Michio Kushi</a> by KushiInstitute, 2007. <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>.</figcaption>
 </figure>
