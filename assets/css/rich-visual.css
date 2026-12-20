@@ -30,3 +30,11 @@
 .rv-disclosure > summary { display:list-item; list-style:disclosure-closed inside; padding:.8rem 1rem; cursor:pointer; font-weight:700; color:var(--rv-ink); }
 .rv-disclosure[open] > summary { list-style-type:disclosure-open; border-bottom:1px solid var(--rv-line); }
 .rv-disclosure > .mermaid-static { padding:0 .8rem; }
+
+
+/* ZOAT article: readable captions and naturally sized Mermaid in Jekyll. */
+.zoat-mermaid-figure { margin:1.4rem 0 1.7rem; max-width:100%; }
+.zoat-mermaid-figure figcaption { margin:0 0 .7rem; font-size:.92rem; line-height:1.5; color:var(--rv-muted); }
+.zoat-mermaid-figure pre { max-width:100%; overflow-x:auto; }
+.zoat-mermaid-figure img.mermaid { max-width:100%; height:auto; }
+@media (max-width:480px) { .zoat-mermaid-figure { margin:1rem 0 1.4rem; } .zoat-mermaid-figure figcaption { font-size:.86rem; } }
