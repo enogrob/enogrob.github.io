@@ -1,5 +1,7 @@
-/* Native, independent result disclosures for the ZOAT article. */
+/* Native, independent result disclosures for the ZOAT article.
+   Keep these reading panels light in both system color schemes. */
 .zoat-result {
+  color-scheme: light;
   margin: 1rem 0 1.6rem;
   border: 1px solid #d8c8c0;
   border-radius: .55rem;
@@ -35,23 +37,32 @@
   border-bottom: 1px solid #d8c8c0;
   border-radius: .5rem .5rem 0 0;
 }
-.zoat-result__body { padding: 1rem 1.15rem; background: #fcfaf8; border-radius: 0 0 .5rem .5rem; }
+.zoat-result__body { min-width: 0; padding: 1rem 1.15rem; background: #fcfaf8; border-radius: 0 0 .5rem .5rem; }
 .zoat-result__body > :first-child { margin-top: 0; }
 .zoat-result__body > :last-child { margin-bottom: 0; }
-.zoat-result__body pre { max-width: 100%; overflow-x: auto; }
+/* Output code stays light, without changing the reader input blocks. */
+.zoat-result__body .highlighter-rouge .highlight,
+.zoat-result__body pre,
+.zoat-result__body code {
+  background: #f2f4f6;
+  color: #21252b;
+}
+.zoat-result__body pre { box-sizing: border-box; position: relative; max-width: 100%; overflow-x: auto; border-color: #d7dce2; padding-top: 2.5rem; }
+.zoat-result__body pre > code { background: transparent; }
+.zoat-result__body .highlight .c,
+.zoat-result__body .highlight .c1,
+.zoat-result__body .highlight .cm,
+.zoat-result__body .highlight .cp,
+.zoat-result__body .highlight .cs { color: #52605c; }
+.zoat-result__body a { color: #28577e; text-decoration: underline; }
+.zoat-result__body a:visited { color: #694986; }
+.zoat-result__body table { width: 100%; table-layout: fixed; color: #21252b; background: #fff; }
+.zoat-result__body table th, .zoat-result__body table td { padding: .5rem; overflow-wrap: anywhere; }
+.zoat-result__body table th { background: #f1eeeb; color: #21252b; }
+.zoat-result__body table tr:nth-child(even) { background: #f9f7f5; }
 @media (max-width: 400px) {
-  .zoat-result > summary, .zoat-result__body { padding: .85rem; }
+  .zoat-result > summary, .zoat-result__body { min-width: 0; padding: .85rem; }
 }
-@media (prefers-color-scheme: dark) {
-  .zoat-result { background: #252322; border-color: #74615b; color: #f3f4f6; }
-  .zoat-result > summary { background: #302927; }
-  .zoat-result__body { background: #252322; }
-  .zoat-result > summary::marker { color: #ed8f98; }
-  .zoat-result > summary:hover, .zoat-result[open] > summary { background: #40332e; border-color: #74615b; }
-  .zoat-result > summary:focus-visible { outline-color: #ed8f98; }
-  .zoat-result__description { color: #ccd1d6; }
-}
-
 /* Synthesis: an integrated reading, with its partial coverage stated in text. */
 .zoat-result.zoat-result--synthesis { border-color: #86a878; border-inline-start-width: 4px; background: #f3f8ef; }
 .zoat-result--synthesis > summary { background: #dcefd6; }
@@ -61,13 +72,4 @@
 .zoat-result--synthesis > summary:focus-visible { outline-color: #45633a; }
 .zoat-result--synthesis .zoat-result__body { background: #f3f8ef; }
 .zoat-result--synthesis .zoat-result__description { color: #405239; }
-@media (prefers-color-scheme: dark) {
-  .zoat-result.zoat-result--synthesis { background: #202b22; border-color: #86a878; }
-  .zoat-result--synthesis > summary { background: #2d402f; }
-  .zoat-result--synthesis > summary::marker { color: #b6d4a8; }
-  .zoat-result--synthesis > summary:hover,
-  .zoat-result--synthesis[open] > summary { background: #354d36; border-color: #86a878; }
-  .zoat-result--synthesis > summary:focus-visible { outline-color: #b6d4a8; }
-  .zoat-result--synthesis .zoat-result__body { background: #202b22; }
-  .zoat-result--synthesis .zoat-result__description { color: #d1e3c9; }
-}
+
