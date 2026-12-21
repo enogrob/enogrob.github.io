@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="4.3.4">Jekyll</generator><link href="https://enogrob.github.io/feed.xml" rel="self" type="application/atom+xml" /><link href="https://enogrob.github.io/" rel="alternate" type="text/html" /><updated>2026-12-21T21:03:43+00:00</updated><id>https://enogrob.github.io/feed.xml</id><title type="html">enogrob - Roberto Nogueira’s blog</title><subtitle>Software/Telecommunications Engineer</subtitle><entry xml:lang="en"><title type="html">ZOAT — The Language of Intent in the Age of AI</title><link href="https://enogrob.github.io/artificial-intelligence/software-engineering/ruby/ai-native/2026/12/21/zoat-beyond-context-engineering.html" rel="alternate" type="text/html" title="ZOAT — The Language of Intent in the Age of AI" /><published>2026-12-21T00:00:00+00:00</published><updated>2026-12-21T00:00:00+00:00</updated><id>https://enogrob.github.io/artificial-intelligence/software-engineering/ruby/ai-native/2026/12/21/zoat-beyond-context-engineering</id><content type="html" xml:base="https://enogrob.github.io/artificial-intelligence/software-engineering/ruby/ai-native/2026/12/21/zoat-beyond-context-engineering.html"><![CDATA[<link rel="stylesheet" href="/assets/css/semantic-blocks.css" />
+<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="4.3.4">Jekyll</generator><link href="https://enogrob.github.io/feed.xml" rel="self" type="application/atom+xml" /><link href="https://enogrob.github.io/" rel="alternate" type="text/html" /><updated>2026-12-21T21:11:29+00:00</updated><id>https://enogrob.github.io/feed.xml</id><title type="html">enogrob - Roberto Nogueira’s blog</title><subtitle>Software/Telecommunications Engineer</subtitle><entry xml:lang="en"><title type="html">ZOAT — The Language of Intent in the Age of AI</title><link href="https://enogrob.github.io/artificial-intelligence/software-engineering/ruby/ai-native/2026/12/21/zoat-beyond-context-engineering.html" rel="alternate" type="text/html" title="ZOAT — The Language of Intent in the Age of AI" /><published>2026-12-21T00:00:00+00:00</published><updated>2026-12-21T00:00:00+00:00</updated><id>https://enogrob.github.io/artificial-intelligence/software-engineering/ruby/ai-native/2026/12/21/zoat-beyond-context-engineering</id><content type="html" xml:base="https://enogrob.github.io/artificial-intelligence/software-engineering/ruby/ai-native/2026/12/21/zoat-beyond-context-engineering.html"><![CDATA[<link rel="stylesheet" href="/assets/css/semantic-blocks.css" />
 
 <link rel="stylesheet" href="/assets/css/rich-visual.css" />
 
@@ -305,24 +305,33 @@ Treat domain-specific Ruby-shaped blocks as candidate semantic vocabulary, not f
 
 <h3 id="from-intent-to-api-evidence">From Intent to API Evidence</h3>
 
-<p>An inquiry can depend on a response from an external API. Here is a small experiment with <a href="https://jsonplaceholder.typicode.com/">JSONPlaceholder</a> that asks whether a requested post can be retrieved.</p>
+<p>An inquiry can depend on a response from an external API. This JSONPlaceholder experiment asks whether two requested posts can be retrieved. Each source has its own inquiry and response.</p>
 
-<div class="language-ruby highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">intention</span> <span class="s2">"Determine whether the requested post is available"</span>
+<div class="language-ruby highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">intention</span> <span class="s2">"Determine whether two requested posts are available"</span>
 
-<span class="n">source</span> <span class="ss">:api</span><span class="p">,</span>
+<span class="n">source</span> <span class="ss">:post_5</span><span class="p">,</span>
   <span class="ss">uri: </span><span class="s2">"https://jsonplaceholder.typicode.com/posts/5"</span>
 
-<span class="n">inquire</span> <span class="ss">:http_response</span><span class="p">,</span>
+<span class="n">source</span> <span class="ss">:post_999999</span><span class="p">,</span>
+  <span class="ss">uri: </span><span class="s2">"https://jsonplaceholder.typicode.com/posts/999999"</span>
+
+<span class="n">inquire</span> <span class="ss">:response_5</span><span class="p">,</span>
   <span class="ss">using: :http_get</span><span class="p">,</span>
-  <span class="ss">from: :api</span>
+  <span class="ss">from: :post_5</span>
 
-<span class="n">observe</span> <span class="ss">:http_response</span>
+<span class="n">inquire</span> <span class="ss">:response_999999</span><span class="p">,</span>
+  <span class="ss">using: :http_get</span><span class="p">,</span>
+  <span class="ss">from: :post_999999</span>
 
+<span class="n">observe</span> <span class="ss">:response_5</span>
+<span class="n">observe</span> <span class="ss">:response_999999</span>
+
+<span class="n">understand</span> <span class="ss">:post_availability</span>
 <span class="n">assess</span> <span class="ss">:understanding</span><span class="p">,</span> <span class="ss">for: :sufficiency</span>
 <span class="n">explain</span> <span class="ss">:understanding</span><span class="p">,</span> <span class="ss">as: :text</span>
 </code></pre></div></div>
 
-<p>The tool notation is a candidate semantic convention. The LLM interprets the request; the host must provide and authorize an appropriate tool. No Ruby runtime is required for this conversational interpretation.</p>
+<p>The tool notation is a candidate semantic convention. The LLM interprets the requests; the host must provide and authorize an appropriate tool. No Ruby runtime is required for this conversational interpretation.</p>
 
 <p>Two direct HTTP requests in the experiment produced these results.</p>
 
@@ -348,7 +357,7 @@ Treat domain-specific Ruby-shaped blocks as candidate semantic vocabulary, not f
   </tbody>
 </table>
 
-<p>To try the second case, change the source URI to the second address and request a new inquiry. A timeout would leave availability unknown. The intention stays the same, while the conclusion is qualified by the evidence for each request.</p>
+<p>Each observation refers to its own response. A timeout would leave availability unknown. The intention stays the same, while the conclusion is qualified by the evidence for each request.</p>
 
 <p>These observations illustrate the approach. They do not establish that ZOAT outperforms an equivalent natural-language prompt or that a native ZOAT tool runtime exists.</p>
 
