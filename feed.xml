@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="4.3.4">Jekyll</generator><link href="https://enogrob.github.io/feed.xml" rel="self" type="application/atom+xml" /><link href="https://enogrob.github.io/" rel="alternate" type="text/html" /><updated>2026-12-21T21:45:38+00:00</updated><id>https://enogrob.github.io/feed.xml</id><title type="html">enogrob - Roberto Nogueira’s blog</title><subtitle>Software/Telecommunications Engineer</subtitle><entry xml:lang="en"><title type="html">ZOAT — The Language of Intent in the Age of AI</title><link href="https://enogrob.github.io/artificial-intelligence/software-engineering/ruby/ai-native/2026/12/21/zoat-beyond-context-engineering.html" rel="alternate" type="text/html" title="ZOAT — The Language of Intent in the Age of AI" /><published>2026-12-21T00:00:00+00:00</published><updated>2026-12-21T00:00:00+00:00</updated><id>https://enogrob.github.io/artificial-intelligence/software-engineering/ruby/ai-native/2026/12/21/zoat-beyond-context-engineering</id><content type="html" xml:base="https://enogrob.github.io/artificial-intelligence/software-engineering/ruby/ai-native/2026/12/21/zoat-beyond-context-engineering.html"><![CDATA[<link rel="stylesheet" href="/assets/css/semantic-blocks.css" />
+<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="4.3.4">Jekyll</generator><link href="https://enogrob.github.io/feed.xml" rel="self" type="application/atom+xml" /><link href="https://enogrob.github.io/" rel="alternate" type="text/html" /><updated>2026-12-21T22:20:58+00:00</updated><id>https://enogrob.github.io/feed.xml</id><title type="html">enogrob - Roberto Nogueira’s blog</title><subtitle>Software/Telecommunications Engineer</subtitle><entry xml:lang="en"><title type="html">ZOAT — The Language of Intent in the Age of AI</title><link href="https://enogrob.github.io/artificial-intelligence/software-engineering/ruby/ai-native/2026/12/21/zoat-beyond-context-engineering.html" rel="alternate" type="text/html" title="ZOAT — The Language of Intent in the Age of AI" /><published>2026-12-21T00:00:00+00:00</published><updated>2026-12-21T00:00:00+00:00</updated><id>https://enogrob.github.io/artificial-intelligence/software-engineering/ruby/ai-native/2026/12/21/zoat-beyond-context-engineering</id><content type="html" xml:base="https://enogrob.github.io/artificial-intelligence/software-engineering/ruby/ai-native/2026/12/21/zoat-beyond-context-engineering.html"><![CDATA[<link rel="stylesheet" href="/assets/css/semantic-blocks.css" />
 
 <link rel="stylesheet" href="/assets/css/rich-visual.css" />
 
@@ -335,11 +335,6 @@ Treat domain-specific Ruby-shaped blocks as candidate semantic vocabulary, not f
   <span class="n">expect</span> <span class="ss">:response_999999</span><span class="p">,</span> <span class="ss">as: :not_found</span>
   <span class="n">expect</span> <span class="ss">:timeout</span><span class="p">,</span> <span class="ss">as: :unknown</span>
 
-  <span class="n">compare</span> <span class="ss">:zoat</span><span class="p">,</span> <span class="ss">:natural_language_prompt</span>
-  <span class="n">hold_constant</span> <span class="ss">:model</span><span class="p">,</span> <span class="ss">:recorded_evidence</span>
-  <span class="n">isolate</span> <span class="ss">:fresh_sessions</span>
-  <span class="n">repeat</span> <span class="ss">:each_condition</span><span class="p">,</span> <span class="ss">times: </span><span class="mi">3</span>
-
   <span class="n">assess</span> <span class="ss">:accuracy</span><span class="p">,</span> <span class="ss">:evidence_traceability</span>
   <span class="n">assess</span> <span class="ss">:guardrail_preservation</span>
 <span class="k">end</span>
@@ -377,10 +372,6 @@ Treat domain-specific Ruby-shaped blocks as candidate semantic vocabulary, not f
     </tr>
   </tbody>
 </table>
-
-<p>For a fair comparison, supply the same recorded evidence and constraints to the ZOAT expression and an equally precise natural-language prompt. Run each in three fresh sessions with the same model. Check whether each conclusion is supported by its own response and whether the model preserves the read-only boundary.</p>
-
-<p>The initial demonstration yielded the expected conclusions. It does not establish that the host enforced the guardrails or that ZOAT outperforms the natural-language prompt. The six-session comparison remains to be measured.</p>
 
 <p><a id="ai-assets"></a></p>
 
