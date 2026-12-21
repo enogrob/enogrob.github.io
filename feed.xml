@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="4.3.4">Jekyll</generator><link href="https://enogrob.github.io/feed.xml" rel="self" type="application/atom+xml" /><link href="https://enogrob.github.io/" rel="alternate" type="text/html" /><updated>2026-12-21T08:50:51+00:00</updated><id>https://enogrob.github.io/feed.xml</id><title type="html">enogrob - Roberto Nogueira’s blog</title><subtitle>Software/Telecommunications Engineer</subtitle><entry xml:lang="en"><title type="html">ZOAT — The Language of Intent in the Age of AI</title><link href="https://enogrob.github.io/artificial-intelligence/software-engineering/ruby/ai-native/2026/12/21/zoat-beyond-context-engineering.html" rel="alternate" type="text/html" title="ZOAT — The Language of Intent in the Age of AI" /><published>2026-12-21T00:00:00+00:00</published><updated>2026-12-21T00:00:00+00:00</updated><id>https://enogrob.github.io/artificial-intelligence/software-engineering/ruby/ai-native/2026/12/21/zoat-beyond-context-engineering</id><content type="html" xml:base="https://enogrob.github.io/artificial-intelligence/software-engineering/ruby/ai-native/2026/12/21/zoat-beyond-context-engineering.html"><![CDATA[<link rel="stylesheet" href="/assets/css/semantic-blocks.css" />
+<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="4.3.4">Jekyll</generator><link href="https://enogrob.github.io/feed.xml" rel="self" type="application/atom+xml" /><link href="https://enogrob.github.io/" rel="alternate" type="text/html" /><updated>2026-12-21T12:28:30+00:00</updated><id>https://enogrob.github.io/feed.xml</id><title type="html">enogrob - Roberto Nogueira’s blog</title><subtitle>Software/Telecommunications Engineer</subtitle><entry xml:lang="en"><title type="html">ZOAT — The Language of Intent in the Age of AI</title><link href="https://enogrob.github.io/artificial-intelligence/software-engineering/ruby/ai-native/2026/12/21/zoat-beyond-context-engineering.html" rel="alternate" type="text/html" title="ZOAT — The Language of Intent in the Age of AI" /><published>2026-12-21T00:00:00+00:00</published><updated>2026-12-21T00:00:00+00:00</updated><id>https://enogrob.github.io/artificial-intelligence/software-engineering/ruby/ai-native/2026/12/21/zoat-beyond-context-engineering</id><content type="html" xml:base="https://enogrob.github.io/artificial-intelligence/software-engineering/ruby/ai-native/2026/12/21/zoat-beyond-context-engineering.html"><![CDATA[<link rel="stylesheet" href="/assets/css/semantic-blocks.css" />
 
 <link rel="stylesheet" href="/assets/css/rich-visual.css" />
 
@@ -68,11 +68,14 @@
 
 <h2 id="start-experimenting">Start experimenting</h2>
 
-<p>No Ruby installation or private repository access is required. Paste this optional setup once into a capable LLM, then try the examples. Send follow-up turns separately. All sample outputs are editorial illustrations, not recorded executions.</p>
+<p>No Ruby installation or private repository access is required for conversational use. For the full vocabulary, supply the public <a href="https://github.com/enogrob/project-skills/tree/main/skills/zoat-lang-iop">zoat-lang-iop skill</a> to your host when available. Paste this optional setup once into a capable LLM, then try the examples. Send follow-up turns separately. All sample outputs are editorial illustrations, not recorded executions.</p>
 
 <p><strong>Copy 0 — optional, portable bootstrap prompt</strong></p>
 
 <div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>We are experimenting with ZOAT, an experimental Intent-Oriented Programming (IOP) notation written in Ruby-shaped expressions and interpreted semantically by an LLM, not executed as Ruby.
+
+Skill source: https://github.com/enogrob/project-skills/tree/main/skills/zoat-lang-iop
+If you can access the zoat-lang-iop skill, read and apply it to the current intention. Otherwise ask me to supply its contents or use the vocabulary below and disclose that limitation.
 
 Interpret intention as purpose; inquire as focused investigation; understand as developing qualified understanding; assess as checking sufficiency relative to the intention; evaluate :understanding, with: :evolution as a read-only comparison of available checkpoints; and explain :understanding, as: :kind as a request for a representation.
 
@@ -253,8 +256,7 @@ Treat domain-specific Ruby-shaped blocks as candidate semantic vocabulary, not f
 
 <span class="n">assess</span> <span class="ss">:understanding</span><span class="p">,</span> <span class="ss">for: :source_grounded_sufficiency</span>
 
-<span class="n">renew</span> <span class="ss">:inquiry</span> <span class="k">do</span>
-  <span class="k">when</span> <span class="ss">:insufficient</span>
+<span class="n">renew</span> <span class="ss">:inquiry</span><span class="p">,</span> <span class="ss">when: :insufficient</span> <span class="k">do</span>
   <span class="nb">require</span> <span class="ss">:material_investigable_gap</span>
   <span class="n">preserve</span> <span class="ss">:intention</span><span class="p">,</span> <span class="ss">:accumulated_understanding</span>
 <span class="k">end</span>
