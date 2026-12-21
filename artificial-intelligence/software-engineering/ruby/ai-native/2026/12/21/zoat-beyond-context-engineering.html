@@ -309,6 +309,8 @@ Treat domain-specific Ruby-shaped blocks as candidate semantic vocabulary, not f
 
 <h2 id="4-research-from-a-public-source">4. Research from a public source</h2>
 
+<p>Use the Rails philosophy example to explore the <strong>Intent Loop</strong>. Assess the current understanding against the source and renew inquiry only when a material gap can be investigated.</p>
+
 <div class="language-ruby highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">intention</span> <span class="s2">"Understand the Rails design philosophy from its documentation"</span>
 
 <span class="n">source</span> <span class="ss">:rails_guides</span><span class="p">,</span> <span class="ss">uri: </span><span class="s2">"https://guides.rubyonrails.org/"</span>
@@ -318,7 +320,14 @@ Treat domain-specific Ruby-shaped blocks as candidate semantic vocabulary, not f
 <span class="n">inquire</span> <span class="ss">:tradeoffs</span>
 
 <span class="n">understand</span> <span class="ss">:rails_philosophy</span>
+
 <span class="n">assess</span> <span class="ss">:understanding</span><span class="p">,</span> <span class="ss">for: :source_grounded_sufficiency</span>
+
+<span class="n">renew</span> <span class="ss">:inquiry</span> <span class="k">do</span>
+  <span class="k">when</span> <span class="ss">:insufficient</span>
+  <span class="nb">require</span> <span class="ss">:material_investigable_gap</span>
+  <span class="n">preserve</span> <span class="ss">:intention</span><span class="p">,</span> <span class="ss">:accumulated_understanding</span>
+<span class="k">end</span>
 
 <span class="n">explain</span> <span class="ss">:understanding</span> <span class="k">do</span>
   <span class="n">cite</span> <span class="ss">:consulted_sources</span>
@@ -326,7 +335,18 @@ Treat domain-specific Ruby-shaped blocks as candidate semantic vocabulary, not f
 <span class="k">end</span>
 </code></pre></div></div>
 
-<details class="zoat-result"><summary><strong>Illustrative output</strong></summary><div class="zoat-result__body"><p>The <a href="https://guides.rubyonrails.org/getting_started.html#rails-philosophy" target="_blank" rel="noopener noreferrer">Rails philosophy guide</a> describes conventions and reducing repetition. Reduced decision overhead is an interpretation, not a measured productivity result. If the model cannot consult the guide, it must disclose that limitation.</p></div></details>
+<details class="zoat-result">
+<summary><strong>Illustrative output — one turn of the Intent Loop</strong></summary>
+<div class="zoat-result__body">
+<p><strong>Initial understanding:</strong> Rails uses conventions to reduce repetitive configuration.</p>
+<p><strong>Assessment:</strong> The basic idea is clear, but the limits of convention remain open. This is a material gap for understanding the trade-offs.</p>
+<p><strong>Renewed inquiry:</strong> Consult the <a href="https://guides.rubyonrails.org/association_basics.html" target="_blank" rel="noopener noreferrer">Active Record Associations guide</a> for default association names and options that override them.</p>
+<p><strong>Qualified understanding:</strong> Rails can infer association details from names and allows explicit overrides. Reduced configuration is supported by the guide; broader productivity gains would require separate evidence.</p>
+<p><em>This is an illustrative progression, not a recorded model run. If source access is unavailable, state the limitation and stop renewal when no further evidence can be obtained.</em></p>
+</div>
+</details>
+
+<p>The loop is candidate semantic notation. Renewal depends on the host’s interpretation and access to evidence. It does not guarantee repeated execution or a sufficient result.</p>
 
 <p><a id="ai-assets"></a></p>
 
