@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="4.3.4">Jekyll</generator><link href="https://enogrob.github.io/feed.xml" rel="self" type="application/atom+xml" /><link href="https://enogrob.github.io/" rel="alternate" type="text/html" /><updated>2026-12-21T12:28:30+00:00</updated><id>https://enogrob.github.io/feed.xml</id><title type="html">enogrob - Roberto Nogueira’s blog</title><subtitle>Software/Telecommunications Engineer</subtitle><entry xml:lang="en"><title type="html">ZOAT — The Language of Intent in the Age of AI</title><link href="https://enogrob.github.io/artificial-intelligence/software-engineering/ruby/ai-native/2026/12/21/zoat-beyond-context-engineering.html" rel="alternate" type="text/html" title="ZOAT — The Language of Intent in the Age of AI" /><published>2026-12-21T00:00:00+00:00</published><updated>2026-12-21T00:00:00+00:00</updated><id>https://enogrob.github.io/artificial-intelligence/software-engineering/ruby/ai-native/2026/12/21/zoat-beyond-context-engineering</id><content type="html" xml:base="https://enogrob.github.io/artificial-intelligence/software-engineering/ruby/ai-native/2026/12/21/zoat-beyond-context-engineering.html"><![CDATA[<link rel="stylesheet" href="/assets/css/semantic-blocks.css" />
+<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="4.3.4">Jekyll</generator><link href="https://enogrob.github.io/feed.xml" rel="self" type="application/atom+xml" /><link href="https://enogrob.github.io/" rel="alternate" type="text/html" /><updated>2026-12-21T12:57:49+00:00</updated><id>https://enogrob.github.io/feed.xml</id><title type="html">enogrob - Roberto Nogueira’s blog</title><subtitle>Software/Telecommunications Engineer</subtitle><entry xml:lang="en"><title type="html">ZOAT — The Language of Intent in the Age of AI</title><link href="https://enogrob.github.io/artificial-intelligence/software-engineering/ruby/ai-native/2026/12/21/zoat-beyond-context-engineering.html" rel="alternate" type="text/html" title="ZOAT — The Language of Intent in the Age of AI" /><published>2026-12-21T00:00:00+00:00</published><updated>2026-12-21T00:00:00+00:00</updated><id>https://enogrob.github.io/artificial-intelligence/software-engineering/ruby/ai-native/2026/12/21/zoat-beyond-context-engineering</id><content type="html" xml:base="https://enogrob.github.io/artificial-intelligence/software-engineering/ruby/ai-native/2026/12/21/zoat-beyond-context-engineering.html"><![CDATA[<link rel="stylesheet" href="/assets/css/semantic-blocks.css" />
 
 <link rel="stylesheet" href="/assets/css/rich-visual.css" />
 
@@ -58,7 +58,7 @@
   <li><a href="#start-with-intention">1. Start with intention</a></li>
   <li><a href="#visual-understanding">2. From inquiry to visual understanding</a></li>
   <li><a href="#multiple-perspectives">3. One question, multiple perspectives</a></li>
-  <li><a href="#public-source">4. Research from a public source</a></li>
+  <li><a href="#public-source">4. Research from a public source — the Intent Loop</a></li>
   <li><a href="#ai-assets">5. Represent AI assets without losing meaning</a></li>
   <li><a href="#philosophical-journey-lab">6. A living philosophical journey</a></li>
   <li><a href="#does-zoat-add-value">Does ZOAT add value?</a></li>
@@ -240,45 +240,62 @@ Treat domain-specific Ruby-shaped blocks as candidate semantic vocabulary, not f
 
 <p><a id="public-source"></a></p>
 
-<h2 id="4-research-from-a-public-source">4. Research from a public source</h2>
+<h2 id="4-research-from-a-public-source--the-intent-loop">4. Research from a public source — the Intent Loop</h2>
 
-<p>Use the Rails philosophy example to explore the <strong>Intent Loop</strong>. Assess the current understanding against the source and renew inquiry only when a material gap can be investigated.</p>
+<p>How does Rails resolve <code class="language-plaintext highlighter-rouge">Book#writer</code>? Begin with the naming convention, assess whether it answers the question, and inspect the model declaration when the actual configuration is still unknown.</p>
 
-<div class="language-ruby highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">intention</span> <span class="s2">"Understand the Rails design philosophy from its documentation"</span>
+<div class="language-ruby highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">intention</span> <span class="s2">"Understand how Rails resolves Book#writer"</span>
 
-<span class="n">source</span> <span class="ss">:rails_guides</span><span class="p">,</span> <span class="ss">uri: </span><span class="s2">"https://guides.rubyonrails.org/"</span>
+<span class="n">source</span> <span class="ss">:rails_associations</span><span class="p">,</span>
+  <span class="ss">uri: </span><span class="s2">"https://guides.rubyonrails.org/association_basics.html"</span>
 
-<span class="n">inquire</span> <span class="ss">:convention_over_configuration</span>
-<span class="n">inquire</span> <span class="ss">:developer_happiness</span>
-<span class="n">inquire</span> <span class="ss">:tradeoffs</span>
+<span class="n">inquire</span> <span class="ss">:default_association_conventions</span>
+<span class="n">understand</span> <span class="ss">:writer_lookup</span>
+<span class="n">assess</span> <span class="ss">:understanding</span><span class="p">,</span> <span class="ss">for: :sufficiency</span>
 
-<span class="n">understand</span> <span class="ss">:rails_philosophy</span>
+<span class="n">explain</span> <span class="ss">:understanding</span><span class="p">,</span> <span class="ss">as: :checkpoint</span> <span class="k">do</span>
+  <span class="kp">include</span> <span class="ss">:sufficiency_status</span><span class="p">,</span> <span class="ss">:reason</span><span class="p">,</span> <span class="ss">:missing_evidence</span>
+<span class="k">end</span>
 
-<span class="n">assess</span> <span class="ss">:understanding</span><span class="p">,</span> <span class="ss">for: :source_grounded_sufficiency</span>
+<span class="n">source</span> <span class="ss">:book_model</span><span class="p">,</span> <span class="ss">text: </span><span class="o">&lt;&lt;~</span><span class="no">RUBY</span><span class="sh">
+  class Book &lt; ApplicationRecord
+    belongs_to :writer,
+      class_name: "Author",
+      foreign_key: "author_id"
+  end
+</span><span class="no">RUBY</span>
 
 <span class="n">renew</span> <span class="ss">:inquiry</span><span class="p">,</span> <span class="ss">when: :insufficient</span> <span class="k">do</span>
-  <span class="nb">require</span> <span class="ss">:material_investigable_gap</span>
-  <span class="n">preserve</span> <span class="ss">:intention</span><span class="p">,</span> <span class="ss">:accumulated_understanding</span>
+  <span class="n">inquire</span> <span class="ss">:explicit_association_options</span>
+  <span class="n">understand</span> <span class="ss">:writer_lookup</span>
 <span class="k">end</span>
 
-<span class="n">explain</span> <span class="ss">:understanding</span> <span class="k">do</span>
-  <span class="n">cite</span> <span class="ss">:consulted_sources</span>
-  <span class="n">distinguish</span> <span class="ss">:supported_findings</span><span class="p">,</span> <span class="ss">:interpretations</span><span class="p">,</span> <span class="ss">:unknowns</span>
+<span class="n">assess</span> <span class="ss">:understanding</span><span class="p">,</span> <span class="ss">for: :sufficiency</span>
+
+<span class="n">explain</span> <span class="ss">:understanding</span><span class="p">,</span> <span class="ss">as: :checkpoint</span> <span class="k">do</span>
+  <span class="kp">include</span> <span class="ss">:sufficiency_status</span><span class="p">,</span> <span class="ss">:reason</span><span class="p">,</span> <span class="ss">:next_action</span>
 <span class="k">end</span>
+
+<span class="n">evaluate</span> <span class="ss">:understanding</span><span class="p">,</span> <span class="ss">with: :evolution</span><span class="p">,</span>
+  <span class="ss">from: :previous</span><span class="p">,</span> <span class="ss">to: :current</span>
 </code></pre></div></div>
 
 <details class="zoat-result">
-<summary><strong>Illustrative output — one turn of the Intent Loop</strong></summary>
+<summary><strong>Illustrative output — INSUFFICIENT → renewed inquiry → SUFFICIENT</strong></summary>
 <div class="zoat-result__body">
-<p><strong>Initial understanding:</strong> Rails uses conventions to reduce repetitive configuration.</p>
-<p><strong>Assessment:</strong> The basic idea is clear, but the limits of convention remain open. This is a material gap for understanding the trade-offs.</p>
-<p><strong>Renewed inquiry:</strong> Consult the <a href="https://guides.rubyonrails.org/association_basics.html">Active Record Associations guide</a> for default association names and options that override them.</p>
-<p><strong>Qualified understanding:</strong> Rails can infer association details from names and allows explicit overrides. Reduced configuration is supported by the guide; broader productivity gains would require separate evidence.</p>
-<p><em>This is an illustrative progression, not a recorded model run. If source access is unavailable, state the limitation and stop renewal when no further evidence can be obtained.</em></p>
+<p><strong>Checkpoint 1 — INSUFFICIENT</strong></p>
+<p>By convention, <code>belongs_to :writer</code> suggests the <code>Writer</code> model and <code>writer_id</code> foreign key. The actual declaration is needed to determine whether these defaults apply.</p>
+<p><strong>Next action — renew inquiry.</strong> Inspect the supplied <code>Book</code> declaration for explicit options.</p>
+<p><strong>Checkpoint 2 — SUFFICIENT</strong></p>
+<p>The declaration keeps the association name <code>writer</code> and specifies <code>Author</code> and <code>author_id</code>. These options override the corresponding defaults.</p>
+<p><strong>Next action — stop inquiry.</strong> The declaration answers this lookup question under the usual primary-key assumptions.</p>
+<p><strong>Evolution — improved.</strong> The initial conditional understanding of the defaults is refined by the explicit configuration.</p>
 </div>
 </details>
 
-<p>The loop is candidate semantic notation. Renewal depends on the host’s interpretation and access to evidence. It does not guarantee repeated execution or a sufficient result.</p>
+<p>The intention stays constant. The first assessment identifies a material gap, the declaration resolves it, and the second assessment finds the understanding sufficient for this question.</p>
+
+<p>The <a href="https://guides.rubyonrails.org/association_basics.html">Rails Associations Guide</a> provides the association conventions and an example of these overrides. The supplied model is adapted from that example. The output above is illustrative. The single block exposes all evidence at once, so it cannot establish that a model independently reached the first checkpoint before seeing the declaration. For an observed progression, send the declaration in a later turn and retain both responses. Renewal depends on the host’s interpretation and source access.</p>
 
 <p><a id="ai-assets"></a></p>
 
