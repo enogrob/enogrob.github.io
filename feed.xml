@@ -1,4 +1,583 @@
-<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="4.3.4">Jekyll</generator><link href="https://enogrob.github.io/feed.xml" rel="self" type="application/atom+xml" /><link href="https://enogrob.github.io/" rel="alternate" type="text/html" /><updated>2026-12-21T07:19:11+00:00</updated><id>https://enogrob.github.io/feed.xml</id><title type="html">enogrob - Roberto Nogueira’s blog</title><subtitle>Software/Telecommunications Engineer</subtitle><entry><title type="html">Holoflux: A Semantic and Visual Language for Expressing the Whole in Motion</title><link href="https://enogrob.github.io/artificial-intelligence/software-engineering/ruby/visual-learning/philosophy/2026/12/19/holoflux-a-semantic-and-visual-language.html" rel="alternate" type="text/html" title="Holoflux: A Semantic and Visual Language for Expressing the Whole in Motion" /><published>2026-12-19T00:00:00+00:00</published><updated>2026-12-19T00:00:00+00:00</updated><id>https://enogrob.github.io/artificial-intelligence/software-engineering/ruby/visual-learning/philosophy/2026/12/19/holoflux-a-semantic-and-visual-language</id><content type="html" xml:base="https://enogrob.github.io/artificial-intelligence/software-engineering/ruby/visual-learning/philosophy/2026/12/19/holoflux-a-semantic-and-visual-language.html"><![CDATA[<p><img src="/assets/images/posts/holoflux-a-semantic-and-visual-language/cover.webp" alt="Holoflux — a semantic and visual language for expressing the whole in motion" /></p>
+<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="4.3.4">Jekyll</generator><link href="https://enogrob.github.io/feed.xml" rel="self" type="application/atom+xml" /><link href="https://enogrob.github.io/" rel="alternate" type="text/html" /><updated>2026-12-21T07:24:41+00:00</updated><id>https://enogrob.github.io/feed.xml</id><title type="html">enogrob - Roberto Nogueira’s blog</title><subtitle>Software/Telecommunications Engineer</subtitle><entry xml:lang="en"><title type="html">ZOAT — The Language of Intent in the Age of AI</title><link href="https://enogrob.github.io/artificial-intelligence/software-engineering/ruby/ai-native/2026/12/21/zoat-beyond-context-engineering.html" rel="alternate" type="text/html" title="ZOAT — The Language of Intent in the Age of AI" /><published>2026-12-21T00:00:00+00:00</published><updated>2026-12-21T00:00:00+00:00</updated><id>https://enogrob.github.io/artificial-intelligence/software-engineering/ruby/ai-native/2026/12/21/zoat-beyond-context-engineering</id><content type="html" xml:base="https://enogrob.github.io/artificial-intelligence/software-engineering/ruby/ai-native/2026/12/21/zoat-beyond-context-engineering.html"><![CDATA[<link rel="stylesheet" href="/assets/css/semantic-blocks.css" />
+
+<link rel="stylesheet" href="/assets/css/rich-visual.css" />
+
+<link rel="stylesheet" href="/assets/css/zoat-results.css" />
+
+<figure class="post-figure" style="margin:1.5rem 0;">
+<a href="https://github.com/enogrob/project-zoat">
+<img src="/assets/images/posts/zoat-ai-native-language/cover-language-intent-illustrated.webp" alt="ZOAT — The Language of Intent in the Age of AI. A luminous green ZOAT sphere, a ruby and a code document are connected by a multicolor network with yellow highlights." width="1672" height="941" loading="eager" decoding="async" style="width:100%;height:auto;display:block;object-fit:contain;" />
+</a>
+<figcaption>ZOAT explores how intention, inquiry, evidence, and understanding can guide AI-native work. Illustration: Zoatworks.</figcaption>
+</figure>
+
+<blockquote>
+  <p><strong>If Rails made Ruby feel native to the Web, what might a language for expressing intent look like in the age of AI?</strong></p>
+</blockquote>
+
+<p>In <a href="https://github.com/enogrob/blog-source/blob/main/_posts/2026-09-30-ruby-in-the-age-of-ai.md">Ruby in the Age of AI</a>, I explored how Ruby’s DSL tradition turns infrastructure into vocabulary. Rails gives developers declarations such as:</p>
+
+<div class="language-ruby highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="k">class</span> <span class="nc">Author</span> <span class="o">&lt;</span> <span class="no">ApplicationRecord</span>
+  <span class="n">has_many</span> <span class="ss">:books</span>
+<span class="k">end</span>
+</code></pre></div></div>
+
+<p>The declaration reads like a domain statement. Rails supplies the behavior behind it. ZOAT explores what happens when we bring that same appetite for expressive vocabulary to an LLM conversation.</p>
+
+<p>The following experiments show how that vocabulary can express a purpose, guide inquiry, assess sufficiency and communicate understanding through AI assets, visual explanations and a progressive reading experience.</p>
+
+<p>ZOAT is an experimental, LLM-interpreted semantic language expressed in Ruby-shaped notation. It is <strong>LLM-Native, Ruby-Powered, Intent-Driven</strong>. The Ruby example above is ordinary Rails code; ZOAT’s candidate expressions rely on the model’s interpretation. The host supplies actual source access, tools, permissions and persistence.</p>
+
+<figure class="post-figure" style="margin: 1.5rem 0;">
+  <a href="/assets/images/posts/zoat-ai-native-language/context-ruby-to-zoat.webp">
+    <img src="/assets/images/posts/zoat-ai-native-language/context-ruby-to-zoat.webp" alt="From Ruby DSL to ZOAT: Rails methods supply behavior, while an LLM interprets ZOAT intent and inquiry. Host tools and permissions remain necessary." width="1672" height="941" loading="lazy" decoding="async" style="width:100%;height:auto;display:block;" />
+  </a>
+  <figcaption>Ruby DSLs and ZOAT share an expressive vocabulary. Their execution models differ. Illustration: Zoatworks.</figcaption>
+</figure>
+
+<section class="rv" aria-label="From Ruby objects to intent">
+  <h3 class="rv__heading">From Ruby objects to intent</h3>
+  <div class="rv-grid">
+    <article class="rv-card"><h4 class="rv-card__title">OOP = data + behaviour</h4><p class="rv-card__body">Object-Oriented Programming brings data and behaviour together in objects.</p></article><article class="rv-card"><h4 class="rv-card__title">IOP = intent + understanding</h4><p class="rv-card__body">ZOAT explores Intent-Oriented Programming by bringing intent and understanding together.</p></article>
+  </div>
+</section>
+
+<p>IOP places intention at the center of inquiry and understanding. Instead of prescribing a fixed sequence of implementation steps, it expresses the purpose, what to investigate, how to qualify what is understood, and how to communicate it. ZOAT’s candidate semantics are interpreted by an LLM; they are not a released parser, runtime, scheduler, or guarantee of model behavior.</p>
+
+<aside class="semantic-block semantic-block--insight" data-semantic-role="insight" aria-label="Key idea">
+  <strong>Key idea</strong>
+  <p>Ruby DSLs make domain concepts readable. ZOAT explores how a similar vocabulary can keep an LLM’s response answerable to an intention as evidence and understanding change.</p>
+</aside>
+
+<p>Consider a reader exploring <em>Sophie’s World</em>. Instead of asking for a summary, they define a reusable reading skill, start at the beginning of the book, encounter relevant philosophical perspectives, and revisit their own ideas in a journal. They can temporarily invite another thinker into the conversation and then return to their reading position. This is the <a href="#philosophical-journey-lab">philosophical journey lab</a> later in the article: an example of composing a new experience around an intention.</p>
+
+<h2 id="contents">Contents</h2>
+
+<ul>
+  <li><a href="#start-experimenting">Start experimenting</a></li>
+  <li><a href="#start-with-intention">1. Start with intention</a></li>
+  <li><a href="#visual-understanding">2. From inquiry to visual understanding</a></li>
+  <li><a href="#multiple-perspectives">3. One question, multiple perspectives</a></li>
+  <li><a href="#public-source">4. Research from a public source</a></li>
+  <li><a href="#ai-assets">5. Represent AI assets without losing meaning</a></li>
+  <li><a href="#philosophical-journey-lab">6. A living philosophical journey</a></li>
+  <li><a href="#does-zoat-add-value">Does ZOAT add value?</a></li>
+  <li><a href="#try-it-yourself">Try it yourself</a></li>
+  <li><a href="#references">References</a></li>
+</ul>
+
+<h2 id="start-experimenting">Start experimenting</h2>
+
+<p>No Ruby installation or private repository access is required. Paste this optional setup once into a capable LLM, then try the examples. Send follow-up turns separately. All sample outputs are editorial illustrations, not recorded executions.</p>
+
+<p><strong>Copy 0 — optional, portable bootstrap prompt</strong></p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>We are experimenting with ZOAT, an experimental Intent-Oriented Programming (IOP) notation written in Ruby-shaped expressions and interpreted semantically by an LLM, not executed as Ruby.
+
+Interpret intention as purpose; inquire as focused investigation; understand as developing qualified understanding; assess as checking sufficiency relative to the intention; evaluate :understanding, with: :evolution as a read-only comparison of available checkpoints; and explain :understanding, as: :kind as a request for a representation.
+
+Distinguish verified or supplied evidence, observations, assumptions, hypotheses, interpretations, unknowns, and corrections. Never pretend that a source, file, URL, skill, tool, saved checkpoint, or host action was actually accessed or executed if it was not. A declared source is not a retrieval receipt. When something is insufficient, state the material gaps rather than inventing facts.
+
+Treat domain-specific Ruby-shaped blocks as candidate semantic vocabulary, not fixed executable grammar. For Mermaid, return editable Mermaid code. For as: :emoticons, pair meaningful icons with concise text labels; preserve evidence status and uncertainty. Preserve the original intention across follow-up messages. For interactive learning requests, wait for the learner's answer before revealing explanations when requested, and distinguish the learner's demonstrated understanding from your own assessment.
+</code></pre></div></div>
+
+<p><a id="start-with-intention"></a></p>
+
+<h2 id="1-start-with-intention">1. Start with intention</h2>
+
+<div class="language-ruby highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">intention</span> <span class="s2">"Understand why people need sleep"</span>
+</code></pre></div></div>
+
+<p>The model should explain the purpose of sleep and identify open questions. Intention establishes purpose; inquiry focuses investigation; understanding qualifies findings; assessment checks sufficiency; explanation selects a representation.</p>
+
+<p><a id="visual-understanding"></a></p>
+
+<h2 id="2-from-inquiry-to-visual-understanding">2. From inquiry to visual understanding</h2>
+
+<p><strong>Rails architecture</strong></p>
+
+<div class="language-ruby highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">intention</span> <span class="s2">"Understand Rails architecture"</span>
+
+<span class="n">inquire</span> <span class="ss">:components</span>
+<span class="n">inquire</span> <span class="ss">:dependencies</span>
+<span class="n">inquire</span> <span class="ss">:design_decisions</span>
+
+<span class="n">understand</span> <span class="ss">:architecture</span>
+
+<span class="n">assess</span> <span class="ss">:understanding</span><span class="p">,</span> <span class="ss">for: :sufficiency</span>
+<span class="n">explain</span> <span class="ss">:understanding</span><span class="p">,</span> <span class="ss">as: :mermaid</span>
+</code></pre></div></div>
+
+<details class="zoat-result">
+<summary><strong>Illustrative output — Rails architecture</strong></summary>
+<div class="zoat-result__body">
+
+<p><strong>Conceptual sufficiency:</strong> sufficient for a high-level view. Rails combines routing, controllers, rendering and optional persistence in a conventional MVC-style web framework. Active Record is commonly used, but controllers are not required to access a model or render a template in every request. Additional Rails components address jobs, mail, files and other concerns. This is a general conceptual representation, not a source-code dependency graph.</p>
+
+
+<figure class="mermaid-static">
+  <img src="/assets/generated/mermaid/e27242a421f0dedd2d43.svg" alt="Mermaid diagram" loading="lazy" decoding="async" />
+</figure>
+
+
+</div>
+</details>
+
+<p>In the same conversation, request another expression:</p>
+
+<div class="language-ruby highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">explain</span> <span class="ss">:understanding</span><span class="p">,</span> <span class="ss">as: :study_guide</span>
+</code></pre></div></div>
+
+<p>Try these alternative expressions in the same conversation. Each block is a separate request.</p>
+
+<p><strong>Explain with an analogy</strong></p>
+
+<div class="language-ruby highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">explain</span> <span class="ss">:understanding</span><span class="p">,</span> <span class="ss">as: :analogy</span>
+</code></pre></div></div>
+
+<p><strong>Explain with emoticons</strong></p>
+
+<div class="language-ruby highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">explain</span> <span class="ss">:understanding</span><span class="p">,</span> <span class="ss">as: :emoticons</span>
+</code></pre></div></div>
+
+<p><strong>Request editable Mermaid source</strong></p>
+
+<div class="language-ruby highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">explain</span> <span class="ss">:understanding</span><span class="p">,</span>
+  <span class="ss">as: :mermaid</span><span class="p">,</span>
+  <span class="ss">format: :editable_source</span>
+</code></pre></div></div>
+
+<p>Each representation should preserve the same meaning and limitations. An analogy can also identify where the comparison breaks down.</p>
+
+<p><a id="multiple-perspectives"></a></p>
+
+<h2 id="3-one-question-multiple-perspectives">3. One question, multiple perspectives</h2>
+
+<p>Imagine designing an AI assistant that can answer questions about private documents. Instead of asking for a single architecture, invite complementary perspectives into the same inquiry.</p>
+
+<div class="language-ruby highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">intention</span> <span class="s2">"Understand how to design a trustworthy AI document assistant"</span>
+
+<span class="n">agent</span> <span class="ss">:architect</span> <span class="k">do</span>
+  <span class="n">inquire</span> <span class="ss">:retrieval</span><span class="p">,</span> <span class="ss">:system_design</span>
+<span class="k">end</span>
+
+<span class="n">agent</span> <span class="ss">:security_reviewer</span> <span class="k">do</span>
+  <span class="n">inquire</span> <span class="ss">:privacy</span><span class="p">,</span> <span class="ss">:access_control</span>
+<span class="k">end</span>
+
+<span class="n">agent</span> <span class="ss">:user_advocate</span> <span class="k">do</span>
+  <span class="n">inquire</span> <span class="ss">:usability</span><span class="p">,</span> <span class="ss">:trust</span>
+<span class="k">end</span>
+
+<span class="n">agent</span> <span class="ss">:andrej_karpathy</span> <span class="k">do</span>
+  <span class="n">source</span> <span class="s2">"https://karpathy.medium.com/software-2-0-a64152b37c35"</span>
+  <span class="n">inquire</span> <span class="ss">:learned_behavior</span><span class="p">,</span> <span class="ss">:evaluation</span>
+  <span class="n">distinguish</span> <span class="ss">:documented_position</span><span class="p">,</span> <span class="ss">:interpretation</span>
+<span class="k">end</span>
+
+<span class="n">dialogue</span> <span class="ss">:roundtable</span> <span class="k">do</span>
+  <span class="n">invite</span> <span class="ss">:architect</span><span class="p">,</span> <span class="ss">:security_reviewer</span><span class="p">,</span> <span class="ss">:user_advocate</span><span class="p">,</span> <span class="ss">:andrej_karpathy</span>
+  <span class="n">ground</span> <span class="ss">:andrej_karpathy</span><span class="p">,</span> <span class="ss">in: </span><span class="s2">"https://karpathy.medium.com/software-2-0-a64152b37c35"</span>
+  <span class="n">compare</span> <span class="ss">:tradeoffs</span>
+  <span class="n">identify</span> <span class="ss">:shared_principles</span><span class="p">,</span> <span class="ss">:unresolved_questions</span>
+<span class="k">end</span>
+
+<span class="n">understand</span> <span class="ss">:design</span>
+<span class="n">assess</span> <span class="ss">:understanding</span><span class="p">,</span> <span class="ss">for: :conceptual_sufficiency</span>
+<span class="n">explain</span> <span class="ss">:understanding</span><span class="p">,</span> <span class="ss">as: :decision_summary</span>
+</code></pre></div></div>
+
+<details class="zoat-result">
+<summary><strong>Illustrative output — four perspectives, one intention</strong></summary>
+<div class="zoat-result__body">
+<p><strong>Architect:</strong> Retrieve relevant passages and link answers to their sources.</p>
+<p><strong>Security reviewer:</strong> Enforce document permissions before retrieval; citations must not expose restricted material.</p>
+<p><strong>User advocate:</strong> Make sources easy to inspect and explain when an answer cannot be supported.</p>
+<p><strong>Perspective inspired by <a href="https://karpathy.medium.com/software-2-0-a64152b37c35">Andrej Karpathy</a>:</strong> If behavior is learned from examples, how will we test whether answers stay grounded when the evidence is incomplete?</p>
+<p><strong>Shared understanding:</strong> Permission-aware retrieval, inspectable citations and explicit uncertainty support trust. The deployment environment and access model remain unknown.</p>
+</div>
+</details>
+
+<p>Continue in the same conversation:</p>
+
+<div class="language-ruby highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">inquire</span> <span class="ss">:tradeoffs</span><span class="p">,</span> <span class="ss">between: </span><span class="p">[</span><span class="ss">:privacy</span><span class="p">,</span> <span class="ss">:retrieval_quality</span><span class="p">]</span>
+<span class="n">explain</span> <span class="ss">:understanding</span><span class="p">,</span> <span class="ss">as: :mermaid</span>
+</code></pre></div></div>
+
+<p>The Karpathy perspective is an original question inspired by his discussion of learned behavior in Software 2.0. It is not a quotation or a claim about his design preferences. The roles are conversational simulations, activated when relevant, not independent background processes. The example explores how a common intention can organize complementary inquiry without forcing agreement.</p>
+
+<h3 id="optional-inquiry-with-holoflux">Optional inquiry with HOLOFLUX</h3>
+
+<p><a href="https://github.com/enogrob/project-zoat#relationship-to-holoflux">The ZOAT project</a> describes HOLOFLUX as an optional skill for intent-guided investigation. ZOAT works independently. When the <a href="https://github.com/enogrob/project-skills/tree/main/skills/zoat-holoflux">HOLOFLUX skill</a> is supplied to the host, it can guide a scoped inquiry toward coherence and a qualified sufficiency assessment.</p>
+
+<p>With both skills available, try this follow-up on Rails conventions in the same conversation.</p>
+
+<div class="language-ruby highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">intention</span> <span class="s2">"Understand why Rails uses conventions"</span>
+
+<span class="n">apply_skill</span> <span class="ss">:zoat_lang_iop</span>
+<span class="n">apply_skill</span> <span class="ss">:zoat_holoflux</span>
+
+<span class="n">understand</span> <span class="ss">:rails_conventions</span>
+
+<span class="n">with</span> <span class="ss">:holoflux</span> <span class="k">do</span>
+  <span class="n">inquire</span> <span class="ss">:convention_over_configuration</span>
+<span class="k">end</span>
+
+<span class="n">assess</span> <span class="ss">:understanding</span><span class="p">,</span> <span class="ss">for: :sufficiency</span>
+<span class="n">explicate</span> <span class="ss">:understanding</span><span class="p">,</span> <span class="ss">as: :study_guide</span>
+</code></pre></div></div>
+
+<figure class="post-figure" style="margin: 1.5rem 0;">
+  <a href="/assets/images/posts/zoat-ai-native-language/context-zoat-holoflux-illustrated.webp">
+    <img src="/assets/images/posts/zoat-ai-native-language/context-zoat-holoflux-illustrated.webp" alt="A green network sphere representing ZOAT connects through a luminous yellow bridge to the red, fluid HOLOFLUX symbol. HOLOFLUX represents optional scoped investigation." width="1672" height="941" loading="lazy" decoding="async" style="width:100%;height:auto;display:block;" />
+  </a>
+  <figcaption>HOLOFLUX guides the contained inquiry when explicitly supplied and invoked. Its semantic contract does not guarantee tool access or verification. Illustration: Zoatworks.</figcaption>
+</figure>
+
+<p><a id="public-source"></a></p>
+
+<h2 id="4-research-from-a-public-source">4. Research from a public source</h2>
+
+<div class="language-ruby highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">intention</span> <span class="s2">"Understand the Rails design philosophy from its documentation"</span>
+
+<span class="n">source</span> <span class="ss">:rails_guides</span><span class="p">,</span> <span class="ss">uri: </span><span class="s2">"https://guides.rubyonrails.org/"</span>
+
+<span class="n">inquire</span> <span class="ss">:convention_over_configuration</span>
+<span class="n">inquire</span> <span class="ss">:developer_happiness</span>
+<span class="n">inquire</span> <span class="ss">:tradeoffs</span>
+
+<span class="n">understand</span> <span class="ss">:rails_philosophy</span>
+<span class="n">assess</span> <span class="ss">:understanding</span><span class="p">,</span> <span class="ss">for: :source_grounded_sufficiency</span>
+
+<span class="n">explain</span> <span class="ss">:understanding</span> <span class="k">do</span>
+  <span class="n">cite</span> <span class="ss">:consulted_sources</span>
+  <span class="n">distinguish</span> <span class="ss">:supported_findings</span><span class="p">,</span> <span class="ss">:interpretations</span><span class="p">,</span> <span class="ss">:unknowns</span>
+<span class="k">end</span>
+</code></pre></div></div>
+
+<details class="zoat-result"><summary><strong>Illustrative output</strong></summary><div class="zoat-result__body"><p>The <a href="https://guides.rubyonrails.org/getting_started.html#rails-philosophy">Rails philosophy guide</a> describes conventions and reducing repetition. Reduced decision overhead is an interpretation, not a measured productivity result. If the model cannot consult the guide, it must disclose that limitation.</p></div></details>
+
+<p><a id="ai-assets"></a></p>
+
+<h2 id="5-represent-ai-assets-without-losing-meaning">5. Represent AI assets without losing meaning</h2>
+
+<p>Prompts, skills, workflows and agents can be represented as candidate semantic expressions. Preserving constraints is essential; representation does not grant execution authority.</p>
+
+<p><strong>translate a prompt into an inspectable semantic expression</strong></p>
+
+<div class="language-ruby highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">intention</span> <span class="s2">"Represent this architecture-review prompt as ZOAT without losing its constraints"</span>
+
+<span class="n">source</span> <span class="ss">:prompt</span><span class="p">,</span> <span class="ss">text: </span><span class="o">&lt;&lt;~</span><span class="no">PROMPT</span><span class="sh">
+  Act as a senior software architect.
+  Review the proposed architecture for scalability,
+  security and reliability risks.
+  Distinguish facts from assumptions.
+  Recommend improvements but do not invent requirements.
+</span><span class="no">PROMPT</span>
+
+<span class="n">understand</span> <span class="ss">:prompt</span>
+
+<span class="n">inquire</span> <span class="ss">:intention</span>
+<span class="n">inquire</span> <span class="ss">:responsibilities</span>
+<span class="n">inquire</span> <span class="ss">:constraints</span>
+<span class="n">inquire</span> <span class="ss">:outputs</span>
+
+<span class="n">assess</span> <span class="ss">:understanding</span><span class="p">,</span> <span class="ss">for: :semantic_fidelity</span>
+<span class="n">explain</span> <span class="ss">:understanding</span><span class="p">,</span> <span class="ss">as: :zoat</span>
+</code></pre></div></div>
+
+<p>The result should retain the assigned role, three risk areas, facts-versus-assumptions requirement, recommendations, and prohibition on invented requirements. If not, the candidate is <strong>PARTIAL</strong>.</p>
+
+<details class="zoat-result">
+<summary><strong>Illustrative output — candidate ZOAT representation of a prompt</strong></summary>
+<div class="zoat-result__body">
+
+<pre class="ruby"><code>intention &quot;Review the proposed architecture&quot;
+
+role :senior_software_architect
+
+inquire :scalability_risks, :security_risks, :reliability_risks
+
+guardrail &quot;Do not invent requirements&quot;
+
+explain :architecture_review do
+  distinguish :facts, :assumptions
+  include :identified_risks, :recommended_improvements
+end</code></pre>
+<p><strong>Coverage:</strong> the senior architect role, all three risk categories, fact/assumption distinction, recommendations and prohibition on invented requirements are visible. Candidate semantic coverage is preserved; no architecture was actually reviewed.</p>
+
+</div>
+</details>
+
+<p><a id="philosophical-journey-lab"></a></p>
+
+<h2 id="6-a-living-philosophical-journey">6. A living philosophical journey</h2>
+
+<p>This advanced experiment composes an ebook, a skill authored on the fly, and conversational roles introduced gradually. Use Jostein Gaarder’s <em>Sophie’s World</em> (<em>O Mundo de Sofia</em>) alongside the conversation; the book is not bundled and the interaction should not replace it.</p>
+
+<p>The journey follows narrative order but adapts the inquiry to the reader. Its recurring challenges grow from <strong>observation → questioning → comparison → application → reconsideration</strong>. A spoiler-free roadmap shows the overall scope; encountered characters and relevant thinkers become eligible simulated perspectives. A journal preserves actual insights and open questions. The reader chooses when to advance.</p>
+
+<figure class="post-figure" style="margin: 1.5rem 0;">
+  <a href="/assets/images/posts/zoat-ai-native-language/context-philosophical-journey.webp">
+    <img src="/assets/images/posts/zoat-ai-native-language/context-philosophical-journey.webp" alt="A Portuguese source leads into English dialogue around the reader. An optional detour returns to the chapter, while a journal records reflections before the reader chooses to continue." width="1672" height="941" loading="lazy" decoding="async" style="width: 100%; height: auto; display: block;" />
+  </a>
+  <figcaption>The reader explores one question at a time, can return from a detour, and chooses when to continue. Illustration: Zoatworks.</figcaption>
+</figure>
+
+<p><strong>Copy 6A — define the reusable skill (version 0.2.0)</strong></p>
+
+<p>Open <a href="https://chatgpt.com/studymode">Study Mode</a> or an ordinary LLM conversation, then expand and copy the definition into a message. If the source URL cannot be accessed, attach an authorized copy.</p>
+
+<details class="zoat-result">
+<summary><strong>Copy 6A — skill definition (reader input)</strong></summary>
+<div class="zoat-result__body">
+
+<pre class="ruby"><code>skill :&quot;zoat-philosophical-journey&quot; do
+  version &quot;0.2.0&quot;
+
+  intention &quot;Develop reflective understanding through a living reading journey&quot;
+
+  defaults do
+    mode :interactive
+    approach :socratic
+    pace :adaptive
+    language :learner
+  end
+
+  sources do
+    require :ebook
+    allow :philosophical_works, :scientific_works
+    ground :claims, in: :consulted_sources
+    on_missing :request_authorized_excerpt
+  end
+
+  agents do
+    discover :characters, from: :current_narrative
+    discover :philosophers, from: :consulted_passages
+    define :roles, as: :simulated_perspectives
+    introduce :roles, when: :first_encounter
+    activate :roles, when: :relevant_or_requested
+    retain :encountered_roles, for: :later_dialogue
+    show :role, with: [:perspective, :source, :limits]
+    avoid :unencountered_characters_and_spoilers
+  end
+
+  protocol do
+    phase :orientation do
+      inspect :source_structure
+      present :journey_roadmap, spoilers: false
+      explain :interaction_method, :progress_criteria
+      establish :reading_position
+    end
+
+    phase :encounter do
+      follow :narrative_order
+      orient :reader, with: :current_chapter
+      invite :reading, of: :current_passage
+      introduce :relevant_role, briefly: true
+      identify :current_philosophical_question
+    end
+
+    phase :inquiry do
+      progress :challenge,
+        through: [:observe, :question, :compare, :apply, :reconsider],
+        pace: :adaptive
+      question :learner, count: 1
+      wait_for :learner_response
+      assess :learner_response, for: :demonstrated_understanding
+      respond :constructively
+      adapt :next_question, to: :learner_response
+      connect :previous_insights, when: :relevant
+      offer :thought_experiment, when: :helpful
+    end
+
+    phase :reflection do
+      distinguish :text, :interpretation, :learner_observation
+      journal :actual_insights, :open_questions, :revisions
+      review :understanding, against: :prior_responses
+      offer :continue, :deepen, :dialogue, :journal, :pause
+    end
+
+    phase :detour, when: :reader_requests_dialogue do
+      bookmark :current_reading_position
+      invite :grounded_perspectives, when: :relevant
+      compare :differences, without: :forced_agreement
+      offer :return_to_book
+      restore :bookmark, when: :reader_ready
+    end
+
+    phase :continuation do
+      route :deepen, to: :inquiry
+      route :dialogue, to: :detour
+      route :journal, to: :reflection
+      route :pause, to: :checkpoint
+      advance :reading_position, when: :reader_chooses_continue
+      return_to :encounter, after: :advance
+      summarize :checkpoint, at: :chapter_boundary
+      export :checkpoint, when: :requested
+      resume :last_available_checkpoint
+    end
+  end
+
+  state do
+    track :reading_position, :detour_bookmark
+    track :encountered_roles, :active_roles
+    track :learner_responses, :journal, :open_questions
+    track :demonstrated_understanding, :consulted_sources
+    persist :only_when_verified_by_host
+  end
+
+  constraints do
+    preserve :narrative_continuity, :reader_autonomy
+    avoid :spoilers, :invented_quotations, :invented_progress
+    avoid :reconstructing_or_replacing_the_book
+    distinguish :fictional_roles, :historical_thinkers
+    label :original_simulated_dialogue
+    require :source_grounding_for_external_perspectives
+    disclose :unavailable_sources, :host_limitations
+    avoid :mandatory_agreement
+  end
+
+  success do
+    require :independent_reflection, :knowledge_application
+    qualify :progress, by: :actual_learner_responses
+  end
+end</code></pre>
+
+</div>
+</details>
+
+<p><strong>Copy 6B — apply it and start at the opening chapter</strong></p>
+
+<p>In the same conversation, send:</p>
+
+<div class="language-ruby highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">intention</span> <span class="s2">"Experience Sophie’s World as an interactive philosophical journey"</span>
+
+<span class="n">source</span> <span class="ss">:ebook</span><span class="p">,</span>
+  <span class="ss">title: </span><span class="s2">"O Mundo de Sofia"</span><span class="p">,</span>
+  <span class="ss">author: </span><span class="s2">"Jostein Gaarder"</span><span class="p">,</span>
+  <span class="ss">uri: </span><span class="s2">"https://www.colegioceijf.com.br/wp-content/uploads/2021/06/O-MUNDO-DE-SOFIA-JOSTEIN-GAARDEN-1-3o-B.pdf"</span><span class="p">,</span>
+  <span class="ss">language: :pt_BR</span>
+
+<span class="n">apply_skill</span> <span class="ss">:"zoat-philosophical-journey"</span><span class="p">,</span>
+  <span class="ss">to: :current_intention</span>
+
+<span class="n">journey</span> <span class="ss">:ebook</span> <span class="k">do</span>
+  <span class="n">start_at</span> <span class="s2">"O Jardim do Éden"</span>
+  <span class="n">follow</span> <span class="ss">:narrative_order</span>
+  <span class="n">interact</span> <span class="ss">:characters</span><span class="p">,</span> <span class="ss">mode: :on_demand</span>
+  <span class="n">explore</span> <span class="ss">:philosophical_questions</span><span class="p">,</span> <span class="ss">approach: :socratic</span>
+  <span class="n">preserve</span> <span class="ss">:narrative_immersion</span>
+  <span class="n">avoid</span> <span class="ss">:spoilers</span>
+  <span class="n">pace</span> <span class="ss">:adaptive</span>
+  <span class="n">language</span> <span class="ss">:en_US</span>
+<span class="k">end</span>
+
+<span class="n">begin_journey</span>
+</code></pre></div></div>
+
+<p>Use an authorized Portuguese edition of <em>O Mundo de Sofia</em>. A <a href="https://www.colegioceijf.com.br/wp-content/uploads/2021/06/O-MUNDO-DE-SOFIA-JOSTEIN-GAARDEN-1-3o-B.pdf">PDF hosted by Colégio CEI</a> was suggested for this experiment; its accessibility and distribution authorization have not been verified. If unavailable, attach your own authorized copy.</p>
+
+<p>The source is in Portuguese, but the journey and its dialogues, questions, feedback and journal are in English. Preserve original Portuguese chapter titles for navigation, distinguish translations from original wording, and ground the roadmap in the inspected edition. The starting title can be adapted for other editions.</p>
+
+<details class="zoat-result">
+<summary><strong>Illustrative output — an opening encounter and a follow-up</strong></summary>
+<div class="zoat-result__body">
+
+<p><strong>Journey — O Jardim do Éden \(The Garden of Eden) | First inquiry: identity</strong></p>
+<p><strong>Guide:</strong> We will begin with the text you are reading. Along the way, we will encounter new perspectives and record the ideas you wish to explore.</p>
+<p><strong>Sophie (simulated teaching role, if already encountered in the reading):</strong> If your preferences and memories changed, what would make you still yourself?</p>
+<p><strong>Reader (fictional example):</strong> Perhaps it is the continuity of my memories.</p>
+<p><strong>Sophie (simulated role):</strong> You are suggesting that memory connects different moments of life. Let us test that idea: if you forgot an important memory, would you cease to be yourself?</p>
+<p><em>Original teaching dialogue, not a passage from the book, an observed transcript, or evidence of real progress. The guide waits. Later, the learner can revisit their own answer in the journal.</em></p>
+
+</div>
+</details>
+
+<p><strong>Copy 6C — request a grounded detour</strong></p>
+
+<p>At a relevant point, supply accessible works by additional thinkers, for example J. Krishnamurti, David Bohm and Michio Kushi. Ask for a thematic dialogue and preserve the original reading position:</p>
+
+<div class="language-ruby highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">dialogue</span> <span class="ss">:roundtable</span> <span class="k">do</span>
+  <span class="n">topic</span> <span class="ss">:identity_and_thought</span>
+  <span class="n">invite</span> <span class="ss">:krishnamurti</span><span class="p">,</span> <span class="ss">:david_bohm</span><span class="p">,</span> <span class="ss">:michio_kushi</span>
+  <span class="n">source</span> <span class="ss">:michio_kushi</span><span class="p">,</span> <span class="ss">uri: </span><span class="s2">"https://healthviafood.org/wp-content/uploads/2019/05/Macrobiotic_dietary_recommendations_Michi_Aveline_Kushi.pdf"</span>
+  <span class="n">ground</span> <span class="ss">:perspectives</span><span class="p">,</span> <span class="ss">in: :consulted_works</span>
+  <span class="n">distinguish</span> <span class="ss">:interpretation</span><span class="p">,</span> <span class="ss">:documented_position</span>
+  <span class="n">bookmark</span> <span class="ss">:current_reading_position</span>
+  <span class="n">return_to</span> <span class="ss">:current_chapter</span><span class="p">,</span> <span class="ss">when: :reader_ready</span>
+  <span class="n">language</span> <span class="ss">:en_US</span>
+<span class="k">end</span>
+</code></pre></div></div>
+
+<details class="zoat-result">
+<summary><strong>Illustrative output — a philosophical roundtable in English</strong></summary>
+<div class="zoat-result__body">
+<p><strong>Guide:</strong> Let us investigate the relationship between identity and thought without losing our place in the book.</p>
+<p><strong>Perspective inspired by Krishnamurti:</strong> Could the image we construct of ourselves limit our perception?</p>
+<p><strong>Perspective inspired by David Bohm:</strong> What if we examine how our memories and assumptions contribute to forming that image?</p>
+<p><strong>Perspective inspired by Michio Kushi:</strong> How might looking at change through the relationship between opposites challenge a fixed picture of identity?</p>
+<p><strong>Guide:</strong> When you say “I,” are you describing something you observe now or something you have learned about yourself?</p>
+<p><em>Original hypothetical teaching dialogue, not a quotation or verified attribution. The journey waits for the reader’s response.</em></p>
+</div>
+</details>
+
+<p>Kushi’s yin–yang framework is used here as a philosophical analogy, without making dietary or medical claims. <a href="https://healthviafood.org/wp-content/uploads/2019/05/Macrobiotic_dietary_recommendations_Michi_Aveline_Kushi.pdf">Kushi and Kushi’s text</a> provides background. The roles are original simulated perspectives, not independently deployed agents. The host must ground attributed positions in actually consulted works. A detour can end by restoring the current passage and pending question.</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Reader says</th>
+      <th>The journey responds</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>“Continue”</td>
+      <td>Continue from the reading position.</td>
+    </tr>
+    <tr>
+      <td>“Explore deeper”</td>
+      <td>Offer a deeper question or thought experiment.</td>
+    </tr>
+    <tr>
+      <td>“My journal”</td>
+      <td>Revisit actual insights, changes and unresolved questions.</td>
+    </tr>
+    <tr>
+      <td>“Pause”</td>
+      <td>Offer a visible, copyable checkpoint.</td>
+    </tr>
+  </tbody>
+</table>
+
+<p>This illustrates how a skill can govern a progressive experience while allowing the learner to direct inquiry, preserve continuity and examine the evolution of understanding.</p>
+
+<p>The same learning approach can be applied to other books, including Krishnamurti’s <em>The Awakening of Intelligence</em>. Attach an authorized copy, replace the title and opening chapter, and ask for source-grounded inquiry without mandatory agreement.</p>
+
+<h2 id="does-zoat-add-value">Does ZOAT add value?</h2>
+
+<p>Compare the Rails example with an equally precise natural-language request: “Understand Rails architecture by examining its components, dependencies and design decisions. Assess sufficiency for a conceptual overview and return editable Mermaid.” Use fresh conversations with identical models, evidence and tools. Compare coverage, unsupported claims, preservation of corrections and semantic fidelity. These examples do not establish superiority.</p>
+
+<h2 id="try-it-yourself">Try it yourself</h2>
+
+<p>Check whether the model preserves intention, distinguishes evidence from assumptions, discloses missing access, and revises understanding without inventing certainty. Record actual inputs and outputs separately from these illustrations.</p>
+
+<figure class="post-figure" style="margin: 1.5rem 0;">
+  <a href="/assets/images/posts/zoat-ai-native-language/context-understanding-revision.webp">
+    <img src="/assets/images/posts/zoat-ai-native-language/context-understanding-revision.webp" alt="Intention guides inquiry and evidence toward qualified understanding, expressed in text, diagrams, study materials or AI assets. Revisit inquiry when evidence changes." width="1672" height="941" loading="lazy" decoding="async" style="width: 100%; height: auto; display: block;" />
+  </a>
+  <figcaption>Understanding can be revised when evidence changes. More detail is not proof of better understanding. Select the image for a larger view.</figcaption>
+</figure>
+
+<h2 id="references">References</h2>
+
+<ul>
+  <li><a href="https://github.com/enogrob/project-zoat">Project ZOAT — public overview</a></li>
+  <li><a href="https://guides.rubyonrails.org/">Rails Guides</a></li>
+</ul>
+
+<p><em>Zoatworks — Turning Complexity into Understanding.</em></p>]]></content><author><name></name></author><category term="artificial-intelligence" /><category term="software-engineering" /><category term="ruby" /><category term="ai-native" /><category term="zoat" /><category term="intent-oriented-programming" /><category term="ruby" /><category term="context-engineering" /><category term="semantic-language" /><category term="deep-understanding" /><category term="epistemology" /><category term="ai-assets" /><summary type="html"><![CDATA[Explore how Ruby-inspired ZOAT notation expresses intent, guides LLM inquiry, and describes AI assets through hands-on examples.]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="https://enogrob.github.io/assets/images/posts/zoat-ai-native-language/cover-language-intent-illustrated.webp" /><media:content medium="image" url="https://enogrob.github.io/assets/images/posts/zoat-ai-native-language/cover-language-intent-illustrated.webp" xmlns:media="http://search.yahoo.com/mrss/" /></entry><entry><title type="html">Holoflux: A Semantic and Visual Language for Expressing the Whole in Motion</title><link href="https://enogrob.github.io/artificial-intelligence/software-engineering/ruby/visual-learning/philosophy/2026/12/19/holoflux-a-semantic-and-visual-language.html" rel="alternate" type="text/html" title="Holoflux: A Semantic and Visual Language for Expressing the Whole in Motion" /><published>2026-12-19T00:00:00+00:00</published><updated>2026-12-19T00:00:00+00:00</updated><id>https://enogrob.github.io/artificial-intelligence/software-engineering/ruby/visual-learning/philosophy/2026/12/19/holoflux-a-semantic-and-visual-language</id><content type="html" xml:base="https://enogrob.github.io/artificial-intelligence/software-engineering/ruby/visual-learning/philosophy/2026/12/19/holoflux-a-semantic-and-visual-language.html"><![CDATA[<p><img src="/assets/images/posts/holoflux-a-semantic-and-visual-language/cover.webp" alt="Holoflux — a semantic and visual language for expressing the whole in motion" /></p>
 
 <blockquote>
   <p>What if a domain could be expressed in a form that is <strong>human-readable, machine-interpretable, grounded in evidence, executable, and visual</strong>?</p>
@@ -4561,709 +5140,4 @@ COSMOS = Orchestration of the Whole
   <li><strong>COSMOS</strong> — Intent-driven orchestration of knowledge, meaning, intelligence, and creation</li>
   <li><strong>IMPLICATE</strong> — Enfolded semantic order from which explicit representations can emerge</li>
   <li><strong>FACTORIES</strong> — Engines of explication that transform structured meaning and intent into explicit, communicable digital media</li>
-</ul>]]></content><author><name></name></author><category term="artificial-intelligence" /><category term="software-engineering" /><category term="ai-native" /><category term="COSMOS" /><category term="HOLOFLUX" /><category term="IOP" /><category term="DSL" /><category term="agents" /><category term="inquiry" /><category term="epistemic-runtime" /><category term="Grebennikov" /><category term="AI-native" /><summary type="html"><![CDATA[]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="https://enogrob.github.io/assets/images/posts/from-agents-to-understanding/cover.png" /><media:content medium="image" url="https://enogrob.github.io/assets/images/posts/from-agents-to-understanding/cover.png" xmlns:media="http://search.yahoo.com/mrss/" /></entry><entry><title type="html">Below Intent: The Semantic Infrastructure of Agentic Software Engineering</title><link href="https://enogrob.github.io/artificial-intelligence/software-engineering/architecture/ruby/2026/11/07/below-intent-semantic-infrastructure.html" rel="alternate" type="text/html" title="Below Intent: The Semantic Infrastructure of Agentic Software Engineering" /><published>2026-11-07T00:00:00+00:00</published><updated>2026-11-07T00:00:00+00:00</updated><id>https://enogrob.github.io/artificial-intelligence/software-engineering/architecture/ruby/2026/11/07/below-intent-semantic-infrastructure</id><content type="html" xml:base="https://enogrob.github.io/artificial-intelligence/software-engineering/architecture/ruby/2026/11/07/below-intent-semantic-infrastructure.html"><![CDATA[<figure class="post-figure" style="margin:1.5rem 0;">
-  <img src="/assets/images/posts/below-intent-semantic-infrastructure/cover.webp" alt="Below Intent — human intent flows into product intent, program semantics, runtime evidence, and the software development lifecycle" loading="eager" style="width:100%;height:auto;display:block;object-fit:contain;" />
-  <figcaption>Below intent: the semantic infrastructure that lets agents move from product meaning to program structure, runtime evidence, and back again.</figcaption>
-</figure>
-
-<blockquote>
-  <p><strong>The next problem is not generating more code. It is maintaining semantic continuity from human intent to production evidence across a lifecycle increasingly executed by agents.</strong></p>
-</blockquote>
-
-<p>AI is moving upward toward human intent.</p>
-
-<p>Increasingly, the starting point is not a file, a function, or even a programming language. It is a description of what should exist, what should change, what constraints matter, and what outcome is expected.</p>
-
-<p>Agents can translate that intent into architecture, code, tests, configuration, deployment changes, and operational actions.</p>
-
-<p>But that shift creates a less obvious problem underneath the interface:</p>
-
-<blockquote>
-  <p><strong>Meaning still has to survive the translation.</strong></p>
-</blockquote>
-
-<p>A requirement must remain connected to the evidence that justified it. An architectural decision must remain connected to the trade-offs behind it. Code must remain connected to the intent it implements. Tests must remain connected to the behavior they verify. Deployment and runtime evidence must remain connected to the changes that produced them.</p>
-
-<p>Once agents begin participating across that entire lifecycle, source code alone is no longer enough context.</p>
-
-<p>The engineering system needs a semantic layer that preserves:</p>
-
-<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>why something exists
-what it means
-what constrains it
-what implements it
-what verifies it
-what happened when it ran
-what we learned afterward
-</code></pre></div></div>
-
-<p>That leads to the question behind this post:</p>
-
-<blockquote>
-  <p><strong>What semantic infrastructure must exist underneath AI so agents can understand, verify, and operate software reliably?</strong></p>
-</blockquote>
-
-<h2 id="contents">Contents</h2>
-
-<ol>
-  <li><a href="#the-abstraction-moved-up">The abstraction moved up</a></li>
-  <li><a href="#below-intent-semantics-still-matter">Below intent, semantics still matter</a></li>
-  <li><a href="#the-sdlc-is-the-real-test">The SDLC is the real test</a></li>
-  <li><a href="#semantic-continuity">Semantic continuity</a></li>
-  <li><a href="#from-source-code-to-a-program-database">From source code to a program database</a></li>
-  <li><a href="#rubys-paradox-expressiveness-and-inspectability">Ruby’s paradox: expressiveness and inspectability</a></li>
-  <li><a href="#a-dsl-should-compile-into-behavior-and-understanding">A DSL should compile into behavior and understanding</a></li>
-  <li><a href="#one-declaration-many-projections">One declaration, many projections</a></li>
-  <li><a href="#from-program-database-to-engineering-semantic-graph">From program database to engineering semantic graph</a></li>
-  <li><a href="#runtime-observability-becomes-an-agent-interface">Runtime observability becomes an agent interface</a></li>
-  <li><a href="#github-copilot-across-the-lifecycle">GitHub Copilot across the lifecycle</a></li>
-  <li><a href="#what-should-an-agentic-engineering-platform-expose">What should an agentic engineering platform expose?</a></li>
-  <li><a href="#the-opportunity-for-ruby">The opportunity for Ruby</a></li>
-  <li><a href="#conclusion">Conclusion</a></li>
-  <li><a href="#references">References</a></li>
-</ol>
-
-<h2 id="the-abstraction-moved-up">The abstraction moved up</h2>
-
-<p>The history of programming is a history of moving the interface upward.</p>
-
-<p>Machine code exposed the machine. Assembly gave names to instructions. Higher-level languages let us describe algorithms and data structures. Frameworks let us speak in the vocabulary of domains.</p>
-
-<p>AI raises that boundary again.</p>
-
-<figure class="mermaid-static">
-  <img src="/assets/generated/mermaid/f0f8dd924d4f38937860.svg" alt="Mermaid diagram" loading="lazy" decoding="async" />
-</figure>
-
-<p>The addition in the middle matters.</p>
-
-<p>If AI is the human-facing abstraction, the system still needs a representation that preserves more than the latest prompt. It needs to preserve <strong>meaning</strong>: why something exists, which constraints apply, which evidence supports it, how it is implemented, what can change it, and what happened when it ran.</p>
-
-<p>Without that layer, AI may generate implementation faster while the engineering system becomes harder to understand as a whole.</p>
-
-<h2 id="below-intent-semantics-still-matter">Below intent, semantics still matter</h2>
-
-<p>It is tempting to conclude that programming languages matter less once agents write more code.</p>
-
-<p>That is only partly true.</p>
-
-<p><a href="https://dashbit.co/blog/evolving-ai-era">José Valim argues</a> that AI may make typing ergonomics less strategically important. But languages still encode semantics, constraints, execution models, locality, and guarantees. Those properties may become <strong>more important</strong>, not less, when humans no longer inspect every generated line.</p>
-
-<p>The design question changes from:</p>
-
-<blockquote>
-  <p>Which language is nicest for a human to type?</p>
-</blockquote>
-
-<p>to:</p>
-
-<blockquote>
-  <p><strong>Which language and runtime expose the strongest combination of meaning, guarantees, inspectability, and observable execution?</strong></p>
-</blockquote>
-
-<p>That is a much richer question.</p>
-
-<p>Ruby, Elixir, Rust, Java, and other languages are not interchangeable token targets. They expose different semantic worlds.</p>
-
-<p>The AI layer may make it cheaper to move between those worlds. It does not erase the consequences of choosing one.</p>
-
-<h2 id="the-sdlc-is-the-real-test">The SDLC is the real test</h2>
-
-<p>A coding agent can survive with repository context.</p>
-
-<p>An <strong>engineering agent</strong> cannot.</p>
-
-<p>Once AI participates across discovery, planning, architecture, implementation, testing, review, release, production, and feedback, source code becomes only one slice of the context it needs.</p>
-
-<figure class="post-figure" style="margin:1.5rem 0;">
-  <img src="/assets/images/posts/below-intent-semantic-infrastructure/semantic-continuity.webp" alt="Semantic Continuity — human intent flows through discovery, architecture, code, verification, deployment, runtime, and feedback" loading="lazy" style="width:100%;height:auto;display:block;object-fit:contain;" />
-  <figcaption>Semantic continuity means preserving meaning as work moves from intent into architecture, code, evidence, deployment, runtime state, and feedback.</figcaption>
-</figure>
-
-<p>Consider the information required at each phase:</p>
-
-<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>Discovery       → customer evidence, product intent, constraints
-Planning        → priorities, acceptance criteria, dependencies
-Architecture    → ADRs, boundaries, contracts, trade-offs
-Development     → repository semantics, instructions, implementation context
-Testing         → expected behavior, invariants, edge cases
-Review          → intent, policy, security rules, diff, architecture
-Release         → gates, deployment state, approvals, provenance
-Production      → traces, state, incidents, dependencies, runbooks
-Feedback        → outcomes, failures, customer signals, learning
-</code></pre></div></div>
-
-<p>If every agent reconstructs this independently, the system develops <strong>semantic drift</strong>.</p>
-
-<p>The architecture agent may understand one version of the intent. The coding agent another. The reviewer sees only the diff. The incident agent sees only the logs.</p>
-
-<p>The real problem is not context size.</p>
-
-<p>It is continuity of meaning.</p>
-
-<h2 id="semantic-continuity">Semantic continuity</h2>
-
-<p>The useful unit is not a prompt.</p>
-
-<p>It is a <strong>semantic thread</strong>.</p>
-
-<p>There is a useful philosophical echo here: Krishnamurti repeatedly challenged the tendency to confuse accumulated knowledge with direct perception. In engineering terms, that is a reminder that a semantic model can support understanding without becoming identical to the reality it represents.</p>
-
-<figure class="mermaid-static">
-  <img src="/assets/generated/mermaid/4f49d59fc37d2082639d.svg" alt="Mermaid diagram" loading="lazy" decoding="async" />
-</figure>
-
-<p>The engineering system should be able to answer questions that cross these boundaries:</p>
-
-<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>Which requirement caused this code path to exist?
-
-Which ADR justified this dependency?
-
-Which tests verify the policy behind this behavior?
-
-Which release introduced the change?
-
-Which incident produced the feedback that changed the requirement?
-</code></pre></div></div>
-
-<p>Those are not code-completion questions.</p>
-
-<p>They are <strong>system-understanding questions</strong>.</p>
-
-<blockquote>
-  <p><strong>A model can connect fragments, but the map should never be confused with the whole.</strong></p>
-</blockquote>
-
-<h2 id="from-source-code-to-a-program-database">From source code to a program database</h2>
-
-<p>Agentic tooling invites an important shift.</p>
-
-<p>Traditional IDE interfaces are shaped around how humans browse software: files, lines, columns, symbols, “go to definition.” Language servers already know much more than the interface exposes: references, call graphs, types, and sometimes data-flow relationships.</p>
-
-<p>Why make agents hop through files one fragment at a time?</p>
-
-<p>A program database could expose the program as something queryable.</p>
-
-<p>For example:</p>
-
-<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>Find every public function that can eventually reach this operation.
-
-Find all execution paths where this value can become nil.
-
-Find all callers that cross this trust boundary.
-
-Find every component whose output eventually reaches this deployment action.
-</code></pre></div></div>
-
-<p>The important shift is:</p>
-
-<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>source files
-    ↓
-parsed structure
-    ↓
-semantic relationships
-    ↓
-queryable program model
-</code></pre></div></div>
-
-<p>For humans, “go to definition” is convenient.</p>
-
-<p>For agents, composing structural queries may be more powerful.</p>
-
-<h2 id="rubys-paradox-expressiveness-and-inspectability">Ruby’s paradox: expressiveness and inspectability</h2>
-
-<p>Ruby is especially interesting because the same features that make it expressive can make structural reasoning harder.</p>
-
-<p>Ruby’s history is full of mechanisms that let libraries create beautiful internal languages:</p>
-
-<div class="language-ruby highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">has_many</span> <span class="ss">:orders</span>
-
-<span class="n">before_action</span> <span class="ss">:authenticate_user!</span>
-
-<span class="n">task</span> <span class="ss">deploy: :environment</span>
-
-<span class="n">expect</span><span class="p">(</span><span class="n">result</span><span class="p">).</span><span class="nf">to</span> <span class="n">be_success</span>
-</code></pre></div></div>
-
-<p>That expressiveness is a strength.</p>
-
-<p>But highly dynamic behavior can also create <strong>action at a distance</strong>:</p>
-
-<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>monkey patching
-implicit hooks
-runtime rebinding
-method_missing
-open classes
-dynamic dispatch
-</code></pre></div></div>
-
-<p>Locality is important for agentic tooling. If behavior can be changed from far away, even a good program database has more work to do.</p>
-
-<p>So the opportunity for Ruby is not simply:</p>
-
-<blockquote>
-  <p>more metaprogramming.</p>
-</blockquote>
-
-<p>It may be:</p>
-
-<blockquote>
-  <p><strong>expressive metaprogramming backed by an explicit semantic model.</strong></p>
-</blockquote>
-
-<p>Ruby can remain delightful to read while exposing enough structure for agents to reason about what the DSL actually means.</p>
-
-<h2 id="a-dsl-should-compile-into-behavior-and-understanding">A DSL should compile into behavior and understanding</h2>
-
-<p>This is where the previous post’s idea can evolve.</p>
-
-<p>Consider:</p>
-
-<div class="language-ruby highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">agent</span> <span class="ss">:architect</span> <span class="k">do</span>
-  <span class="n">knows</span> <span class="ss">:architecture</span>
-  <span class="n">uses</span> <span class="ss">:github</span>
-  <span class="n">produces</span> <span class="ss">:adr</span>
-<span class="k">end</span>
-</code></pre></div></div>
-
-<p>The naive interpretation is:</p>
-
-<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>DSL
- ↓
-runtime behavior
-</code></pre></div></div>
-
-<p>A more useful AI-native interpretation is:</p>
-
-<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>DSL
- ├── behavior
- └── understanding
-</code></pre></div></div>
-
-<figure class="post-figure" style="margin:1.5rem 0;">
-  <img src="/assets/images/posts/below-intent-semantic-infrastructure/behavior-and-understanding.webp" alt="Behavior plus Understanding — Ruby DSL connects runtime, agents, tools and policies to semantic model, graph, guarantees and provenance" loading="lazy" style="width:100%;height:auto;display:block;object-fit:contain;" />
-  <figcaption>An AI-native DSL should not only make things happen; it should also expose what exists, why it exists, what constrains it, and how it can be queried.</figcaption>
-</figure>
-
-<figure class="mermaid-static">
-  <img src="/assets/generated/mermaid/22560772c4b4f2642d39.svg" alt="Mermaid diagram" loading="lazy" decoding="async" />
-</figure>
-
-<p>That gives us a principle worth keeping:</p>
-
-<blockquote>
-  <p><strong>A successful AI-native DSL should compile into both behavior and understanding.</strong></p>
-</blockquote>
-
-<h2 id="one-declaration-many-projections">One declaration, many projections</h2>
-
-<p>This also changes the meaning of <strong>one declaration, many projections</strong>.</p>
-
-<p>In the previous post, one Ruby declaration could generate JSON, Markdown, Mermaid, agent profiles, skills, and runtime configuration.</p>
-
-<p>Now add one more target:</p>
-
-<blockquote>
-  <p><strong>a queryable semantic representation of the engineering system itself.</strong></p>
-</blockquote>
-
-<figure class="post-figure" style="margin:1.5rem 0;">
-  <img src="/assets/images/posts/below-intent-semantic-infrastructure/one-declaration-many-projections.webp" alt="One Declaration, Many Projections — a Ruby DSL generates skills, agents, MCP, documentation, diagrams, semantic graph, and runtime bindings" loading="lazy" style="width:100%;height:auto;display:block;object-fit:contain;" />
-  <figcaption>One declaration can become behavior, AI assets, documentation, diagrams, runtime bindings, and a semantic graph that agents can query.</figcaption>
-</figure>
-
-<p>A declaration such as:</p>
-
-<div class="language-ruby highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">agent</span> <span class="ss">:discovery</span> <span class="k">do</span>
-  <span class="n">goal</span> <span class="s2">"Understand the problem"</span>
-
-  <span class="n">knows</span> <span class="ss">:product</span>
-  <span class="n">uses</span> <span class="ss">:github</span>
-  <span class="n">produces</span> <span class="ss">:discovery_report</span>
-
-  <span class="n">policy</span> <span class="k">do</span>
-    <span class="n">distinguish</span> <span class="ss">:evidence</span><span class="p">,</span> <span class="ss">:inference</span><span class="p">,</span> <span class="ss">:unknowns</span>
-  <span class="k">end</span>
-<span class="k">end</span>
-</code></pre></div></div>
-
-<p>could project into:</p>
-
-<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>Agent profile
-Skill package
-MCP bindings
-Documentation
-Mermaid diagrams
-Runtime configuration
-Policy declarations
-Semantic graph
-Program queries
-Provenance links
-</code></pre></div></div>
-
-<p>The Ruby source is no longer merely configuration.</p>
-
-<p>It becomes a <strong>semantic authoring surface</strong>.</p>
-
-<h2 id="from-program-database-to-engineering-semantic-graph">From program database to engineering semantic graph</h2>
-
-<p>A program database is necessary, but an agent that spans the SDLC needs something larger.</p>
-
-<p>It must connect program structure to the history and intent around the program.</p>
-
-<figure class="post-figure" style="margin:1.5rem 0;">
-  <img src="/assets/images/posts/below-intent-semantic-infrastructure/engineering-semantic-graph.webp" alt="The Engineering Semantic Graph — requirement, ADR, code, test, policy, deploy, incident, and feedback linked through a continuous semantic thread" loading="lazy" style="width:100%;height:auto;display:block;object-fit:contain;" />
-  <figcaption>The program is only one layer of the engineering graph. Intent, architecture, verification, deployment, incidents, and feedback carry equally important semantics.</figcaption>
-</figure>
-
-<p>The graph might connect:</p>
-
-<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>Requirement
-   ↓
-ADR
-   ↓
-Code
-   ↓
-Tests
-   ↓
-Policy
-   ↓
-Deploy
-   ↓
-Incident
-   ↓
-Feedback
-</code></pre></div></div>
-
-<p>But the useful representation is not merely chronological.</p>
-
-<p>It should preserve relationships such as:</p>
-
-<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>Requirement R-17
-  ├── justified by interview evidence E-3
-  ├── shaped by ADR-12
-  ├── implemented by component C-8
-  ├── verified by tests T-4 and T-5
-  ├── constrained by policy P-2
-  ├── deployed in release 142
-  ├── implicated in incident INC-42
-  └── revised after feedback F-9
-</code></pre></div></div>
-
-<p>That is closer to an <strong>engineering semantic graph</strong> than a source-code database.</p>
-
-<blockquote>
-  <p><strong>A semantic graph can improve legibility without claiming completeness. Knowledge helps us see relationships; it does not exhaust reality.</strong></p>
-</blockquote>
-
-<p>It gives different agents different projections of the same underlying meaning.</p>
-
-<figure class="mermaid-static">
-  <img src="/assets/generated/mermaid/3970823e48356dd2a318.svg" alt="Mermaid diagram" loading="lazy" decoding="async" />
-</figure>
-
-<h2 id="runtime-observability-becomes-an-agent-interface">Runtime observability becomes an agent interface</h2>
-
-<p>Debuggers are interfaces designed around human attention.</p>
-
-<p>We set a breakpoint, stop the world, inspect variables, step, inspect again.</p>
-
-<p>Agents do not have the same limitation.</p>
-
-<p>They can collect traces, correlate signals, issue structural queries, and compare state across many processes or requests.</p>
-
-<p>That suggests a different future interface:</p>
-
-<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>runtime state
-    ↓
-query
-    ↓
-correlation
-    ↓
-hypothesis
-    ↓
-verification
-</code></pre></div></div>
-
-<p>The BEAM is an example of a runtime already rich in introspectable concepts: processes, supervisors, sockets, ETS tables, applications, and message queues.</p>
-
-<p>That does not make Elixir automatically “the AI language.”</p>
-
-<p>It demonstrates a property that may become strategically important:</p>
-
-<blockquote>
-  <p><strong>runtime state as a first-class, queryable interface for agents.</strong></p>
-</blockquote>
-
-<p>The same question applies to Ruby, Rails, JVM systems, containers, Kubernetes, queues, databases, and observability platforms.</p>
-
-<p>How much of the running system can an agent inspect safely and structurally rather than infer from a pile of logs?</p>
-
-<blockquote>
-  <p><strong>What we know, what is happening, and what we think it means should remain distinct.</strong></p>
-</blockquote>
-
-<p>That distinction matters especially in agentic systems, where retrieved knowledge, live evidence, and model inference can easily collapse into one another if the architecture does not keep them explicit.</p>
-
-<h2 id="github-copilot-across-the-lifecycle">GitHub Copilot across the lifecycle</h2>
-
-<p>This is where the discussion becomes concrete.</p>
-
-<p>GitHub Copilot is no longer a single autocomplete surface.</p>
-
-<p>GitHub documents Agent Skills as reusable task-specific packages that can work with the Copilot cloud agent, code review, Copilot CLI, the GitHub Copilot app, and agent mode in Visual Studio Code. Copilot code review can also use relevant Skills and MCP servers to bring repository and external context into a review.</p>
-
-<p>Copilot CLI exposes another set of primitives: custom agents, MCP servers, hooks, skills, custom instructions, and persistent repository memory.</p>
-
-<p>Those mechanisms are powerful, but they also reveal the architectural problem.</p>
-
-<p>Each surface needs a different slice of meaning:</p>
-
-<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>Discovery agent      → product evidence
-Planning agent       → priorities and constraints
-Architecture agent   → system boundaries and ADRs
-Coding agent         → repository semantics
-Review agent         → intent + policy + diff + architecture
-Release agent        → gates + provenance
-Operations agent     → runtime state + runbooks + incidents
-</code></pre></div></div>
-
-<p>If every surface receives an independently assembled context packet, the system works—but the same semantics are encoded repeatedly.</p>
-
-<p>A shared semantic model changes that.</p>
-
-<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>                    Engineering Semantic Model
-                              │
-          ┌───────────────────┼───────────────────┐
-          ▼                   ▼                   ▼
-     Product view        Program view        Runtime view
-          │                   │                   │
-   discovery/planning    coding/review      release/operations
-          │                   │                   │
-          └───────────────────┼───────────────────┘
-                              ▼
-                    Different Copilot surfaces
-</code></pre></div></div>
-
-<p>The AI asset is no longer the source of truth.</p>
-
-<p>The AI asset becomes a <strong>projection of the source of truth</strong>.</p>
-
-<p>That distinction is important.</p>
-
-<h2 id="what-should-an-agentic-engineering-platform-expose">What should an agentic engineering platform expose?</h2>
-
-<p>The pieces now separate into clearer layers.</p>
-
-<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>SEMANTICS
-  product intent · architecture · program model · lifecycle relationships
-
-KNOWLEDGE
-  RAG · docs · ADRs · runbooks · history
-
-CAPABILITIES
-  Skills · custom agents
-
-ACCESS
-  MCP · tools · APIs
-
-CONTROL
-  instructions · policies · hooks · approvals
-
-EXECUTION SURFACES
-  IDE agent mode · Copilot CLI · Copilot app/cloud agent · code review
-
-EVIDENCE
-  tests · traces · deployments · incidents · feedback
-</code></pre></div></div>
-
-<p>The mistake would be to call all of these “AI assets.”</p>
-
-<p>They are not equivalent.</p>
-
-<p>A Skill tells an agent <strong>how to perform a task</strong>.</p>
-
-<p>MCP gives it <strong>access to tools and external systems</strong>.</p>
-
-<p>RAG retrieves <strong>knowledge</strong>.</p>
-
-<p>A program database exposes <strong>program structure</strong>.</p>
-
-<p>Runtime observability exposes <strong>live execution state</strong>.</p>
-
-<p>An engineering semantic graph connects those layers to <strong>why the system exists and how it evolved</strong>.</p>
-
-<p>That is the deeper infrastructure.</p>
-
-<h2 id="the-opportunity-for-ruby">The opportunity for Ruby</h2>
-
-<p>This brings us back to Ruby.</p>
-
-<p>Ruby does not need to win because agents find its syntax easy to generate.</p>
-
-<p>That would be a weak and temporary advantage.</p>
-
-<p>Its more interesting opportunity is architectural.</p>
-
-<p>Ruby has an unusually rich tradition of turning complicated machinery into domain language:</p>
-
-<div class="language-ruby highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">has_many</span> <span class="ss">:orders</span>
-
-<span class="n">describe</span> <span class="no">Order</span> <span class="k">do</span>
-  <span class="n">it</span> <span class="p">{</span> <span class="n">is_expected</span><span class="p">.</span><span class="nf">to</span> <span class="n">be_valid</span> <span class="p">}</span>
-<span class="k">end</span>
-
-<span class="n">task</span> <span class="ss">deploy: :environment</span>
-</code></pre></div></div>
-
-<p>The AI era creates a new domain vocabulary:</p>
-
-<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>Agent
-Skill
-Knowledge
-Tool
-Policy
-Evidence
-Handoff
-Flow
-Runtime
-Incident
-Feedback
-</code></pre></div></div>
-
-<p>Ruby can express that vocabulary elegantly.</p>
-
-<p>But the next step is crucial.</p>
-
-<p>The DSL should not hide the system behind magic. It should create an explicit model that both humans and agents can inspect.</p>
-
-<p>Something like:</p>
-
-<div class="language-ruby highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">engineering_system</span> <span class="ss">:caseflow</span> <span class="k">do</span>
-  <span class="n">requirement</span> <span class="ss">:sla_escalation</span> <span class="k">do</span>
-    <span class="n">evidence</span> <span class="ss">:customer_interviews</span><span class="p">,</span> <span class="ss">:support_ticket_4312</span>
-    <span class="n">constrained_by</span> <span class="ss">:notification_policy</span>
-  <span class="k">end</span>
-
-  <span class="n">architecture</span> <span class="ss">:notifications</span> <span class="k">do</span>
-    <span class="n">decided_by</span> <span class="ss">:adr_003</span>
-    <span class="n">implements</span> <span class="ss">:sla_escalation</span>
-  <span class="k">end</span>
-
-  <span class="n">verification</span> <span class="ss">:sla_request_specs</span> <span class="k">do</span>
-    <span class="n">verifies</span> <span class="ss">:sla_escalation</span>
-  <span class="k">end</span>
-
-  <span class="n">production</span> <span class="ss">:caseflow_api</span> <span class="k">do</span>
-    <span class="n">exposes</span> <span class="ss">:traces</span><span class="p">,</span> <span class="ss">:deployments</span><span class="p">,</span> <span class="ss">:incidents</span>
-  <span class="k">end</span>
-<span class="k">end</span>
-</code></pre></div></div>
-
-<p>That could generate behavior.</p>
-
-<p>It could also answer:</p>
-
-<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>Why does this feature exist?
-
-Which evidence justified it?
-
-Which ADR shaped it?
-
-Which tests verify it?
-
-Which policy constrains it?
-
-Which deployment introduced it?
-
-Which incidents changed our understanding of it?
-</code></pre></div></div>
-
-<p>That is the possibility I find most interesting:</p>
-
-<blockquote>
-  <p><strong>Ruby as a semantic compiler for software engineering intent.</strong></p>
-</blockquote>
-
-<p>Not merely a runtime language.</p>
-
-<p>Not merely a pleasant DSL.</p>
-
-<p>A language that turns intent into both executable behavior and queryable understanding.</p>
-
-<h2 id="conclusion">Conclusion</h2>
-
-<p>The abstraction is moving upward.</p>
-
-<p>Humans increasingly describe intent.</p>
-
-<p>Agents increasingly translate that intent into implementation.</p>
-
-<p>But that movement creates a new responsibility underneath AI.</p>
-
-<p>We need systems that preserve what the implementation means.</p>
-
-<p>Program databases and runtime observability point toward better interfaces for coding agents.</p>
-
-<p>The SDLC expands the problem further: agents need product intent, architecture, code semantics, policy, verification evidence, deployment history, runtime state, incidents, and feedback to remain connected.</p>
-
-<p>GitHub Copilot’s expanding surfaces make this problem visible in practice. Skills, custom agents, MCP, hooks, code review, CLI, and cloud execution can all benefit from shared semantics rather than isolated context reconstruction.</p>
-
-<p>And Ruby gives us an intriguing mechanism for expressing that shared model.</p>
-
-<p>As AI moves closer to human intent, software engineering needs an equally strong semantic layer underneath it.</p>
-
-<p>That layer must preserve why a system exists, how it is structured, what constrains it, what verifies it, and what happens when it runs.</p>
-
-<p>Programming languages, program databases, runtime observability, engineering knowledge, and agent infrastructure may increasingly become different projections of that same semantic system.</p>
-
-<p>The future language-design question may therefore be neither:</p>
-
-<blockquote>
-  <p>Which language is fastest?</p>
-</blockquote>
-
-<p>nor:</p>
-
-<blockquote>
-  <p>Which language is easiest for AI to write?</p>
-</blockquote>
-
-<p>It may be:</p>
-
-<blockquote>
-  <p><strong>Which language and engineering platform let humans and agents understand, verify, query, and observe the systems they create together?</strong></p>
-</blockquote>
-
-<p>The challenge is no longer simply to make agents capable of producing software.</p>
-
-<blockquote>
-  <p><strong>It is to make software itself legible to the humans and agents responsible for it.</strong></p>
-</blockquote>
-
-<p>And perhaps the most important requirement for an AI-native engineering system is surprisingly simple:</p>
-
-<blockquote>
-  <p><strong>It should produce both behavior and understanding.</strong></p>
-</blockquote>
-
-<p>Seen in retrospect, this post identifies the semantic layer before giving it a complete architecture.</p>
-
-<h2 id="support-material">Support material</h2>
-
-<p>The companion package contains the Mermaid sources, the concept map, example semantic queries, and a small Ruby sketch of an engineering semantic model.</p>
-
-<p><strong><a href="/assets/downloads/below-intent-semantic-infrastructure-support.zip">Download the support package</a></strong></p>
-
-<h2 id="references">References</h2>
-
-<ul>
-  <li>GitHub Docs — <a href="https://docs.github.com/en/copilot/concepts/agents/code-review">About GitHub Copilot code review</a></li>
-  <li>GitHub Docs — <a href="https://docs.github.com/en/copilot/how-tos/copilot-on-github/customize-copilot/customize-cloud-agent/add-skills">Adding agent skills for GitHub Copilot</a></li>
-  <li>GitHub Docs — <a href="https://docs.github.com/en/copilot/concepts/agents/copilot-cli/about-copilot-cli">About GitHub Copilot CLI</a></li>
-  <li>GitHub Docs — <a href="https://docs.github.com/en/copilot/reference/copilot-cli-reference/cli-command-reference">GitHub Copilot CLI command reference</a></li>
-  <li>GitHub Docs — <a href="https://docs.github.com/en/copilot/how-tos/copilot-sdk/features/mcp">Using MCP servers with the GitHub Copilot SDK</a></li>
-  <li>Previous post — <a href="https://enogrob.github.io/ruby/rails/artificial-intelligence/software-engineering/2026/09/29/pencils-down-intent-up.html">Pencils Down, Intent Up</a></li>
-  <li>Previous post — <a href="https://enogrob.github.io/artificial-intelligence/software-engineering/github-copilot/sdlc/2026/09/29/ai-across-the-sdlc-with-github-copilot.html">AI Across the SDLC with GitHub Copilot</a></li>
-  <li>José Valim — <a href="https://dashbit.co/blog/evolving-ai-era">Evolving programming languages in the AI era</a></li>
-</ul>]]></content><author><name></name></author><category term="artificial-intelligence" /><category term="software-engineering" /><category term="architecture" /><category term="ruby" /><category term="agentic-ai" /><category term="ruby" /><category term="dsl" /><category term="github-copilot" /><category term="sdlc" /><category term="semantic-model" /><category term="program-database" /><category term="observability" /><category term="mcp" /><category term="rag" /><summary type="html"><![CDATA[Below intent: the semantic infrastructure that lets agents move from product meaning to program structure, runtime evidence, and back again.]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="https://enogrob.github.io/assets/images/posts/below-intent-semantic-infrastructure/cover.webp" /><media:content medium="image" url="https://enogrob.github.io/assets/images/posts/below-intent-semantic-infrastructure/cover.webp" xmlns:media="http://search.yahoo.com/mrss/" /></entry></feed>
+</ul>]]></content><author><name></name></author><category term="artificial-intelligence" /><category term="software-engineering" /><category term="ai-native" /><category term="COSMOS" /><category term="HOLOFLUX" /><category term="IOP" /><category term="DSL" /><category term="agents" /><category term="inquiry" /><category term="epistemic-runtime" /><category term="Grebennikov" /><category term="AI-native" /><summary type="html"><![CDATA[]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="https://enogrob.github.io/assets/images/posts/from-agents-to-understanding/cover.png" /><media:content medium="image" url="https://enogrob.github.io/assets/images/posts/from-agents-to-understanding/cover.png" xmlns:media="http://search.yahoo.com/mrss/" /></entry></feed>

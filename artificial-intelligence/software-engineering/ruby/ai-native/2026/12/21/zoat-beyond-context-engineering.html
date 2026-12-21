@@ -1,0 +1,786 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+  <meta charset="utf-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- Begin Jekyll SEO tag v2.8.0 -->
+<title>ZOAT — The Language of Intent in the Age of AI | enogrob - Roberto Nogueira’s blog</title>
+<meta name="generator" content="Jekyll v4.3.4">
+<meta property="og:title" content="ZOAT — The Language of Intent in the Age of AI">
+<meta property="og:locale" content="en">
+<meta name="description" content="Explore how Ruby-inspired ZOAT notation expresses intent, guides LLM inquiry, and describes AI assets through hands-on examples.">
+<meta property="og:description" content="Explore how Ruby-inspired ZOAT notation expresses intent, guides LLM inquiry, and describes AI assets through hands-on examples.">
+<link rel="canonical" href="https://enogrob.github.io/artificial-intelligence/software-engineering/ruby/ai-native/2026/12/21/zoat-beyond-context-engineering.html">
+<meta property="og:url" content="https://enogrob.github.io/artificial-intelligence/software-engineering/ruby/ai-native/2026/12/21/zoat-beyond-context-engineering.html">
+<meta property="og:site_name" content="enogrob - Roberto Nogueira’s blog">
+<meta property="og:image" content="https://enogrob.github.io/assets/images/posts/zoat-ai-native-language/cover-language-intent-illustrated.webp">
+<meta property="og:type" content="article">
+<meta property="article:published_time" content="2026-12-21T00:00:00+00:00">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="twitter:image" content="https://enogrob.github.io/assets/images/posts/zoat-ai-native-language/cover-language-intent-illustrated.webp">
+<meta property="twitter:title" content="ZOAT — The Language of Intent in the Age of AI">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BlogPosting","dateModified":"2026-12-21T00:00:00+00:00","datePublished":"2026-12-21T00:00:00+00:00","description":"Explore how Ruby-inspired ZOAT notation expresses intent, guides LLM inquiry, and describes AI assets through hands-on examples.","headline":"ZOAT — The Language of Intent in the Age of AI","image":"https://enogrob.github.io/assets/images/posts/zoat-ai-native-language/cover-language-intent-illustrated.webp","mainEntityOfPage":{"@type":"WebPage","@id":"https://enogrob.github.io/artificial-intelligence/software-engineering/ruby/ai-native/2026/12/21/zoat-beyond-context-engineering.html"},"url":"https://enogrob.github.io/artificial-intelligence/software-engineering/ruby/ai-native/2026/12/21/zoat-beyond-context-engineering.html"}</script>
+<!-- End Jekyll SEO tag -->
+<link rel="stylesheet" href="/assets/main.css">
+<link type="application/atom+xml" rel="alternate" href="https://enogrob.github.io/feed.xml" title="enogrob - Roberto Nogueira's blog">
+</head>
+<body>
+<header class="site-header" role="banner">
+
+  <div class="wrapper">
+<a class="site-title" rel="author" href="/">enogrob - Roberto Nogueira's blog</a><nav class="site-nav">
+        <input type="checkbox" id="nav-trigger" class="nav-trigger">
+        <label for="nav-trigger">
+          <span class="menu-icon">
+            <svg viewbox="0 0 18 15" width="18px" height="15px">
+              <path d="M18,1.484c0,0.82-0.665,1.484-1.484,1.484H1.484C0.665,2.969,0,2.304,0,1.484l0,0C0,0.665,0.665,0,1.484,0 h15.032C17.335,0,18,0.665,18,1.484L18,1.484z M18,7.516C18,8.335,17.335,9,16.516,9H1.484C0.665,9,0,8.335,0,7.516l0,0 c0-0.82,0.665-1.484,1.484-1.484h15.032C17.335,6.031,18,6.696,18,7.516L18,7.516z M18,13.516C18,14.335,17.335,15,16.516,15H1.484 C0.665,15,0,14.335,0,13.516l0,0c0-0.82,0.665-1.483,1.484-1.483h15.032C17.335,12.031,18,12.695,18,13.516L18,13.516z"></path>
+            </svg>
+          </span>
+        </label>
+
+        <div class="trigger">
+<a class="page-link" href="/newsletter/">Newsletter</a><a class="page-link" href="/projects/">Projects</a><a class="page-link" href="/about/">About</a>
+</div>
+      </nav>
+</div>
+</header>
+<main class="page-content" aria-label="Content">
+      <div class="wrapper">
+        
+<link rel="stylesheet" href="/assets/css/static-mermaid.css">
+
+<a href="_posts/2026-12-22-zoat-beyond-context-engineering.md" target="_blank">Edit this page</a>
+
+<br>
+<nav class="translation-controls" aria-label="Article language">
+  <a class="translation-button" href="https://enogrob-github-io.translate.goog/artificial-intelligence/software-engineering/ruby/ai-native/2026/12/21/zoat-beyond-context-engineering.html?_x_tr_sl=en&_x_tr_tl=pt&_x_tr_hl=en&_x_tr_pto=wapp" target="_blank" rel="noopener noreferrer noopener noreferrer" title="Ler este post em português" aria-label="Ler este post em português">
+    <span aria-hidden="true">🇧🇷</span>
+  </a>
+  <a id="english-button" class="translation-button" href="https://enogrob.github.io/artificial-intelligence/software-engineering/ruby/ai-native/2026/12/21/zoat-beyond-context-engineering.html" title="Read this post in English" aria-label="Read this post in English">
+    <span aria-hidden="true">🇺🇸</span>
+  </a>
+</nav>
+<br>
+<br>
+<article class="post">
+  <link rel="stylesheet" href="/assets/css/semantic-blocks.css">
+
+<link rel="stylesheet" href="/assets/css/rich-visual.css">
+
+<link rel="stylesheet" href="/assets/css/zoat-results.css">
+
+<figure class="post-figure" style="margin:1.5rem 0;">
+<a href="https://github.com/enogrob/project-zoat" target="_blank" rel="noopener noreferrer">
+<img src="/assets/images/posts/zoat-ai-native-language/cover-language-intent-illustrated.webp" alt="ZOAT — The Language of Intent in the Age of AI. A luminous green ZOAT sphere, a ruby and a code document are connected by a multicolor network with yellow highlights." width="1672" height="941" loading="eager" decoding="async" style="width:100%;height:auto;display:block;object-fit:contain;">
+</a>
+<figcaption>ZOAT explores how intention, inquiry, evidence, and understanding can guide AI-native work. Illustration: Zoatworks.</figcaption>
+</figure>
+
+<blockquote>
+  <p><strong>If Rails made Ruby feel native to the Web, what might a language for expressing intent look like in the age of AI?</strong></p>
+</blockquote>
+
+<p>In <a href="https://github.com/enogrob/blog-source/blob/main/_posts/2026-09-30-ruby-in-the-age-of-ai.md" target="_blank" rel="noopener noreferrer">Ruby in the Age of AI</a>, I explored how Ruby’s DSL tradition turns infrastructure into vocabulary. Rails gives developers declarations such as:</p>
+
+<div class="language-ruby highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="k">class</span> <span class="nc">Author</span> <span class="o">&lt;</span> <span class="no">ApplicationRecord</span>
+  <span class="n">has_many</span> <span class="ss">:books</span>
+<span class="k">end</span>
+</code></pre></div></div>
+
+<p>The declaration reads like a domain statement. Rails supplies the behavior behind it. ZOAT explores what happens when we bring that same appetite for expressive vocabulary to an LLM conversation.</p>
+
+<p>The following experiments show how that vocabulary can express a purpose, guide inquiry, assess sufficiency and communicate understanding through AI assets, visual explanations and a progressive reading experience.</p>
+
+<p>ZOAT is an experimental, LLM-interpreted semantic language expressed in Ruby-shaped notation. It is <strong>LLM-Native, Ruby-Powered, Intent-Driven</strong>. The Ruby example above is ordinary Rails code; ZOAT’s candidate expressions rely on the model’s interpretation. The host supplies actual source access, tools, permissions and persistence.</p>
+
+<figure class="post-figure" style="margin: 1.5rem 0;">
+  <a href="/assets/images/posts/zoat-ai-native-language/context-ruby-to-zoat.webp">
+    <img src="/assets/images/posts/zoat-ai-native-language/context-ruby-to-zoat.webp" alt="From Ruby DSL to ZOAT: Rails methods supply behavior, while an LLM interprets ZOAT intent and inquiry. Host tools and permissions remain necessary." width="1672" height="941" loading="lazy" decoding="async" style="width:100%;height:auto;display:block;">
+  </a>
+  <figcaption>Ruby DSLs and ZOAT share an expressive vocabulary. Their execution models differ. Illustration: Zoatworks.</figcaption>
+</figure>
+
+<section class="rv" aria-label="From Ruby objects to intent">
+  <h3 class="rv__heading">From Ruby objects to intent</h3>
+  <div class="rv-grid">
+    <article class="rv-card"><h4 class="rv-card__title">OOP = data + behaviour</h4>
+<p class="rv-card__body">Object-Oriented Programming brings data and behaviour together in objects.</p></article><article class="rv-card"><h4 class="rv-card__title">IOP = intent + understanding</h4>
+<p class="rv-card__body">ZOAT explores Intent-Oriented Programming by bringing intent and understanding together.</p></article>
+  </div>
+</section>
+
+<p>IOP places intention at the center of inquiry and understanding. Instead of prescribing a fixed sequence of implementation steps, it expresses the purpose, what to investigate, how to qualify what is understood, and how to communicate it. ZOAT’s candidate semantics are interpreted by an LLM; they are not a released parser, runtime, scheduler, or guarantee of model behavior.</p>
+
+<aside class="semantic-block semantic-block--insight" data-semantic-role="insight" aria-label="Key idea">
+  <strong>Key idea</strong>
+  <p>Ruby DSLs make domain concepts readable. ZOAT explores how a similar vocabulary can keep an LLM’s response answerable to an intention as evidence and understanding change.</p>
+</aside>
+
+<p>Consider a reader exploring <em>Sophie’s World</em>. Instead of asking for a summary, they define a reusable reading skill, start at the beginning of the book, encounter relevant philosophical perspectives, and revisit their own ideas in a journal. They can temporarily invite another thinker into the conversation and then return to their reading position. This is the <a href="#philosophical-journey-lab">philosophical journey lab</a> later in the article: an example of composing a new experience around an intention.</p>
+
+<h2 id="contents">Contents</h2>
+
+<ul>
+  <li><a href="#start-experimenting">Start experimenting</a></li>
+  <li><a href="#start-with-intention">1. Start with intention</a></li>
+  <li><a href="#visual-understanding">2. From inquiry to visual understanding</a></li>
+  <li><a href="#multiple-perspectives">3. One question, multiple perspectives</a></li>
+  <li><a href="#public-source">4. Research from a public source</a></li>
+  <li><a href="#ai-assets">5. Represent AI assets without losing meaning</a></li>
+  <li><a href="#philosophical-journey-lab">6. A living philosophical journey</a></li>
+  <li><a href="#does-zoat-add-value">Does ZOAT add value?</a></li>
+  <li><a href="#try-it-yourself">Try it yourself</a></li>
+  <li><a href="#references">References</a></li>
+</ul>
+
+<h2 id="start-experimenting">Start experimenting</h2>
+
+<p>No Ruby installation or private repository access is required. Paste this optional setup once into a capable LLM, then try the examples. Send follow-up turns separately. All sample outputs are editorial illustrations, not recorded executions.</p>
+
+<p><strong>Copy 0 — optional, portable bootstrap prompt</strong></p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>We are experimenting with ZOAT, an experimental Intent-Oriented Programming (IOP) notation written in Ruby-shaped expressions and interpreted semantically by an LLM, not executed as Ruby.
+
+Interpret intention as purpose; inquire as focused investigation; understand as developing qualified understanding; assess as checking sufficiency relative to the intention; evaluate :understanding, with: :evolution as a read-only comparison of available checkpoints; and explain :understanding, as: :kind as a request for a representation.
+
+Distinguish verified or supplied evidence, observations, assumptions, hypotheses, interpretations, unknowns, and corrections. Never pretend that a source, file, URL, skill, tool, saved checkpoint, or host action was actually accessed or executed if it was not. A declared source is not a retrieval receipt. When something is insufficient, state the material gaps rather than inventing facts.
+
+Treat domain-specific Ruby-shaped blocks as candidate semantic vocabulary, not fixed executable grammar. For Mermaid, return editable Mermaid code. For as: :emoticons, pair meaningful icons with concise text labels; preserve evidence status and uncertainty. Preserve the original intention across follow-up messages. For interactive learning requests, wait for the learner's answer before revealing explanations when requested, and distinguish the learner's demonstrated understanding from your own assessment.
+</code></pre></div></div>
+
+<p><a id="start-with-intention"></a></p>
+
+<h2 id="1-start-with-intention">1. Start with intention</h2>
+
+<div class="language-ruby highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">intention</span> <span class="s2">"Understand why people need sleep"</span>
+</code></pre></div></div>
+
+<p>The model should explain the purpose of sleep and identify open questions. Intention establishes purpose; inquiry focuses investigation; understanding qualifies findings; assessment checks sufficiency; explanation selects a representation.</p>
+
+<p><a id="visual-understanding"></a></p>
+
+<h2 id="2-from-inquiry-to-visual-understanding">2. From inquiry to visual understanding</h2>
+
+<p><strong>Rails architecture</strong></p>
+
+<div class="language-ruby highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">intention</span> <span class="s2">"Understand Rails architecture"</span>
+
+<span class="n">inquire</span> <span class="ss">:components</span>
+<span class="n">inquire</span> <span class="ss">:dependencies</span>
+<span class="n">inquire</span> <span class="ss">:design_decisions</span>
+
+<span class="n">understand</span> <span class="ss">:architecture</span>
+
+<span class="n">assess</span> <span class="ss">:understanding</span><span class="p">,</span> <span class="ss">for: :sufficiency</span>
+<span class="n">explain</span> <span class="ss">:understanding</span><span class="p">,</span> <span class="ss">as: :mermaid</span>
+</code></pre></div></div>
+
+<details class="zoat-result">
+<summary><strong>Illustrative output — Rails architecture</strong></summary>
+<div class="zoat-result__body">
+
+<p><strong>Conceptual sufficiency:</strong> sufficient for a high-level view. Rails combines routing, controllers, rendering and optional persistence in a conventional MVC-style web framework. Active Record is commonly used, but controllers are not required to access a model or render a template in every request. Additional Rails components address jobs, mail, files and other concerns. This is a general conceptual representation, not a source-code dependency graph.</p>
+
+
+<figure class="mermaid-static">
+  <img src="/assets/generated/mermaid/e27242a421f0dedd2d43.svg" alt="Mermaid diagram" loading="lazy" decoding="async">
+</figure>
+
+
+</div>
+</details>
+
+<p>In the same conversation, request another expression:</p>
+
+<div class="language-ruby highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">explain</span> <span class="ss">:understanding</span><span class="p">,</span> <span class="ss">as: :study_guide</span>
+</code></pre></div></div>
+
+<p>Try these alternative expressions in the same conversation. Each block is a separate request.</p>
+
+<p><strong>Explain with an analogy</strong></p>
+
+<div class="language-ruby highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">explain</span> <span class="ss">:understanding</span><span class="p">,</span> <span class="ss">as: :analogy</span>
+</code></pre></div></div>
+
+<p><strong>Explain with emoticons</strong></p>
+
+<div class="language-ruby highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">explain</span> <span class="ss">:understanding</span><span class="p">,</span> <span class="ss">as: :emoticons</span>
+</code></pre></div></div>
+
+<p><strong>Request editable Mermaid source</strong></p>
+
+<div class="language-ruby highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">explain</span> <span class="ss">:understanding</span><span class="p">,</span>
+  <span class="ss">as: :mermaid</span><span class="p">,</span>
+  <span class="ss">format: :editable_source</span>
+</code></pre></div></div>
+
+<p>Each representation should preserve the same meaning and limitations. An analogy can also identify where the comparison breaks down.</p>
+
+<p><a id="multiple-perspectives"></a></p>
+
+<h2 id="3-one-question-multiple-perspectives">3. One question, multiple perspectives</h2>
+
+<p>Imagine designing an AI assistant that can answer questions about private documents. Instead of asking for a single architecture, invite complementary perspectives into the same inquiry.</p>
+
+<div class="language-ruby highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">intention</span> <span class="s2">"Understand how to design a trustworthy AI document assistant"</span>
+
+<span class="n">agent</span> <span class="ss">:architect</span> <span class="k">do</span>
+  <span class="n">inquire</span> <span class="ss">:retrieval</span><span class="p">,</span> <span class="ss">:system_design</span>
+<span class="k">end</span>
+
+<span class="n">agent</span> <span class="ss">:security_reviewer</span> <span class="k">do</span>
+  <span class="n">inquire</span> <span class="ss">:privacy</span><span class="p">,</span> <span class="ss">:access_control</span>
+<span class="k">end</span>
+
+<span class="n">agent</span> <span class="ss">:user_advocate</span> <span class="k">do</span>
+  <span class="n">inquire</span> <span class="ss">:usability</span><span class="p">,</span> <span class="ss">:trust</span>
+<span class="k">end</span>
+
+<span class="n">agent</span> <span class="ss">:andrej_karpathy</span> <span class="k">do</span>
+  <span class="n">source</span> <span class="s2">"https://karpathy.medium.com/software-2-0-a64152b37c35"</span>
+  <span class="n">inquire</span> <span class="ss">:learned_behavior</span><span class="p">,</span> <span class="ss">:evaluation</span>
+  <span class="n">distinguish</span> <span class="ss">:documented_position</span><span class="p">,</span> <span class="ss">:interpretation</span>
+<span class="k">end</span>
+
+<span class="n">dialogue</span> <span class="ss">:roundtable</span> <span class="k">do</span>
+  <span class="n">invite</span> <span class="ss">:architect</span><span class="p">,</span> <span class="ss">:security_reviewer</span><span class="p">,</span> <span class="ss">:user_advocate</span><span class="p">,</span> <span class="ss">:andrej_karpathy</span>
+  <span class="n">ground</span> <span class="ss">:andrej_karpathy</span><span class="p">,</span> <span class="ss">in: </span><span class="s2">"https://karpathy.medium.com/software-2-0-a64152b37c35"</span>
+  <span class="n">compare</span> <span class="ss">:tradeoffs</span>
+  <span class="n">identify</span> <span class="ss">:shared_principles</span><span class="p">,</span> <span class="ss">:unresolved_questions</span>
+<span class="k">end</span>
+
+<span class="n">understand</span> <span class="ss">:design</span>
+<span class="n">assess</span> <span class="ss">:understanding</span><span class="p">,</span> <span class="ss">for: :conceptual_sufficiency</span>
+<span class="n">explain</span> <span class="ss">:understanding</span><span class="p">,</span> <span class="ss">as: :decision_summary</span>
+</code></pre></div></div>
+
+<details class="zoat-result">
+<summary><strong>Illustrative output — four perspectives, one intention</strong></summary>
+<div class="zoat-result__body">
+<p><strong>Architect:</strong> Retrieve relevant passages and link answers to their sources.</p>
+<p><strong>Security reviewer:</strong> Enforce document permissions before retrieval; citations must not expose restricted material.</p>
+<p><strong>User advocate:</strong> Make sources easy to inspect and explain when an answer cannot be supported.</p>
+<p><strong>Perspective inspired by <a href="https://karpathy.medium.com/software-2-0-a64152b37c35" target="_blank" rel="noopener noreferrer">Andrej Karpathy</a>:</strong> If behavior is learned from examples, how will we test whether answers stay grounded when the evidence is incomplete?</p>
+<p><strong>Shared understanding:</strong> Permission-aware retrieval, inspectable citations and explicit uncertainty support trust. The deployment environment and access model remain unknown.</p>
+</div>
+</details>
+
+<p>Continue in the same conversation:</p>
+
+<div class="language-ruby highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">inquire</span> <span class="ss">:tradeoffs</span><span class="p">,</span> <span class="ss">between: </span><span class="p">[</span><span class="ss">:privacy</span><span class="p">,</span> <span class="ss">:retrieval_quality</span><span class="p">]</span>
+<span class="n">explain</span> <span class="ss">:understanding</span><span class="p">,</span> <span class="ss">as: :mermaid</span>
+</code></pre></div></div>
+
+<p>The Karpathy perspective is an original question inspired by his discussion of learned behavior in Software 2.0. It is not a quotation or a claim about his design preferences. The roles are conversational simulations, activated when relevant, not independent background processes. The example explores how a common intention can organize complementary inquiry without forcing agreement.</p>
+
+<h3 id="optional-inquiry-with-holoflux">Optional inquiry with HOLOFLUX</h3>
+
+<p><a href="https://github.com/enogrob/project-zoat#relationship-to-holoflux" target="_blank" rel="noopener noreferrer">The ZOAT project</a> describes HOLOFLUX as an optional skill for intent-guided investigation. ZOAT works independently. When the <a href="https://github.com/enogrob/project-skills/tree/main/skills/zoat-holoflux" target="_blank" rel="noopener noreferrer">HOLOFLUX skill</a> is supplied to the host, it can guide a scoped inquiry toward coherence and a qualified sufficiency assessment.</p>
+
+<p>With both skills available, try this follow-up on Rails conventions in the same conversation.</p>
+
+<div class="language-ruby highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">intention</span> <span class="s2">"Understand why Rails uses conventions"</span>
+
+<span class="n">apply_skill</span> <span class="ss">:zoat_lang_iop</span>
+<span class="n">apply_skill</span> <span class="ss">:zoat_holoflux</span>
+
+<span class="n">understand</span> <span class="ss">:rails_conventions</span>
+
+<span class="n">with</span> <span class="ss">:holoflux</span> <span class="k">do</span>
+  <span class="n">inquire</span> <span class="ss">:convention_over_configuration</span>
+<span class="k">end</span>
+
+<span class="n">assess</span> <span class="ss">:understanding</span><span class="p">,</span> <span class="ss">for: :sufficiency</span>
+<span class="n">explicate</span> <span class="ss">:understanding</span><span class="p">,</span> <span class="ss">as: :study_guide</span>
+</code></pre></div></div>
+
+<figure class="post-figure" style="margin: 1.5rem 0;">
+  <a href="/assets/images/posts/zoat-ai-native-language/context-zoat-holoflux-illustrated.webp">
+    <img src="/assets/images/posts/zoat-ai-native-language/context-zoat-holoflux-illustrated.webp" alt="A green network sphere representing ZOAT connects through a luminous yellow bridge to the red, fluid HOLOFLUX symbol. HOLOFLUX represents optional scoped investigation." width="1672" height="941" loading="lazy" decoding="async" style="width:100%;height:auto;display:block;">
+  </a>
+  <figcaption>HOLOFLUX guides the contained inquiry when explicitly supplied and invoked. Its semantic contract does not guarantee tool access or verification. Illustration: Zoatworks.</figcaption>
+</figure>
+
+<p><a id="public-source"></a></p>
+
+<h2 id="4-research-from-a-public-source">4. Research from a public source</h2>
+
+<div class="language-ruby highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">intention</span> <span class="s2">"Understand the Rails design philosophy from its documentation"</span>
+
+<span class="n">source</span> <span class="ss">:rails_guides</span><span class="p">,</span> <span class="ss">uri: </span><span class="s2">"https://guides.rubyonrails.org/"</span>
+
+<span class="n">inquire</span> <span class="ss">:convention_over_configuration</span>
+<span class="n">inquire</span> <span class="ss">:developer_happiness</span>
+<span class="n">inquire</span> <span class="ss">:tradeoffs</span>
+
+<span class="n">understand</span> <span class="ss">:rails_philosophy</span>
+<span class="n">assess</span> <span class="ss">:understanding</span><span class="p">,</span> <span class="ss">for: :source_grounded_sufficiency</span>
+
+<span class="n">explain</span> <span class="ss">:understanding</span> <span class="k">do</span>
+  <span class="n">cite</span> <span class="ss">:consulted_sources</span>
+  <span class="n">distinguish</span> <span class="ss">:supported_findings</span><span class="p">,</span> <span class="ss">:interpretations</span><span class="p">,</span> <span class="ss">:unknowns</span>
+<span class="k">end</span>
+</code></pre></div></div>
+
+<details class="zoat-result"><summary><strong>Illustrative output</strong></summary><div class="zoat-result__body"><p>The <a href="https://guides.rubyonrails.org/getting_started.html#rails-philosophy" target="_blank" rel="noopener noreferrer">Rails philosophy guide</a> describes conventions and reducing repetition. Reduced decision overhead is an interpretation, not a measured productivity result. If the model cannot consult the guide, it must disclose that limitation.</p></div></details>
+
+<p><a id="ai-assets"></a></p>
+
+<h2 id="5-represent-ai-assets-without-losing-meaning">5. Represent AI assets without losing meaning</h2>
+
+<p>Prompts, skills, workflows and agents can be represented as candidate semantic expressions. Preserving constraints is essential; representation does not grant execution authority.</p>
+
+<p><strong>translate a prompt into an inspectable semantic expression</strong></p>
+
+<div class="language-ruby highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">intention</span> <span class="s2">"Represent this architecture-review prompt as ZOAT without losing its constraints"</span>
+
+<span class="n">source</span> <span class="ss">:prompt</span><span class="p">,</span> <span class="ss">text: </span><span class="o">&lt;&lt;~</span><span class="no">PROMPT</span><span class="sh">
+  Act as a senior software architect.
+  Review the proposed architecture for scalability,
+  security and reliability risks.
+  Distinguish facts from assumptions.
+  Recommend improvements but do not invent requirements.
+</span><span class="no">PROMPT</span>
+
+<span class="n">understand</span> <span class="ss">:prompt</span>
+
+<span class="n">inquire</span> <span class="ss">:intention</span>
+<span class="n">inquire</span> <span class="ss">:responsibilities</span>
+<span class="n">inquire</span> <span class="ss">:constraints</span>
+<span class="n">inquire</span> <span class="ss">:outputs</span>
+
+<span class="n">assess</span> <span class="ss">:understanding</span><span class="p">,</span> <span class="ss">for: :semantic_fidelity</span>
+<span class="n">explain</span> <span class="ss">:understanding</span><span class="p">,</span> <span class="ss">as: :zoat</span>
+</code></pre></div></div>
+
+<p>The result should retain the assigned role, three risk areas, facts-versus-assumptions requirement, recommendations, and prohibition on invented requirements. If not, the candidate is <strong>PARTIAL</strong>.</p>
+
+<details class="zoat-result">
+<summary><strong>Illustrative output — candidate ZOAT representation of a prompt</strong></summary>
+<div class="zoat-result__body">
+
+<pre class="ruby"><code>intention "Review the proposed architecture"
+
+role :senior_software_architect
+
+inquire :scalability_risks, :security_risks, :reliability_risks
+
+guardrail "Do not invent requirements"
+
+explain :architecture_review do
+  distinguish :facts, :assumptions
+  include :identified_risks, :recommended_improvements
+end</code></pre>
+<p><strong>Coverage:</strong> the senior architect role, all three risk categories, fact/assumption distinction, recommendations and prohibition on invented requirements are visible. Candidate semantic coverage is preserved; no architecture was actually reviewed.</p>
+
+</div>
+</details>
+
+<p><a id="philosophical-journey-lab"></a></p>
+
+<h2 id="6-a-living-philosophical-journey">6. A living philosophical journey</h2>
+
+<p>This advanced experiment composes an ebook, a skill authored on the fly, and conversational roles introduced gradually. Use Jostein Gaarder’s <em>Sophie’s World</em> (<em>O Mundo de Sofia</em>) alongside the conversation; the book is not bundled and the interaction should not replace it.</p>
+
+<p>The journey follows narrative order but adapts the inquiry to the reader. Its recurring challenges grow from <strong>observation → questioning → comparison → application → reconsideration</strong>. A spoiler-free roadmap shows the overall scope; encountered characters and relevant thinkers become eligible simulated perspectives. A journal preserves actual insights and open questions. The reader chooses when to advance.</p>
+
+<figure class="post-figure" style="margin: 1.5rem 0;">
+  <a href="/assets/images/posts/zoat-ai-native-language/context-philosophical-journey.webp">
+    <img src="/assets/images/posts/zoat-ai-native-language/context-philosophical-journey.webp" alt="A Portuguese source leads into English dialogue around the reader. An optional detour returns to the chapter, while a journal records reflections before the reader chooses to continue." width="1672" height="941" loading="lazy" decoding="async" style="width: 100%; height: auto; display: block;">
+  </a>
+  <figcaption>The reader explores one question at a time, can return from a detour, and chooses when to continue. Illustration: Zoatworks.</figcaption>
+</figure>
+
+<p><strong>Copy 6A — define the reusable skill (version 0.2.0)</strong></p>
+
+<p>Open <a href="https://chatgpt.com/studymode" target="_blank" rel="noopener noreferrer">Study Mode</a> or an ordinary LLM conversation, then expand and copy the definition into a message. If the source URL cannot be accessed, attach an authorized copy.</p>
+
+<details class="zoat-result">
+<summary><strong>Copy 6A — skill definition (reader input)</strong></summary>
+<div class="zoat-result__body">
+
+<pre class="ruby"><code>skill :"zoat-philosophical-journey" do
+  version "0.2.0"
+
+  intention "Develop reflective understanding through a living reading journey"
+
+  defaults do
+    mode :interactive
+    approach :socratic
+    pace :adaptive
+    language :learner
+  end
+
+  sources do
+    require :ebook
+    allow :philosophical_works, :scientific_works
+    ground :claims, in: :consulted_sources
+    on_missing :request_authorized_excerpt
+  end
+
+  agents do
+    discover :characters, from: :current_narrative
+    discover :philosophers, from: :consulted_passages
+    define :roles, as: :simulated_perspectives
+    introduce :roles, when: :first_encounter
+    activate :roles, when: :relevant_or_requested
+    retain :encountered_roles, for: :later_dialogue
+    show :role, with: [:perspective, :source, :limits]
+    avoid :unencountered_characters_and_spoilers
+  end
+
+  protocol do
+    phase :orientation do
+      inspect :source_structure
+      present :journey_roadmap, spoilers: false
+      explain :interaction_method, :progress_criteria
+      establish :reading_position
+    end
+
+    phase :encounter do
+      follow :narrative_order
+      orient :reader, with: :current_chapter
+      invite :reading, of: :current_passage
+      introduce :relevant_role, briefly: true
+      identify :current_philosophical_question
+    end
+
+    phase :inquiry do
+      progress :challenge,
+        through: [:observe, :question, :compare, :apply, :reconsider],
+        pace: :adaptive
+      question :learner, count: 1
+      wait_for :learner_response
+      assess :learner_response, for: :demonstrated_understanding
+      respond :constructively
+      adapt :next_question, to: :learner_response
+      connect :previous_insights, when: :relevant
+      offer :thought_experiment, when: :helpful
+    end
+
+    phase :reflection do
+      distinguish :text, :interpretation, :learner_observation
+      journal :actual_insights, :open_questions, :revisions
+      review :understanding, against: :prior_responses
+      offer :continue, :deepen, :dialogue, :journal, :pause
+    end
+
+    phase :detour, when: :reader_requests_dialogue do
+      bookmark :current_reading_position
+      invite :grounded_perspectives, when: :relevant
+      compare :differences, without: :forced_agreement
+      offer :return_to_book
+      restore :bookmark, when: :reader_ready
+    end
+
+    phase :continuation do
+      route :deepen, to: :inquiry
+      route :dialogue, to: :detour
+      route :journal, to: :reflection
+      route :pause, to: :checkpoint
+      advance :reading_position, when: :reader_chooses_continue
+      return_to :encounter, after: :advance
+      summarize :checkpoint, at: :chapter_boundary
+      export :checkpoint, when: :requested
+      resume :last_available_checkpoint
+    end
+  end
+
+  state do
+    track :reading_position, :detour_bookmark
+    track :encountered_roles, :active_roles
+    track :learner_responses, :journal, :open_questions
+    track :demonstrated_understanding, :consulted_sources
+    persist :only_when_verified_by_host
+  end
+
+  constraints do
+    preserve :narrative_continuity, :reader_autonomy
+    avoid :spoilers, :invented_quotations, :invented_progress
+    avoid :reconstructing_or_replacing_the_book
+    distinguish :fictional_roles, :historical_thinkers
+    label :original_simulated_dialogue
+    require :source_grounding_for_external_perspectives
+    disclose :unavailable_sources, :host_limitations
+    avoid :mandatory_agreement
+  end
+
+  success do
+    require :independent_reflection, :knowledge_application
+    qualify :progress, by: :actual_learner_responses
+  end
+end</code></pre>
+
+</div>
+</details>
+
+<p><strong>Copy 6B — apply it and start at the opening chapter</strong></p>
+
+<p>In the same conversation, send:</p>
+
+<div class="language-ruby highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">intention</span> <span class="s2">"Experience Sophie’s World as an interactive philosophical journey"</span>
+
+<span class="n">source</span> <span class="ss">:ebook</span><span class="p">,</span>
+  <span class="ss">title: </span><span class="s2">"O Mundo de Sofia"</span><span class="p">,</span>
+  <span class="ss">author: </span><span class="s2">"Jostein Gaarder"</span><span class="p">,</span>
+  <span class="ss">uri: </span><span class="s2">"https://www.colegioceijf.com.br/wp-content/uploads/2021/06/O-MUNDO-DE-SOFIA-JOSTEIN-GAARDEN-1-3o-B.pdf"</span><span class="p">,</span>
+  <span class="ss">language: :pt_BR</span>
+
+<span class="n">apply_skill</span> <span class="ss">:"zoat-philosophical-journey"</span><span class="p">,</span>
+  <span class="ss">to: :current_intention</span>
+
+<span class="n">journey</span> <span class="ss">:ebook</span> <span class="k">do</span>
+  <span class="n">start_at</span> <span class="s2">"O Jardim do Éden"</span>
+  <span class="n">follow</span> <span class="ss">:narrative_order</span>
+  <span class="n">interact</span> <span class="ss">:characters</span><span class="p">,</span> <span class="ss">mode: :on_demand</span>
+  <span class="n">explore</span> <span class="ss">:philosophical_questions</span><span class="p">,</span> <span class="ss">approach: :socratic</span>
+  <span class="n">preserve</span> <span class="ss">:narrative_immersion</span>
+  <span class="n">avoid</span> <span class="ss">:spoilers</span>
+  <span class="n">pace</span> <span class="ss">:adaptive</span>
+  <span class="n">language</span> <span class="ss">:en_US</span>
+<span class="k">end</span>
+
+<span class="n">begin_journey</span>
+</code></pre></div></div>
+
+<p>Use an authorized Portuguese edition of <em>O Mundo de Sofia</em>. A <a href="https://www.colegioceijf.com.br/wp-content/uploads/2021/06/O-MUNDO-DE-SOFIA-JOSTEIN-GAARDEN-1-3o-B.pdf" target="_blank" rel="noopener noreferrer">PDF hosted by Colégio CEI</a> was suggested for this experiment; its accessibility and distribution authorization have not been verified. If unavailable, attach your own authorized copy.</p>
+
+<p>The source is in Portuguese, but the journey and its dialogues, questions, feedback and journal are in English. Preserve original Portuguese chapter titles for navigation, distinguish translations from original wording, and ground the roadmap in the inspected edition. The starting title can be adapted for other editions.</p>
+
+<details class="zoat-result">
+<summary><strong>Illustrative output — an opening encounter and a follow-up</strong></summary>
+<div class="zoat-result__body">
+
+<p><strong>Journey — O Jardim do Éden \(The Garden of Eden) | First inquiry: identity</strong></p>
+<p><strong>Guide:</strong> We will begin with the text you are reading. Along the way, we will encounter new perspectives and record the ideas you wish to explore.</p>
+<p><strong>Sophie (simulated teaching role, if already encountered in the reading):</strong> If your preferences and memories changed, what would make you still yourself?</p>
+<p><strong>Reader (fictional example):</strong> Perhaps it is the continuity of my memories.</p>
+<p><strong>Sophie (simulated role):</strong> You are suggesting that memory connects different moments of life. Let us test that idea: if you forgot an important memory, would you cease to be yourself?</p>
+<p><em>Original teaching dialogue, not a passage from the book, an observed transcript, or evidence of real progress. The guide waits. Later, the learner can revisit their own answer in the journal.</em></p>
+
+</div>
+</details>
+
+<p><strong>Copy 6C — request a grounded detour</strong></p>
+
+<p>At a relevant point, supply accessible works by additional thinkers, for example J. Krishnamurti, David Bohm and Michio Kushi. Ask for a thematic dialogue and preserve the original reading position:</p>
+
+<div class="language-ruby highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">dialogue</span> <span class="ss">:roundtable</span> <span class="k">do</span>
+  <span class="n">topic</span> <span class="ss">:identity_and_thought</span>
+  <span class="n">invite</span> <span class="ss">:krishnamurti</span><span class="p">,</span> <span class="ss">:david_bohm</span><span class="p">,</span> <span class="ss">:michio_kushi</span>
+  <span class="n">source</span> <span class="ss">:michio_kushi</span><span class="p">,</span> <span class="ss">uri: </span><span class="s2">"https://healthviafood.org/wp-content/uploads/2019/05/Macrobiotic_dietary_recommendations_Michi_Aveline_Kushi.pdf"</span>
+  <span class="n">ground</span> <span class="ss">:perspectives</span><span class="p">,</span> <span class="ss">in: :consulted_works</span>
+  <span class="n">distinguish</span> <span class="ss">:interpretation</span><span class="p">,</span> <span class="ss">:documented_position</span>
+  <span class="n">bookmark</span> <span class="ss">:current_reading_position</span>
+  <span class="n">return_to</span> <span class="ss">:current_chapter</span><span class="p">,</span> <span class="ss">when: :reader_ready</span>
+  <span class="n">language</span> <span class="ss">:en_US</span>
+<span class="k">end</span>
+</code></pre></div></div>
+
+<details class="zoat-result">
+<summary><strong>Illustrative output — a philosophical roundtable in English</strong></summary>
+<div class="zoat-result__body">
+<p><strong>Guide:</strong> Let us investigate the relationship between identity and thought without losing our place in the book.</p>
+<p><strong>Perspective inspired by Krishnamurti:</strong> Could the image we construct of ourselves limit our perception?</p>
+<p><strong>Perspective inspired by David Bohm:</strong> What if we examine how our memories and assumptions contribute to forming that image?</p>
+<p><strong>Perspective inspired by Michio Kushi:</strong> How might looking at change through the relationship between opposites challenge a fixed picture of identity?</p>
+<p><strong>Guide:</strong> When you say “I,” are you describing something you observe now or something you have learned about yourself?</p>
+<p><em>Original hypothetical teaching dialogue, not a quotation or verified attribution. The journey waits for the reader’s response.</em></p>
+</div>
+</details>
+
+<p>Kushi’s yin–yang framework is used here as a philosophical analogy, without making dietary or medical claims. <a href="https://healthviafood.org/wp-content/uploads/2019/05/Macrobiotic_dietary_recommendations_Michi_Aveline_Kushi.pdf" target="_blank" rel="noopener noreferrer">Kushi and Kushi’s text</a> provides background. The roles are original simulated perspectives, not independently deployed agents. The host must ground attributed positions in actually consulted works. A detour can end by restoring the current passage and pending question.</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Reader says</th>
+      <th>The journey responds</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>“Continue”</td>
+      <td>Continue from the reading position.</td>
+    </tr>
+    <tr>
+      <td>“Explore deeper”</td>
+      <td>Offer a deeper question or thought experiment.</td>
+    </tr>
+    <tr>
+      <td>“My journal”</td>
+      <td>Revisit actual insights, changes and unresolved questions.</td>
+    </tr>
+    <tr>
+      <td>“Pause”</td>
+      <td>Offer a visible, copyable checkpoint.</td>
+    </tr>
+  </tbody>
+</table>
+
+<p>This illustrates how a skill can govern a progressive experience while allowing the learner to direct inquiry, preserve continuity and examine the evolution of understanding.</p>
+
+<p>The same learning approach can be applied to other books, including Krishnamurti’s <em>The Awakening of Intelligence</em>. Attach an authorized copy, replace the title and opening chapter, and ask for source-grounded inquiry without mandatory agreement.</p>
+
+<h2 id="does-zoat-add-value">Does ZOAT add value?</h2>
+
+<p>Compare the Rails example with an equally precise natural-language request: “Understand Rails architecture by examining its components, dependencies and design decisions. Assess sufficiency for a conceptual overview and return editable Mermaid.” Use fresh conversations with identical models, evidence and tools. Compare coverage, unsupported claims, preservation of corrections and semantic fidelity. These examples do not establish superiority.</p>
+
+<h2 id="try-it-yourself">Try it yourself</h2>
+
+<p>Check whether the model preserves intention, distinguishes evidence from assumptions, discloses missing access, and revises understanding without inventing certainty. Record actual inputs and outputs separately from these illustrations.</p>
+
+<figure class="post-figure" style="margin: 1.5rem 0;">
+  <a href="/assets/images/posts/zoat-ai-native-language/context-understanding-revision.webp">
+    <img src="/assets/images/posts/zoat-ai-native-language/context-understanding-revision.webp" alt="Intention guides inquiry and evidence toward qualified understanding, expressed in text, diagrams, study materials or AI assets. Revisit inquiry when evidence changes." width="1672" height="941" loading="lazy" decoding="async" style="width: 100%; height: auto; display: block;">
+  </a>
+  <figcaption>Understanding can be revised when evidence changes. More detail is not proof of better understanding. Select the image for a larger view.</figcaption>
+</figure>
+
+<h2 id="references">References</h2>
+
+<ul>
+  <li><a href="https://github.com/enogrob/project-zoat" target="_blank" rel="noopener noreferrer">Project ZOAT — public overview</a></li>
+  <li><a href="https://guides.rubyonrails.org/" target="_blank" rel="noopener noreferrer">Rails Guides</a></li>
+</ul>
+
+<p><em>Zoatworks — Turning Complexity into Understanding.</em></p>
+
+</article>
+
+<style>
+  .translation-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 2.25rem;
+    height: 2rem;
+    padding: 0;
+    border: 1px solid #16803c;
+    border-radius: 4px;
+    color: #0b5d29;
+    font-weight: 600;
+    text-decoration: none;
+  }
+
+  .translation-controls {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin-top: 0.5rem;
+  }
+
+  .translation-button:hover,
+  .translation-button:focus-visible {
+    background-color: #e8f5e9;
+    color: #073d1b;
+  }
+</style>
+
+<script>
+  if (window.location.hostname === 'enogrob-github-io.translate.goog') {
+    const englishButton = document.getElementById('english-button');
+    const originalUrl = 'https://enogrob.github.io' + window.location.pathname;
+
+    englishButton.href = originalUrl;
+  }
+</script>
+
+<script src="https://giscus.app/client.js" data-repo="enogrob/enogrob.github.io" data-repo-id="R_kgDONhUXxA" data-category="General" data-category-id="DIC_kwDONhUXxM4Copi9" data-mapping="pathname" data-strict="0" data-reactions-enabled="1" data-emit-metadata="0" data-input-position="top" data-theme="light" data-lang="en" data-loading="lazy" crossorigin="anonymous" async>
+</script>
+
+<script>
+  document.addEventListener("DOMContentLoaded", () => {
+    document.querySelectorAll("pre").forEach((pre) => {
+      const button = document.createElement("button");
+      button.innerText = "Copy";
+      button.className = "copy-button";
+      pre.style.position = "relative";
+      pre.appendChild(button);
+      button.addEventListener("click", () => {
+        const code = pre.querySelector("code");
+        if (!code) return;
+        navigator.clipboard.writeText(code.innerText)
+          .then(() => {
+            button.innerText = "Copied!";
+            setTimeout(() => button.innerText = "Copy", 2000);
+          })
+          .catch((err) => console.error("Failed to copy code:", err));
+      });
+    });
+  });
+</script>
+<style>
+  .copy-button {
+    position: absolute;
+    top: 8px;
+    right: 8px;
+    padding: 4px 8px;
+    font-size: 12px;
+    cursor: pointer;
+  }
+</style>
+<script>
+  document.addEventListener("DOMContentLoaded", () => {
+    document.querySelectorAll(".post img, .featured-project-image, .home-featured-image").forEach((img) => {
+      img.classList.add("zoomable-image");
+      img.style.setProperty("--zoom-scale", img.dataset.zoomScale || "1.8");
+      img.addEventListener("click", (event) => {
+        if (img.closest("a") && !event.metaKey && !event.ctrlKey) {
+          event.preventDefault();
+        }
+        img.classList.toggle("zoomed-image");
+      });
+    });
+  });
+</script>
+<style>
+  .zoomable-image {
+    cursor: zoom-in;
+    transition: transform 0.3s ease;
+  }
+  .zoomable-image.zoomed-image {
+    cursor: zoom-out;
+    position: relative;
+    z-index: 1000;
+    transform: scale(var(--zoom-scale));
+  }
+</style>
+
+      </div>
+    </main><footer class="site-footer h-card">
+  <data class="u-url" href="/"></data>
+
+  <div class="wrapper">
+
+    <h2 class="footer-heading">enogrob - Roberto Nogueira's blog</h2>
+
+    <div class="footer-col-wrapper">
+      <div class="footer-col footer-col-1">
+        <ul class="contact-list">
+          <li class="p-name">enogrob - Roberto Nogueira's blog</li>
+<li><a class="u-email" href="mailto:enogrob@gmail.com">enogrob@gmail.com</a></li>
+</ul>
+      </div>
+
+      <div class="footer-col footer-col-2">
+<ul class="social-media-list">
+<li><a href="https://github.com/enogrob" target="_blank" rel="noopener noreferrer"><svg class="svg-icon"><use xlink:href="/assets/minima-social-icons.svg#github"></use></svg> <span class="username">enogrob</span></a></li>
+<li><a href="https://www.twitter.com/enogrob" target="_blank" rel="noopener noreferrer"><svg class="svg-icon"><use xlink:href="/assets/minima-social-icons.svg#twitter"></use></svg> <span class="username">enogrob</span></a></li>
+</ul>
+</div>
+
+      <div class="footer-col footer-col-3">
+        <p>Software/Telecommunications Engineer</p>
+      </div>
+    </div>
+
+  </div>
+
+</footer>
+</body>
+
+</html>
