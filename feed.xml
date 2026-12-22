@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="4.3.4">Jekyll</generator><link href="https://enogrob.github.io/feed.xml" rel="self" type="application/atom+xml" /><link href="https://enogrob.github.io/" rel="alternate" type="text/html" /><updated>2026-12-21T22:20:58+00:00</updated><id>https://enogrob.github.io/feed.xml</id><title type="html">enogrob - Roberto Nogueira’s blog</title><subtitle>Software/Telecommunications Engineer</subtitle><entry xml:lang="en"><title type="html">ZOAT — The Language of Intent in the Age of AI</title><link href="https://enogrob.github.io/artificial-intelligence/software-engineering/ruby/ai-native/2026/12/21/zoat-beyond-context-engineering.html" rel="alternate" type="text/html" title="ZOAT — The Language of Intent in the Age of AI" /><published>2026-12-21T00:00:00+00:00</published><updated>2026-12-21T00:00:00+00:00</updated><id>https://enogrob.github.io/artificial-intelligence/software-engineering/ruby/ai-native/2026/12/21/zoat-beyond-context-engineering</id><content type="html" xml:base="https://enogrob.github.io/artificial-intelligence/software-engineering/ruby/ai-native/2026/12/21/zoat-beyond-context-engineering.html"><![CDATA[<link rel="stylesheet" href="/assets/css/semantic-blocks.css" />
+<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="4.3.4">Jekyll</generator><link href="https://enogrob.github.io/feed.xml" rel="self" type="application/atom+xml" /><link href="https://enogrob.github.io/" rel="alternate" type="text/html" /><updated>2026-12-22T22:45:27+00:00</updated><id>https://enogrob.github.io/feed.xml</id><title type="html">enogrob - Roberto Nogueira’s blog</title><subtitle>Software/Telecommunications Engineer</subtitle><entry xml:lang="en"><title type="html">ZOAT — The Language of Intent in the Age of AI</title><link href="https://enogrob.github.io/artificial-intelligence/software-engineering/ruby/ai-native/2026/12/21/zoat-beyond-context-engineering.html" rel="alternate" type="text/html" title="ZOAT — The Language of Intent in the Age of AI" /><published>2026-12-21T00:00:00+00:00</published><updated>2026-12-21T00:00:00+00:00</updated><id>https://enogrob.github.io/artificial-intelligence/software-engineering/ruby/ai-native/2026/12/21/zoat-beyond-context-engineering</id><content type="html" xml:base="https://enogrob.github.io/artificial-intelligence/software-engineering/ruby/ai-native/2026/12/21/zoat-beyond-context-engineering.html"><![CDATA[<link rel="stylesheet" href="/assets/css/semantic-blocks.css" />
 
 <link rel="stylesheet" href="/assets/css/rich-visual.css" />
 
@@ -61,6 +61,7 @@
   <li><a href="#public-source">4. Research from a public source — the Intent Loop</a>
     <ul>
       <li><a href="#api-evidence">From Intent to API Evidence</a></li>
+      <li><a href="#cross-source-semantic-understanding">Cross-source semantic understanding</a></li>
     </ul>
   </li>
   <li><a href="#ai-assets">5. Represent AI assets without losing meaning</a></li>
@@ -374,6 +375,98 @@ Treat domain-specific Ruby-shaped blocks as candidate semantic vocabulary, not f
 </table>
 
 <p><a id="ai-assets"></a></p>
+
+<h3 id="cross-source-semantic-understanding">Cross-source semantic understanding</h3>
+
+<p>Can two speakers describe a related cosmic cycle using different terminology? Compare Michio Kushi and Walter Cruttenden on precession, the Great Year, consciousness and civilizational cycles. Paste this experimental expression directly into a fresh conversation with a transcript-capable tool (such as vidIQ). No explicit skill selection is required for this test; successful interpretation is an empirical question, not a runtime guarantee. Transcript retrieval may consume credits.</p>
+
+<div class="language-ruby highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">intention</span> <span class="s2">"Compare Kushi and Cruttenden on long cosmic cycles"</span>
+
+<span class="n">source</span> <span class="ss">:kushi</span><span class="p">,</span>
+  <span class="ss">uri: </span><span class="s2">"https://www.youtube.com/watch?v=y4dhdhukQM4"</span>
+
+<span class="n">source</span> <span class="ss">:cruttenden</span><span class="p">,</span>
+  <span class="ss">uri: </span><span class="s2">"https://www.youtube.com/watch?v=XiBPDbCkL-M"</span>
+
+<span class="n">guardrails</span> <span class="ss">:comparison</span> <span class="k">do</span>
+  <span class="n">require_evidence</span> <span class="ss">:actual_tool_response</span>
+  <span class="n">prohibit</span> <span class="ss">:fabricated_content</span>
+  <span class="n">prohibit</span> <span class="ss">:unsupported_equivalence</span>
+<span class="k">end</span>
+
+<span class="n">inquire</span> <span class="ss">:vidiq_availability</span>
+
+<span class="k">if</span> <span class="n">vidiq_available?</span>
+  <span class="n">inquire</span> <span class="ss">:kushi_transcript</span><span class="p">,</span> <span class="ss">using: :vidiq</span><span class="p">,</span> <span class="ss">from: :kushi</span>
+  <span class="n">inquire</span> <span class="ss">:cruttenden_transcript</span><span class="p">,</span> <span class="ss">using: :vidiq</span><span class="p">,</span> <span class="ss">from: :cruttenden</span>
+
+  <span class="n">observe</span> <span class="ss">:kushi_transcript</span>
+  <span class="n">observe</span> <span class="ss">:cruttenden_transcript</span>
+
+  <span class="n">assess</span> <span class="ss">:transcripts</span> <span class="k">do</span>
+    <span class="n">verify</span> <span class="ss">:retrieval_success</span>
+    <span class="n">verify</span> <span class="ss">:content_availability</span>
+    <span class="n">verify</span> <span class="ss">:completeness</span>
+  <span class="k">end</span>
+
+  <span class="k">if</span> <span class="n">transcripts_available?</span>
+    <span class="n">read</span> <span class="ss">:kushi_transcript</span>
+    <span class="n">read</span> <span class="ss">:cruttenden_transcript</span>
+
+    <span class="n">understand</span> <span class="ss">:cosmological_views</span> <span class="k">do</span>
+      <span class="n">identify</span> <span class="ss">:long_cosmic_cycles</span>
+      <span class="n">examine</span> <span class="ss">:precession_of_equinoxes</span>
+      <span class="n">examine</span> <span class="ss">:great_year</span>
+      <span class="n">examine</span> <span class="ss">:civilizational_cycles</span>
+      <span class="n">examine</span> <span class="ss">:evolution_of_consciousness</span>
+      <span class="n">identify</span> <span class="ss">:semantic_equivalences</span>
+      <span class="n">distinguish</span> <span class="ss">:physical_mechanisms</span>
+    <span class="k">end</span>
+
+    <span class="n">compare</span> <span class="ss">:kushi</span><span class="p">,</span> <span class="ss">with: :cruttenden</span> <span class="k">do</span>
+      <span class="n">identify</span> <span class="ss">:convergences</span>
+      <span class="n">identify</span> <span class="ss">:divergences</span>
+      <span class="n">identify</span> <span class="ss">:terminological_differences</span>
+      <span class="n">examine</span> <span class="ss">:conceptual_compatibility</span>
+      <span class="n">examine</span> <span class="ss">:scientific_evidence</span>
+    <span class="k">end</span>
+
+    <span class="n">assess</span> <span class="ss">:comparative_understanding</span> <span class="k">do</span>
+      <span class="n">verify</span> <span class="ss">:semantic_consistency</span>
+      <span class="n">verify</span> <span class="ss">:evidential_support</span>
+      <span class="n">verify</span> <span class="ss">:source_traceability</span>
+      <span class="n">verify</span> <span class="ss">:sufficiency</span>
+    <span class="k">end</span>
+
+    <span class="k">if</span> <span class="n">understanding_sufficient?</span>
+      <span class="n">explain</span> <span class="ss">:comparative_understanding</span><span class="p">,</span>
+        <span class="ss">as: :mermaid</span><span class="p">,</span> <span class="ss">visual_profile: :conversational</span>
+      <span class="n">explain</span> <span class="ss">:convergences</span><span class="p">,</span> <span class="ss">as: :text</span>
+      <span class="n">explain</span> <span class="ss">:divergences</span><span class="p">,</span> <span class="ss">as: :text</span>
+      <span class="n">explain</span> <span class="ss">:evidence</span><span class="p">,</span> <span class="ss">as: :timestamped_references</span>
+    <span class="k">else</span>
+      <span class="n">record</span> <span class="ss">:uncertainty</span>
+      <span class="n">explain</span> <span class="ss">:limitations</span><span class="p">,</span> <span class="ss">as: :text</span>
+    <span class="k">end</span>
+  <span class="k">else</span>
+    <span class="n">record</span> <span class="ss">:retrieval_failure</span>
+    <span class="n">explain</span> <span class="ss">:limitations</span><span class="p">,</span> <span class="ss">as: :text</span>
+  <span class="k">end</span>
+<span class="k">else</span>
+  <span class="n">record</span> <span class="ss">:vidiq_unavailable</span>
+  <span class="n">explain</span> <span class="ss">:tool_unavailability</span><span class="p">,</span> <span class="ss">as: :text</span>
+<span class="k">end</span>
+</code></pre></div></div>
+
+<details class="zoat-result">
+<summary><strong>Preliminary observation — conceptual alignment without scientific equivalence</strong></summary>
+<div class="zoat-result__body">
+<p>In an exploratory conversation, vidIQ returned captions for both videos. The comparison reused the earlier analysis of Kushi rather than rereading his entire transcript. Kushi's discussion of <a href="https://youtu.be/y4dhdhukQM4?t=180">precession</a> and Cruttenden's <a href="https://youtu.be/XiBPDbCkL-M?t=271">Great Year</a> point toward related long-cycle concepts. Both connect cosmic cycles with human history or consciousness. Cruttenden additionally proposes a <a href="https://youtu.be/XiBPDbCkL-M?t=2030">binary-system mechanism</a>, which is not established astronomy. Conceptual correspondence does not establish physical equivalence or validate claims about consciousness.</p>
+<p><strong>Assessment:</strong> preliminary conceptual convergence; independent scientific verification and a fresh execution of the exact expression remain outstanding.</p>
+</div>
+</details>
+
+<p>The aim is semantic alignment, not keyword matching. The candidate notation separates source access, interpretation, comparison and evidence assessment. Missing coverage is not a contradiction. To test semantic portability, run the same expression in fresh conversations with and without explicit language-reference setup, holding the model and tools constant. Record actual tool responses and compare the results; do not infer portability from this illustration alone.</p>
 
 <h2 id="5-represent-ai-assets-without-losing-meaning">5. Represent AI assets without losing meaning</h2>
 
