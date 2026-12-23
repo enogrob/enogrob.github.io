@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="4.3.4">Jekyll</generator><link href="https://enogrob.github.io/feed.xml" rel="self" type="application/atom+xml" /><link href="https://enogrob.github.io/" rel="alternate" type="text/html" /><updated>2026-12-23T14:41:19+00:00</updated><id>https://enogrob.github.io/feed.xml</id><title type="html">enogrob - Roberto Nogueira’s blog</title><subtitle>Software/Telecommunications Engineer</subtitle><entry xml:lang="en"><title type="html">ZOAT in Practice — Building a Rails API with AI Agents</title><link href="https://enogrob.github.io/artificial-intelligence/software-engineering/ruby/ai-native/2026/12/23/zoat-rails-specialized-agents.html" rel="alternate" type="text/html" title="ZOAT in Practice — Building a Rails API with AI Agents" /><published>2026-12-23T00:00:00+00:00</published><updated>2026-12-23T00:00:00+00:00</updated><id>https://enogrob.github.io/artificial-intelligence/software-engineering/ruby/ai-native/2026/12/23/zoat-rails-specialized-agents</id><content type="html" xml:base="https://enogrob.github.io/artificial-intelligence/software-engineering/ruby/ai-native/2026/12/23/zoat-rails-specialized-agents.html"><![CDATA[<link rel="stylesheet" href="/assets/css/rich-visual.css" />
+<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="4.3.4">Jekyll</generator><link href="https://enogrob.github.io/feed.xml" rel="self" type="application/atom+xml" /><link href="https://enogrob.github.io/" rel="alternate" type="text/html" /><updated>2026-12-23T14:52:32+00:00</updated><id>https://enogrob.github.io/feed.xml</id><title type="html">enogrob - Roberto Nogueira’s blog</title><subtitle>Software/Telecommunications Engineer</subtitle><entry xml:lang="en"><title type="html">ZOAT in Practice — Building a Rails API with AI Agents</title><link href="https://enogrob.github.io/artificial-intelligence/software-engineering/ruby/ai-native/2026/12/23/zoat-rails-specialized-agents.html" rel="alternate" type="text/html" title="ZOAT in Practice — Building a Rails API with AI Agents" /><published>2026-12-23T00:00:00+00:00</published><updated>2026-12-23T00:00:00+00:00</updated><id>https://enogrob.github.io/artificial-intelligence/software-engineering/ruby/ai-native/2026/12/23/zoat-rails-specialized-agents</id><content type="html" xml:base="https://enogrob.github.io/artificial-intelligence/software-engineering/ruby/ai-native/2026/12/23/zoat-rails-specialized-agents.html"><![CDATA[<link rel="stylesheet" href="/assets/css/rich-visual.css" />
 
 <link rel="stylesheet" href="/assets/css/semantic-blocks.css" />
 
@@ -2617,7 +2617,7 @@ Mermaid Renderer
 
 <p><strong>As above, so below.</strong></p>
 
-<p>Sirius helps them recognize the seasonal return. The traveler looks down again. In the Sphinx he imagines Anubis, the guardian of passage. The Sphinx remains at the threshold as the travelers move through the three paths.</p>
+<p>The child remembers how Sirius can reappear before sunrise as the seasons turn. The traveler looks down again. In the Sphinx he imagines Anubis, the guardian of passage. One threshold opens onto three paths, and the Sphinx will receive them again when they return.</p>
 
 <aside class="semantic-block semantic-block--context" aria-label="Questions at the threshold">
   <strong>Questions at the threshold</strong>
@@ -2627,10 +2627,10 @@ Mermaid Renderer
 
 <p>Between the paws of the Sphinx, a passage opens.</p>
 
-<p class="zoat-mermaid-caption"><strong>Reading the compass.</strong> In the story, the sky offers signs, Sphinx–Anubis marks the threshold, and the three paths lead back to life on Earth. Dotted links show symbolic orientation.</p>
+<p class="zoat-mermaid-caption"><strong>Reading the compass.</strong> In the story, the sky offers signs, Sphinx–Anubis marks the threshold, and the three paths lead back to life on Earth. Dotted links show symbolic orientation and the Fool’s renewed inquiry.</p>
 
 <figure class="mermaid-static">
-  <img src="/assets/generated/mermaid/f94b6dfdd9b1483ea7ad.svg" alt="Mermaid diagram" loading="lazy" decoding="async" />
+  <img src="/assets/generated/mermaid/1652e4d1d9d22cbcd352.svg" alt="Mermaid diagram" loading="lazy" decoding="async" />
 </figure>
 
 <h2 id="the-three-cycles">The three cycles</h2>
@@ -2644,15 +2644,21 @@ Mermaid Renderer
 
 <p><strong>Menkaure · Horus · Day and night</strong></p>
 
-<p>On the first path, Horus shows them daylight fading and returning. The child recognizes the rhythm in the light crossing a familiar floor. A day can be learned through direct experience. What vanished in darkness becomes visible again.</p>
+<p>On the first path, Horus shows them daylight fading and returning. The child recognizes the rhythm in the light crossing a familiar floor. What vanished in darkness becomes visible again.</p>
+
+<p>“What can I learn today?” she asks. Here the traveler discovers the path of experience. Each returning day gives him another chance to observe and act with awareness.</p>
 
 <p><strong>Khafre · Isis and Sopdet · The year</strong></p>
 
-<p>On the second path, they watch the Nile rise, cover the fields and withdraw. Sirius appears before sunrise. Sopdet marks the seasonal return, while Isis evokes renewal and Thoth the knowledge needed to recognize it. The child sees a green shoot in the soil left by the flood. A year takes memory.</p>
+<p>On the second path, they watch the Nile rise, cover the fields and withdraw. Sirius appears before sunrise. Sopdet marks the seasonal return, while Isis evokes renewal and Thoth the knowledge needed to recognize it. The child sees a green shoot in the soil left by the flood.</p>
+
+<p>“What returns with the seasons?” the traveler asks. This path of awakening asks him to remember what he saw months before. Recognition grows into wisdom as he connects the sign in the sky with work on the land.</p>
 
 <p><strong>Khufu · Osiris and Orion · The Great Year</strong></p>
 
 <p>On the third path, Osiris asks them to turn toward the northern sky. Across generations, the point around which the stars appear to turn slowly shifts against the distant constellations. The full cycle of axial precession takes roughly 26,000 years.</p>
+
+<p>“What must humanity remember across generations?” the traveler wonders. This path of transformation stretches beyond any one life. Its memory belongs to those who observe, record and teach together.</p>
 
 <p>A craftsman marks the point and teaches an apprentice to observe it. Generations pass, and the mark is eventually covered. The travelers can still see the stars.</p>
 
@@ -2663,13 +2669,13 @@ Mermaid Renderer
 <section class="rv" aria-label="The three rhythms at a glance">
   <h3 class="rv__heading">The three rhythms at a glance</h3>
   <div class="rv-grid">
-    <article class="rv-card"><h4 class="rv-card__title">Menkaure · Horus</h4><p class="rv-card__body">Day and night. Returning daylight makes the cycle visible within a single day.</p></article><article class="rv-card"><h4 class="rv-card__title">Khafre · Isis and Sopdet</h4><p class="rv-card__body">The year. The Nile’s rise and retreat, and the seasonal return of Sirius, invite observation across seasons.</p></article><article class="rv-card"><h4 class="rv-card__title">Khufu · Osiris and Orion</h4><p class="rv-card__body">The Great Year. Axial precession unfolds over roughly 26,000 years and calls for memory across generations.</p></article>
+    <article class="rv-card"><h4 class="rv-card__title">Menkaure · Horus</h4><p class="rv-card__body">Day and night · Experience and conscious action. Returning daylight makes the daily rhythm visible.</p></article><article class="rv-card"><h4 class="rv-card__title">Khafre · Isis and Sopdet</h4><p class="rv-card__body">The year · Observation and awakening. The Nile’s rise and retreat invite memory across seasons.</p></article><article class="rv-card"><h4 class="rv-card__title">Khufu · Osiris and Orion</h4><p class="rv-card__body">The Great Year · Transformation and collective memory. Axial precession unfolds over roughly 26,000 years.</p></article>
   </div>
 </section>
 
 <h2 id="the-way-back">The way back</h2>
 
-<p>Anubis receives them again at the Sphinx. They emerge beside the river. In the still water, the child sees the pyramid reflected upside down and the stars appearing beneath it.</p>
+<p>Anubis receives them again at the same threshold. The three paths have shown them experience, awakening and transformation, each at a different scale of time. They emerge beside the river. In the still water, the child sees the pyramid reflected upside down and the stars appearing beneath it.</p>
 
 <p><strong>As below, so above.</strong></p>
 
@@ -2687,11 +2693,13 @@ Mermaid Renderer
 
 <p>At the doorway, the child asks him to lift a stone. Together they begin rebuilding a shelter for those who will come after them. They can teach the next generation to observe the returning light, the seasons and the changing sky.</p>
 
-<p>The jackal’s tracks brought them to the Sphinx. Sirius helped them orient themselves toward the cycles. Anubis marked the passage through the three paths and the return to Earth.</p>
+<p>The jackal’s tracks brought them to the Sphinx. Sirius helped them find their bearings in the sky. Anubis remained at the threshold of all three paths, receiving them again as they returned to Earth.</p>
+
+<p>The traveler remembers the Fool, setting out with a dog beside him. The child is still at his side. Now they can begin again, carrying the memory of what they have learned into the work of rebuilding.</p>
 
 <aside class="semantic-block semantic-block--insight" aria-label="The legacy of the journey">
   <strong>The legacy of the journey</strong>
-  <p>The answer to their question takes shape in the seed and the doorway. A monument may outlast its makers. Its legacy lives when someone can look again, remember and teach another person to find the way.</p>
+  <p>Perhaps the secret of the Sphinx was the way back itself. A monument may outlast its makers. Its legacy lives when someone can look again, remember and teach another person to find the way. The seed and the doorway give the next travelers a place to begin.</p>
 </aside>
 
 <p><em>The future had been walking beside him all along.</em></p>
@@ -2729,6 +2737,9 @@ Mermaid Renderer
   <span class="n">relate</span> <span class="ss">:menkaure</span><span class="p">,</span> <span class="ss">to: :horus_and_daily_cycle</span>
   <span class="n">relate</span> <span class="ss">:khafre</span><span class="p">,</span> <span class="ss">to: :isis_sopdet_and_annual_cycle</span>
   <span class="n">relate</span> <span class="ss">:khufu</span><span class="p">,</span> <span class="ss">to: :osiris_orion_and_great_year</span>
+  <span class="n">relate</span> <span class="ss">:horus</span><span class="p">,</span> <span class="ss">to: :experience_and_conscious_action</span>
+  <span class="n">relate</span> <span class="ss">:isis_and_sopdet</span><span class="p">,</span> <span class="ss">to: :awakening_and_wisdom</span>
+  <span class="n">relate</span> <span class="ss">:osiris_and_orion</span><span class="p">,</span> <span class="ss">to: :transformation_and_collective_memory</span>
 <span class="k">end</span>
 
 <span class="n">inquire</span> <span class="ss">:legacy</span> <span class="k">do</span>
@@ -2757,6 +2768,8 @@ Mermaid Renderer
 
   <span class="n">return_to</span> <span class="ss">:earth</span>
   <span class="n">turn</span> <span class="ss">:as_above_so_below</span><span class="p">,</span> <span class="ss">toward: :as_below_so_above</span>
+  <span class="n">connect</span> <span class="ss">:anubis_threshold</span><span class="p">,</span> <span class="ss">to: :entry_and_return</span>
+  <span class="n">explore</span> <span class="ss">:tarot_fool</span><span class="p">,</span> <span class="ss">as: :renewed_beginning</span>
   <span class="n">close</span> <span class="ss">:planting_seed</span><span class="p">,</span> <span class="ss">:rebuilding_doorway</span><span class="p">,</span> <span class="ss">:teaching_next_generation</span>
 <span class="k">end</span>
 
@@ -2764,7 +2777,7 @@ Mermaid Renderer
 <span class="n">explain</span> <span class="ss">:understanding</span><span class="p">,</span> <span class="ss">as: :hero_journey</span>
 </code></pre></div></div>
 
-<p>The compass diagram shows the symbolic relationships in the journey. The three rhythm cards compare the timescales, while the questions and closing insight keep the inquiry visible in the narrative. Sirius points toward the cycles, Anubis marks their threshold, and the return becomes an act of renewal.</p>
+<p>The compass diagram shows the symbolic relationships in the journey. The three rhythm cards compare timescales and human meanings. Anubis marks the common threshold of the paths and receives the travelers on their return. The Fool evokes the possibility of beginning again with renewed attention.</p>
 
 <h3 id="how-to-evaluate-the-example">How to evaluate the example</h3>
 
