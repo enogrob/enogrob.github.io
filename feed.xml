@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="4.3.4">Jekyll</generator><link href="https://enogrob.github.io/feed.xml" rel="self" type="application/atom+xml" /><link href="https://enogrob.github.io/" rel="alternate" type="text/html" /><updated>2026-12-23T12:03:44+00:00</updated><id>https://enogrob.github.io/feed.xml</id><title type="html">enogrob - Roberto Nogueira’s blog</title><subtitle>Software/Telecommunications Engineer</subtitle><entry xml:lang="en"><title type="html">ZOAT in Practice — Building a Rails API with AI Agents</title><link href="https://enogrob.github.io/artificial-intelligence/software-engineering/ruby/ai-native/2026/12/23/zoat-rails-specialized-agents.html" rel="alternate" type="text/html" title="ZOAT in Practice — Building a Rails API with AI Agents" /><published>2026-12-23T00:00:00+00:00</published><updated>2026-12-23T00:00:00+00:00</updated><id>https://enogrob.github.io/artificial-intelligence/software-engineering/ruby/ai-native/2026/12/23/zoat-rails-specialized-agents</id><content type="html" xml:base="https://enogrob.github.io/artificial-intelligence/software-engineering/ruby/ai-native/2026/12/23/zoat-rails-specialized-agents.html"><![CDATA[<link rel="stylesheet" href="/assets/css/rich-visual.css" />
+<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="4.3.4">Jekyll</generator><link href="https://enogrob.github.io/feed.xml" rel="self" type="application/atom+xml" /><link href="https://enogrob.github.io/" rel="alternate" type="text/html" /><updated>2026-12-23T12:09:41+00:00</updated><id>https://enogrob.github.io/feed.xml</id><title type="html">enogrob - Roberto Nogueira’s blog</title><subtitle>Software/Telecommunications Engineer</subtitle><entry xml:lang="en"><title type="html">ZOAT in Practice — Building a Rails API with AI Agents</title><link href="https://enogrob.github.io/artificial-intelligence/software-engineering/ruby/ai-native/2026/12/23/zoat-rails-specialized-agents.html" rel="alternate" type="text/html" title="ZOAT in Practice — Building a Rails API with AI Agents" /><published>2026-12-23T00:00:00+00:00</published><updated>2026-12-23T00:00:00+00:00</updated><id>https://enogrob.github.io/artificial-intelligence/software-engineering/ruby/ai-native/2026/12/23/zoat-rails-specialized-agents</id><content type="html" xml:base="https://enogrob.github.io/artificial-intelligence/software-engineering/ruby/ai-native/2026/12/23/zoat-rails-specialized-agents.html"><![CDATA[<link rel="stylesheet" href="/assets/css/rich-visual.css" />
 
 <link rel="stylesheet" href="/assets/css/semantic-blocks.css" />
 
@@ -2543,7 +2543,7 @@ Mermaid Renderer
   <li>Dzmitry Bahdanau, Kyunghyun Cho and Yoshua Bengio, <a href="https://arxiv.org/abs/1409.0473"><em>Neural Machine Translation by Jointly Learning to Align and Translate</em></a>, 2014.</li>
   <li>Ashish Vaswani et al., <a href="https://arxiv.org/abs/1706.03762"><em>Attention Is All You Need</em></a>, 2017.</li>
 </ul>]]></content><author><name></name></author><category term="ai-native" /><category term="software-engineering" /><category term="philosophy" /><category term="attention" /><category term="transformers" /><category term="krishnamurti" /><category term="michio-kushi" /><category term="understanding" /><category term="katakamuna" /><category term="civilization" /><summary type="html"><![CDATA[From Michio Kushi’s lost civilization and the spirals of Katakamuna to Krishnamurti and the Transformer, what do we lose when we forget how to look?]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="https://enogrob.github.io/assets/images/posts/attention-is-all-you-need-ai-got-the-message-did-we/01-cover.webp" /><media:content medium="image" url="https://enogrob.github.io/assets/images/posts/attention-is-all-you-need-ai-got-the-message-did-we/01-cover.webp" xmlns:media="http://search.yahoo.com/mrss/" /></entry><entry><title type="html">The Secret of the Sphinx — The Way Back</title><link href="https://enogrob.github.io/knowledge-management/symbolism/visual-learning/2026/12/13/the-secret-of-the-sphinx-the-way-back.html" rel="alternate" type="text/html" title="The Secret of the Sphinx — The Way Back" /><published>2026-12-13T00:00:00+00:00</published><updated>2026-12-13T00:00:00+00:00</updated><id>https://enogrob.github.io/knowledge-management/symbolism/visual-learning/2026/12/13/the-secret-of-the-sphinx-the-way-back</id><content type="html" xml:base="https://enogrob.github.io/knowledge-management/symbolism/visual-learning/2026/12/13/the-secret-of-the-sphinx-the-way-back.html"><![CDATA[<figure class="post-figure">
-  <a href="/assets/images/posts/the-secret-of-the-sphinx-the-way-back/cover-drawn.webp"><img src="/assets/images/posts/the-secret-of-the-sphinx-the-way-back/cover-drawn.webp" alt="The Way Back. A traveler and child approach the jackal-headed Sphinx beneath luminous spectral paths and three pyramids. Powered by ZOAT." loading="eager" style="width:100%;height:auto;" /></a>
+  <a href="/assets/images/posts/the-secret-of-the-sphinx-the-way-back/cover-upright.webp"><img src="/assets/images/posts/the-secret-of-the-sphinx-the-way-back/cover-upright.webp" alt="The Way Back. A traveler and child approach the jackal-headed Sphinx beneath luminous spectral paths and three pyramids. Powered by ZOAT." loading="eager" style="width:100%;height:auto;" /></a>
 </figure>
 
 <h2 id="contents">Contents</h2>
@@ -2579,7 +2579,9 @@ Mermaid Renderer
 
 <p><strong>As above, so below.</strong></p>
 
-<p>He turned toward the Sphinx. In its jackal face he saw Anubis, the earthly guardian of passage. Sirius had guided their gaze above. Anubis waited below.</p>
+<p>The child followed the line of her gaze from Sirius to the three pyramids below. In the sky of the journey, the dog of the Sun pointed toward three rhythms of time. Here on Earth, the pyramids held their places.</p>
+
+<p>The traveler turned to the Sphinx. In its jackal face he saw Anubis, the guardian who would lead them through the cycles and back to the world they had left.</p>
 
 <p>“Why were these monuments built to stand through the ages?” he asked.</p>
 
@@ -2589,23 +2591,25 @@ Mermaid Renderer
 
 <h2 id="the-three-cycles">The three cycles</h2>
 
-<p>Anubis received them at the threshold. From here the sky became a compass, and the three pyramids gave the traveler a way to remember the cycles.</p>
+<p>Anubis received them at the threshold. He asked the traveler to look back toward Sirius. The bright star gave them a point of orientation from which to read the sky.</p>
+
+<p>Below, three paths opened toward the pyramids. Each held a different measure of time. Anubis would guide them through all three and return them to the place where their journey began.</p>
 
 <p><strong>Menkaure · Horus · Day and night</strong></p>
 
-<p>Horus led them into the first path. They watched the Sun descend and the familiar street disappear into darkness. At dawn the light returned to the kitchen floor. The child loosened her grip on the traveler’s hand.</p>
+<p>Horus led them into the first path. Under the same sky in which they had found Sirius, they watched the Sun descend and the familiar street disappear into darkness. At dawn the light returned to the kitchen floor. The child loosened her grip on the traveler’s hand.</p>
 
 <p>A day had passed. What had seemed lost in the dark could be seen again.</p>
 
 <p><strong>Khafre · Thoth and Sopdet · The year</strong></p>
 
-<p>Along the second path they watched the Nile rise, cover the fields and withdraw. Before sunrise, Sirius returned to view. Sopdet marked the season, and Thoth helped the traveler connect the sign in the sky with the water and the work of the fields.</p>
+<p>Along the second path they watched the Nile rise, cover the fields and withdraw. Before sunrise, Sirius returned to view. Sopdet marked the season, and Thoth helped the traveler connect the celestial sign with the water and the work of the fields.</p>
 
 <p>A year had passed. The child noticed a green shoot where the flood had left the soil bare.</p>
 
 <p><strong>Khufu · Osiris and Orion · The Great Year</strong></p>
 
-<p>At the third path, Osiris opened a window onto the northern sky. A craftsman marked the point around which the stars appeared to turn and taught his apprentice to look for it.</p>
+<p>At the third path, Osiris asked them to find Sirius once more, then turn their gaze north. He opened a window onto the slowly changing sky. A craftsman marked the point around which the stars appeared to turn and taught his apprentice to look for it.</p>
 
 <p>The window carried the travelers across generations. Slowly, that point shifted against the distant constellations. The full cycle of axial precession takes roughly 26,000 years.</p>
 
@@ -2643,9 +2647,11 @@ Mermaid Renderer
 
 <p>“Wide enough for two.”</p>
 
-<p>He understood the return at last. The sky had given them a way to read the cycles. The monuments had helped them carry those cycles in memory. Now their work on Earth could give the next travelers a place to begin.</p>
+<p>He understood the return at last. Sirius had pointed the way toward the three cycles. Anubis had guided them below, where each cycle could be remembered through a pyramid and carried into life.</p>
 
-<p>The dog’s tracks had led humanity to the threshold. The light of Sirius had guided the journey above. Anubis had received them below.</p>
+<p>Now the work of their hands could give the next travelers a place to begin. The seed would grow with the seasons. The doorway would shelter a new generation. Together they could teach the children to look up and find their bearings.</p>
+
+<p>The jackal’s tracks had led humanity to the threshold. Sirius had pointed to the three cycles above. Anubis had guided the travelers through them below and brought them back to the Earth they could renew.</p>
 
 <p>The new world began with a seed, a doorway and the willingness to teach someone how to look up again.</p>
 
@@ -2669,6 +2675,7 @@ Mermaid Renderer
 <span class="n">understand</span> <span class="ss">:celestial_guide</span> <span class="k">do</span>
   <span class="n">relate</span> <span class="ss">:sirius</span><span class="p">,</span> <span class="ss">to: :canis_major</span>
   <span class="n">relate</span> <span class="ss">:sirius</span><span class="p">,</span> <span class="ss">to: :solar_return</span>
+  <span class="n">relate</span> <span class="ss">:sirius</span><span class="p">,</span> <span class="ss">to: :orientation_across_three_cycles</span>
   <span class="n">relate</span> <span class="ss">:orion</span><span class="p">,</span> <span class="ss">to: :osiris</span>
 <span class="k">end</span>
 
@@ -2676,6 +2683,7 @@ Mermaid Renderer
   <span class="n">relate</span> <span class="ss">:jackal_tracks</span><span class="p">,</span> <span class="ss">to: :lost_humanity</span>
   <span class="n">relate</span> <span class="ss">:anubis</span><span class="p">,</span> <span class="ss">to: :sphinx</span>
   <span class="n">relate</span> <span class="ss">:sphinx</span><span class="p">,</span> <span class="ss">to: :three_paths</span>
+  <span class="n">relate</span> <span class="ss">:anubis</span><span class="p">,</span> <span class="ss">to: :return_to_earth</span>
 <span class="k">end</span>
 
 <span class="n">understand</span> <span class="ss">:three_cycles</span> <span class="k">do</span>
@@ -2699,7 +2707,7 @@ Mermaid Renderer
 <span class="n">explain</span> <span class="ss">:understanding</span><span class="p">,</span> <span class="ss">as: :hero_journey</span>
 </code></pre></div></div>
 
-<p>The celestial guide leads to the earthly threshold. The return completes the journey when the traveler and child carry what they have learned into the life of their community.</p>
+<p>Sirius gives the travelers their celestial bearings. Anubis leads them through the three paths below. The journey returns to human hands as the traveler and child plant, build and teach the next generation to read the sky.</p>
 
 <h2 id="creating-the-images-in-zoat">Creating the images in ZOAT</h2>
 
@@ -2762,7 +2770,7 @@ Mermaid Renderer
   <li>Walter Cruttenden, <em>Lost Star of Myth and Time</em>. The Great Year and the rise and fall of civilizations.</li>
   <li><a href="https://www.youtube.com/watch?v=y4dhdhukQM4&amp;t=216s">Michio Kushi’s Lost Civilization Before the Pyramids (1983)</a>. Video reference, starting at 03:36.</li>
   <li><a href="https://www.youtube.com/watch?v=wjCRS1sXb_o&amp;t=192s">A Civilização Perdida que a História Esqueceu</a>. Video reference, starting at 03:12.</li>
-</ul>]]></content><author><name></name></author><category term="knowledge-management" /><category term="symbolism" /><category term="visual-learning" /><category term="sphinx" /><category term="giza" /><category term="michio-kushi" /><category term="great-year" /><category term="deep-time" /><category term="knowledge-transmission" /><summary type="html"><![CDATA[Jackal tracks lead a lost traveler to the Sphinx. Guided by Sirius and the three cycles, he finds a way back toward the creation of a new world.]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="https://enogrob.github.io/assets/images/posts/the-secret-of-the-sphinx-the-way-back/cover-drawn.webp" /><media:content medium="image" url="https://enogrob.github.io/assets/images/posts/the-secret-of-the-sphinx-the-way-back/cover-drawn.webp" xmlns:media="http://search.yahoo.com/mrss/" /></entry><entry><title type="html">What Happens When AI Replaces Experience?</title><link href="https://enogrob.github.io/artificial-intelligence/software-engineering/philosophy/2026/12/12/what-happens-when-ai-replaces-experience.html" rel="alternate" type="text/html" title="What Happens When AI Replaces Experience?" /><published>2026-12-12T00:00:00+00:00</published><updated>2026-12-12T00:00:00+00:00</updated><id>https://enogrob.github.io/artificial-intelligence/software-engineering/philosophy/2026/12/12/what-happens-when-ai-replaces-experience</id><content type="html" xml:base="https://enogrob.github.io/artificial-intelligence/software-engineering/philosophy/2026/12/12/what-happens-when-ai-replaces-experience.html"><![CDATA[<figure class="post-figure" style="margin:1rem 0">
+</ul>]]></content><author><name></name></author><category term="knowledge-management" /><category term="symbolism" /><category term="visual-learning" /><category term="sphinx" /><category term="giza" /><category term="michio-kushi" /><category term="great-year" /><category term="deep-time" /><category term="knowledge-transmission" /><summary type="html"><![CDATA[Jackal tracks lead a lost traveler to the Sphinx. Guided by Sirius and the three cycles, he finds a way back toward the creation of a new world.]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="https://enogrob.github.io/assets/images/posts/the-secret-of-the-sphinx-the-way-back/cover-upright.webp" /><media:content medium="image" url="https://enogrob.github.io/assets/images/posts/the-secret-of-the-sphinx-the-way-back/cover-upright.webp" xmlns:media="http://search.yahoo.com/mrss/" /></entry><entry><title type="html">What Happens When AI Replaces Experience?</title><link href="https://enogrob.github.io/artificial-intelligence/software-engineering/philosophy/2026/12/12/what-happens-when-ai-replaces-experience.html" rel="alternate" type="text/html" title="What Happens When AI Replaces Experience?" /><published>2026-12-12T00:00:00+00:00</published><updated>2026-12-12T00:00:00+00:00</updated><id>https://enogrob.github.io/artificial-intelligence/software-engineering/philosophy/2026/12/12/what-happens-when-ai-replaces-experience</id><content type="html" xml:base="https://enogrob.github.io/artificial-intelligence/software-engineering/philosophy/2026/12/12/what-happens-when-ai-replaces-experience.html"><![CDATA[<figure class="post-figure" style="margin:1rem 0">
 <img style="width:100%;height:auto;display:block" src="/assets/images/posts/what-happens-when-ai-replaces-experience/cover.webp" alt="What Happens When AI Replaces Experience? Michio Kushi and two engineers reviewing a payment." width="1600" height="900" />
 <figcaption>Cover illustration adapted from a photograph of <a href="https://commons.wikimedia.org/wiki/File:Michio_Kushi.jpg">Michio Kushi</a> by KushiInstitute, 2007. <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>.</figcaption>
 </figure>
