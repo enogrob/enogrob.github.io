@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="4.3.4">Jekyll</generator><link href="https://enogrob.github.io/feed.xml" rel="self" type="application/atom+xml" /><link href="https://enogrob.github.io/" rel="alternate" type="text/html" /><updated>2026-12-23T14:21:20+00:00</updated><id>https://enogrob.github.io/feed.xml</id><title type="html">enogrob - Roberto Nogueira’s blog</title><subtitle>Software/Telecommunications Engineer</subtitle><entry xml:lang="en"><title type="html">ZOAT in Practice — Building a Rails API with AI Agents</title><link href="https://enogrob.github.io/artificial-intelligence/software-engineering/ruby/ai-native/2026/12/23/zoat-rails-specialized-agents.html" rel="alternate" type="text/html" title="ZOAT in Practice — Building a Rails API with AI Agents" /><published>2026-12-23T00:00:00+00:00</published><updated>2026-12-23T00:00:00+00:00</updated><id>https://enogrob.github.io/artificial-intelligence/software-engineering/ruby/ai-native/2026/12/23/zoat-rails-specialized-agents</id><content type="html" xml:base="https://enogrob.github.io/artificial-intelligence/software-engineering/ruby/ai-native/2026/12/23/zoat-rails-specialized-agents.html"><![CDATA[<link rel="stylesheet" href="/assets/css/rich-visual.css" />
+<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="4.3.4">Jekyll</generator><link href="https://enogrob.github.io/feed.xml" rel="self" type="application/atom+xml" /><link href="https://enogrob.github.io/" rel="alternate" type="text/html" /><updated>2026-12-23T14:28:29+00:00</updated><id>https://enogrob.github.io/feed.xml</id><title type="html">enogrob - Roberto Nogueira’s blog</title><subtitle>Software/Telecommunications Engineer</subtitle><entry xml:lang="en"><title type="html">ZOAT in Practice — Building a Rails API with AI Agents</title><link href="https://enogrob.github.io/artificial-intelligence/software-engineering/ruby/ai-native/2026/12/23/zoat-rails-specialized-agents.html" rel="alternate" type="text/html" title="ZOAT in Practice — Building a Rails API with AI Agents" /><published>2026-12-23T00:00:00+00:00</published><updated>2026-12-23T00:00:00+00:00</updated><id>https://enogrob.github.io/artificial-intelligence/software-engineering/ruby/ai-native/2026/12/23/zoat-rails-specialized-agents</id><content type="html" xml:base="https://enogrob.github.io/artificial-intelligence/software-engineering/ruby/ai-native/2026/12/23/zoat-rails-specialized-agents.html"><![CDATA[<link rel="stylesheet" href="/assets/css/rich-visual.css" />
 
 <link rel="stylesheet" href="/assets/css/semantic-blocks.css" />
 
@@ -2756,9 +2756,6 @@ Mermaid Renderer
 
 <span class="n">apply_skill</span> <span class="ss">:"zoat-visual-infograph"</span>
 
-<span class="n">source</span> <span class="ss">:zoat_emblem</span><span class="p">,</span>
-  <span class="ss">uri: </span><span class="s2">"https://github.com/ezoatworks/zoat/blob/main/assets/zoat.png"</span>
-
 <span class="n">cover</span> <span class="k">do</span>
   <span class="n">title</span> <span class="s2">"The Secret of the Sphinx — The Way Back"</span>
   <span class="n">subtitle</span> <span class="s2">"Has the Secret of the Sphinx Finally Been Revealed?"</span>
@@ -2768,11 +2765,10 @@ Mermaid Renderer
   <span class="n">relate</span> <span class="ss">:osiris_and_dog</span><span class="p">,</span> <span class="ss">to: :tarot_fool</span>
   <span class="n">relate</span> <span class="ss">:sirius</span><span class="p">,</span> <span class="ss">to: :celestial_guidance</span>
   <span class="n">relate</span> <span class="ss">:anubis</span><span class="p">,</span> <span class="ss">to: :earthly_threshold</span>
-  <span class="n">draw</span> <span class="ss">:zoat_emblem</span><span class="p">,</span> <span class="ss">with: :green_network</span><span class="p">,</span> <span class="ss">from: :zoat_emblem</span>
   <span class="n">letter</span> <span class="s2">"ZOAT"</span><span class="p">,</span> <span class="ss">style: :upright_geometric</span>
   <span class="n">place</span> <span class="s2">"Powered by"</span><span class="p">,</span> <span class="ss">above: :zoat_lettering</span><span class="p">,</span> <span class="ss">style: :subtle_upright</span>
   <span class="n">color</span> <span class="ss">:zoat_lettering</span><span class="p">,</span> <span class="ss">with: :full_spectrum</span>
-  <span class="n">integrate</span> <span class="ss">:emblem_and_lettering</span><span class="p">,</span> <span class="ss">into: :landscape</span>
+  <span class="n">integrate</span> <span class="ss">:zoat_lettering</span><span class="p">,</span> <span class="ss">into: :landscape</span>
 <span class="k">end</span>
 
 <span class="n">context_image</span> <span class="k">do</span>
@@ -2807,8 +2803,9 @@ Mermaid Renderer
 <span class="k">end</span>
 
 <span class="n">visual_language</span> <span class="k">do</span>
-  <span class="n">field</span> <span class="ss">:feathered_white</span><span class="p">,</span> <span class="ss">with: :luminous_blue_sky</span>
-  <span class="n">use</span> <span class="ss">:luminous_mesh</span><span class="p">,</span> <span class="ss">:integrated_spectrum</span>
+  <span class="n">field</span> <span class="ss">:realistic_landscape</span><span class="p">,</span> <span class="ss">with: :twilight_sky</span>
+  <span class="n">use</span> <span class="ss">:translucent_luminous_mesh</span><span class="p">,</span> <span class="ss">:flowing_spectrum</span>
+  <span class="n">overlay</span> <span class="ss">:network_motion</span><span class="p">,</span> <span class="ss">on: :landscape_and_reflections</span>
   <span class="n">keep</span> <span class="ss">:sky_constellations</span><span class="p">,</span> <span class="ss">as: :subtle</span>
   <span class="n">place</span> <span class="ss">:golden_light</span><span class="p">,</span> <span class="ss">at: :passage_and_seed</span>
   <span class="n">preserve</span> <span class="ss">:readable_text</span><span class="p">,</span> <span class="ss">:distinct_compositions</span>
@@ -2817,7 +2814,7 @@ Mermaid Renderer
 <span class="n">explain</span> <span class="ss">:understanding</span><span class="p">,</span> <span class="ss">as: :infograph</span>
 </code></pre></div></div>
 
-<p>The visual brief guided the image-generation tool. All three images share a feathered white field, a luminous blue sky and an interwoven spectrum of fine meshes, glowing nodes and flowing color. The mesh follows the tracks on the cover, branches toward the three cycles in the compass and flows from the seed across the river in the closing scene. On the cover, small, faint constellations suggest Osiris–Orion and the celestial dog, with Sirius shining within it. A small upright spectrum wordmark and a drawn green emblem mark ZOAT, with a discreet Powered by above it. The Celestial Compass brings the star figures closer: Osiris carries the Fool’s staff and bundle, while the jackal-headed Anubis guards the threshold below. The three cycle paths move from innocence to self-mastery, transformation to wisdom, and vision to liberation. The closing illustration carries the return through the words Observe, Reflect and Renew.</p>
+<p>The visual brief guided the image-generation tool. The scenes use realistic stone, sand, water and twilight as their visual foundation. Translucent spectrum networks move across the landscape in perspective, tracing the jackal’s path, the three cycle paths and the river’s reflection. The star-point figures of the celestial dog and Osiris–Orion are symbolic overlays. The cover uses upright spectrum lettering for ZOAT, with a discreet Powered by above it. The Celestial Compass places the three cycle meanings beside the pyramids. The closing illustration follows the seed, the river and the rebuilt doorway through Observe, Reflect and Renew.</p>
 
 <p>These Ruby-shaped expressions describe the creative direction interpreted by the language model. The image tool realizes the illustrations. Their relationship can be reviewed against the source and the resulting article.</p>
 
