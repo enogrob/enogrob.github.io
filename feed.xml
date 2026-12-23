@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="4.3.4">Jekyll</generator><link href="https://enogrob.github.io/feed.xml" rel="self" type="application/atom+xml" /><link href="https://enogrob.github.io/" rel="alternate" type="text/html" /><updated>2026-12-23T18:39:25+00:00</updated><id>https://enogrob.github.io/feed.xml</id><title type="html">enogrob - Roberto Nogueira’s blog</title><subtitle>Software/Telecommunications Engineer</subtitle><entry xml:lang="en"><title type="html">ZOAT in Practice — From Game Intent to Agent-Generated Code</title><link href="https://enogrob.github.io/artificial-intelligence/software-engineering/ruby/ai-native/2026/12/23/zoat-game-specialized-agents.html" rel="alternate" type="text/html" title="ZOAT in Practice — From Game Intent to Agent-Generated Code" /><published>2026-12-23T00:00:00+00:00</published><updated>2026-12-23T00:00:00+00:00</updated><id>https://enogrob.github.io/artificial-intelligence/software-engineering/ruby/ai-native/2026/12/23/zoat-game-specialized-agents</id><content type="html" xml:base="https://enogrob.github.io/artificial-intelligence/software-engineering/ruby/ai-native/2026/12/23/zoat-game-specialized-agents.html"><![CDATA[<figure class="post-figure" style="margin:1.5rem 0;">
+<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="4.3.4">Jekyll</generator><link href="https://enogrob.github.io/feed.xml" rel="self" type="application/atom+xml" /><link href="https://enogrob.github.io/" rel="alternate" type="text/html" /><updated>2026-12-23T18:46:12+00:00</updated><id>https://enogrob.github.io/feed.xml</id><title type="html">enogrob - Roberto Nogueira’s blog</title><subtitle>Software/Telecommunications Engineer</subtitle><entry xml:lang="en"><title type="html">ZOAT in Practice — From Game Intent to Agent-Generated Code</title><link href="https://enogrob.github.io/artificial-intelligence/software-engineering/ruby/ai-native/2026/12/23/zoat-game-specialized-agents.html" rel="alternate" type="text/html" title="ZOAT in Practice — From Game Intent to Agent-Generated Code" /><published>2026-12-23T00:00:00+00:00</published><updated>2026-12-23T00:00:00+00:00</updated><id>https://enogrob.github.io/artificial-intelligence/software-engineering/ruby/ai-native/2026/12/23/zoat-game-specialized-agents</id><content type="html" xml:base="https://enogrob.github.io/artificial-intelligence/software-engineering/ruby/ai-native/2026/12/23/zoat-game-specialized-agents.html"><![CDATA[<figure class="post-figure" style="margin:1.5rem 0;">
   <img src="/assets/images/posts/zoat-game-specialized-agents/cover.webp" alt="ZOAT game agents connect an intention, code and a playable island with a portal." loading="eager" decoding="async" style="width:100%;height:auto;display:block;" />
 </figure>
 
@@ -92,15 +92,47 @@
 
 <h2 id="from-contributions-to-code">From contributions to code</h2>
 
-<p>One concrete change was the hint shown after collecting two stones. The generated proposal finds the remaining crystal and computes a direction relative to the view.</p>
+<p>Selecting roles is only the beginning. In this experiment, the specialists returned design contributions and the Web Game Developer used them to produce a JavaScript proposal. The conversation host coordinated the handoff. The local Node selector did not automatically call the model for each role.</p>
 
-<div class="language-javascript highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="k">if </span><span class="p">(</span><span class="nx">state</span><span class="p">.</span><span class="nx">count</span> <span class="o">===</span> <span class="mi">2</span><span class="p">)</span> <span class="p">{</span>
-  <span class="kd">const</span> <span class="nx">remaining</span> <span class="o">=</span> <span class="nx">crystals</span><span class="p">.</span><span class="nf">find</span><span class="p">(</span><span class="nx">c</span> <span class="o">=&gt;</span> <span class="o">!</span><span class="nx">c</span><span class="p">.</span><span class="nx">collected</span><span class="p">);</span>
-  <span class="nx">text</span> <span class="o">=</span> <span class="dl">'</span><span class="s1">Falta uma pedra. Procure </span><span class="dl">'</span> <span class="o">+</span> <span class="nf">directionTo</span><span class="p">(</span><span class="nx">remaining</span><span class="p">)</span> <span class="o">+</span> <span class="dl">'</span><span class="s1">.</span><span class="dl">'</span><span class="p">;</span>
+<h3 id="1-inspect-the-specialist-contributions">1. Inspect the specialist contributions</h3>
+
+<p>Here is an excerpt from the recorded contributions in <code class="language-plaintext highlighter-rouge">agent-run.json</code>:</p>
+
+<div class="language-json highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="p">{</span><span class="w">
+  </span><span class="nl">"Level Designer"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="w">
+    </span><span class="s2">"Cristais em (-5, 1), (4, 3), (3, -5), no plano X/Z."</span><span class="p">,</span><span class="w">
+    </span><span class="s2">"Oferecer pista para o cristal restante após duas coletas."</span><span class="w">
+  </span><span class="p">],</span><span class="w">
+  </span><span class="nl">"Game Designer"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="w">
+    </span><span class="s2">"Explorar, coletar três cristais e alcançar o portal."</span><span class="w">
+  </span><span class="p">]</span><span class="w">
+</span><span class="p">}</span><span class="w">
+</span></code></pre></div></div>
+
+<p>The Technical Artist also proposed emissive crystals, lighting and a transparent portal. These contributions specify design decisions. The developer combines them with the existing Three.js code.</p>
+
+<h3 id="2-inspect-the-generated-implementation">2. Inspect the generated implementation</h3>
+
+<p>The new <code class="language-plaintext highlighter-rouge">src/game.js</code> proposal includes these lines inside <code class="language-plaintext highlighter-rouge">updateHud()</code>:</p>
+
+<div class="language-javascript highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="k">if</span><span class="p">(</span><span class="nx">state</span><span class="p">.</span><span class="nx">count</span><span class="o">===</span><span class="mi">2</span><span class="p">){</span>
+  <span class="kd">const</span> <span class="nx">remaining</span><span class="o">=</span><span class="nx">crystals</span><span class="p">.</span><span class="nf">find</span><span class="p">(</span><span class="nx">c</span><span class="o">=&gt;!</span><span class="nx">c</span><span class="p">.</span><span class="nx">collected</span><span class="p">);</span>
+  <span class="nx">text</span><span class="o">=</span><span class="dl">'</span><span class="s1">Falta uma pedra. Procure </span><span class="dl">'</span><span class="o">+</span><span class="nf">directionTo</span><span class="p">(</span><span class="nx">remaining</span><span class="p">)</span><span class="o">+</span><span class="dl">'</span><span class="s1">.</span><span class="dl">'</span><span class="p">;</span>
 <span class="p">}</span>
 </code></pre></div></div>
 
-<p>The generated file also updates the collection counter and provides a restart path. The proposed code is intended for <code class="language-plaintext highlighter-rouge">src/game.js</code> in the browser project.</p>
+<p>The helper <code class="language-plaintext highlighter-rouge">directionTo</code> calculates a direction relative to the view. The full proposal also contains the scene, movement, collection, portal and restart logic. It passed syntax checking and bundling. Interactive playtesting remains pending.</p>
+
+<h3 id="3-inspect-the-files-together">3. Inspect the files together</h3>
+
+<ul>
+  <li><a href="/assets/examples/zoat-game-specialized-agents/game.zoat.rb">ZOAT intention and role selection</a></li>
+  <li><a href="/assets/examples/zoat-game-specialized-agents/game.generated.js">Generated JavaScript proposal</a></li>
+  <li><a href="/assets/examples/zoat-game-specialized-agents/agent-run.json">Selection and contribution record</a></li>
+  <li><a href="/assets/examples/zoat-game-specialized-agents/explain.md">Execution explanation</a></li>
+</ul>
+
+<p>The Ruby-shaped ZOAT expression represents the requested collaboration. A host with model access and file tools is needed to automate agent invocation, code generation and saving. The experiment used manual handoffs in the conversation, and the standalone API execution was not validated.</p>
 
 <h2 id="what-actually-ran">What actually ran</h2>
 

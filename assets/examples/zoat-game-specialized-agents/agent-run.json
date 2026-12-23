@@ -1,0 +1,83 @@
+{
+  "selection": {
+    "intent": "Criar uma ilha 3D jogável no navegador",
+    "mode": "plan",
+    "catalog_sha": "f4870fa39436da7f600864d445af55d7189e6ca7",
+    "events": [
+      {
+        "type": "catalog_loaded",
+        "count": 21
+      },
+      {
+        "type": "selection",
+        "roles": [
+          {
+            "path": "game-development/level-designer.md",
+            "reason": "Layout theory, pacing, encounter design, environmental storytelling",
+            "score": 6
+          },
+          {
+            "path": "game-development/technical-artist.md",
+            "reason": "Shaders, VFX, LOD pipeline, art-to-engine optimization",
+            "score": 5
+          },
+          {
+            "path": "game-development/game-designer.md",
+            "reason": "Systems design, GDD authorship, economy balancing, gameplay loops",
+            "score": 3
+          }
+        ]
+      },
+      {
+        "type": "role_loaded",
+        "path": "game-development/level-designer.md",
+        "sha": "4997edd6c2696e2754a44e96bc349e90f1c434a0"
+      },
+      {
+        "type": "role_loaded",
+        "path": "game-development/technical-artist.md",
+        "sha": "d47b0f3bbb088c5cf62f8fa2de95a5fd5a43bd9a"
+      },
+      {
+        "type": "role_loaded",
+        "path": "game-development/game-designer.md",
+        "sha": "64f719fac09531dfeea308c258ade32d1d74db3c"
+      },
+      {
+        "type": "web_skill_loaded",
+        "path": "plugins/game-studio/skills/three-webgl-game/SKILL.md",
+        "sha": "647cbcaddd28d3c3092d28e1b9de6ce56aa39999"
+      }
+    ]
+  },
+  "execution": "Especialistas e desenvolvedor acionados pelo ambiente de conversa, com repasse manual das contribuições. O executor Node não os despachou automaticamente.",
+  "contributions": {
+    "Level Designer": [
+      "Início (0, 5.8), portal visível.",
+      "Cristais em (-5, 1), (4, 3), (3, -5), no plano X/Z.",
+      "Portal em (0, -8), raio de conclusão 1.4. Manter caminhos livres.",
+      "Oferecer pista para o cristal restante após duas coletas."
+    ],
+    "Technical Artist": [
+      "Materiais com flat shading, cristais emissivos giratórios e portal com TorusGeometry e transparência.",
+      "Luz quente e ambiente frio; limitar pixel ratio a 2 e manter alternativa SVG.",
+      "Desempenho visual ainda não medido."
+    ],
+    "Game Designer": [
+      "Explorar, coletar três cristais e alcançar o portal.",
+      "Setas, WASD ou clique para mover; espaço para pular.",
+      "Coletar a menos de 0.85 unidades, atualizar contador e permitir reinício."
+    ]
+  },
+  "developer": {
+    "file": "src/game.js",
+    "sha256": "18d9eb08807c9f06d741fae874149b3099786863167af440bb5bfb8cbce8751a",
+    "result": "Nova implementação Three.js com pista direcional após duas pedras."
+  },
+  "checks": {
+    "node --check": "passed",
+    "esbuild bundle": "passed",
+    "browser playtest": "not performed"
+  },
+  "api_mode": "OPENAI_API_KEY e OPENAI_MODEL ausentes; --execute encerrou antes de chamar a API."
+}
