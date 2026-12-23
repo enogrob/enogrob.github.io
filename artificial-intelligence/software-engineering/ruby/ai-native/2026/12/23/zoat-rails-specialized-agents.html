@@ -79,7 +79,8 @@
 <h2 id="contents">Contents</h2>
 
 <ol>
-  <li><a href="#one-intention-three-specialties">One intention, three specialties</a></li>
+  <li><a href="#one-intention-a-coordinating-architect">One intention, a coordinating architect</a></li>
+  <li><a href="#specification-driven-development">Specification-driven development</a></li>
   <li><a href="#a-rails-api-case-study">A Rails API case study</a></li>
   <li><a href="#express-the-collaboration-in-zoat">Express the collaboration in ZOAT</a></li>
   <li><a href="#from-intention-to-tested-rails">From intention to tested Rails</a></li>
@@ -88,24 +89,26 @@
   <li><a href="#from-representation-to-execution">From representation to execution</a></li>
 </ol>
 
-<h2 id="one-intention-three-specialties">One intention, three specialties</h2>
+<h2 id="one-intention-a-coordinating-architect">One intention, a coordinating architect</h2>
 
 <aside class="semantic-block semantic-block--context" data-semantic-role="intent" aria-label="Intent">
   <strong>🎯 Intent</strong>
   <p>Design and verify an API that keeps project tasks accessible only to their owner.</p>
 </aside>
 
-<p>Imagine a team designing a Rails API. The architect considers the API contract and security boundaries. The database specialist examines constraints and query patterns. The reviewer checks correctness, security, maintainability, and tests.</p>
+<p>Imagine a team designing a Rails API. The Software Architect reviews the specification and selects specialists for the work. The Backend Architect considers the API contract and security boundaries. The Database Optimizer examines constraints and query patterns. The Code Reviewer checks correctness, security, maintainability, and tests. A Product Manager can help when requirements are unclear.</p>
 
-<p>The <a href="https://github.com/msitarzewski/agency-agents" target="_blank" rel="noopener noreferrer">Agency Agents</a> repository provides role definitions that can inform these perspectives. The source definitions are <a href="https://github.com/msitarzewski/agency-agents/blob/main/engineering/engineering-backend-architect.md" target="_blank" rel="noopener noreferrer">Backend Architect</a>, <a href="https://github.com/msitarzewski/agency-agents/blob/main/engineering/engineering-database-optimizer.md" target="_blank" rel="noopener noreferrer">Database Optimizer</a>, and <a href="https://github.com/msitarzewski/agency-agents/blob/main/engineering/engineering-code-reviewer.md" target="_blank" rel="noopener noreferrer">Code Reviewer</a>.</p>
+<p>The <a href="https://github.com/msitarzewski/agency-agents" target="_blank" rel="noopener noreferrer">Agency Agents</a> repository provides role definitions that can inform these perspectives. The source definitions are <a href="https://github.com/msitarzewski/agency-agents/blob/main/engineering/engineering-software-architect.md" target="_blank" rel="noopener noreferrer">Software Architect</a>, <a href="https://github.com/msitarzewski/agency-agents/blob/main/product/product-manager.md" target="_blank" rel="noopener noreferrer">Product Manager</a>, <a href="https://github.com/msitarzewski/agency-agents/blob/main/engineering/engineering-backend-architect.md" target="_blank" rel="noopener noreferrer">Backend Architect</a>, <a href="https://github.com/msitarzewski/agency-agents/blob/main/engineering/engineering-database-optimizer.md" target="_blank" rel="noopener noreferrer">Database Optimizer</a>, and <a href="https://github.com/msitarzewski/agency-agents/blob/main/engineering/engineering-code-reviewer.md" target="_blank" rel="noopener noreferrer">Code Reviewer</a>.</p>
 
 <section class="rv" aria-label="Engineering responsibilities">
   <h3 class="rv__heading">Engineering responsibilities</h3>
   <div class="rv-grid">
-    <article class="rv-card"><h4 class="rv-card__title">🏗️ Backend Architect</h4>
+    <article class="rv-card"><h4 class="rv-card__title">🏛️ Software Architect</h4>
+<p class="rv-card__body">Reviews the specification and selects the expertise needed for the design.</p></article><article class="rv-card"><h4 class="rv-card__title">🏗️ Backend Architect</h4>
 <p class="rv-card__body">Defines the API contract, ownership rules and reliability boundaries.</p></article><article class="rv-card"><h4 class="rv-card__title">🗄️ Database Optimizer</h4>
 <p class="rv-card__body">Examines constraints, indexes and query plans against the access patterns.</p></article><article class="rv-card"><h4 class="rv-card__title">👁️ Code Reviewer</h4>
-<p class="rv-card__body">Checks correctness, security, maintainability and test coverage.</p></article>
+<p class="rv-card__body">Checks correctness, security, maintainability and test coverage.</p></article><article class="rv-card"><h4 class="rv-card__title">🧭 Product Manager</h4>
+<p class="rv-card__body">Joins when user needs or acceptance criteria remain unclear.</p></article>
   </div>
 </section>
 
@@ -113,10 +116,30 @@
   <a href="/assets/images/posts/zoat-rails-specialized-agents/context-collaboration.webp">
     <img src="/assets/images/posts/zoat-rails-specialized-agents/context-collaboration.webp" alt="Architecture, database and review perspectives connect around a shared intention with feedback between them." loading="lazy" decoding="async" style="width:100%;height:auto;display:block;">
   </a>
-  <figcaption>Three perspectives exchange design decisions and review findings around a shared intention.</figcaption>
+  <figcaption>The three engineering specialists exchange design decisions and review findings around a shared intention after selection.</figcaption>
 </figure>
 
 <p>ZOAT is an experimental Ruby-shaped semantic representation for Intent-Oriented Programming (IOP). It can express the intention, the roles, their inputs and the evidence needed to assess a result. A host must supply tools, permissions and any independent agent execution.</p>
+
+<h2 id="specification-driven-development">Specification-driven development</h2>
+
+<p>The specification records the intention, acceptance criteria and open questions. ZOAT can express the intention and constraints during this phase. The Software Architect reviews that material and identifies which specialists are needed.</p>
+
+<p>The <a href="https://github.github.com/spec-kit/" target="_blank" rel="noopener noreferrer">GitHub Spec Kit</a> documentation describes an agentic SDD flow covering specification, planning, implementation and convergence. This case study uses a small custom process inspired by that flow. It does not run Spec Kit.</p>
+
+<figure class="post-figure" style="margin:1.5rem 0;">
+  <a href="/assets/images/posts/zoat-rails-specialized-agents/context-specification-specialists.webp">
+    <img src="/assets/images/posts/zoat-rails-specialized-agents/context-specification-specialists.webp" alt="A specification connects to the Software Architect, who selects backend, database and review specialists. A conditional branch leads to a Product Manager when requirements are unclear." loading="lazy" decoding="async" style="width:100%;height:auto;display:block;">
+  </a>
+  <figcaption>The specification informs the architect's selection. The Product Manager joins when requirements need clarification.</figcaption>
+</figure>
+
+<aside class="semantic-block semantic-block--insight" data-semantic-role="insight" aria-label="Key idea">
+  <strong>💡 Key idea</strong>
+  <p>The specification holds the acceptance criteria. ZOAT expresses the intention and proposed selection. The host supplies permissions and execution.</p>
+</aside>
+
+<p>The <a href="https://github.com/enogrob/zoat-rails-ownership/blob/main/specs/rails-ownership.md" target="_blank" rel="noopener noreferrer">ownership specification</a> maps acceptance criteria to explicit flags in <a href="https://github.com/enogrob/zoat-rails-ownership/blob/main/examples/requirements.json" target="_blank" rel="noopener noreferrer">requirements.json</a>. The architect or caller supplies these flags after reviewing the specification. The <a href="https://github.com/enogrob/zoat-rails-ownership/blob/main/lib/specialist_selector.rb" target="_blank" rel="noopener noreferrer">Ruby selector</a> returns role names, source paths and reasons. Missing or non-boolean flags stop selection for clarification.</p>
 
 <h2 id="a-rails-api-case-study">A Rails API case study</h2>
 
@@ -145,10 +168,10 @@
   </tbody>
 </table>
 
-<p>The architect proposes the contract and authorization rules. The database specialist proposes foreign keys, constraints and indexes based on the access patterns. The reviewer checks edge cases and asks for evidence of the behavior.</p>
+<p>The Software Architect selects the Backend Architect for the contract, the Database Optimizer for constraints and access patterns, and the Code Reviewer for correctness and security. The Product Manager is available if the specification needs clarification.</p>
 
 <figure class="mermaid-static">
-  <img src="/assets/generated/mermaid/25d3ca8ba061d99e8596.svg" alt="Mermaid diagram" loading="lazy" decoding="async">
+  <img src="/assets/generated/mermaid/6f65cf894892d564e14d.svg" alt="Mermaid diagram" loading="lazy" decoding="async">
 </figure>
 
 <p>The diagram describes a proposed collaboration. Blue marks architecture, mint marks data, and lavender marks review. Amber highlights the shared intention and the evidence decision.</p>
@@ -160,39 +183,37 @@
 
 <h2 id="express-the-collaboration-in-zoat">Express the collaboration in ZOAT</h2>
 
-<p>The following is candidate notation for an LLM to interpret. The role names refer to the linked source definitions. The block structure and role-specific operations are illustrative and require host support for actual tool use.</p>
+<p>The <a href="https://github.com/enogrob/zoat-rails-ownership/blob/main/architecture-selection.zoat" target="_blank" rel="noopener noreferrer">selection expression</a> makes the architect’s proposed selection criteria visible. The <code class="language-plaintext highlighter-rouge">select</code> block is experimental ZOAT vocabulary. It requires a host to interpret or implement the policy.</p>
 
 <div class="language-ruby highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">intention</span> <span class="s2">"Design a Rails API for projects and tasks"</span>
 
 <span class="n">source</span> <span class="ss">:agency</span><span class="p">,</span>
-  <span class="ss">uri: </span><span class="s2">"https://github.com/msitarzewski/agency-agents/tree/main"</span>
+  <span class="ss">uri: </span><span class="s2">"https://github.com/msitarzewski/agency-agents"</span>
 
-<span class="n">apply_skill</span> <span class="ss">:"Backend Architect"</span><span class="p">,</span> <span class="ss">from: :agency</span><span class="p">,</span>
-  <span class="ss">path: </span><span class="s2">"engineering/engineering-backend-architect.md"</span>
-
-<span class="n">apply_skill</span> <span class="ss">:"Database Optimizer"</span><span class="p">,</span> <span class="ss">from: :agency</span><span class="p">,</span>
-  <span class="ss">path: </span><span class="s2">"engineering/engineering-database-optimizer.md"</span>
-
-<span class="n">apply_skill</span> <span class="ss">:"Code Reviewer"</span><span class="p">,</span> <span class="ss">from: :agency</span><span class="p">,</span>
-  <span class="ss">path: </span><span class="s2">"engineering/engineering-code-reviewer.md"</span>
+<span class="n">apply_skill</span> <span class="ss">:"Software Architect"</span><span class="p">,</span> <span class="ss">from: :agency</span><span class="p">,</span>
+  <span class="ss">path: </span><span class="s2">"engineering/engineering-software-architect.md"</span>
 
 <span class="n">inquire</span> <span class="ss">:requirements</span>
+<span class="n">understand</span> <span class="ss">:system_architecture</span>
 
-<span class="n">guardrails</span> <span class="k">do</span>
-  <span class="nb">require</span> <span class="ss">:project_ownership_checks</span>
-  <span class="n">require_evidence</span> <span class="ss">:actual_test_results</span>
-  <span class="n">disclose</span> <span class="ss">:unverified_assumptions</span>
-  <span class="n">prohibit</span> <span class="ss">:fabricated_results</span>
+<span class="c1"># Candidate selection notation. The Ruby example implements a fixed</span>
+<span class="c1"># policy over explicit requirement flags, not a ZOAT interpreter.</span>
+<span class="nb">select</span> <span class="ss">:specialists</span> <span class="k">do</span>
+  <span class="kp">include</span> <span class="ss">:"Backend Architect"</span><span class="p">,</span> <span class="ss">when: :api_design</span>
+  <span class="kp">include</span> <span class="ss">:"Database Optimizer"</span><span class="p">,</span> <span class="ss">when: :database_design</span>
+  <span class="kp">include</span> <span class="ss">:"Code Reviewer"</span><span class="p">,</span> <span class="ss">when: :code_review</span>
+  <span class="kp">include</span> <span class="ss">:"Product Manager"</span><span class="p">,</span> <span class="ss">when: :requirements_unclear</span>
 <span class="k">end</span>
 
-<span class="n">understand</span> <span class="ss">:architecture</span>
 <span class="n">assess</span> <span class="ss">:understanding</span><span class="p">,</span> <span class="ss">for: :sufficiency</span>
-<span class="n">explain</span> <span class="ss">:understanding</span><span class="p">,</span>
-  <span class="ss">as: :mermaid</span><span class="p">,</span>
-  <span class="ss">visual_profile: :conversational</span>
 </code></pre></div></div>
 
-<p>Here, apply_skill requests the use of a role definition. It does not install software or prove that a tool read the file. Inquire identifies missing requirements. Assess evaluates whether the available understanding supports the next step. The host determines what tools are available and authorized.</p>
+<p>The <a href="https://github.com/enogrob/zoat-rails-ownership/blob/main/ownership.zoat" target="_blank" rel="noopener noreferrer">ownership expression</a> separately records the ownership and evidence guardrails. The Ruby selector implements the example’s fixed policy over explicit flags. It does not parse the specification or execute ZOAT. The host must read the selected role definitions and authorize any model or tool calls.</p>
+
+<aside class="semantic-block" style="--semantic-tone:#FFF1BF;--semantic-line:#C8A84E" data-semantic-role="warning" aria-label="Warning">
+  <strong>⚠️ Selection boundary</strong>
+  <p>The selector returns a plan. Independent agent execution requires a host and execution evidence.</p>
+</aside>
 
 <h2 id="from-intention-to-tested-rails">From intention to tested Rails</h2>
 
@@ -224,7 +245,7 @@
   <p>The <a href="https://github.com/enogrob/zoat-rails-ownership/actions/runs/51314342284" target="_blank" rel="noopener noreferrer">GitHub Actions run</a> for commit <a href="https://github.com/enogrob/zoat-rails-ownership/commit/551c3b84048d625fc9815d7c2de0a7f52685dae9" target="_blank" rel="noopener noreferrer">551c3b8</a> reported 9 runs, 19 assertions, 0 failures, 0 errors and 0 skips. The job used Ruby 3.3.14 and Rails 8.0.5.2 with SQLite.</p>
 </aside>
 
-<p>The suite covers owner access, cross-user denial, unchanged data after a denied update, invalid status, missing credentials and pagination. Query performance was not benchmarked. The run provides evidence for these tests on this revision.</p>
+<p>The <a href="https://github.com/enogrob/zoat-rails-ownership/actions/runs/51315800436" target="_blank" rel="noopener noreferrer">selection and Rails CI run</a> for commit <a href="https://github.com/enogrob/zoat-rails-ownership/commit/a2438f99792dff87adb01e7be7841b273f271fb1" target="_blank" rel="noopener noreferrer">a2438f9</a> also passed 4 selector tests with 10 assertions. The Rails suite covers owner access, cross-user denial, unchanged data after a denied update, invalid status, missing credentials and pagination. Query performance was not benchmarked. The run provides evidence for these tests on this revision.</p>
 
 <h2 id="follow-the-evidence">Follow the evidence</h2>
 
@@ -256,7 +277,7 @@
 
 <h3 id="example--three-separate-model-calls-in-ruby">Example — three separate model calls in Ruby</h3>
 
-<p>The official <a href="https://developers.openai.com/api/reference/ruby" target="_blank" rel="noopener noreferrer">OpenAI Ruby SDK</a> provides a client for the Responses API. This example uses ordinary Ruby to coordinate three specialist calls. Each call receives the brief and the outputs of earlier roles. The short role instructions below summarize the Agency Agents specialties.</p>
+<p>The official <a href="https://developers.openai.com/api/reference/ruby" target="_blank" rel="noopener noreferrer">OpenAI Ruby SDK</a> provides a client for the Responses API. This separate example uses ordinary Ruby to coordinate three fixed specialist calls. It does not invoke the selector. Each call receives the brief and the outputs of earlier roles. The short role instructions below summarize the Agency Agents specialties.</p>
 
 <p>Add <code class="language-plaintext highlighter-rouge">gem "openai"</code> to your Gemfile and install with Bundler. Set OPENAI_API_KEY securely and set OPENAI_MODEL to a model available to your account that supports the Responses API. Save the example as collaboration.rb. Running it makes API calls and may incur costs.</p>
 
