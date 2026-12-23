@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="4.3.4">Jekyll</generator><link href="https://enogrob.github.io/feed.xml" rel="self" type="application/atom+xml" /><link href="https://enogrob.github.io/" rel="alternate" type="text/html" /><updated>2026-12-23T11:34:07+00:00</updated><id>https://enogrob.github.io/feed.xml</id><title type="html">enogrob - Roberto Nogueira’s blog</title><subtitle>Software/Telecommunications Engineer</subtitle><entry xml:lang="en"><title type="html">ZOAT in Practice — Building a Rails API with AI Agents</title><link href="https://enogrob.github.io/artificial-intelligence/software-engineering/ruby/ai-native/2026/12/23/zoat-rails-specialized-agents.html" rel="alternate" type="text/html" title="ZOAT in Practice — Building a Rails API with AI Agents" /><published>2026-12-23T00:00:00+00:00</published><updated>2026-12-23T00:00:00+00:00</updated><id>https://enogrob.github.io/artificial-intelligence/software-engineering/ruby/ai-native/2026/12/23/zoat-rails-specialized-agents</id><content type="html" xml:base="https://enogrob.github.io/artificial-intelligence/software-engineering/ruby/ai-native/2026/12/23/zoat-rails-specialized-agents.html"><![CDATA[<link rel="stylesheet" href="/assets/css/rich-visual.css" />
+<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="4.3.4">Jekyll</generator><link href="https://enogrob.github.io/feed.xml" rel="self" type="application/atom+xml" /><link href="https://enogrob.github.io/" rel="alternate" type="text/html" /><updated>2026-12-23T11:40:34+00:00</updated><id>https://enogrob.github.io/feed.xml</id><title type="html">enogrob - Roberto Nogueira’s blog</title><subtitle>Software/Telecommunications Engineer</subtitle><entry xml:lang="en"><title type="html">ZOAT in Practice — Building a Rails API with AI Agents</title><link href="https://enogrob.github.io/artificial-intelligence/software-engineering/ruby/ai-native/2026/12/23/zoat-rails-specialized-agents.html" rel="alternate" type="text/html" title="ZOAT in Practice — Building a Rails API with AI Agents" /><published>2026-12-23T00:00:00+00:00</published><updated>2026-12-23T00:00:00+00:00</updated><id>https://enogrob.github.io/artificial-intelligence/software-engineering/ruby/ai-native/2026/12/23/zoat-rails-specialized-agents</id><content type="html" xml:base="https://enogrob.github.io/artificial-intelligence/software-engineering/ruby/ai-native/2026/12/23/zoat-rails-specialized-agents.html"><![CDATA[<link rel="stylesheet" href="/assets/css/rich-visual.css" />
 
 <link rel="stylesheet" href="/assets/css/semantic-blocks.css" />
 
@@ -2552,6 +2552,7 @@ Mermaid Renderer
   <li><a href="#the-tracks-in-the-dust">The tracks in the dust</a></li>
   <li><a href="#the-three-cycles">The three cycles</a></li>
   <li><a href="#the-way-back">The way back</a></li>
+  <li><a href="#the-symbolic-inquiry-in-zoat">The symbolic inquiry in ZOAT</a></li>
   <li><a href="#references">References</a></li>
 </ol>
 
@@ -2660,6 +2661,51 @@ Mermaid Renderer
 <p>The traveler, the child and their passage through time are fictional. The correspondences between the Sphinx and Anubis, the pyramids and the three cycles, and the stars and the Tarot Fool belong to the symbolic reading developed in the earlier essays. They do not establish the original purpose of the monuments or an Anubis-headed Sphinx.</p>
 
 <p>The shifting point in the northern sky evokes axial precession, a cycle of roughly 26,000 years. The daily and annual scenes offer shorter scales of observation.</p>
+
+<h2 id="the-symbolic-inquiry-in-zoat">The symbolic inquiry in ZOAT</h2>
+
+<p>The journey above offers a way to explore how an intention can guide inquiry and creative writing. The following candidate ZOAT expression makes the questions and boundaries visible before a narrative is drafted.</p>
+
+<div class="language-ruby highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">intention</span> <span class="s2">"Explore the Sphinx as a symbolic journey of human renewal"</span>
+
+<span class="n">source</span> <span class="ss">:sphinx_essay</span><span class="p">,</span>
+  <span class="ss">uri: </span><span class="s2">"https://enogrob.github.io/knowledge-management/symbolism/visual-learning/2026/09/14/the-secret-of-the-sphinx.html"</span>
+
+<span class="n">guardrails</span> <span class="k">do</span>
+  <span class="n">distinguish</span> <span class="ss">:astronomical_facts</span><span class="p">,</span> <span class="ss">:historical_evidence</span><span class="p">,</span>
+              <span class="ss">:symbolic_hypotheses</span><span class="p">,</span> <span class="ss">:fiction</span>
+  <span class="n">prohibit</span> <span class="ss">:fabricated_evidence</span>
+<span class="k">end</span>
+
+<span class="n">read</span> <span class="ss">:sphinx_essay</span>
+
+<span class="n">understand</span> <span class="ss">:three_cycles</span> <span class="k">do</span>
+  <span class="n">relate</span> <span class="ss">:menkaure</span><span class="p">,</span> <span class="ss">to: :daily_cycle</span>
+  <span class="n">relate</span> <span class="ss">:khafre</span><span class="p">,</span> <span class="ss">to: :annual_cycle</span>
+  <span class="n">relate</span> <span class="ss">:khufu</span><span class="p">,</span> <span class="ss">to: :great_year</span>
+<span class="k">end</span>
+
+<span class="n">inquire</span> <span class="ss">:monumental_legacy</span> <span class="k">do</span>
+  <span class="n">ask</span> <span class="s2">"Why might people build monuments that endure across ages?"</span>
+  <span class="n">ask</span> <span class="s2">"What knowledge could survive with them?"</span>
+<span class="k">end</span>
+
+<span class="n">understand</span> <span class="ss">:reciprocity</span> <span class="k">do</span>
+  <span class="n">examine</span> <span class="ss">:as_above_so_below</span>
+  <span class="n">explore</span> <span class="ss">:as_below_so_above</span>
+<span class="k">end</span>
+
+<span class="n">assess</span> <span class="ss">:understanding</span><span class="p">,</span> <span class="ss">for: :evidence_and_coherence</span>
+<span class="n">explain</span> <span class="ss">:understanding</span><span class="p">,</span> <span class="ss">as: :hero_journey</span>
+</code></pre></div></div>
+
+<p>Here the proposed narrative follows the traveler from observation to interpretation, then back to action. The child planting a seed gives the reverse movement a concrete form. The associations between monuments and cycles remain symbolic, and the historical purpose of the monuments remains an open question.</p>
+
+<h3 id="how-to-evaluate-the-example">How to evaluate the example</h3>
+
+<p>A useful experiment would compare a plain-language request with the ZOAT expression using the same source material, model and settings in separate sessions. Review both narratives for historical accuracy, clear labeling of hypotheses, coherence of the return and traceability to the sources. Record any unsupported claims and repeat the comparison before drawing conclusions.</p>
+
+<p><strong>Status:</strong> This is an illustrative, experimental expression. Terms such as <code class="language-plaintext highlighter-rouge">hero_journey</code> are candidate vocabulary interpreted by a language model. The expression alone does not retrieve sources or execute a workflow. No comparative experiment or ZOAT runtime execution is reported here, so the article does not establish a performance advantage.</p>
 
 <h2 id="references">References</h2>
 
