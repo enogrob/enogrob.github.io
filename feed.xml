@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="4.3.4">Jekyll</generator><link href="https://enogrob.github.io/feed.xml" rel="self" type="application/atom+xml" /><link href="https://enogrob.github.io/" rel="alternate" type="text/html" /><updated>2026-12-23T15:31:03+00:00</updated><id>https://enogrob.github.io/feed.xml</id><title type="html">enogrob - Roberto Nogueira’s blog</title><subtitle>Software/Telecommunications Engineer</subtitle><entry xml:lang="en"><title type="html">ZOAT in Practice — Building a Rails API with AI Agents</title><link href="https://enogrob.github.io/artificial-intelligence/software-engineering/ruby/ai-native/2026/12/23/zoat-rails-specialized-agents.html" rel="alternate" type="text/html" title="ZOAT in Practice — Building a Rails API with AI Agents" /><published>2026-12-23T00:00:00+00:00</published><updated>2026-12-23T00:00:00+00:00</updated><id>https://enogrob.github.io/artificial-intelligence/software-engineering/ruby/ai-native/2026/12/23/zoat-rails-specialized-agents</id><content type="html" xml:base="https://enogrob.github.io/artificial-intelligence/software-engineering/ruby/ai-native/2026/12/23/zoat-rails-specialized-agents.html"><![CDATA[<link rel="stylesheet" href="/assets/css/rich-visual.css" />
+<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="4.3.4">Jekyll</generator><link href="https://enogrob.github.io/feed.xml" rel="self" type="application/atom+xml" /><link href="https://enogrob.github.io/" rel="alternate" type="text/html" /><updated>2026-12-23T15:55:58+00:00</updated><id>https://enogrob.github.io/feed.xml</id><title type="html">enogrob - Roberto Nogueira’s blog</title><subtitle>Software/Telecommunications Engineer</subtitle><entry xml:lang="en"><title type="html">ZOAT in Practice — Building a Rails API with AI Agents</title><link href="https://enogrob.github.io/artificial-intelligence/software-engineering/ruby/ai-native/2026/12/23/zoat-rails-specialized-agents.html" rel="alternate" type="text/html" title="ZOAT in Practice — Building a Rails API with AI Agents" /><published>2026-12-23T00:00:00+00:00</published><updated>2026-12-23T00:00:00+00:00</updated><id>https://enogrob.github.io/artificial-intelligence/software-engineering/ruby/ai-native/2026/12/23/zoat-rails-specialized-agents</id><content type="html" xml:base="https://enogrob.github.io/artificial-intelligence/software-engineering/ruby/ai-native/2026/12/23/zoat-rails-specialized-agents.html"><![CDATA[<link rel="stylesheet" href="/assets/css/rich-visual.css" />
 
 <link rel="stylesheet" href="/assets/css/semantic-blocks.css" />
 
@@ -2897,8 +2897,28 @@ Mermaid Renderer
 
 <h3 id="the-great-year-and-the-transmission-of-knowledge">The Great Year and the transmission of knowledge</h3>
 
+<div class="rv" aria-label="Books on long cycles">
+  <div class="rv-grid">
+    <figure class="rv-card">
+      <a href="https://www.simonandschuster.com/books/The-Book-of-Macrobiotics/Michio-Kushi/9780757003424"><img src="/assets/images/posts/the-secret-of-the-sphinx-the-way-back/book-macrobiotics.jpg" alt="Cover of The Book of Macrobiotics by Michio Kushi with Alex Jack" loading="lazy" width="316" height="500" style="width: min(100%, 158px); height:auto; display:block; margin:0 auto 1rem;" /></a>
+      <figcaption>
+        <strong>The Book of Macrobiotics</strong>
+        <p>Michio Kushi with Alex Jack. The Spiral of History places civilizational change within Kushi’s account of cosmic cycles.</p>
+        <a href="https://www.simonandschuster.com/books/The-Book-of-Macrobiotics/Michio-Kushi/9780757003424">Publisher and edition details</a> · ISBN 9780757003424
+      </figcaption>
+    </figure>
+    <figure class="rv-card">
+      <a href="https://loststar.com/the-book/"><img src="/assets/images/posts/the-secret-of-the-sphinx-the-way-back/book-lost-star.jpg" alt="Cover of Lost Star of Myth and Time by Walter Cruttenden" loading="lazy" width="304" height="500" style="width: min(100%, 158px); height:auto; display:block; margin:0 auto 1rem;" /></a>
+      <figcaption>
+        <strong>Lost Star of Myth and Time</strong>
+        <p>Walter Cruttenden. Explores the Great Year and proposes a stellar explanation for cycles of civilization.</p>
+        <a href="https://loststar.com/the-book/">About the book</a> · <a href="https://openlibrary.org/books/OL8588897M/Lost_Star_of_Myth_And_Time">Open Library edition</a>
+      </figcaption>
+    </figure>
+  </div>
+  <p><small>Cover images: <a href="https://covers.openlibrary.org/b/isbn/9780757003424-L.jpg">Kushi</a> and <a href="https://covers.openlibrary.org/b/id/742544-L.jpg">Cruttenden</a>, via Open Library.</small></p>
+</div>
 <ul>
-  <li>Walter Cruttenden, <em>Lost Star of Myth and Time</em>. The Great Year and the rise and fall of civilizations.</li>
   <li><a href="https://www.youtube.com/watch?v=y4dhdhukQM4&amp;t=216s">Michio Kushi’s Lost Civilization Before the Pyramids (1983)</a>. Video reference, starting at 03:36.</li>
   <li><a href="https://www.youtube.com/watch?v=wjCRS1sXb_o&amp;t=192s">A Civilização Perdida que a História Esqueceu</a>. Video reference, starting at 03:12.</li>
 </ul>]]></content><author><name></name></author><category term="knowledge-management" /><category term="symbolism" /><category term="visual-learning" /><category term="sphinx" /><category term="giza" /><category term="michio-kushi" /><category term="great-year" /><category term="deep-time" /><category term="knowledge-transmission" /><summary type="html"><![CDATA[Jackal tracks lead a lost traveler to the Sphinx. Guided by Sirius and the three cycles, he finds a way back toward the creation of a new world.]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="https://enogrob.github.io/assets/images/posts/the-secret-of-the-sphinx-the-way-back/cover-spectrum.webp" /><media:content medium="image" url="https://enogrob.github.io/assets/images/posts/the-secret-of-the-sphinx-the-way-back/cover-spectrum.webp" xmlns:media="http://search.yahoo.com/mrss/" /></entry><entry><title type="html">What Happens When AI Replaces Experience?</title><link href="https://enogrob.github.io/artificial-intelligence/software-engineering/philosophy/2026/12/12/what-happens-when-ai-replaces-experience.html" rel="alternate" type="text/html" title="What Happens When AI Replaces Experience?" /><published>2026-12-12T00:00:00+00:00</published><updated>2026-12-12T00:00:00+00:00</updated><id>https://enogrob.github.io/artificial-intelligence/software-engineering/philosophy/2026/12/12/what-happens-when-ai-replaces-experience</id><content type="html" xml:base="https://enogrob.github.io/artificial-intelligence/software-engineering/philosophy/2026/12/12/what-happens-when-ai-replaces-experience.html"><![CDATA[<figure class="post-figure" style="margin:1rem 0">
