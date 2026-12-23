@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="4.3.4">Jekyll</generator><link href="https://enogrob.github.io/feed.xml" rel="self" type="application/atom+xml" /><link href="https://enogrob.github.io/" rel="alternate" type="text/html" /><updated>2026-12-23T13:09:18+00:00</updated><id>https://enogrob.github.io/feed.xml</id><title type="html">enogrob - Roberto Nogueira’s blog</title><subtitle>Software/Telecommunications Engineer</subtitle><entry xml:lang="en"><title type="html">ZOAT in Practice — Building a Rails API with AI Agents</title><link href="https://enogrob.github.io/artificial-intelligence/software-engineering/ruby/ai-native/2026/12/23/zoat-rails-specialized-agents.html" rel="alternate" type="text/html" title="ZOAT in Practice — Building a Rails API with AI Agents" /><published>2026-12-23T00:00:00+00:00</published><updated>2026-12-23T00:00:00+00:00</updated><id>https://enogrob.github.io/artificial-intelligence/software-engineering/ruby/ai-native/2026/12/23/zoat-rails-specialized-agents</id><content type="html" xml:base="https://enogrob.github.io/artificial-intelligence/software-engineering/ruby/ai-native/2026/12/23/zoat-rails-specialized-agents.html"><![CDATA[<link rel="stylesheet" href="/assets/css/rich-visual.css" />
+<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="4.3.4">Jekyll</generator><link href="https://enogrob.github.io/feed.xml" rel="self" type="application/atom+xml" /><link href="https://enogrob.github.io/" rel="alternate" type="text/html" /><updated>2026-12-23T13:34:00+00:00</updated><id>https://enogrob.github.io/feed.xml</id><title type="html">enogrob - Roberto Nogueira’s blog</title><subtitle>Software/Telecommunications Engineer</subtitle><entry xml:lang="en"><title type="html">ZOAT in Practice — Building a Rails API with AI Agents</title><link href="https://enogrob.github.io/artificial-intelligence/software-engineering/ruby/ai-native/2026/12/23/zoat-rails-specialized-agents.html" rel="alternate" type="text/html" title="ZOAT in Practice — Building a Rails API with AI Agents" /><published>2026-12-23T00:00:00+00:00</published><updated>2026-12-23T00:00:00+00:00</updated><id>https://enogrob.github.io/artificial-intelligence/software-engineering/ruby/ai-native/2026/12/23/zoat-rails-specialized-agents</id><content type="html" xml:base="https://enogrob.github.io/artificial-intelligence/software-engineering/ruby/ai-native/2026/12/23/zoat-rails-specialized-agents.html"><![CDATA[<link rel="stylesheet" href="/assets/css/rich-visual.css" />
 
 <link rel="stylesheet" href="/assets/css/semantic-blocks.css" />
 
@@ -110,35 +110,77 @@
 
 <h2 id="express-the-collaboration-in-zoat">Express the collaboration in ZOAT</h2>
 
-<p>The <a href="https://github.com/enogrob/zoat-rails-ownership/blob/main/architecture-selection.zoat">selection expression</a> makes the architect’s proposed selection criteria visible. The <code class="language-plaintext highlighter-rouge">select</code> block is experimental ZOAT vocabulary. It requires a host to interpret or implement the policy.</p>
+<p>The <a href="https://github.com/ezoatworks/zoat/blob/main/docs/zoat-agent-specialties.md">ZOAT agent specialty proposal</a> connects the intention to required specialties and candidate roles. The Software Architect can use the specification to justify selection, then request role-local guidance for each selected specialist.</p>
+
+<figure class="post-figure" style="margin:1.5rem 0;">
+  <a href="/assets/images/posts/zoat-rails-specialized-agents/selection-by-specialty.webp">
+    <img src="/assets/images/posts/zoat-rails-specialized-agents/selection-by-specialty.webp" alt="Intention connects to specialty matching, which selects Backend Architect, Database Optimizer and Code Reviewer with role-specific guidance. Product Manager is conditional on unclear requirements." loading="lazy" decoding="async" style="width:100%;height:auto;display:block;" />
+  </a>
+  <figcaption>Selection by specialty. The Product Manager joins when requirements need clarification. The illustrated team is a proposal for this case.</figcaption>
+</figure>
+
+<p>The following candidate expression describes contextual discovery and selection. The host must read the source definitions and supply them to the model.</p>
 
 <div class="language-ruby highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">intention</span> <span class="s2">"Design a Rails API for projects and tasks"</span>
 
 <span class="n">source</span> <span class="ss">:agency</span><span class="p">,</span>
-  <span class="ss">uri: </span><span class="s2">"https://github.com/msitarzewski/agency-agents"</span>
+  <span class="ss">uri: </span><span class="s2">"https://github.com/msitarzewski/agency-agents"</span><span class="p">,</span>
+  <span class="ss">ref: </span><span class="s2">"main"</span>
 
-<span class="n">apply_skill</span> <span class="ss">:"Software Architect"</span><span class="p">,</span> <span class="ss">from: :agency</span><span class="p">,</span>
-  <span class="ss">path: </span><span class="s2">"engineering/engineering-software-architect.md"</span>
+<span class="n">agent</span> <span class="ss">:software_architect</span> <span class="k">do</span>
+  <span class="n">apply_skill</span> <span class="ss">:"Software Architect"</span><span class="p">,</span> <span class="ss">from: :agency</span><span class="p">,</span>
+    <span class="ss">path: </span><span class="s2">"engineering/engineering-software-architect.md"</span>
 
-<span class="n">inquire</span> <span class="ss">:requirements</span>
-<span class="n">understand</span> <span class="ss">:system_architecture</span>
+  <span class="n">inquire</span> <span class="ss">:specification</span><span class="p">,</span> <span class="ss">:requirements</span>
 
-<span class="c1"># Candidate selection notation. The Ruby example implements a fixed</span>
-<span class="c1"># policy over explicit requirement flags, not a ZOAT interpreter.</span>
-<span class="nb">select</span> <span class="ss">:specialists</span> <span class="k">do</span>
-  <span class="kp">include</span> <span class="ss">:"Backend Architect"</span><span class="p">,</span> <span class="ss">when: :api_design</span>
-  <span class="kp">include</span> <span class="ss">:"Database Optimizer"</span><span class="p">,</span> <span class="ss">when: :database_design</span>
-  <span class="kp">include</span> <span class="ss">:"Code Reviewer"</span><span class="p">,</span> <span class="ss">when: :code_review</span>
-  <span class="kp">include</span> <span class="ss">:"Product Manager"</span><span class="p">,</span> <span class="ss">when: :requirements_unclear</span>
+  <span class="n">agents</span> <span class="k">do</span>
+    <span class="n">discover</span> <span class="ss">:required_specialties</span><span class="p">,</span> <span class="ss">from: :intention</span>
+    <span class="n">discover</span> <span class="ss">:roles</span><span class="p">,</span> <span class="ss">from: :agency</span>
+    <span class="n">define</span> <span class="ss">:roles</span><span class="p">,</span> <span class="ss">as: :candidate_agents</span>
+    <span class="nb">select</span> <span class="ss">:candidate_agents</span><span class="p">,</span> <span class="ss">by: :required_specialties</span> <span class="k">do</span>
+      <span class="n">justify</span> <span class="ss">:selected_roles</span>
+      <span class="n">identify</span> <span class="ss">:missing_specialties</span>
+    <span class="k">end</span>
+    <span class="n">activate</span> <span class="ss">:selected_roles</span><span class="p">,</span> <span class="ss">when: :relevant</span>
+  <span class="k">end</span>
 <span class="k">end</span>
 
 <span class="n">assess</span> <span class="ss">:understanding</span><span class="p">,</span> <span class="ss">for: :sufficiency</span>
 </code></pre></div></div>
 
-<p>The <a href="https://github.com/enogrob/zoat-rails-ownership/blob/main/ownership.zoat">ownership expression</a> separately records the ownership and evidence guardrails. The Ruby selector implements the example’s fixed policy over explicit flags. It does not parse the specification or execute ZOAT. The host must read the selected role definitions and authorize any model or tool calls.</p>
+<p>For this case, the architect can request the Backend Architect and Code Reviewer, with the Database Optimizer when schema or query risks warrant separate review. The role definitions can be associated with each agent:</p>
 
-<aside class="semantic-block" style="--semantic-tone:#FFF1BF;--semantic-line:#C8A84E" data-semantic-role="warning" aria-label="Warning">
-  <strong>⚠️ Selection boundary</strong>
+<div class="language-ruby highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">agent</span> <span class="ss">:backend</span> <span class="k">do</span>
+  <span class="n">specialty</span> <span class="ss">:backend_architecture</span>
+  <span class="n">apply_skill</span> <span class="ss">:"Backend Architect"</span><span class="p">,</span> <span class="ss">from: :agency</span><span class="p">,</span>
+    <span class="ss">path: </span><span class="s2">"engineering/engineering-backend-architect.md"</span>
+  <span class="n">inquire</span> <span class="ss">:api_contract</span><span class="p">,</span> <span class="ss">:ownership_rules</span>
+<span class="k">end</span>
+
+<span class="n">agent</span> <span class="ss">:reviewer</span> <span class="k">do</span>
+  <span class="n">specialty</span> <span class="ss">:correctness</span><span class="p">,</span> <span class="ss">:security</span><span class="p">,</span> <span class="ss">:test_review</span>
+  <span class="n">apply_skill</span> <span class="ss">:"Code Reviewer"</span><span class="p">,</span> <span class="ss">from: :agency</span><span class="p">,</span>
+    <span class="ss">path: </span><span class="s2">"engineering/engineering-code-reviewer.md"</span>
+  <span class="n">inquire</span> <span class="ss">:authorization_risks</span><span class="p">,</span> <span class="ss">:test_coverage</span>
+<span class="k">end</span>
+
+<span class="n">dialogue</span> <span class="ss">:roundtable</span> <span class="k">do</span>
+  <span class="n">invite</span> <span class="ss">:backend</span><span class="p">,</span> <span class="ss">:reviewer</span>
+  <span class="n">compare</span> <span class="ss">:authorization_proposals</span>
+  <span class="n">identify</span> <span class="ss">:security_gaps</span><span class="p">,</span> <span class="ss">:unresolved_questions</span>
+<span class="k">end</span>
+</code></pre></div></div>
+
+<p>These blocks describe semantic requests. Agency Agents provides role definitions that a host can use as skill guidance. The host controls source access, permissions and independent calls. A single model may also consider the perspectives in conversation.</p>
+
+<h3 id="the-ruby-selector-in-this-case-study">The Ruby selector in this case study</h3>
+
+<p>The <a href="https://github.com/enogrob/zoat-rails-ownership/blob/main/architecture-selection.zoat">selection expression</a> records the case study’s selection criteria. The Ruby selector implements a fixed policy over explicit requirement flags supplied by the architect or caller. It does not discover requirements, parse the specification or execute ZOAT. Missing or non-boolean flags stop selection for clarification.</p>
+
+<p>The <a href="https://github.com/enogrob/zoat-rails-ownership/blob/main/ownership.zoat">ownership expression</a> separately records the ownership and evidence guardrails. The contextual selection example above is an experimental extension and is not implemented by that selector.</p>
+
+<aside class="semantic-block" style="--semantic-tone:#FFF1BF;--semantic-line:#C8A84E" data-semantic-role="warning" aria-label="Selection boundary">
+  <strong>Selection boundary</strong>
   <p>The selector returns a plan. Independent agent execution requires a host and execution evidence.</p>
 </aside>
 
