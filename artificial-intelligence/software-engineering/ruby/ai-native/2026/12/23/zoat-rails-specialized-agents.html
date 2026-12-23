@@ -68,6 +68,8 @@
 <article class="post">
   <link rel="stylesheet" href="/assets/css/rich-visual.css">
 
+<link rel="stylesheet" href="/assets/css/semantic-blocks.css">
+
 <script src="/assets/js/rich-visual.js" defer></script>
 
 <figure class="post-figure" style="margin:1.5rem 0;">
@@ -86,6 +88,11 @@
 
 <h2 id="one-intention-three-specialties">One intention, three specialties</h2>
 
+<aside class="semantic-block semantic-block--context" data-semantic-role="intent" aria-label="Intent">
+  <strong>🎯 Intent</strong>
+  <p>Design a Rails API whose architecture, data access and review criteria remain connected to the same requirements.</p>
+</aside>
+
 <p>Imagine a team designing a Rails API. The architect considers the API contract and security boundaries. The database specialist examines constraints and query patterns. The reviewer checks correctness, security, maintainability, and tests.</p>
 
 <p>The <a href="https://github.com/msitarzewski/agency-agents" target="_blank" rel="noopener noreferrer">Agency Agents</a> repository provides role definitions that can inform these perspectives. The source definitions are <a href="https://github.com/msitarzewski/agency-agents/blob/main/engineering/engineering-backend-architect.md" target="_blank" rel="noopener noreferrer">Backend Architect</a>, <a href="https://github.com/msitarzewski/agency-agents/blob/main/engineering/engineering-database-optimizer.md" target="_blank" rel="noopener noreferrer">Database Optimizer</a>, and <a href="https://github.com/msitarzewski/agency-agents/blob/main/engineering/engineering-code-reviewer.md" target="_blank" rel="noopener noreferrer">Code Reviewer</a>.</p>
@@ -93,9 +100,9 @@
 <section class="rv" aria-label="Engineering responsibilities">
   <h3 class="rv__heading">Engineering responsibilities</h3>
   <div class="rv-grid">
-    <article class="rv-card"><h4 class="rv-card__title">Backend Architect</h4>
-<p class="rv-card__body">Defines the API contract, ownership rules and reliability boundaries.</p></article><article class="rv-card"><h4 class="rv-card__title">Database Optimizer</h4>
-<p class="rv-card__body">Examines constraints, indexes and query plans against the access patterns.</p></article><article class="rv-card"><h4 class="rv-card__title">Code Reviewer</h4>
+    <article class="rv-card"><h4 class="rv-card__title">🏗️ Backend Architect</h4>
+<p class="rv-card__body">Defines the API contract, ownership rules and reliability boundaries.</p></article><article class="rv-card"><h4 class="rv-card__title">🗄️ Database Optimizer</h4>
+<p class="rv-card__body">Examines constraints, indexes and query plans against the access patterns.</p></article><article class="rv-card"><h4 class="rv-card__title">👁️ Code Reviewer</h4>
 <p class="rv-card__body">Checks correctness, security, maintainability and test coverage.</p></article>
   </div>
 </section>
@@ -139,10 +146,15 @@
 <p>The architect proposes the contract and authorization rules. The database specialist proposes foreign keys, constraints and indexes based on the access patterns. The reviewer checks edge cases and asks for evidence of the behavior.</p>
 
 <figure class="mermaid-static">
-  <img src="/assets/generated/mermaid/cf28169dfbdce0911121.svg" alt="Mermaid diagram" loading="lazy" decoding="async">
+  <img src="/assets/generated/mermaid/25d3ca8ba061d99e8596.svg" alt="Mermaid diagram" loading="lazy" decoding="async">
 </figure>
 
-<p>The diagram describes a proposed collaboration. Blue marks architecture, mint marks data, and lavender marks review. Amber highlights the shared intention and the evidence decision. The diagram does not establish that separate agents have run.</p>
+<p>The diagram describes a proposed collaboration. Blue marks architecture, mint marks data, and lavender marks review. Amber highlights the shared intention and the evidence decision.</p>
+
+<aside class="semantic-block" style="--semantic-tone:#FFF1BF;--semantic-line:#C8A84E" data-semantic-role="warning" aria-label="Warning">
+  <strong>⚠️ Warning</strong>
+  <p>The diagram proposes collaboration. Separate agent execution requires a host and actual execution evidence.</p>
+</aside>
 
 <h2 id="express-the-collaboration-in-zoat">Express the collaboration in ZOAT</h2>
 
@@ -192,21 +204,21 @@
 
 <p>Pagination, authentication and error handling still need implementation. The query is illustrative and has not been executed. Evaluate indexes against actual query plans and representative data before claiming a performance improvement.</p>
 
-<section class="rv rv-perspective" data-rv-perspective="" data-rv-label="Evidence to inspect">
-  <h3 class="rv__heading">Evidence to inspect</h3>
+<section class="rv rv-perspective" data-rv-perspective="" data-rv-label="🔬 Evidence to inspect">
+  <h3 class="rv__heading">🔬 Evidence to inspect</h3>
   
-    <section class="rv-perspective__panel" data-rv-panel="" data-rv-title="Ownership" id="rv-rails-evidence-1">
-      <h4>Ownership</h4>
+    <section class="rv-perspective__panel" data-rv-panel="" data-rv-title="🔬 Ownership" id="rv-rails-evidence-1">
+      <h4>🔬 Ownership</h4>
 <p>Request tests for authorized access and attempts to list another user's tasks.</p>
     </section>
   
-    <section class="rv-perspective__panel" data-rv-panel="" data-rv-title="Query count" id="rv-rails-evidence-2">
-      <h4>Query count</h4>
+    <section class="rv-perspective__panel" data-rv-panel="" data-rv-title="🔬 Query count" id="rv-rails-evidence-2">
+      <h4>🔬 Query count</h4>
 <p>Measure query counts across representative page sizes to detect N+1 behavior.</p>
     </section>
   
-    <section class="rv-perspective__panel" data-rv-panel="" data-rv-title="Index performance" id="rv-rails-evidence-3">
-      <h4>Index performance</h4>
+    <section class="rv-perspective__panel" data-rv-panel="" data-rv-title="🔬 Index performance" id="rv-rails-evidence-3">
+      <h4>🔬 Index performance</h4>
 <p>Compare query plans and timings on representative data before claiming an improvement.</p>
     </section>
   
@@ -218,7 +230,12 @@
 
 <p>Keep proposed decisions, observed tool results and unresolved questions separate. Review findings can send the team back to requirements or design. A sufficient design review can support implementation planning, while a claim that the API works requires actual execution evidence.</p>
 
-<p>The value of this experiment is an inspectable connection between intention, specialized responsibilities and evidence. The <a href="/artificial-intelligence/software-engineering/ruby/ai-native/2026/12/21/zoat-beyond-context-engineering.html">introductory ZOAT article</a> explores the broader language and AI asset representation.</p>
+<aside class="semantic-block semantic-block--insight" data-semantic-role="insight" aria-label="Key idea">
+  <strong>💡 Key idea</strong>
+  <p>The experiment connects intention, specialized responsibilities and evidence in an inspectable form.</p>
+</aside>
+
+<p>The <a href="/artificial-intelligence/software-engineering/ruby/ai-native/2026/12/21/zoat-beyond-context-engineering.html">introductory ZOAT article</a> explores the broader language and AI asset representation.</p>
 
 </article>
 
