@@ -727,6 +727,22 @@ Human intent
 <span class="k">end</span>
 </code></pre></div></div>
 
+<h2 id="from-ruby-dsls-to-zoat">From Ruby DSLs to ZOAT</h2>
+
+<p>This question led to <a href="https://enogrob.github.io/artificial-intelligence/software-engineering/ruby/ai-native/2026/12/21/zoat-beyond-context-engineering.html">ZOAT — The Language of Intent in the Age of AI</a>. The <a href="https://github.com/enogrob/project-zoat" target="_blank" rel="noopener noreferrer">Project ZOAT repository</a> explores Intent-Oriented Programming (IOP), using Ruby-shaped notation to express intention, inquiry, evolving understanding, assessment, and explanation directly to a large language model.</p>
+
+<p>ZOAT looks like a Ruby DSL, but its experimental semantics are interpreted by the LLM. No Ruby runtime, parser, or installed skill is required to try a basic expression in a conversation. The host still determines which tools, sources, permissions, and persistence are available.</p>
+
+<div class="language-ruby highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">intention</span> <span class="s2">"Understand Rails architecture"</span>
+
+<span class="n">inquire</span> <span class="ss">:components</span><span class="p">,</span> <span class="ss">:dependencies</span><span class="p">,</span> <span class="ss">:design_decisions</span>
+<span class="n">understand</span> <span class="ss">:architecture</span>
+<span class="n">assess</span> <span class="ss">:understanding</span><span class="p">,</span> <span class="ss">for: :sufficiency</span>
+<span class="n">explain</span> <span class="ss">:understanding</span><span class="p">,</span> <span class="ss">as: :mermaid</span>
+</code></pre></div></div>
+
+<p>For specialized orders of understanding, an optional skill such as HOLOFLUX can make the investigation and its sufficiency checks more explicit. It can be supplied when needed; basic ZOAT usage remains independent of it. The linked article explores the distinction and provides examples to try.</p>
+
 <h2 id="references">References</h2>
 
 <ul>
