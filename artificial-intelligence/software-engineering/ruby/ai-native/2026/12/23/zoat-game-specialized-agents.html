@@ -90,39 +90,140 @@
 
 <h2 id="expressing-the-collaboration">Expressing the collaboration</h2>
 
-<p>The experimental representation used this structure. It describes the requested work and the sources of expertise.</p>
+<div class="zoat-game-collaboration">
+<h3 id="game-intent-in-english">Intent — Create a playable 3D island game for the browser</h3>
+<p>The original expression describes the director and the Web Game Developer. The expanded example below gives each specialist a separate ZOAT file. The Node.js host loads the selected role definitions and ZOAT files, collects their contributions, and passes them to the developer.</p>
+<p>Click each heading to open the code here in the article. These Ruby-shaped expressions guide the model. The host implements the workflow and controls actual calls.</p>
+<details class="zoat-code">
+<summary>Original collaboration expression</summary>
+<pre class="highlight"><code class="language-ruby"># Experimental ZOAT representation. This file is not executed as Ruby.
+intention "Create a playable 3D island game for the browser"
 
-<div class="language-ruby highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">intention</span> <span class="s2">"Criar uma ilha 3D jogável no navegador"</span>
+source :agency,
+  uri: "https://github.com/msitarzewski/agency-agents",
+  ref: "main"
 
-<span class="n">source</span> <span class="ss">:agency</span><span class="p">,</span>
-  <span class="ss">uri: </span><span class="s2">"https://github.com/msitarzewski/agency-agents"</span><span class="p">,</span>
-  <span class="ss">ref: </span><span class="s2">"main"</span>
+source :game_studio,
+  uri: "https://github.com/openai/plugins",
+  ref: "main"
 
-<span class="n">source</span> <span class="ss">:game_studio</span><span class="p">,</span>
-  <span class="ss">uri: </span><span class="s2">"https://github.com/openai/plugins"</span><span class="p">,</span>
-  <span class="ss">ref: </span><span class="s2">"main"</span>
+agent :game_director do
+  inquire :game_requirements
 
-<span class="n">agent</span> <span class="ss">:game_director</span> <span class="k">do</span>
-  <span class="n">inquire</span> <span class="ss">:game_requirements</span>
+  agents do
+    discover :roles, from: :agency, path: "game-development"
 
-  <span class="n">agents</span> <span class="k">do</span>
-    <span class="n">discover</span> <span class="ss">:roles</span><span class="p">,</span> <span class="ss">from: :agency</span><span class="p">,</span> <span class="ss">path: </span><span class="s2">"game-development"</span>
-    <span class="nb">select</span> <span class="ss">:roles</span><span class="p">,</span> <span class="ss">by: :game_requirements</span> <span class="k">do</span>
-      <span class="n">justify</span> <span class="ss">:selected_roles</span>
-    <span class="k">end</span>
-    <span class="n">activate</span> <span class="ss">:selected_roles</span><span class="p">,</span> <span class="ss">when: :relevant</span>
-  <span class="k">end</span>
-<span class="k">end</span>
+    select :roles, by: :game_requirements do
+      justify :selected_roles
+    end
 
-<span class="n">agent</span> <span class="ss">:web_game_developer</span> <span class="k">do</span>
-  <span class="n">apply_skill</span> <span class="ss">:"three-webgl-game"</span><span class="p">,</span> <span class="ss">from: :game_studio</span><span class="p">,</span>
-    <span class="ss">path: </span><span class="s2">"plugins/game-studio/skills/three-webgl-game/SKILL.md"</span>
-<span class="k">end</span>
+    activate :selected_roles, when: :relevant
+  end
+end
 
-<span class="n">assess</span> <span class="ss">:understanding</span><span class="p">,</span> <span class="ss">for: :sufficiency</span>
-</code></pre></div></div>
+agent :web_game_developer do
+  apply_skill :"three-webgl-game",
+    from: :game_studio,
+    path: "plugins/game-studio/skills/three-webgl-game/SKILL.md"
+end
 
-<p>The Web Game Developer uses domain guidance for Three.js. The selection is based on the game requirements and available role definitions. The expression itself does not dispatch model calls or write files.</p>
+assess :understanding, for: :sufficiency</code></pre>
+<p><a href="https://github.com/enogrob/blog-source/blob/main/assets/examples/zoat-game-specialized-agents/game.zoat.rb">Source file</a></p>
+</details>
+<details class="zoat-code">
+<summary>Game Designer — rules and mechanics</summary>
+<pre class="highlight"><code class="language-ruby"># Experimental ZOAT representation. The host supplies the role definition.
+intention "Define the game rules and mechanics"
+
+source :agency,
+  uri: "https://github.com/msitarzewski/agency-agents",
+  ref: "main"
+
+agent :game_designer do
+  apply_skill :"game-designer", from: :agency,
+    path: "game-development/game-designer.md"
+
+  inquire :player_goals, :core_loop
+  define :game_rules, from: :game_requirements
+  explain :mechanics, as: :game_rules
+end</code></pre>
+<p><a href="https://github.com/enogrob/blog-source/blob/main/assets/examples/zoat-game-workflow/orchestration/workflow/specialists/game_designer.zoat.rb">Source file</a></p>
+</details>
+<details class="zoat-code">
+<summary>Level Designer — layout and navigation</summary>
+<pre class="highlight"><code class="language-ruby"># Experimental ZOAT representation. The host supplies the role definition.
+intention "Design the playable island level"
+
+source :agency,
+  uri: "https://github.com/msitarzewski/agency-agents",
+  ref: "main"
+
+agent :level_designer do
+  apply_skill :"level-designer", from: :agency,
+    path: "game-development/level-designer.md"
+
+  inquire :level_constraints, :navigation
+  define :level_plan, from: :game_requirements
+  explain :layout, as: :level_plan
+end</code></pre>
+<p><a href="https://github.com/enogrob/blog-source/blob/main/assets/examples/zoat-game-workflow/orchestration/workflow/specialists/level_designer.zoat.rb">Source file</a></p>
+</details>
+<details class="zoat-code">
+<summary>Technical Artist — materials and lighting</summary>
+<pre class="highlight"><code class="language-ruby"># Experimental ZOAT representation. The host supplies the role definition.
+intention "Define the visual direction for the browser game"
+
+source :agency,
+  uri: "https://github.com/msitarzewski/agency-agents",
+  ref: "main"
+
+agent :technical_artist do
+  apply_skill :"technical-artist", from: :agency,
+    path: "game-development/technical-artist.md"
+
+  inquire :visual_constraints, :browser_performance
+  define :visual_plan, from: :game_requirements
+  explain :materials_and_lighting, as: :visual_plan
+end</code></pre>
+<p><a href="https://github.com/enogrob/blog-source/blob/main/assets/examples/zoat-game-workflow/orchestration/workflow/specialists/technical_artist.zoat.rb">Source file</a></p>
+</details>
+<details class="zoat-code">
+<summary>Web Developer — generate JavaScript</summary>
+<pre class="highlight"><code class="language-ruby"># Experimental ZOAT representation. The host requests and saves the code.
+intention "Generate the browser game from specialist contributions"
+
+source :game_studio,
+  uri: "https://github.com/openai/plugins",
+  ref: "main"
+
+agent :web_game_developer do
+  apply_skill :"three-webgl-game", from: :game_studio,
+    path: "plugins/game-studio/skills/three-webgl-game/SKILL.md"
+
+  generate :game_code, from: :contributions
+  explain :implementation, as: :code_summary
+end</code></pre>
+<p><a href="https://github.com/enogrob/blog-source/blob/main/assets/examples/zoat-game-workflow/orchestration/workflow/specialists/web_developer.zoat.rb">Source file</a></p>
+</details>
+<details class="zoat-code">
+<summary>Generation — coordinate contributions</summary>
+<pre class="highlight"><code class="language-ruby"># Experimental ZOAT workflow. The Node.js host implements these stages.
+intention "Generate a browser game from the selected specialists' contributions"
+
+execute :selected_roles, with: :game_requirements, as: :contributions
+
+agent :web_game_developer do
+  inquire :contributions
+  generate :game_code, from: :contributions
+end
+
+save :game_code, to: "game.js"
+validate :game_code, using: [:syntax_check, :bundle]
+explain :execution, as: "explain.md"</code></pre>
+<p><a href="https://github.com/enogrob/blog-source/blob/main/assets/examples/zoat-game-workflow/orchestration/workflow/generation.zoat.rb">Source file</a></p>
+</details>
+<p><a href="https://github.com/enogrob/blog-source/blob/main/assets/examples/zoat-game-workflow/orchestration/workflow/runner.mjs">Read the Node.js runner</a>. The expanded workflow has offline tests. Live model generation remains unverified.</p>
+</div>
 
 <h2 id="specialists-at-work">Specialists at work</h2>
 
