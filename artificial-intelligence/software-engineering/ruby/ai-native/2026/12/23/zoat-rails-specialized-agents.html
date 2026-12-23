@@ -87,6 +87,7 @@
   <li><a href="#follow-the-evidence">Follow the evidence</a></li>
   <li><a href="#a-hosted-collaboration-example">A hosted collaboration example</a></li>
   <li><a href="#from-representation-to-execution">From representation to execution</a></li>
+  <li><a href="#from-zoat-to-a-generated-browser-game">From ZOAT to a generated browser game</a></li>
 </ol>
 
 <h2 id="one-intention-a-coordinating-architect">One intention, a coordinating architect</h2>
@@ -182,6 +183,8 @@
 </aside>
 
 <h2 id="express-the-collaboration-in-zoat">Express the collaboration in ZOAT</h2>
+
+<p>The separate browser-game example uses the intention <strong>Create a playable 3D island game for the browser</strong>. Its <a href="#from-zoat-to-a-generated-browser-game">expandable scripts</a> show how the specialists contribute to code generation.</p>
 
 <p>The <a href="https://github.com/ezoatworks/zoat/blob/main/docs/zoat-agent-specialties.md" target="_blank" rel="noopener noreferrer">ZOAT agent specialty proposal</a> connects the intention to required specialties and candidate roles. The Software Architect can use the specification to justify selection, then request role-local guidance for each selected specialist.</p>
 
@@ -413,6 +416,142 @@
 <p>An authorized coding environment can read the role files, edit a Rails repository, run tests and collect results. Independent agents require an orchestration mechanism with explicit permissions and shared outputs. A single assistant can also examine the same design from the three perspectives.</p>
 
 <p>Keep proposed decisions, observed tool results and unresolved questions separate. Review findings can send the team back to requirements or design. A sufficient design review can support implementation planning, while a claim that the API works requires actual execution evidence.</p>
+
+<h2 id="from-zoat-to-a-generated-browser-game">From ZOAT to a generated browser game</h2>
+
+<div class="zoat-workflow-example">
+<h3 id="browser-game-intent">Intent — Create a playable 3D island game for the browser</h3>
+<p>The director selects from three roles with individual ZOAT files. The Node.js host loads each selected file and its Agency Agents definition, requests a contribution, and passes the collected outputs to the Web Developer. The host saves <code>game.js</code> and checks syntax and bundling.</p>
+<p>Click a role to expand its complete ZOAT expression. The Ruby-shaped expressions guide the model. The host implements this fixed workflow.</p>
+<details class="zoat-code">
+<summary>Director — select specialists</summary>
+<pre class="highlight"><code class="language-ruby"># Experimental ZOAT representation. Interpreted as intent by an LLM.
+intention "Create a playable 3D island game for the browser"
+
+source :agency,
+  uri: "https://github.com/msitarzewski/agency-agents",
+  ref: "main"
+
+agent :game_director do
+  inquire :game_requirements
+
+  agents do
+    discover :roles, from: :agency, path: "game-development"
+    select :roles, by: :game_requirements do
+      justify :selected_roles
+    end
+    activate :selected_roles, when: :relevant
+  end
+end
+
+assess :understanding, for: :sufficiency</code></pre>
+<p><a href="https://github.com/enogrob/blog-source/blob/main/assets/examples/zoat-game-workflow/orchestration/workflow/director.zoat.rb">Source file</a></p>
+</details>
+<details class="zoat-code">
+<summary>Game Designer — rules and mechanics</summary>
+<pre class="highlight"><code class="language-ruby"># Experimental ZOAT representation. The host supplies the role definition.
+intention "Define the game rules and mechanics"
+
+source :agency,
+  uri: "https://github.com/msitarzewski/agency-agents",
+  ref: "main"
+
+agent :game_designer do
+  apply_skill :"game-designer", from: :agency,
+    path: "game-development/game-designer.md"
+
+  inquire :player_goals, :core_loop
+  define :game_rules, from: :game_requirements
+  explain :mechanics, as: :game_rules
+end</code></pre>
+<p><a href="https://github.com/enogrob/blog-source/blob/main/assets/examples/zoat-game-workflow/orchestration/workflow/specialists/game_designer.zoat.rb">Source file</a></p>
+</details>
+<details class="zoat-code">
+<summary>Level Designer — layout and navigation</summary>
+<pre class="highlight"><code class="language-ruby"># Experimental ZOAT representation. The host supplies the role definition.
+intention "Design the playable island level"
+
+source :agency,
+  uri: "https://github.com/msitarzewski/agency-agents",
+  ref: "main"
+
+agent :level_designer do
+  apply_skill :"level-designer", from: :agency,
+    path: "game-development/level-designer.md"
+
+  inquire :level_constraints, :navigation
+  define :level_plan, from: :game_requirements
+  explain :layout, as: :level_plan
+end</code></pre>
+<p><a href="https://github.com/enogrob/blog-source/blob/main/assets/examples/zoat-game-workflow/orchestration/workflow/specialists/level_designer.zoat.rb">Source file</a></p>
+</details>
+<details class="zoat-code">
+<summary>Technical Artist — materials and lighting</summary>
+<pre class="highlight"><code class="language-ruby"># Experimental ZOAT representation. The host supplies the role definition.
+intention "Define the visual direction for the browser game"
+
+source :agency,
+  uri: "https://github.com/msitarzewski/agency-agents",
+  ref: "main"
+
+agent :technical_artist do
+  apply_skill :"technical-artist", from: :agency,
+    path: "game-development/technical-artist.md"
+
+  inquire :visual_constraints, :browser_performance
+  define :visual_plan, from: :game_requirements
+  explain :materials_and_lighting, as: :visual_plan
+end</code></pre>
+<p><a href="https://github.com/enogrob/blog-source/blob/main/assets/examples/zoat-game-workflow/orchestration/workflow/specialists/technical_artist.zoat.rb">Source file</a></p>
+</details>
+<details class="zoat-code">
+<summary>Web Developer — generate JavaScript</summary>
+<pre class="highlight"><code class="language-ruby"># Experimental ZOAT representation. The host requests and saves the code.
+intention "Generate the browser game from specialist contributions"
+
+source :game_studio,
+  uri: "https://github.com/openai/plugins",
+  ref: "main"
+
+agent :web_game_developer do
+  apply_skill :"three-webgl-game", from: :game_studio,
+    path: "plugins/game-studio/skills/three-webgl-game/SKILL.md"
+
+  generate :game_code, from: :contributions
+  explain :implementation, as: :code_summary
+end</code></pre>
+<p><a href="https://github.com/enogrob/blog-source/blob/main/assets/examples/zoat-game-workflow/orchestration/workflow/specialists/web_developer.zoat.rb">Source file</a></p>
+</details>
+<details class="zoat-code">
+<summary>Generation — coordinate the outputs</summary>
+<pre class="highlight"><code class="language-ruby"># Experimental ZOAT workflow. The Node.js host implements these stages.
+intention "Generate a browser game from the selected specialists' contributions"
+
+execute :selected_roles, with: :game_requirements, as: :contributions
+
+agent :web_game_developer do
+  inquire :contributions
+  generate :game_code, from: :contributions
+end
+
+save :game_code, to: "game.js"
+validate :game_code, using: [:syntax_check, :bundle]
+explain :execution, as: "explain.md"</code></pre>
+<p><a href="https://github.com/enogrob/blog-source/blob/main/assets/examples/zoat-game-workflow/orchestration/workflow/generation.zoat.rb">Source file</a></p>
+</details>
+<details class="zoat-code">
+<summary>Node.js host — load roles and collect outputs</summary>
+<p>The runner maps each Agency Agents role to its ZOAT file and sends that file with the role definition to the model. It records each contribution and sends them together with the Web Developer expression to the developer request. Only the three mapped specialist roles are selectable in this example.</p>
+<p><a href="https://github.com/enogrob/blog-source/blob/main/assets/examples/zoat-game-workflow/orchestration/workflow/runner.mjs">Read the Node.js runner</a></p>
+</details>
+<h3 id="reproduce-the-local-checks">Reproduce the local checks</h3>
+<p>Download the <a href="https://github.com/enogrob/blog-source/tree/main/assets/examples/zoat-game-workflow">example project</a>. From its root, with Node.js 24:</p>
+<pre class="highlight"><code class="language-sh">npm ci
+node orchestration/run-workflow.mjs --mock
+node --test orchestration/workflow/tests/*.test.mjs</code></pre>
+<p>Eight offline tests passed, including checks that all three specialist scripts are loaded and that a missing script causes a failure. Mock mode uses fixed responses and an existing game fixture. It does not call a model.</p>
+<p>For a live run, set <code>OPENAI_API_KEY</code> and <code>OPENAI_MODEL</code> in the environment and run <code>node orchestration/run-workflow.mjs --execute</code>. This sends the intention and relevant source material to the configured API and may incur charges. Live generation and browser playtesting remain unverified. The runner writes a proposal under <code>orchestration/runs/</code> without replacing the published game.</p>
+</div>
 
 <aside class="semantic-block semantic-block--insight" data-semantic-role="insight" aria-label="Key idea">
   <strong>💡 Key idea</strong>
