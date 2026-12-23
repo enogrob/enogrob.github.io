@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="4.3.4">Jekyll</generator><link href="https://enogrob.github.io/feed.xml" rel="self" type="application/atom+xml" /><link href="https://enogrob.github.io/" rel="alternate" type="text/html" /><updated>2026-12-23T13:41:30+00:00</updated><id>https://enogrob.github.io/feed.xml</id><title type="html">enogrob - Roberto Nogueira’s blog</title><subtitle>Software/Telecommunications Engineer</subtitle><entry xml:lang="en"><title type="html">ZOAT in Practice — Building a Rails API with AI Agents</title><link href="https://enogrob.github.io/artificial-intelligence/software-engineering/ruby/ai-native/2026/12/23/zoat-rails-specialized-agents.html" rel="alternate" type="text/html" title="ZOAT in Practice — Building a Rails API with AI Agents" /><published>2026-12-23T00:00:00+00:00</published><updated>2026-12-23T00:00:00+00:00</updated><id>https://enogrob.github.io/artificial-intelligence/software-engineering/ruby/ai-native/2026/12/23/zoat-rails-specialized-agents</id><content type="html" xml:base="https://enogrob.github.io/artificial-intelligence/software-engineering/ruby/ai-native/2026/12/23/zoat-rails-specialized-agents.html"><![CDATA[<link rel="stylesheet" href="/assets/css/rich-visual.css" />
+<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="4.3.4">Jekyll</generator><link href="https://enogrob.github.io/feed.xml" rel="self" type="application/atom+xml" /><link href="https://enogrob.github.io/" rel="alternate" type="text/html" /><updated>2026-12-23T14:14:20+00:00</updated><id>https://enogrob.github.io/feed.xml</id><title type="html">enogrob - Roberto Nogueira’s blog</title><subtitle>Software/Telecommunications Engineer</subtitle><entry xml:lang="en"><title type="html">ZOAT in Practice — Building a Rails API with AI Agents</title><link href="https://enogrob.github.io/artificial-intelligence/software-engineering/ruby/ai-native/2026/12/23/zoat-rails-specialized-agents.html" rel="alternate" type="text/html" title="ZOAT in Practice — Building a Rails API with AI Agents" /><published>2026-12-23T00:00:00+00:00</published><updated>2026-12-23T00:00:00+00:00</updated><id>https://enogrob.github.io/artificial-intelligence/software-engineering/ruby/ai-native/2026/12/23/zoat-rails-specialized-agents</id><content type="html" xml:base="https://enogrob.github.io/artificial-intelligence/software-engineering/ruby/ai-native/2026/12/23/zoat-rails-specialized-agents.html"><![CDATA[<link rel="stylesheet" href="/assets/css/rich-visual.css" />
 
 <link rel="stylesheet" href="/assets/css/semantic-blocks.css" />
 
@@ -2601,106 +2601,76 @@ Mermaid Renderer
 
 <h2 id="the-tracks-in-the-dust">The tracks in the dust</h2>
 
-<p>The traveler had walked so far that the names of the roads had vanished from his memory. A child walked beside him. Behind them, the wind erased their footprints.</p>
+<p>Imagine humanity after losing its familiar maps. The roads have disappeared from memory, and the old signs no longer carry a name anyone can read.</p>
 
-<p>At dawn, the child found the tracks of a jackal.</p>
+<p>A traveler and a child cross the desert. At dawn, the child finds a jackal’s tracks. In the story of the lost traveler, the jackal knows the terrain. Its tracks offer a route that the traveler cannot yet see.</p>
 
-<p>“Where does it go?”</p>
+<p>“Where does it go?” the child asks.</p>
 
-<p>The traveler studied the marks. The animal had crossed the dunes with a purpose. They followed its trail until the sand gave way to stone. There the tracks ended.</p>
+<p>They follow the marks until the sand gives way to stone. Ahead stands the Sphinx. Beyond it rise the three pyramids of Giza.</p>
 
-<p>Ahead stood the Sphinx. Beyond it rose three pyramids.</p>
-
-<p>The traveler looked for the next paw print. The child looked up.</p>
-
-<p>“Perhaps the trail continues there.”</p>
-
-<p>That night, as the stars emerged, she showed him Sirius, bright in the constellation of Canis Major, the Great Dog. In the sky of their journey, the celestial dog was the dog of the Sun, appearing before the returning light. Orion stood nearby, the figure of Osiris carrying the memory of transformation.</p>
-
-<p>The traveler watched Osiris–Orion walk beside the celestial dog. Together they recalled a card of the Fool, setting out with a dog at his side. He had thought the dog was there to warn the traveler of the edge. Now he wondered whether it also knew the way.</p>
+<p>At night the child looks up. Sirius shines in Canis Major, the Great Dog. Nearby, Orion recalls Osiris. In the traveler’s symbolic reading, the figure and the dog evoke the Fool setting out on a journey. The dog that guided them across the ground has a counterpart in the sky.</p>
 
 <p><strong>As above, so below.</strong></p>
 
-<p>The child followed the line of her gaze from Sirius to the three pyramids below. In the sky of the journey, the dog of the Sun pointed toward three rhythms of time. Here on Earth, the pyramids held their places.</p>
+<p>Sirius helps them recognize the seasonal return. The traveler looks down again. In the Sphinx he imagines Anubis, the guardian of passage. The Sphinx remains at the threshold as the travelers move through the three paths.</p>
 
-<p>The traveler turned to the Sphinx. In its jackal face he saw Anubis, the guardian who would lead them through the cycles and back to the world they had left.</p>
+<p>“Why were these monuments built to survive the ages?” he asks.</p>
 
-<p>“Why were these monuments built to stand through the ages?” he asked.</p>
+<p>“And if they survive,” the child asks, “what might they preserve for a humanity that has lost its way?”</p>
 
-<p>“And if they outlive the people who made them,” the child said, “what will they still tell us?”</p>
-
-<p>Between the paws of the Sphinx, a passage opened.</p>
+<p>Between the paws of the Sphinx, a passage opens.</p>
 
 <h2 id="the-three-cycles">The three cycles</h2>
 
-<p>Anubis received them at the threshold. He asked the traveler to look back toward Sirius. The bright star gave them a point of orientation from which to read the sky.</p>
-
-<p>Below, three paths opened toward the pyramids. Each held a different measure of time. Anubis would guide them through all three and return them to the place where their journey began.</p>
+<p>Anubis asks them to look back toward Sirius. The star gives them a point of orientation. Below, the three pyramids offer three ways to remember time.</p>
 
 <figure class="post-figure">
-  <a href="/assets/images/posts/the-secret-of-the-sphinx-the-way-back/compass-spectrum.webp"><img src="/assets/images/posts/the-secret-of-the-sphinx-the-way-back/compass-spectrum.webp" alt="The Celestial Compass. Linked stars outline Canis Major with bright Sirius and Osiris–Orion as the Tarot Fool, carrying a bundle on a staff above Anubis. The three paths show will and conscious action, wisdom and integration, and death, rebirth and transcendence. Their journeys move from innocence to self-mastery, transformation to wisdom, and vision to liberation." loading="lazy" style="width:100%;height:auto;" /></a>
-  <figcaption>Sirius, the Dog Star, signals flood and renewal and guides the three cycles. Osiris–Orion and the celestial dog evoke the Fool. Below, Anubis opens the passage to the daily, annual and Great Year paths.</figcaption>
+  <a href="/assets/images/posts/the-secret-of-the-sphinx-the-way-back/compass-spectrum.webp"><img src="/assets/images/posts/the-secret-of-the-sphinx-the-way-back/compass-spectrum.webp" alt="The Celestial Compass. Sirius and Osiris–Orion guide the traveler toward the three symbolic pyramid cycles, with Anubis at the threshold." loading="lazy" style="width:100%;height:auto;" /></a>
+  <figcaption>Sirius offers a celestial point of orientation. Sphinx–Anubis marks the threshold to the daily, annual and Great Year paths.</figcaption>
 </figure>
 
 <p><strong>Menkaure · Horus · Day and night</strong></p>
 
-<p>Horus led them into the first path. Under the same sky in which they had found Sirius, they watched the Sun descend and the familiar street disappear into darkness. At dawn the light returned to the kitchen floor. The child loosened her grip on the traveler’s hand.</p>
-
-<p>A day had passed. What had seemed lost in the dark could be seen again.</p>
+<p>On the first path, Horus shows them daylight fading and returning. The child recognizes the rhythm in the light crossing a familiar floor. A day can be learned through direct experience. What vanished in darkness becomes visible again.</p>
 
 <p><strong>Khafre · Isis and Sopdet · The year</strong></p>
 
-<p>Along the second path they watched the Nile rise, cover the fields and withdraw. Before sunrise, Sirius returned to view. Sopdet marked the season. Isis embodied the renewal of life, while Thoth helped the traveler connect the celestial sign with the water and the work of the fields.</p>
-
-<p>A year had passed. The child noticed a green shoot where the flood had left the soil bare.</p>
+<p>On the second path, they watch the Nile rise, cover the fields and withdraw. Sirius appears before sunrise. Sopdet marks the seasonal return, while Isis evokes renewal and Thoth the knowledge needed to recognize it. The child sees a green shoot in the soil left by the flood. A year takes memory.</p>
 
 <p><strong>Khufu · Osiris and Orion · The Great Year</strong></p>
 
-<p>At the third path, Osiris asked them to find Sirius once more, then turn their gaze north. He opened a window onto the slowly changing sky. A craftsman marked the point around which the stars appeared to turn and taught his apprentice to look for it.</p>
+<p>On the third path, Osiris asks them to turn toward the northern sky. Across generations, the point around which the stars appear to turn slowly shifts against the distant constellations. The full cycle of axial precession takes roughly 26,000 years.</p>
 
-<p>The window carried the travelers across generations. Slowly, that point shifted against the distant constellations. The full cycle of axial precession takes roughly 26,000 years.</p>
+<p>A craftsman marks the point and teaches an apprentice to observe it. Generations pass, and the mark is eventually covered. The travelers can still see the stars.</p>
 
-<p>The craftsman died. His apprentice taught others. In time, a mason covered the old mark while repairing the wall.</p>
+<p>“How can we remember something longer than a life?” the traveler asks.</p>
 
-<p>The traveler searched for it. He could see the stars, but the human record of their movement had disappeared.</p>
-
-<p>“How can we remember something longer than a life?” he asked.</p>
-
-<p>Osiris pointed toward the child. She was watching the sky.</p>
-
-<p>“Someone must look again,” she said.</p>
+<p>“Someone must look again,” the child says.</p>
 
 <h2 id="the-way-back">The way back</h2>
 
-<p>Anubis guided them out between the paws of the Sphinx. The river lay before them. In its still surface, the child saw the pyramid upside down and the stars appearing beneath it.</p>
+<p>Anubis receives them again at the Sphinx. They emerge beside the river. In the still water, the child sees the pyramid reflected upside down and the stars appearing beneath it.</p>
 
 <p><strong>As below, so above.</strong></p>
 
-<p>She traced the reflection with her hand. Then she opened her palm. She had saved a few grains from their last meal.</p>
+<p>The child traces the reflection. Then she opens her hand and shows the traveler a few grains saved for the journey.</p>
 
-<p>“Where will the water reach?” she asked.</p>
+<p>“Where will the water reach?”</p>
 
-<p>Together they followed the marks of the last flood. The traveler looked toward the horizon, remembering the signs they had seen above. The child pressed a grain into the damp earth.</p>
+<p>They follow the marks left by the flood. The traveler remembers the seasonal sign in the sky. The child presses a grain into the damp earth.</p>
 
 <p>“Will we be here for the harvest?”</p>
 
 <p>“Someone will.”</p>
 
-<p>On their way back to the ruined city, Sirius shone above the broken walls. This time the traveler looked up before he searched the ground. He could see the path even where the wind had erased their footprints.</p>
+<p>On the way home, they pass the broken walls of the city. Sirius shines above them. The traveler looks up before searching for the path on the ground.</p>
 
-<p>At home, the child asked him to lift a stone. They began rebuilding the doorway.</p>
+<p>At the doorway, the child asks him to lift a stone. Together they begin rebuilding a shelter for those who will come after them. They can teach the next generation to observe the returning light, the seasons and the changing sky.</p>
 
-<p>“How wide shall we make it?” he asked.</p>
+<p>The jackal’s tracks brought them to the Sphinx. Sirius helped them orient themselves toward the cycles. Anubis marked the passage through the three paths and the return to Earth.</p>
 
-<p>“Wide enough for two.”</p>
-
-<p>He understood the return at last. Sirius had pointed the way toward the three cycles. Anubis had guided them below, where each cycle could be remembered through a pyramid and carried into life.</p>
-
-<p>Now the work of their hands could give the next travelers a place to begin. The seed would grow with the seasons. The doorway would shelter a new generation. Together they could teach the children to look up and find their bearings.</p>
-
-<p>The jackal’s tracks had led humanity to the threshold. Sirius had pointed to the three cycles above. Anubis had guided the travelers through them below and brought them back to the Earth they could renew.</p>
-
-<p>The new world began with a seed, a doorway and the willingness to teach someone how to look up again.</p>
+<p>The answer to their question takes shape in the seed and the doorway. A monument may outlast its makers. Its legacy lives when someone can look again, remember and teach another person to find the way.</p>
 
 <p><em>The future had been walking beside him all along.</em></p>
 
@@ -2740,8 +2710,9 @@ Mermaid Renderer
 <span class="k">end</span>
 
 <span class="n">inquire</span> <span class="ss">:legacy</span> <span class="k">do</span>
-  <span class="n">ask</span> <span class="s2">"Why build monuments to endure across ages?"</span>
-  <span class="n">ask</span> <span class="s2">"What could they preserve for a lost humanity?"</span>
+  <span class="n">ask</span> <span class="s2">"Why were these monuments built to survive the ages?"</span>
+  <span class="n">ask</span> <span class="s2">"What might they preserve for a humanity that has lost its way?"</span>
+  <span class="n">ask</span> <span class="s2">"What would we leave for people who no longer understand our language?"</span>
 <span class="k">end</span>
 
 <span class="n">understand</span> <span class="ss">:return</span> <span class="k">do</span>
