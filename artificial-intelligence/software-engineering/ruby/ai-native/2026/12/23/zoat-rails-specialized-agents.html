@@ -68,6 +68,8 @@
 <article class="post">
   <link rel="stylesheet" href="/assets/css/rich-visual.css">
 
+<link rel="stylesheet" href="/assets/css/semantic-blocks.css">
+
 <script src="/assets/js/rich-visual.js" defer></script>
 
 <figure class="post-figure" style="margin:1.5rem 0;">
@@ -80,12 +82,18 @@
   <li><a href="#one-intention-three-specialties">One intention, three specialties</a></li>
   <li><a href="#a-rails-api-case-study">A Rails API case study</a></li>
   <li><a href="#express-the-collaboration-in-zoat">Express the collaboration in ZOAT</a></li>
+  <li><a href="#from-intention-to-tested-rails">From intention to tested Rails</a></li>
   <li><a href="#follow-the-evidence">Follow the evidence</a></li>
   <li><a href="#a-hosted-collaboration-example">A hosted collaboration example</a></li>
   <li><a href="#from-representation-to-execution">From representation to execution</a></li>
 </ol>
 
 <h2 id="one-intention-three-specialties">One intention, three specialties</h2>
+
+<aside class="semantic-block semantic-block--context" data-semantic-role="intent" aria-label="Intent">
+  <strong>🎯 Intent</strong>
+  <p>Design and verify an API that keeps project tasks accessible only to their owner.</p>
+</aside>
 
 <p>Imagine a team designing a Rails API. The architect considers the API contract and security boundaries. The database specialist examines constraints and query patterns. The reviewer checks correctness, security, maintainability, and tests.</p>
 
@@ -94,9 +102,9 @@
 <section class="rv" aria-label="Engineering responsibilities">
   <h3 class="rv__heading">Engineering responsibilities</h3>
   <div class="rv-grid">
-    <article class="rv-card"><h4 class="rv-card__title">Backend Architect</h4>
-<p class="rv-card__body">Defines the API contract, ownership rules and reliability boundaries.</p></article><article class="rv-card"><h4 class="rv-card__title">Database Optimizer</h4>
-<p class="rv-card__body">Examines constraints, indexes and query plans against the access patterns.</p></article><article class="rv-card"><h4 class="rv-card__title">Code Reviewer</h4>
+    <article class="rv-card"><h4 class="rv-card__title">🏗️ Backend Architect</h4>
+<p class="rv-card__body">Defines the API contract, ownership rules and reliability boundaries.</p></article><article class="rv-card"><h4 class="rv-card__title">🗄️ Database Optimizer</h4>
+<p class="rv-card__body">Examines constraints, indexes and query plans against the access patterns.</p></article><article class="rv-card"><h4 class="rv-card__title">👁️ Code Reviewer</h4>
 <p class="rv-card__body">Checks correctness, security, maintainability and test coverage.</p></article>
   </div>
 </section>
@@ -112,7 +120,7 @@
 
 <h2 id="a-rails-api-case-study">A Rails API case study</h2>
 
-<p>For illustration, consider a new API for projects and tasks. The proposed scope is to create projects, list their tasks and update a task’s status. Each user may access only their own projects. We assume Rails and PostgreSQL for this example. Confirm authentication, deployment and traffic requirements before implementation.</p>
+<p>For illustration, consider a new API for projects and tasks. The proposed scope is to create projects, list their tasks and update a task’s status. Each user may access only their own projects. The runnable example uses Rails and SQLite. Confirm authentication, deployment and traffic requirements before implementation.</p>
 
 <table>
   <thead>
@@ -140,10 +148,15 @@
 <p>The architect proposes the contract and authorization rules. The database specialist proposes foreign keys, constraints and indexes based on the access patterns. The reviewer checks edge cases and asks for evidence of the behavior.</p>
 
 <figure class="mermaid-static">
-  <img src="/assets/generated/mermaid/cf28169dfbdce0911121.svg" alt="Mermaid diagram" loading="lazy" decoding="async">
+  <img src="/assets/generated/mermaid/25d3ca8ba061d99e8596.svg" alt="Mermaid diagram" loading="lazy" decoding="async">
 </figure>
 
-<p>The diagram describes a proposed collaboration. Blue marks architecture, mint marks data, and lavender marks review. Amber highlights the shared intention and the evidence decision. The diagram does not establish that separate agents have run.</p>
+<p>The diagram describes a proposed collaboration. Blue marks architecture, mint marks data, and lavender marks review. Amber highlights the shared intention and the evidence decision.</p>
+
+<aside class="semantic-block" style="--semantic-tone:#FFF1BF;--semantic-line:#C8A84E" data-semantic-role="warning" aria-label="Warning">
+  <strong>⚠️ Warning</strong>
+  <p>The diagram proposes collaboration. Separate agent execution requires a host and actual execution evidence. The Rails case study below was implemented from the design constraints and tested in CI.</p>
+</aside>
 
 <h2 id="express-the-collaboration-in-zoat">Express the collaboration in ZOAT</h2>
 
@@ -181,33 +194,57 @@
 
 <p>Here, apply_skill requests the use of a role definition. It does not install software or prove that a tool read the file. Inquire identifies missing requirements. Assess evaluates whether the available understanding supports the next step. The host determines what tools are available and authorized.</p>
 
-<h2 id="follow-the-evidence">Follow the evidence</h2>
+<h2 id="from-intention-to-tested-rails">From intention to tested Rails</h2>
 
-<p>Consider a task listing that fetches each task’s project separately. The database perspective can flag a possible N+1 query. The architect checks whether the proposed query preserves ownership filtering. The reviewer asks for a request test covering a different user’s project and a query-count or query-plan measurement.</p>
+<p>The <a href="https://github.com/enogrob/blog-source/tree/main/_examples/zoat-rails-ownership" target="_blank" rel="noopener noreferrer">Rails ownership case study</a> includes the ZOAT expression, a Rails API, database migration, integration tests and a decision trace. The implementation was translated from the design constraints by the author. No ZOAT interpreter or independent Agency Agents runtime generated the application.</p>
 
-<p>For example, a candidate Rails query could start from a project scoped to the current user.</p>
+<h3 id="one-decision--ownership">One decision — ownership</h3>
 
-<div class="language-ruby highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">project</span> <span class="o">=</span> <span class="n">current_user</span><span class="p">.</span><span class="nf">projects</span><span class="p">.</span><span class="nf">find</span><span class="p">(</span><span class="n">params</span><span class="p">[</span><span class="ss">:project_id</span><span class="p">])</span>
-<span class="n">tasks</span> <span class="o">=</span> <span class="n">project</span><span class="p">.</span><span class="nf">tasks</span><span class="p">.</span><span class="nf">order</span><span class="p">(</span><span class="ss">created_at: :desc</span><span class="p">,</span> <span class="ss">id: :desc</span><span class="p">)</span>
+<p>The ZOAT guardrail asks for project ownership checks and actual test results. The design resolves an owner’s project through the authenticated user. The task update also scopes the lookup through the project’s owner.</p>
+
+<figure class="mermaid-static">
+  <img src="/assets/generated/mermaid/daec8d939e617bff2892.svg" alt="Mermaid diagram" loading="lazy" decoding="async">
+</figure>
+
+<p>This is a trace of the design and verification steps. The review perspective identifies what to inspect. The CI run verifies the tests listed below.</p>
+
+<p>The <a href="https://github.com/enogrob/blog-source/blob/8adb66017535881c4255acf68a1c0e771069fabb/_examples/zoat-rails-ownership/app/controllers/api/v1/tasks_controller.rb" target="_blank" rel="noopener noreferrer">task controller</a> scopes updates with this query.</p>
+
+<div class="language-ruby highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">task</span> <span class="o">=</span> <span class="no">Task</span><span class="p">.</span><span class="nf">joins</span><span class="p">(</span><span class="ss">:project</span><span class="p">)</span>
+           <span class="p">.</span><span class="nf">where</span><span class="p">(</span><span class="ss">projects: </span><span class="p">{</span> <span class="ss">user_id: </span><span class="n">current_user</span><span class="p">.</span><span class="nf">id</span> <span class="p">})</span>
+           <span class="p">.</span><span class="nf">find</span><span class="p">(</span><span class="n">params</span><span class="p">[</span><span class="ss">:id</span><span class="p">])</span>
 </code></pre></div></div>
 
-<p>Pagination, authentication and error handling still need implementation. The query is illustrative and has not been executed. Evaluate indexes against actual query plans and representative data before claiming a performance improvement.</p>
+<p>An unscoped lookup by task ID would omit the ownership constraint. The integration test sends a request as a different user, expects a 404, and checks that the task status remains unchanged. See the <a href="https://github.com/enogrob/blog-source/blob/8adb66017535881c4255acf68a1c0e771069fabb/_examples/zoat-rails-ownership/test/integration/ownership_test.rb" target="_blank" rel="noopener noreferrer">integration tests</a>.</p>
 
-<section class="rv rv-perspective" data-rv-perspective="" data-rv-label="Evidence to inspect">
-  <h3 class="rv__heading">Evidence to inspect</h3>
+<h3 id="observed-verification">Observed verification</h3>
+
+<aside class="semantic-block semantic-block--insight" data-semantic-role="evidence" aria-label="CI evidence">
+  <strong>🔬 CI evidence</strong>
+  <p>The <a href="https://github.com/enogrob/blog-source/actions/runs/51308704405" target="_blank" rel="noopener noreferrer">GitHub Actions run</a> for commit <a href="https://github.com/enogrob/blog-source/commit/8adb66017535881c4255acf68a1c0e771069fabb" target="_blank" rel="noopener noreferrer">8adb660</a> reported 9 runs, 19 assertions, 0 failures, 0 errors and 0 skips. The job used Ruby 3.3.14 and Rails 8.0.5.2 with SQLite.</p>
+</aside>
+
+<p>The suite covers owner access, cross-user denial, unchanged data after a denied update, invalid status, missing credentials and pagination. Query performance was not benchmarked. The run provides evidence for these tests on this revision.</p>
+
+<h2 id="follow-the-evidence">Follow the evidence</h2>
+
+<p>The ownership test is a concrete example of checking a design constraint against an observable result. For query-count and index-performance claims, collect measurements on representative data before claiming an improvement.</p>
+
+<section class="rv rv-perspective" data-rv-perspective="" data-rv-label="🔬 Evidence to inspect">
+  <h3 class="rv__heading">🔬 Evidence to inspect</h3>
   
-    <section class="rv-perspective__panel" data-rv-panel="" data-rv-title="Ownership" id="rv-rails-evidence-1">
-      <h4>Ownership</h4>
+    <section class="rv-perspective__panel" data-rv-panel="" data-rv-title="🔬 Ownership" id="rv-rails-evidence-1">
+      <h4>🔬 Ownership</h4>
 <p>Request tests for authorized access and attempts to list another user's tasks.</p>
     </section>
   
-    <section class="rv-perspective__panel" data-rv-panel="" data-rv-title="Query count" id="rv-rails-evidence-2">
-      <h4>Query count</h4>
+    <section class="rv-perspective__panel" data-rv-panel="" data-rv-title="🔬 Query count" id="rv-rails-evidence-2">
+      <h4>🔬 Query count</h4>
 <p>Measure query counts across representative page sizes to detect N+1 behavior.</p>
     </section>
   
-    <section class="rv-perspective__panel" data-rv-panel="" data-rv-title="Index performance" id="rv-rails-evidence-3">
-      <h4>Index performance</h4>
+    <section class="rv-perspective__panel" data-rv-panel="" data-rv-title="🔬 Index performance" id="rv-rails-evidence-3">
+      <h4>🔬 Index performance</h4>
 <p>Compare query plans and timings on representative data before claiming an improvement.</p>
     </section>
   
@@ -314,7 +351,12 @@
 
 <p>Keep proposed decisions, observed tool results and unresolved questions separate. Review findings can send the team back to requirements or design. A sufficient design review can support implementation planning, while a claim that the API works requires actual execution evidence.</p>
 
-<p>The value of this experiment is an inspectable connection between intention, specialized responsibilities and evidence. The <a href="/artificial-intelligence/software-engineering/ruby/ai-native/2026/12/21/zoat-beyond-context-engineering.html">introductory ZOAT article</a> explores the broader language and AI asset representation.</p>
+<aside class="semantic-block semantic-block--insight" data-semantic-role="insight" aria-label="Key idea">
+  <strong>💡 Key idea</strong>
+  <p>The case study connects a ZOAT constraint to a design decision, Rails code and a recorded test result. It does not measure whether ZOAT improves outcomes over ordinary instructions.</p>
+</aside>
+
+<p>The <a href="/artificial-intelligence/software-engineering/ruby/ai-native/2026/12/21/zoat-beyond-context-engineering.html">introductory ZOAT article</a> explores the broader language and AI asset representation.</p>
 
 </article>
 
