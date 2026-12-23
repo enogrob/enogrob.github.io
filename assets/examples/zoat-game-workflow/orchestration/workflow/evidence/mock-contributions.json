@@ -1,0 +1,20 @@
+[
+  {
+    "role": "game-development/game-designer.md",
+    "script": "game_designer.zoat.rb",
+    "kind": "game_rules",
+    "output": "Fixture contribution for game-development/game-designer.md"
+  },
+  {
+    "role": "game-development/level-designer.md",
+    "script": "level_designer.zoat.rb",
+    "kind": "level_plan",
+    "output": "Fixture contribution for game-development/level-designer.md"
+  },
+  {
+    "role": "game-development/technical-artist.md",
+    "script": "technical_artist.zoat.rb",
+    "kind": "visual_plan",
+    "output": "Fixture contribution for game-development/technical-artist.md"
+  }
+]

@@ -1,0 +1,198 @@
+{
+  "runId": "2026-12-23T20-08-30-977Z-1c1c032d",
+  "mode": "mock",
+  "intent": "Create a playable 3D island game for the browser",
+  "catalogSha": "f4870fa39436da7f600864d445af55d7189e6ca7",
+  "events": [
+    {
+      "type": "workflow_loaded",
+      "directorSha256": "6aa0fb74019522cecd131b91f0502edc0f00bbb3560b1a0c93c0f1f014cde0f8",
+      "generationSha256": "cd4abceb56cef5851b4b5e8c1fc7d0cecda7f3bc52fc0b391d6ead59ab7beae0"
+    },
+    {
+      "type": "catalog_loaded",
+      "count": 3
+    },
+    {
+      "type": "model_response",
+      "stage": "director",
+      "id": "mock-director",
+      "mode": "mock"
+    },
+    {
+      "type": "roles_selected",
+      "roles": [
+        {
+          "path": "game-development/level-designer.md",
+          "reason": "Fixture for island game"
+        },
+        {
+          "path": "game-development/technical-artist.md",
+          "reason": "Fixture for island game"
+        },
+        {
+          "path": "game-development/game-designer.md",
+          "reason": "Fixture for island game"
+        }
+      ]
+    },
+    {
+      "type": "execution_order",
+      "roles": [
+        "game-development/game-designer.md",
+        "game-development/level-designer.md",
+        "game-development/technical-artist.md"
+      ]
+    },
+    {
+      "type": "role_loaded",
+      "path": "game-development/game-designer.md",
+      "sha": "64f719fac09531dfeea308c258ade32d1d74db3c"
+    },
+    {
+      "type": "specialist_script_loaded",
+      "role": "game-development/game-designer.md",
+      "script": "game_designer.zoat.rb",
+      "sha256": "4a17e7388d7db310619a499a0d22a113180fdb4adbebe60a65ef0b90ed60adcb"
+    },
+    {
+      "type": "handoff",
+      "recipient": "game-development/game-designer.md",
+      "inputs": [],
+      "missingInputs": []
+    },
+    {
+      "type": "model_response",
+      "stage": "specialist",
+      "id": "mock-specialist",
+      "mode": "mock"
+    },
+    {
+      "type": "contribution_received",
+      "role": "game-development/game-designer.md",
+      "kind": "game_rules",
+      "sha256": "6e4d3f11964ed58e9b268d398dff72b143df464b41bab2b2c32b7f3f504193b9"
+    },
+    {
+      "type": "role_loaded",
+      "path": "game-development/level-designer.md",
+      "sha": "4997edd6c2696e2754a44e96bc349e90f1c434a0"
+    },
+    {
+      "type": "specialist_script_loaded",
+      "role": "game-development/level-designer.md",
+      "script": "level_designer.zoat.rb",
+      "sha256": "dfa2c5eb41b5273b2ed0eac575db0016082c84222ebb5da132d1d7cee50b14fd"
+    },
+    {
+      "type": "handoff",
+      "recipient": "game-development/level-designer.md",
+      "inputs": [
+        {
+          "role": "game-development/game-designer.md",
+          "kind": "game_rules",
+          "sha256": "6e4d3f11964ed58e9b268d398dff72b143df464b41bab2b2c32b7f3f504193b9"
+        }
+      ],
+      "missingInputs": []
+    },
+    {
+      "type": "model_response",
+      "stage": "specialist",
+      "id": "mock-specialist",
+      "mode": "mock"
+    },
+    {
+      "type": "contribution_received",
+      "role": "game-development/level-designer.md",
+      "kind": "level_plan",
+      "sha256": "9fb2d0fb28b3dfa274210a55ce06688f208819943da171f1bcb37c13f7415570"
+    },
+    {
+      "type": "role_loaded",
+      "path": "game-development/technical-artist.md",
+      "sha": "d47b0f3bbb088c5cf62f8fa2de95a5fd5a43bd9a"
+    },
+    {
+      "type": "specialist_script_loaded",
+      "role": "game-development/technical-artist.md",
+      "script": "technical_artist.zoat.rb",
+      "sha256": "a7a6d25e21c8c9dd3a5b3ab817f5767eca842b1b5bbe279fe0ce37a807afffbc"
+    },
+    {
+      "type": "handoff",
+      "recipient": "game-development/technical-artist.md",
+      "inputs": [
+        {
+          "role": "game-development/game-designer.md",
+          "kind": "game_rules",
+          "sha256": "6e4d3f11964ed58e9b268d398dff72b143df464b41bab2b2c32b7f3f504193b9"
+        },
+        {
+          "role": "game-development/level-designer.md",
+          "kind": "level_plan",
+          "sha256": "9fb2d0fb28b3dfa274210a55ce06688f208819943da171f1bcb37c13f7415570"
+        }
+      ],
+      "missingInputs": []
+    },
+    {
+      "type": "model_response",
+      "stage": "specialist",
+      "id": "mock-specialist",
+      "mode": "mock"
+    },
+    {
+      "type": "contribution_received",
+      "role": "game-development/technical-artist.md",
+      "kind": "visual_plan",
+      "sha256": "95d2b83dce9e8f2b5b9fcbe7a2d14a1efdb21826696371f985a50a5fa86b9b8d"
+    },
+    {
+      "type": "handoff",
+      "recipient": "web_game_developer",
+      "inputs": [
+        {
+          "role": "game-development/game-designer.md",
+          "kind": "game_rules",
+          "sha256": "6e4d3f11964ed58e9b268d398dff72b143df464b41bab2b2c32b7f3f504193b9"
+        },
+        {
+          "role": "game-development/level-designer.md",
+          "kind": "level_plan",
+          "sha256": "9fb2d0fb28b3dfa274210a55ce06688f208819943da171f1bcb37c13f7415570"
+        },
+        {
+          "role": "game-development/technical-artist.md",
+          "kind": "visual_plan",
+          "sha256": "95d2b83dce9e8f2b5b9fcbe7a2d14a1efdb21826696371f985a50a5fa86b9b8d"
+        }
+      ],
+      "missingInputs": []
+    },
+    {
+      "type": "model_response",
+      "stage": "developer",
+      "id": "mock-developer",
+      "mode": "mock"
+    },
+    {
+      "type": "proposal_written",
+      "file": "game.js",
+      "sha256": "18d9eb08807c9f06d741fae874149b3099786863167af440bb5bfb8cbce8751a",
+      "summary": "Pre-existing game fixture; not generated by a model"
+    },
+    {
+      "type": "validation_completed",
+      "syntax": "passed",
+      "bundle": "passed",
+      "browserPlaytest": "not performed"
+    }
+  ],
+  "status": "passed",
+  "checks": {
+    "syntax": "passed",
+    "bundle": "passed",
+    "browserPlaytest": "not performed"
+  }
+}

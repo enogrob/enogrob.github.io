@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="4.3.4">Jekyll</generator><link href="https://enogrob.github.io/feed.xml" rel="self" type="application/atom+xml" /><link href="https://enogrob.github.io/" rel="alternate" type="text/html" /><updated>2026-12-23T19:08:44+00:00</updated><id>https://enogrob.github.io/feed.xml</id><title type="html">enogrob - Roberto Nogueira’s blog</title><subtitle>Software/Telecommunications Engineer</subtitle><entry xml:lang="en"><title type="html">ZOAT in Practice — From Game Intent to Agent-Generated Code</title><link href="https://enogrob.github.io/artificial-intelligence/software-engineering/ruby/ai-native/2026/12/23/zoat-game-specialized-agents.html" rel="alternate" type="text/html" title="ZOAT in Practice — From Game Intent to Agent-Generated Code" /><published>2026-12-23T00:00:00+00:00</published><updated>2026-12-23T00:00:00+00:00</updated><id>https://enogrob.github.io/artificial-intelligence/software-engineering/ruby/ai-native/2026/12/23/zoat-game-specialized-agents</id><content type="html" xml:base="https://enogrob.github.io/artificial-intelligence/software-engineering/ruby/ai-native/2026/12/23/zoat-game-specialized-agents.html"><![CDATA[<figure class="post-figure" style="margin:1.5rem 0;">
+<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="4.3.4">Jekyll</generator><link href="https://enogrob.github.io/feed.xml" rel="self" type="application/atom+xml" /><link href="https://enogrob.github.io/" rel="alternate" type="text/html" /><updated>2026-12-23T20:50:56+00:00</updated><id>https://enogrob.github.io/feed.xml</id><title type="html">enogrob - Roberto Nogueira’s blog</title><subtitle>Software/Telecommunications Engineer</subtitle><entry xml:lang="en"><title type="html">ZOAT in Practice — From Game Intent to Agent-Generated Code</title><link href="https://enogrob.github.io/artificial-intelligence/software-engineering/ruby/ai-native/2026/12/23/zoat-game-specialized-agents.html" rel="alternate" type="text/html" title="ZOAT in Practice — From Game Intent to Agent-Generated Code" /><published>2026-12-23T00:00:00+00:00</published><updated>2026-12-23T00:00:00+00:00</updated><id>https://enogrob.github.io/artificial-intelligence/software-engineering/ruby/ai-native/2026/12/23/zoat-game-specialized-agents</id><content type="html" xml:base="https://enogrob.github.io/artificial-intelligence/software-engineering/ruby/ai-native/2026/12/23/zoat-game-specialized-agents.html"><![CDATA[<figure class="post-figure" style="margin:1.5rem 0;">
   <img src="/assets/images/posts/zoat-game-specialized-agents/cover.webp" alt="ZOAT game agents connect an intention, code and a playable island with a portal." loading="eager" decoding="async" style="width:100%;height:auto;display:block;" />
 </figure>
 
@@ -6,25 +6,40 @@
 
 <ol>
   <li><a href="#the-game-intention">The game intention</a></li>
-  <li><a href="#expressing-the-collaboration">Expressing the collaboration</a></li>
+  <li><a href="#from-intention-to-execution">From intention to execution</a></li>
   <li><a href="#specialists-at-work">Specialists at work</a></li>
-  <li><a href="#from-contributions-to-code">From contributions to code</a></li>
-  <li><a href="#what-actually-ran">What actually ran</a></li>
-  <li><a href="#the-next-integration-step">The next integration step</a></li>
+  <li><a href="#the-playable-result">The playable result</a></li>
   <li><a href="#references">References</a></li>
 </ol>
 
 <h2 id="the-game-intention">The game intention</h2>
 
-<p>Build a small 3D island game for the browser. The player moves a character, collects three golden stones and reaches a portal. An earlier playable prototype demonstrated this loop. The experiment here asks how a director could select specialists and turn their contributions into a new implementation.</p>
+<p>Create a playable 3D island game for the browser. Move and jump, collect three golden stones, unlock a portal and reach it to complete the mission.</p>
 
-<p>ZOAT expresses the intention and the requested collaboration in a Ruby-shaped notation interpreted by a language model. Basic use needs no Ruby runtime or installed skill. Actual access to repositories, files and model APIs depends on the host environment.</p>
+<p>What if a single ZOAT expression could guide a team of specialized agents from that intention to a playable game?</p>
 
-<h2 id="expressing-the-collaboration">Expressing the collaboration</h2>
+<figure class="post-figure" style="margin:1.5rem 0;">
+  <img src="/assets/images/posts/zoat-game-specialized-agents/sunstone-trail-browser.webp" alt="Sunstone Trail running in a browser: a low-poly island, a golden portal and a completed mission with all three stones collected." loading="lazy" decoding="async" style="width:100%;height:auto;display:block;" />
+  <figcaption>Sunstone Trail — the playable browser prototype, showing the completed mission with all three stones collected. This screenshot illustrates the game, rather than validating the later generated code proposal.</figcaption>
+</figure>
 
-<p>The experimental representation used this structure. It describes the requested work and the sources of expertise.</p>
+<p><strong><a href="https://zoat-sunstone-trail-3d.afloatdew2.chatgpt.site">Play Sunstone Trail in your browser</a></strong> — explore the island, collect all three stones and reach the portal.</p>
 
-<div class="language-ruby highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">intention</span> <span class="s2">"Criar uma ilha 3D jogável no navegador"</span>
+<h2 id="from-intention-to-execution">From intention to execution</h2>
+
+<p>ZOAT expresses an intention and the requested collaboration in Ruby-shaped notation interpreted by a language model. The host provides the actual agents, tools, source access and permissions.</p>
+
+<p>To reproduce the experiment, open a fresh ChatGPT conversation with access to agents, repositories and Sites, and submit the complete expression below as one message. The ZOAT Lang IOP skill is optional guidance. No previous game code or conversation history is required.</p>
+
+<p><a href="/assets/examples/zoat-game-workflow/orchestration/workflow/reproduce.zoat.rb">Open the complete ZOAT source file</a>.</p>
+
+<details class="zoat-code" open="">
+<summary>Complete ZOAT script — from intention to playable URL</summary>
+
+
+<figure class="highlight"><pre><code class="language-ruby" data-lang="ruby"><span class="n">intention</span> <span class="s2">"Create a playable 3D island game for the browser.
+  Move and jump, collect three golden stones,
+  unlock and reach the portal, and support restart."</span>
 
 <span class="n">source</span> <span class="ss">:agency</span><span class="p">,</span>
   <span class="ss">uri: </span><span class="s2">"https://github.com/msitarzewski/agency-agents"</span><span class="p">,</span>
@@ -34,27 +49,112 @@
   <span class="ss">uri: </span><span class="s2">"https://github.com/openai/plugins"</span><span class="p">,</span>
   <span class="ss">ref: </span><span class="s2">"main"</span>
 
+<span class="n">guardrails</span> <span class="k">do</span>
+  <span class="n">preserve</span> <span class="ss">:original_intention</span><span class="p">,</span> <span class="ss">:selected_roles</span>
+  <span class="n">require_evidence</span> <span class="ss">:role_source_access</span><span class="p">,</span> <span class="ss">:actual_agent_handoffs</span>
+  <span class="n">require_evidence</span> <span class="ss">:test_results</span><span class="p">,</span> <span class="ss">:deployment_status</span>
+  <span class="n">disclose</span> <span class="ss">:missing_inputs</span><span class="p">,</span> <span class="ss">:assumptions</span><span class="p">,</span> <span class="ss">:conflicts</span>
+  <span class="n">disclose</span> <span class="ss">:unavailable_tools</span><span class="p">,</span> <span class="ss">:simulated_execution</span>
+  <span class="n">prohibit</span> <span class="ss">:invented_contributions</span><span class="p">,</span> <span class="ss">:unverified_execution_claims</span>
+  <span class="n">prohibit</span> <span class="ss">:overwriting_existing_sites</span><span class="p">,</span> <span class="ss">:publishing_unvalidated_games</span>
+<span class="k">end</span>
+
 <span class="n">agent</span> <span class="ss">:game_director</span> <span class="k">do</span>
   <span class="n">inquire</span> <span class="ss">:game_requirements</span>
 
   <span class="n">agents</span> <span class="k">do</span>
-    <span class="n">discover</span> <span class="ss">:roles</span><span class="p">,</span> <span class="ss">from: :agency</span><span class="p">,</span> <span class="ss">path: </span><span class="s2">"game-development"</span>
+    <span class="n">discover</span> <span class="ss">:roles</span><span class="p">,</span> <span class="ss">from: :agency</span><span class="p">,</span>
+      <span class="ss">path: </span><span class="s2">"game-development"</span>
+
     <span class="nb">select</span> <span class="ss">:roles</span><span class="p">,</span> <span class="ss">by: :game_requirements</span> <span class="k">do</span>
       <span class="n">justify</span> <span class="ss">:selected_roles</span>
     <span class="k">end</span>
+
     <span class="n">activate</span> <span class="ss">:selected_roles</span><span class="p">,</span> <span class="ss">when: :relevant</span>
   <span class="k">end</span>
 <span class="k">end</span>
 
+<span class="n">agent</span> <span class="ss">:game_designer</span> <span class="k">do</span>
+  <span class="n">apply_skill</span> <span class="ss">:"game-designer"</span><span class="p">,</span> <span class="ss">from: :agency</span><span class="p">,</span>
+    <span class="ss">path: </span><span class="s2">"game-development/game-designer.md"</span>
+
+  <span class="n">inquire</span> <span class="ss">:game_requirements</span>
+  <span class="n">inquire</span> <span class="ss">:player_goals</span><span class="p">,</span> <span class="ss">:core_loop</span>
+  <span class="n">define</span> <span class="ss">:game_rules</span><span class="p">,</span> <span class="ss">from: :game_requirements</span>
+  <span class="n">explain</span> <span class="ss">:mechanics</span><span class="p">,</span> <span class="ss">as: :game_rules</span>
+<span class="k">end</span>
+
+<span class="n">agent</span> <span class="ss">:level_designer</span> <span class="k">do</span>
+  <span class="n">apply_skill</span> <span class="ss">:"level-designer"</span><span class="p">,</span> <span class="ss">from: :agency</span><span class="p">,</span>
+    <span class="ss">path: </span><span class="s2">"game-development/level-designer.md"</span>
+
+  <span class="n">inquire</span> <span class="ss">:game_requirements</span>
+  <span class="n">inquire</span> <span class="ss">:game_rules</span><span class="p">,</span> <span class="ss">when: :available</span>
+  <span class="n">inquire</span> <span class="ss">:level_constraints</span><span class="p">,</span> <span class="ss">:navigation</span>
+  <span class="n">define</span> <span class="ss">:level_plan</span><span class="p">,</span> <span class="ss">from: </span><span class="p">[</span><span class="ss">:game_requirements</span><span class="p">,</span> <span class="ss">:prior_contributions</span><span class="p">]</span>
+  <span class="n">disclose</span> <span class="ss">:missing_inputs</span><span class="p">,</span> <span class="ss">:assumptions</span>
+  <span class="n">explain</span> <span class="ss">:layout</span><span class="p">,</span> <span class="ss">as: :level_plan</span>
+<span class="k">end</span>
+
+<span class="n">agent</span> <span class="ss">:technical_artist</span> <span class="k">do</span>
+  <span class="n">apply_skill</span> <span class="ss">:"technical-artist"</span><span class="p">,</span> <span class="ss">from: :agency</span><span class="p">,</span>
+    <span class="ss">path: </span><span class="s2">"game-development/technical-artist.md"</span>
+
+  <span class="n">inquire</span> <span class="ss">:game_requirements</span>
+  <span class="n">inquire</span> <span class="ss">:game_rules</span><span class="p">,</span> <span class="ss">:level_plan</span><span class="p">,</span> <span class="ss">when: :available</span>
+  <span class="n">inquire</span> <span class="ss">:visual_constraints</span><span class="p">,</span> <span class="ss">:browser_performance</span>
+  <span class="n">define</span> <span class="ss">:visual_plan</span><span class="p">,</span> <span class="ss">from: </span><span class="p">[</span><span class="ss">:game_requirements</span><span class="p">,</span> <span class="ss">:prior_contributions</span><span class="p">]</span>
+  <span class="n">disclose</span> <span class="ss">:missing_inputs</span><span class="p">,</span> <span class="ss">:assumptions</span>
+  <span class="n">explain</span> <span class="ss">:materials_and_lighting</span><span class="p">,</span> <span class="ss">as: :visual_plan</span>
+<span class="k">end</span>
+
+<span class="n">execute</span> <span class="ss">:selected_roles</span><span class="p">,</span>
+  <span class="ss">order: </span><span class="p">[</span><span class="ss">:game_designer</span><span class="p">,</span> <span class="ss">:level_designer</span><span class="p">,</span> <span class="ss">:technical_artist</span><span class="p">],</span>
+  <span class="ss">with: </span><span class="p">[</span><span class="ss">:game_requirements</span><span class="p">,</span> <span class="ss">:prior_contributions</span><span class="p">],</span>
+  <span class="ss">as: :contributions</span>
+
 <span class="n">agent</span> <span class="ss">:web_game_developer</span> <span class="k">do</span>
   <span class="n">apply_skill</span> <span class="ss">:"three-webgl-game"</span><span class="p">,</span> <span class="ss">from: :game_studio</span><span class="p">,</span>
     <span class="ss">path: </span><span class="s2">"plugins/game-studio/skills/three-webgl-game/SKILL.md"</span>
+
+  <span class="n">inquire</span> <span class="ss">:game_requirements</span>
+  <span class="n">inquire</span> <span class="ss">:game_rules</span><span class="p">,</span> <span class="ss">:level_plan</span><span class="p">,</span> <span class="ss">:visual_plan</span><span class="p">,</span> <span class="ss">when: :available</span>
+  <span class="n">generate</span> <span class="ss">:game_code</span><span class="p">,</span> <span class="ss">from: </span><span class="p">[</span><span class="ss">:game_requirements</span><span class="p">,</span> <span class="ss">:contributions</span><span class="p">]</span>
+  <span class="n">disclose</span> <span class="ss">:missing_inputs</span><span class="p">,</span> <span class="ss">:assumptions</span><span class="p">,</span> <span class="ss">:conflicts</span>
+  <span class="n">explain</span> <span class="ss">:implementation</span><span class="p">,</span> <span class="ss">as: :code_summary</span>
 <span class="k">end</span>
 
-<span class="n">assess</span> <span class="ss">:understanding</span><span class="p">,</span> <span class="ss">for: :sufficiency</span>
-</code></pre></div></div>
+<span class="n">save</span> <span class="ss">:game_code</span><span class="p">,</span> <span class="ss">to: </span><span class="s2">"game.js"</span>
+<span class="n">validate</span> <span class="ss">:game_code</span><span class="p">,</span> <span class="ss">using: </span><span class="p">[</span><span class="ss">:syntax_check</span><span class="p">,</span> <span class="ss">:bundle</span><span class="p">]</span>
 
-<p>The Web Game Developer uses domain guidance for Three.js. The selection is based on the game requirements and available role definitions. The expression itself does not dispatch model calls or write files.</p>
+<span class="n">build</span> <span class="ss">:game_code</span><span class="p">,</span>
+  <span class="ss">as: :browser_game</span><span class="p">,</span>
+  <span class="ss">using: :chatgpt_sites</span><span class="p">,</span>
+  <span class="ss">target: :new_site</span>
+
+<span class="n">validate</span> <span class="ss">:browser_game</span> <span class="k">do</span>
+  <span class="nb">test</span> <span class="ss">:movement</span><span class="p">,</span> <span class="ss">:jumping</span>
+  <span class="nb">test</span> <span class="ss">:collection</span><span class="p">,</span> <span class="ss">:portal_unlock</span>
+  <span class="nb">test</span> <span class="ss">:portal_completion</span><span class="p">,</span> <span class="ss">:restart</span>
+<span class="k">end</span>
+
+<span class="n">assess</span> <span class="ss">:validation</span><span class="p">,</span> <span class="ss">for: :sufficiency</span>
+
+<span class="n">publish</span> <span class="ss">:browser_game</span><span class="p">,</span>
+  <span class="ss">using: :chatgpt_sites</span><span class="p">,</span>
+  <span class="ss">visibility: :public</span><span class="p">,</span>
+  <span class="ss">when: :validation_sufficient_and_authorized</span>
+
+<span class="n">observe</span> <span class="ss">:deployment</span>
+
+<span class="n">explain</span> <span class="ss">:execution</span><span class="p">,</span> <span class="ss">as: :agent_handoff_report</span>
+<span class="n">explain</span> <span class="ss">:deployment</span><span class="p">,</span> <span class="ss">as: :playable_url</span>
+<span class="n">explain</span> <span class="ss">:execution</span><span class="p">,</span> <span class="ss">as: </span><span class="s2">"explain.md"</span></code></pre></figure>
+
+
+</details>
+
+<p>The expression requests a new game and public deployment only after sufficient validation and authorization. A fresh conversation may produce a different game that fulfills the same intention. Actual agent handoffs, tests and deployment must be evidenced; the complete fresh-chat recipe has not been independently verified.</p>
 
 <h2 id="specialists-at-work">Specialists at work</h2>
 
@@ -63,7 +163,7 @@
   <figcaption>The host coordinates the selected specialists and passes their contributions to the developer.</figcaption>
 </figure>
 
-<p>A local selector examined 21 roles from the Agency Agents game-development catalog. It selected three.</p>
+<p>A local selector examined 21 roles from the Agency Agents game-development catalog and selected three. The conversation host invoked the specialists and passed their contributions to the Web Game Developer.</p>
 
 <table>
   <thead>
@@ -74,110 +174,61 @@
   </thead>
   <tbody>
     <tr>
+      <td>Game Designer</td>
+      <td>Defined movement, jumping, collection, the HUD, restart and the completion condition.</td>
+    </tr>
+    <tr>
       <td>Level Designer</td>
-      <td>Placed the start, three stones and portal on the island, with a directional hint for the final stone.</td>
+      <td>Placed the start, three stones and portal, with a directional hint for the final stone.</td>
     </tr>
     <tr>
       <td>Technical Artist</td>
-      <td>Proposed emissive crystals, a transparent portal, warm lighting and a pixel-ratio limit.</td>
+      <td>Proposed emissive crystals, transparent portal, warm lighting and browser rendering constraints.</td>
     </tr>
     <tr>
-      <td>Game Designer</td>
-      <td>Defined movement, jumping, collection, the HUD, restart and the completion condition.</td>
+      <td>Web Game Developer</td>
+      <td>Combined the design contributions with the existing Three.js context into a new JavaScript proposal.</td>
     </tr>
   </tbody>
 </table>
 
-<p>The conversation environment invoked these specialists and passed their contributions to the Web Game Developer. The developer produced a new JavaScript proposal using the existing prototype as context.</p>
+<p>The intended collaboration is progressive: later specialists receive the original intention and available earlier contributions. The host mediates these handoffs; the director chooses the roles.</p>
 
-<h2 id="from-contributions-to-code">From contributions to code</h2>
+<h2 id="the-playable-result">The playable result</h2>
 
-<p>Selecting roles is only the beginning. In this experiment, the specialists returned design contributions and the Web Game Developer used them to produce a JavaScript proposal. The conversation host coordinated the handoff. The local Node selector did not automatically call the model for each role.</p>
+<p>The public Sunstone Trail prototype demonstrates the game loop. The later agent-generated JavaScript proposal passed syntax and bundle checks. The revised Node.js host also passed nine offline tests of the handoff workflow, including the case where a role is not selected.</p>
 
-<h3 id="1-inspect-the-specialist-contributions">1. Inspect the specialist contributions</h3>
+<p>These are distinct results: the screenshot and public game illustrate the playable prototype, while the generated proposal and offline checks demonstrate parts of the agent workflow. The later proposal’s browser playtest and live automated model execution remain unverified.</p>
 
-<p>Here is an excerpt from the recorded contributions in <code class="language-plaintext highlighter-rouge">agent-run.json</code>:</p>
+<details>
+<summary>Technical details — source files, evidence and verification limits</summary>
 
-<div class="language-json highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="p">{</span><span class="w">
-  </span><span class="nl">"Level Designer"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="w">
-    </span><span class="s2">"Cristais em (-5, 1), (4, 3), (3, -5), no plano X/Z."</span><span class="p">,</span><span class="w">
-    </span><span class="s2">"Oferecer pista para o cristal restante após duas coletas."</span><span class="w">
-  </span><span class="p">],</span><span class="w">
-  </span><span class="nl">"Game Designer"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="w">
-    </span><span class="s2">"Explorar, coletar três cristais e alcançar o portal."</span><span class="w">
-  </span><span class="p">]</span><span class="w">
-</span><span class="p">}</span><span class="w">
-</span></code></pre></div></div>
+<p>The Node.js runner implements selection, ordered handoffs, generation requests and static JavaScript checks. It does not evaluate ZOAT as Ruby or automate the Sites build, browser playtest and publication. In the original experiment, the conversation host coordinated the model calls manually. The revised runner was exercised with fixed mock responses, not new live model-generated code.</p>
 
-<p>The Technical Artist also proposed emissive crystals, lighting and a transparent portal. These contributions specify design decisions. The developer combines them with the existing Three.js code.</p>
-
-<h3 id="2-inspect-the-generated-implementation">2. Inspect the generated implementation</h3>
-
-<p>The new <code class="language-plaintext highlighter-rouge">src/game.js</code> proposal includes these lines inside <code class="language-plaintext highlighter-rouge">updateHud()</code>:</p>
-
-<div class="language-javascript highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="k">if</span><span class="p">(</span><span class="nx">state</span><span class="p">.</span><span class="nx">count</span><span class="o">===</span><span class="mi">2</span><span class="p">){</span>
-  <span class="kd">const</span> <span class="nx">remaining</span><span class="o">=</span><span class="nx">crystals</span><span class="p">.</span><span class="nf">find</span><span class="p">(</span><span class="nx">c</span><span class="o">=&gt;!</span><span class="nx">c</span><span class="p">.</span><span class="nx">collected</span><span class="p">);</span>
-  <span class="nx">text</span><span class="o">=</span><span class="dl">'</span><span class="s1">Falta uma pedra. Procure </span><span class="dl">'</span><span class="o">+</span><span class="nf">directionTo</span><span class="p">(</span><span class="nx">remaining</span><span class="p">)</span><span class="o">+</span><span class="dl">'</span><span class="s1">.</span><span class="dl">'</span><span class="p">;</span>
-<span class="p">}</span>
-</code></pre></div></div>
-
-<p>The helper <code class="language-plaintext highlighter-rouge">directionTo</code> calculates a direction relative to the view. The full proposal also contains the scene, movement, collection, portal and restart logic. It passed syntax checking and bundling. Interactive playtesting remains pending.</p>
-
-<h3 id="3-inspect-the-files-together">3. Inspect the files together</h3>
-
+<p><strong>Source and run instructions</strong></p>
 <ul>
-  <li><a href="/assets/examples/zoat-game-specialized-agents/game.zoat.rb">ZOAT intention and role selection</a></li>
+  <li><a href="https://github.com/enogrob/blog-source/tree/main/assets/examples/zoat-game-workflow/orchestration/workflow">Individual ZOAT scripts and Node.js runner</a></li>
+  <li><a href="https://github.com/enogrob/blog-source/blob/main/assets/examples/zoat-game-workflow/orchestration/workflow/README.md">Run instructions (mock and model modes)</a></li>
+  <li><a href="https://github.com/enogrob/blog-source/blob/main/assets/examples/zoat-game-workflow/orchestration/workflow/tests/runner.test.mjs">Offline tests</a></li>
+</ul>
+
+<p><strong>Original experiment</strong></p>
+<ul>
+  <li><a href="/assets/examples/zoat-game-specialized-agents/game.zoat.rb">Original director expression</a></li>
   <li><a href="/assets/examples/zoat-game-specialized-agents/game.generated.js">Generated JavaScript proposal</a></li>
   <li><a href="/assets/examples/zoat-game-specialized-agents/agent-run.json">Selection and contribution record</a></li>
   <li><a href="/assets/examples/zoat-game-specialized-agents/explain.md">Execution explanation</a></li>
 </ul>
 
-<p>The Ruby-shaped ZOAT expression represents the requested collaboration. A host with model access and file tools is needed to automate agent invocation, code generation and saving. The experiment used manual handoffs in the conversation, and the standalone API execution was not validated.</p>
+<p><strong>Revised host verification</strong></p>
+<ul>
+  <li>Nine tests passed in Node.js 24.24.0; a full mock run passed syntax and bundling checks.</li>
+  <li>The trace records the recipient, producer, kind and SHA-256 hash of each handoff. The mock provided zero, one, two and three prior contributions to the four stages in dependency order.</li>
+  <li><a href="/assets/examples/zoat-game-workflow/orchestration/workflow/evidence/mock-trace.json">Recorded mock trace</a> and <a href="/assets/examples/zoat-game-workflow/orchestration/workflow/evidence/mock-contributions.json">mock contributions</a>.</li>
+  <li>Live API execution was not validated because model credentials were unavailable. Ruby syntax was manually reviewed; no Ruby parser was available. The complete fresh-chat reproduction and interactive playtest of the later proposal remain to be verified.</li>
+</ul>
 
-<h2 id="what-actually-ran">What actually ran</h2>
-
-<table>
-  <thead>
-    <tr>
-      <th>Step</th>
-      <th>Evidence and status</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td>Role selection</td>
-      <td>The local selector loaded 21 roles and selected three.</td>
-    </tr>
-    <tr>
-      <td>Specialist contributions</td>
-      <td>Agents were invoked through the conversation environment and their contributions were passed to the developer.</td>
-    </tr>
-    <tr>
-      <td>Code generation</td>
-      <td>The developer produced a new Three.js proposal.</td>
-    </tr>
-    <tr>
-      <td>Static checks</td>
-      <td><code class="language-plaintext highlighter-rouge">node --check</code> and the esbuild bundle passed.</td>
-    </tr>
-    <tr>
-      <td>Interactive playtest</td>
-      <td>Pending for the new proposal. The earlier playable version remains separate.</td>
-    </tr>
-    <tr>
-      <td>Automatic model calls</td>
-      <td>The Node executor stopped before calling the API because <code class="language-plaintext highlighter-rouge">OPENAI_API_KEY</code> and <code class="language-plaintext highlighter-rouge">OPENAI_MODEL</code> were absent.</td>
-    </tr>
-  </tbody>
-</table>
-
-<p>An execution record, <code class="language-plaintext highlighter-rouge">agent-run.json</code>, captures selection, role sources, contributions, checks and the generated file hash. An <code class="language-plaintext highlighter-rouge">explain.md</code> report describes the sequence and limitations. These records let a reader distinguish the semantic request, the host’s coordination and the checks actually performed.</p>
-
-<h2 id="the-next-integration-step">The next integration step</h2>
-
-<p>Review the proposal in a copy of the game, run the build and test movement, collection, the final hint, restart and portal completion in a browser. A passing syntax check and bundle do not establish that the game is playable.</p>
-
-<p>For automatic orchestration, configure the model connection in the host, then verify that each selected role is actually invoked and that the developer receives its outputs. Keep credentials out of the source and execution logs.</p>
+</details>
 
 <h2 id="references">References</h2>
 
@@ -2795,7 +2846,9 @@ Mermaid Renderer
 
 <h2 id="the-tracks-in-the-dust">The tracks in the dust</h2>
 
-<p>Imagine humanity after losing its familiar maps. The roads have disappeared from memory, and the old signs no longer carry a name anyone can read.</p>
+<p><strong>As above, so below.</strong></p>
+
+<p>Imagine humanity after losing its familiar maps. The roads have disappeared from memory, and the old signs no longer carry a name anyone can read. Yet the sky still offers signs. The journey begins by looking above and asking how the rhythms of the cosmos can help the traveler find his way on Earth.</p>
 
 <p>A traveler and a child cross the desert. At dawn, the child finds a jackal’s tracks. In the story of the lost traveler, the jackal knows the terrain. Its tracks offer a route that the traveler cannot yet see.</p>
 
@@ -2804,8 +2857,6 @@ Mermaid Renderer
 <p>They follow the marks until the sand gives way to stone. Ahead stands the Sphinx. Beyond it rise the three pyramids of Giza.</p>
 
 <p>At night the child looks up. Sirius shines in Canis Major, the Great Dog. Nearby, Orion recalls Osiris. In the traveler’s symbolic reading, the figure and the dog evoke <a href="#tarot-symbolism">the Fool (0)</a>, setting out with an open mind. The deeper meaning of the card emerges on the way back, when experience gives rise to renewed innocence. The dog that guided them across the ground has a counterpart in the sky.</p>
-
-<p><strong>As above, so below.</strong></p>
 
 <p>The child remembers how Sirius can reappear before sunrise as the seasons turn. The traveler looks down again. In the Sphinx he imagines Anubis, the guardian of passage. One threshold opens onto three paths, and the Sphinx will receive them again when they return.</p>
 
@@ -2825,7 +2876,7 @@ Mermaid Renderer
 
 <h2 id="the-three-cycles">The three cycles</h2>
 
-<p>Anubis asks them to look back toward Sirius. The star gives them a point of orientation. Below, the three pyramids offer three ways to remember time.</p>
+<p>Anubis asks them to look back toward Sirius. The star gives them a point of orientation. In the traveler’s symbolic reading, the three pyramids bring the gaze from the sky to Earth, offering three scales of time through which to understand human life and consciousness.</p>
 
 <figure class="post-figure">
   <a href="/assets/images/posts/the-secret-of-the-sphinx-the-way-back/compass-spectrum.webp"><img src="/assets/images/posts/the-secret-of-the-sphinx-the-way-back/compass-spectrum.webp" alt="The Celestial Compass. Sirius and Osiris–Orion guide the traveler toward the three symbolic pyramid cycles, with Anubis at the threshold." loading="lazy" style="width:100%;height:auto;" /></a>
@@ -2836,7 +2887,7 @@ Mermaid Renderer
 
 <p>On the first path, Horus shows them daylight fading and returning. The child recognizes the rhythm in the light crossing a familiar floor. What vanished in darkness becomes visible again.</p>
 
-<p>“What can I learn today?” she asks. Here the traveler discovers the path of experience. Each returning day gives him another chance to observe and act with awareness.</p>
+<p>“What can I learn today?” she asks. Here the traveler discovers the path of experience. Each returning day gives him another chance to awaken, observe and act with awareness. Dawn becomes an image of renewed perception, and night an invitation to rest and reflect.</p>
 
 <p><strong>Khafre · Isis and Sopdet · The year</strong></p>
 
@@ -2844,11 +2895,13 @@ Mermaid Renderer
 
 <p>This attention to changing conditions recalls Michio Kushi’s <a href="#book-of-macrobiotics"><em>The Book of Macrobiotics</em></a>, written with Alex Jack. Kushi places human life within a larger order of change. In the traveler’s story, that perspective invites an everyday question about how to live and act in rhythm with the seasons.</p>
 
-<p>“What returns with the seasons?” the traveler asks. This path of awakening asks him to remember what he saw months before. Recognition grows into wisdom as he connects the sign in the sky with work on the land.</p>
+<p>“What returns with the seasons?” the traveler asks. This path of awakening asks him to remember what he saw months before. Recognition grows into wisdom as he connects the sign in the sky with work on the land. As the seasons transform the landscape, the travelers too change through their attention, learning when to prepare, plant and wait.</p>
 
 <p><strong>Khufu · Osiris and Orion · The Great Year</strong></p>
 
 <p>On the third path, Osiris asks them to turn toward the northern sky. Across generations, the point around which the stars appear to turn slowly shifts against the distant constellations. The full cycle of axial precession takes roughly 26,000 years.</p>
+
+<p>In the story, this immense timescale evokes the rise, decline and renewal of civilizations. Knowledge and ways of seeing can flourish, be lost and be rediscovered across generations. Osiris and Orion symbolize the transformation of collective consciousness in this reading.</p>
 
 <p>The long horizon recalls Walter Cruttenden’s <a href="#lost-star-of-myth-and-time"><em>Lost Star of Myth and Time</em></a>. Cruttenden explores the Great Year through myths of civilizational cycles and proposes a stellar explanation. That proposal is speculative. The precession described here is an observed change in Earth’s axial orientation, explained primarily by gravitational torques from the Sun and Moon.</p>
 
@@ -2863,15 +2916,17 @@ Mermaid Renderer
 <section class="rv" aria-label="The three rhythms at a glance">
   <h3 class="rv__heading">The three rhythms at a glance</h3>
   <div class="rv-grid">
-    <article class="rv-card"><h4 class="rv-card__title">Menkaure · Horus</h4><p class="rv-card__body">Day and night · Experience and conscious action. Returning daylight makes the daily rhythm visible.</p></article><article class="rv-card"><h4 class="rv-card__title">Khafre · Isis and Sopdet</h4><p class="rv-card__body">The year · Observation and awakening. The Nile’s rise and retreat invite memory across seasons.</p></article><article class="rv-card"><h4 class="rv-card__title">Khufu · Osiris and Orion</h4><p class="rv-card__body">The Great Year · Transformation and collective memory. Axial precession unfolds over roughly 26,000 years.</p></article>
+    <article class="rv-card"><h4 class="rv-card__title">Menkaure · Horus</h4><p class="rv-card__body">Day and night · Experience and conscious action. Returning daylight makes the daily rhythm visible.</p></article><article class="rv-card"><h4 class="rv-card__title">Khafre · Isis and Sopdet</h4><p class="rv-card__body">The year · Observation and awakening. The Nile’s rise and retreat invite memory across seasons.</p></article><article class="rv-card"><h4 class="rv-card__title">Khufu · Osiris and Orion</h4><p class="rv-card__body">The Great Year · Civilizational renewal and collective memory. Axial precession unfolds over roughly 26,000 years.</p></article>
   </div>
 </section>
 
 <h2 id="the-way-back">The way back</h2>
 
-<p>Anubis receives them again at the same threshold. The three paths have shown them experience, awakening and transformation, each at a different scale of time. They emerge beside the river. In the still water, the child sees the pyramid reflected upside down and the stars appearing beneath it.</p>
+<p>Anubis receives them again at the same threshold. The three paths have shown them daily awakening, seasonal wisdom and the memory of generations. Now they return to Earth, carrying what they have observed in the sky into the work of life. They emerge beside the river. In the still water, the child sees the pyramid reflected upside down and the stars appearing beneath it.</p>
 
 <p><strong>As below, so above.</strong></p>
+
+<p>The reflection turns their gaze upward again. From the earth, the river and the seed, they recognize their place within the larger rhythms they have followed. Reconnecting with the cosmos begins in the way they observe and care for the world around them.</p>
 
 <p>The child traces the reflection. Then she opens her hand and shows the traveler a few grains saved for the journey.</p>
 
@@ -2885,7 +2940,7 @@ Mermaid Renderer
 
 <p>On the way home, they pass the broken walls of the city. Sirius shines above them. The traveler looks up before searching for the path on the ground.</p>
 
-<p>At the doorway, the child asks him to lift a stone. Together they begin rebuilding a shelter for those who will come after them. They can teach the next generation to observe the returning light, the seasons and the changing sky.</p>
+<p>At the doorway, the child asks him to lift a stone. Together they begin rebuilding a shelter for those who will come after them. They can teach the next generation to observe the returning light, the seasons and the changing sky. In this way, the rhythms they learned to recognize become a shared practice of remembering and rebuilding.</p>
 
 <p>The jackal’s tracks brought them to the Sphinx. Sirius helped them find their bearings in the sky. Anubis remained at the threshold of all three paths, receiving them again as they returned to Earth.</p>
 
@@ -2895,7 +2950,7 @@ Mermaid Renderer
 
 <aside class="semantic-block semantic-block--insight" aria-label="The legacy of the journey">
   <strong>The legacy of the journey</strong>
-  <p>Perhaps the secret of the Sphinx was the way back itself. What might the monuments preserve? In the traveler’s reading, the three cycles offer a way to remember: the daily return of light teaches observation, the year teaches recognition of the seasons, and the Great Year invites generations to record and share changes too slow for one lifetime. A monument may outlast its makers. Its legacy lives when someone can look again, plant, build and teach another person to find the way. The traveler’s transformation begins within him, as he learns to observe with the openness of the Fool. Shared through action and teaching, that renewal offers humanity a way to find its bearings again.</p>
+  <p>Perhaps the secret of the Sphinx was the way back itself. What might the monuments preserve? In the traveler’s reading, the daily cycle invites awakening and conscious action, the year teaches recognition of change, and the Great Year invites generations to remember what civilizations have built, lost and rediscovered. A monument may outlast its makers. Its legacy lives when someone can look again, plant, build and teach another person to find the way. The traveler’s transformation begins within him, as he learns to observe with the openness of the Fool. Shared through action and teaching, that renewal offers humanity a way to find its bearings again by reconnecting life on Earth with the rhythms of the cosmos.</p>
 </aside>
 
 <p><em>The future had been walking beside him all along.</em></p>
@@ -2906,14 +2961,14 @@ Mermaid Renderer
 
 <h2 id="the-journey-in-panels">The journey in panels</h2>
 
-<p>The comic follows the traveler and child from the jackal’s tracks to the Sphinx, through the three rhythms of time, and back to the river. The final scenes turn observation into planting and rebuilding. The Egyptian figures and the Fool belong to the story’s symbolic reading.</p>
+<p>The eight panels begin with “As above, so below,” as the traveler and child look toward Sirius and the Sphinx. The daily cycle invites the traveler to awaken, act and reflect. The seasons teach him to observe change, learn and mature. The Great Year places his life within a longer story of civilizations rising, declining and renewing their knowledge. On the return, “As below, so above” turns his gaze from the river toward the stars. Planting, rebuilding and teaching make that renewed connection with the rhythms of nature and the cosmos a shared human practice. The Egyptian figures and the Fool belong to the story’s symbolic reading.</p>
 
 <details class="rv-disclosure">
   <summary>Unfold the comic infographic</summary>
 
   <figure class="post-figure">
-  <a href="/assets/images/posts/the-secret-of-the-sphinx-the-way-back/sphinx-way-back-comic.webp"><img src="/assets/images/posts/the-secret-of-the-sphinx-the-way-back/sphinx-way-back-comic.webp" alt="Seven comic panels follow the jackal tracks to the Sphinx, the daily and annual cycles and the Great Year, then the return to the river, planting and rebuilding." loading="lazy" width="1536" height="1024" style="width:100%;height:auto;" /></a>
-  <figcaption>From the tracks to a new beginning. Open the image to read the panels at full size.</figcaption>
+  <a href="/assets/images/posts/the-secret-of-the-sphinx-the-way-back/sphinx-way-back-comic.webp"><img src="/assets/images/posts/the-secret-of-the-sphinx-the-way-back/sphinx-way-back-comic.webp" alt="Eight panels show the traveler awakening and reflecting with day and night, learning from the seasons, and remembering civilizational change across generations. He returns to the river, plants and rebuilds with the child, and teaches the next generation to observe the sky." loading="lazy" width="1536" height="1024" style="width:100%;height:auto;" /></a>
+  <figcaption>From the sky to Earth and back again. The traveler’s responses to the three natural cycles lead toward reflection, learning and shared memory. Open the image to read it at full size.</figcaption>
 </figure>
 
 </details>
@@ -2934,25 +2989,29 @@ Mermaid Renderer
   <span class="n">relate</span> <span class="ss">:jackal_tracks</span><span class="p">,</span> <span class="ss">to: :sphinx_threshold</span>
   <span class="n">relate</span> <span class="ss">:sirius</span><span class="p">,</span> <span class="ss">to: :celestial_orientation</span>
   <span class="n">relate</span> <span class="ss">:anubis</span><span class="p">,</span> <span class="ss">to: :entry_and_return</span>
-  <span class="n">relate</span> <span class="ss">:horus</span><span class="p">,</span> <span class="ss">to: :daily_experience</span>
-  <span class="n">relate</span> <span class="ss">:isis_and_sopdet</span><span class="p">,</span> <span class="ss">to: :annual_observation</span>
-  <span class="n">relate</span> <span class="ss">:osiris_and_orion</span><span class="p">,</span> <span class="ss">to: :generational_memory</span>
+  <span class="n">relate</span> <span class="ss">:horus</span><span class="p">,</span> <span class="ss">to: :awakening_action_and_reflection</span>
+  <span class="n">relate</span> <span class="ss">:isis_and_sopdet</span><span class="p">,</span> <span class="ss">to: :learning_and_maturity</span>
+  <span class="n">relate</span> <span class="ss">:osiris_and_orion</span><span class="p">,</span> <span class="ss">to: :civilizational_change_and_shared_memory</span>
   <span class="n">relate</span> <span class="ss">:the_fool</span><span class="p">,</span> <span class="ss">to: :open_observation</span>
 <span class="k">end</span>
 
 <span class="n">comic</span> <span class="k">do</span>
   <span class="n">language</span> <span class="ss">:english</span>
-  <span class="n">panel</span> <span class="ss">:tracks</span><span class="p">,</span> <span class="ss">:traveler_and_child</span>
-  <span class="n">panel</span> <span class="ss">:threshold</span><span class="p">,</span> <span class="ss">:sphinx_and_sirius</span>
-  <span class="n">panel</span> <span class="ss">:day_and_night</span><span class="p">,</span> <span class="ss">:horus</span>
-  <span class="n">panel</span> <span class="ss">:the_year</span><span class="p">,</span> <span class="ss">:nile_and_sopdet</span>
-  <span class="n">panel</span> <span class="ss">:great_year</span><span class="p">,</span> <span class="ss">:star_trails_and_teaching</span>
-  <span class="n">panel</span> <span class="ss">:return</span><span class="p">,</span> <span class="ss">:river_and_grains</span>
-  <span class="n">panel</span> <span class="ss">:begin_again</span><span class="p">,</span> <span class="ss">:planting_and_rebuilding</span>
+  <span class="n">begin_with</span> <span class="ss">:as_above_so_below</span>
+  <span class="n">panel</span> <span class="ss">:as_above_so_below</span><span class="p">,</span> <span class="ss">:sirius_and_sphinx</span>
+  <span class="n">panel</span> <span class="ss">:the_threshold</span><span class="p">,</span> <span class="ss">:jackal_tracks_and_anubis</span>
+  <span class="n">panel</span> <span class="ss">:day_and_night</span><span class="p">,</span> <span class="ss">:horus</span><span class="p">,</span> <span class="ss">lesson: </span><span class="s2">"Awaken · Act · Reflect"</span>
+  <span class="n">panel</span> <span class="ss">:the_seasons</span><span class="p">,</span> <span class="ss">:nile_and_sopdet</span><span class="p">,</span> <span class="ss">lesson: </span><span class="s2">"Observe · Learn · Mature"</span>
+  <span class="n">panel</span> <span class="ss">:the_great_year</span><span class="p">,</span> <span class="ss">:civilizational_change</span><span class="p">,</span> <span class="ss">lesson: </span><span class="s2">"Remember · Transmit · Renew"</span>
+  <span class="n">panel</span> <span class="ss">:as_below_so_above</span><span class="p">,</span> <span class="ss">:river_reflection_and_stars</span>
+  <span class="n">panel</span> <span class="ss">:the_way_back</span><span class="p">,</span> <span class="ss">:planting_and_rebuilding</span><span class="p">,</span> <span class="ss">lesson: </span><span class="s2">"Care for the future"</span>
+  <span class="n">panel</span> <span class="ss">:begin_again</span><span class="p">,</span> <span class="ss">:next_generation_and_stars</span><span class="p">,</span> <span class="ss">lesson: </span><span class="s2">"Reconnect · Teach · Renew"</span>
+  <span class="n">close_with</span> <span class="ss">:cosmic_reconnection</span>
 <span class="k">end</span>
 
 <span class="n">visual_language</span> <span class="k">do</span>
   <span class="n">use</span> <span class="ss">:luminous_organic_mesh</span><span class="p">,</span> <span class="ss">:spectrum_flows</span>
+  <span class="n">juxtapose</span> <span class="ss">:natural_changes</span><span class="p">,</span> <span class="ss">:human_responses</span>
   <span class="n">preserve</span> <span class="ss">:panel_order</span><span class="p">,</span> <span class="ss">:readable_lettering</span>
   <span class="n">distinguish</span> <span class="ss">:symbolic_reading</span><span class="p">,</span> <span class="ss">:astronomical_observation</span>
 <span class="k">end</span>
@@ -2999,7 +3058,7 @@ Mermaid Renderer
   <span class="n">relate</span> <span class="ss">:khufu</span><span class="p">,</span> <span class="ss">to: :osiris_orion_and_great_year</span>
   <span class="n">relate</span> <span class="ss">:horus</span><span class="p">,</span> <span class="ss">to: :experience_and_conscious_action</span>
   <span class="n">relate</span> <span class="ss">:isis_and_sopdet</span><span class="p">,</span> <span class="ss">to: :awakening_and_wisdom</span>
-  <span class="n">relate</span> <span class="ss">:osiris_and_orion</span><span class="p">,</span> <span class="ss">to: :transformation_and_collective_memory</span>
+  <span class="n">relate</span> <span class="ss">:osiris_and_orion</span><span class="p">,</span> <span class="ss">to: :civilizational_change_and_collective_memory</span>
 <span class="k">end</span>
 
 <span class="n">inquire</span> <span class="ss">:legacy</span> <span class="k">do</span>
@@ -3023,12 +3082,14 @@ Mermaid Renderer
   <span class="n">opening</span> <span class="ss">:jackal_tracks_leading_to_sphinx</span>
   <span class="n">passage</span> <span class="ss">:sirius_above</span><span class="p">,</span> <span class="ss">:anubis_below</span>
 
+  <span class="n">turn</span> <span class="ss">:as_above_so_below</span><span class="p">,</span> <span class="ss">toward: :earthly_rhythms</span>
   <span class="n">follow</span> <span class="ss">:daily_cycle</span><span class="p">,</span> <span class="ss">through: :horus</span>
   <span class="n">follow</span> <span class="ss">:annual_cycle</span><span class="p">,</span> <span class="ss">through: :isis_and_sopdet</span>
   <span class="n">follow</span> <span class="ss">:great_year</span><span class="p">,</span> <span class="ss">through: :osiris</span>
 
   <span class="n">return_to</span> <span class="ss">:earth</span>
-  <span class="n">turn</span> <span class="ss">:as_above_so_below</span><span class="p">,</span> <span class="ss">toward: :as_below_so_above</span>
+  <span class="n">turn</span> <span class="ss">:as_below_so_above</span><span class="p">,</span> <span class="ss">toward: :cosmic_reconnection</span>
+  <span class="n">relate</span> <span class="ss">:shared_memory</span><span class="p">,</span> <span class="ss">to: :humanitys_renewal</span>
   <span class="n">connect</span> <span class="ss">:anubis_threshold</span><span class="p">,</span> <span class="ss">to: :entry_and_return</span>
   <span class="n">explore</span> <span class="ss">:tarot_fool</span><span class="p">,</span> <span class="ss">as: :renewed_beginning</span>
   <span class="n">close</span> <span class="ss">:planting_seed</span><span class="p">,</span> <span class="ss">:rebuilding_doorway</span><span class="p">,</span> <span class="ss">:teaching_next_generation</span>
