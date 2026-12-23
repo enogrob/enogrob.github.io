@@ -1,4 +1,8 @@
-<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="4.3.4">Jekyll</generator><link href="https://enogrob.github.io/feed.xml" rel="self" type="application/atom+xml" /><link href="https://enogrob.github.io/" rel="alternate" type="text/html" /><updated>2026-12-23T09:50:54+00:00</updated><id>https://enogrob.github.io/feed.xml</id><title type="html">enogrob - Roberto Nogueira’s blog</title><subtitle>Software/Telecommunications Engineer</subtitle><entry xml:lang="en"><title type="html">ZOAT in Practice — Building a Rails API with AI Agents</title><link href="https://enogrob.github.io/artificial-intelligence/software-engineering/ruby/ai-native/2026/12/23/zoat-rails-specialized-agents.html" rel="alternate" type="text/html" title="ZOAT in Practice — Building a Rails API with AI Agents" /><published>2026-12-23T00:00:00+00:00</published><updated>2026-12-23T00:00:00+00:00</updated><id>https://enogrob.github.io/artificial-intelligence/software-engineering/ruby/ai-native/2026/12/23/zoat-rails-specialized-agents</id><content type="html" xml:base="https://enogrob.github.io/artificial-intelligence/software-engineering/ruby/ai-native/2026/12/23/zoat-rails-specialized-agents.html"><![CDATA[<figure class="post-figure" style="margin:1.5rem 0;">
+<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="4.3.4">Jekyll</generator><link href="https://enogrob.github.io/feed.xml" rel="self" type="application/atom+xml" /><link href="https://enogrob.github.io/" rel="alternate" type="text/html" /><updated>2026-12-23T09:55:25+00:00</updated><id>https://enogrob.github.io/feed.xml</id><title type="html">enogrob - Roberto Nogueira’s blog</title><subtitle>Software/Telecommunications Engineer</subtitle><entry xml:lang="en"><title type="html">ZOAT in Practice — Building a Rails API with AI Agents</title><link href="https://enogrob.github.io/artificial-intelligence/software-engineering/ruby/ai-native/2026/12/23/zoat-rails-specialized-agents.html" rel="alternate" type="text/html" title="ZOAT in Practice — Building a Rails API with AI Agents" /><published>2026-12-23T00:00:00+00:00</published><updated>2026-12-23T00:00:00+00:00</updated><id>https://enogrob.github.io/artificial-intelligence/software-engineering/ruby/ai-native/2026/12/23/zoat-rails-specialized-agents</id><content type="html" xml:base="https://enogrob.github.io/artificial-intelligence/software-engineering/ruby/ai-native/2026/12/23/zoat-rails-specialized-agents.html"><![CDATA[<link rel="stylesheet" href="/assets/css/rich-visual.css" />
+
+<script src="/assets/js/rich-visual.js" defer=""></script>
+
+<figure class="post-figure" style="margin:1.5rem 0;">
   <img src="/assets/images/posts/zoat-rails-specialized-agents/cover.webp" alt="ZOAT in Practice. The green ZOAT logo and a central color spectrum connect Backend Architect, Database Optimizer and Code Reviewer around a shared intention." loading="eager" decoding="async" style="width:100%;height:auto;display:block;" />
 </figure>
 
@@ -17,6 +21,13 @@
 <p>Imagine a team designing a Rails API. The architect considers the API contract and security boundaries. The database specialist examines constraints and query patterns. The reviewer checks correctness, security, maintainability, and tests.</p>
 
 <p>The <a href="https://github.com/msitarzewski/agency-agents">Agency Agents</a> repository provides role definitions that can inform these perspectives. The source definitions are <a href="https://github.com/msitarzewski/agency-agents/blob/main/engineering/engineering-backend-architect.md">Backend Architect</a>, <a href="https://github.com/msitarzewski/agency-agents/blob/main/engineering/engineering-database-optimizer.md">Database Optimizer</a>, and <a href="https://github.com/msitarzewski/agency-agents/blob/main/engineering/engineering-code-reviewer.md">Code Reviewer</a>.</p>
+
+<section class="rv" aria-label="Engineering responsibilities">
+  <h3 class="rv__heading">Engineering responsibilities</h3>
+  <div class="rv-grid">
+    <article class="rv-card"><h4 class="rv-card__title">Backend Architect</h4><p class="rv-card__body">Defines the API contract, ownership rules and reliability boundaries.</p></article><article class="rv-card"><h4 class="rv-card__title">Database Optimizer</h4><p class="rv-card__body">Examines constraints, indexes and query plans against the access patterns.</p></article><article class="rv-card"><h4 class="rv-card__title">Code Reviewer</h4><p class="rv-card__body">Checks correctness, security, maintainability and test coverage.</p></article>
+  </div>
+</section>
 
 <figure class="post-figure" style="margin:1.5rem 0;">
   <a href="/assets/images/posts/zoat-rails-specialized-agents/context-collaboration.webp">
@@ -56,22 +67,11 @@
 
 <p>The architect proposes the contract and authorization rules. The database specialist proposes foreign keys, constraints and indexes based on the access patterns. The reviewer checks edge cases and asks for evidence of the behavior.</p>
 
-<pre><code class="language-mermaid">flowchart TD
-    I(["Shared intention"]) --&gt; R["Clarify requirements"]
-    R --&gt; A["Backend Architect"]
-    subgraph Team["Engineering perspectives"]
-        A --&gt;|Contract and access rules| D\[\"Database Optimizer\"]
-        D --&gt;|Schema and query findings| A
-        A --&gt;|Design or code| C\[\"Code Reviewer\"]
-        D --&gt;|Database findings| C
-        C --&gt;|Corrections| A
-    end
-    C --&gt; S{"Evidence sufficient?"}
-    S --&gt;|No| R
-    S --&gt;|Yes| O\(\[\"Qualified result\"])
-</code></pre>
+<figure class="mermaid-static">
+  <img src="/assets/generated/mermaid/cf28169dfbdce0911121.svg" alt="Mermaid diagram" loading="lazy" decoding="async" />
+</figure>
 
-<p>The diagram describes a proposed collaboration. It does not establish that separate agents have run.</p>
+<p>The diagram describes a proposed collaboration. Blue marks architecture, mint marks data, and lavender marks review. Amber highlights the shared intention and the evidence decision. The diagram does not establish that separate agents have run.</p>
 
 <h2 id="express-the-collaboration-in-zoat">Express the collaboration in ZOAT</h2>
 
@@ -102,7 +102,9 @@
 
 <span class="n">understand</span> <span class="ss">:architecture</span>
 <span class="n">assess</span> <span class="ss">:understanding</span><span class="p">,</span> <span class="ss">for: :sufficiency</span>
-<span class="n">explain</span> <span class="ss">:understanding</span><span class="p">,</span> <span class="ss">as: :mermaid</span>
+<span class="n">explain</span> <span class="ss">:understanding</span><span class="p">,</span>
+  <span class="ss">as: :mermaid</span><span class="p">,</span>
+  <span class="ss">visual_profile: :conversational</span>
 </code></pre></div></div>
 
 <p>Here, apply_skill requests the use of a role definition. It does not install software or prove that a tool read the file. Inquire identifies missing requirements. Assess evaluates whether the available understanding supports the next step. The host determines what tools are available and authorized.</p>
@@ -119,28 +121,22 @@
 
 <p>Pagination, authentication and error handling still need implementation. The query is illustrative and has not been executed. Evaluate indexes against actual query plans and representative data before claiming a performance improvement.</p>
 
-<table>
-  <thead>
-    <tr>
-      <th>Claim</th>
-      <th>Evidence needed</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td>Users cannot list another user’s tasks</td>
-      <td>Request tests for authorized and unauthorized access.</td>
-    </tr>
-    <tr>
-      <td>The listing avoids N+1 queries</td>
-      <td>Query counts for representative page sizes.</td>
-    </tr>
-    <tr>
-      <td>An index improves the listing</td>
-      <td>Comparable query plans and timings on representative data.</td>
-    </tr>
-  </tbody>
-</table>
+<section class="rv rv-perspective" data-rv-perspective="" data-rv-label="Evidence to inspect">
+  <h3 class="rv__heading">Evidence to inspect</h3>
+  
+    <section class="rv-perspective__panel" data-rv-panel="" data-rv-title="Ownership" id="rv-rails-evidence-1">
+      <h4>Ownership</h4><p>Request tests for authorized access and attempts to list another user&#39;s tasks.</p>
+    </section>
+  
+    <section class="rv-perspective__panel" data-rv-panel="" data-rv-title="Query count" id="rv-rails-evidence-2">
+      <h4>Query count</h4><p>Measure query counts across representative page sizes to detect N+1 behavior.</p>
+    </section>
+  
+    <section class="rv-perspective__panel" data-rv-panel="" data-rv-title="Index performance" id="rv-rails-evidence-3">
+      <h4>Index performance</h4><p>Compare query plans and timings on representative data before claiming an improvement.</p>
+    </section>
+  
+</section>
 
 <h2 id="from-representation-to-execution">From representation to execution</h2>
 
