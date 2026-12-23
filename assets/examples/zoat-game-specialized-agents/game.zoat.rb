@@ -1,5 +1,5 @@
 # Experimental ZOAT representation. This file is not executed as Ruby.
-intention "Criar uma ilha 3D jogável no navegador"
+intention "Create a playable 3D island game for the browser"
 
 source :agency,
   uri: "https://github.com/msitarzewski/agency-agents",
