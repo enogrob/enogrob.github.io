@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="4.3.4">Jekyll</generator><link href="https://enogrob.github.io/feed.xml" rel="self" type="application/atom+xml" /><link href="https://enogrob.github.io/" rel="alternate" type="text/html" /><updated>2026-12-23T11:40:34+00:00</updated><id>https://enogrob.github.io/feed.xml</id><title type="html">enogrob - Roberto Nogueira’s blog</title><subtitle>Software/Telecommunications Engineer</subtitle><entry xml:lang="en"><title type="html">ZOAT in Practice — Building a Rails API with AI Agents</title><link href="https://enogrob.github.io/artificial-intelligence/software-engineering/ruby/ai-native/2026/12/23/zoat-rails-specialized-agents.html" rel="alternate" type="text/html" title="ZOAT in Practice — Building a Rails API with AI Agents" /><published>2026-12-23T00:00:00+00:00</published><updated>2026-12-23T00:00:00+00:00</updated><id>https://enogrob.github.io/artificial-intelligence/software-engineering/ruby/ai-native/2026/12/23/zoat-rails-specialized-agents</id><content type="html" xml:base="https://enogrob.github.io/artificial-intelligence/software-engineering/ruby/ai-native/2026/12/23/zoat-rails-specialized-agents.html"><![CDATA[<link rel="stylesheet" href="/assets/css/rich-visual.css" />
+<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="4.3.4">Jekyll</generator><link href="https://enogrob.github.io/feed.xml" rel="self" type="application/atom+xml" /><link href="https://enogrob.github.io/" rel="alternate" type="text/html" /><updated>2026-12-23T11:49:35+00:00</updated><id>https://enogrob.github.io/feed.xml</id><title type="html">enogrob - Roberto Nogueira’s blog</title><subtitle>Software/Telecommunications Engineer</subtitle><entry xml:lang="en"><title type="html">ZOAT in Practice — Building a Rails API with AI Agents</title><link href="https://enogrob.github.io/artificial-intelligence/software-engineering/ruby/ai-native/2026/12/23/zoat-rails-specialized-agents.html" rel="alternate" type="text/html" title="ZOAT in Practice — Building a Rails API with AI Agents" /><published>2026-12-23T00:00:00+00:00</published><updated>2026-12-23T00:00:00+00:00</updated><id>https://enogrob.github.io/artificial-intelligence/software-engineering/ruby/ai-native/2026/12/23/zoat-rails-specialized-agents</id><content type="html" xml:base="https://enogrob.github.io/artificial-intelligence/software-engineering/ruby/ai-native/2026/12/23/zoat-rails-specialized-agents.html"><![CDATA[<link rel="stylesheet" href="/assets/css/rich-visual.css" />
 
 <link rel="stylesheet" href="/assets/css/semantic-blocks.css" />
 
@@ -2543,7 +2543,7 @@ Mermaid Renderer
   <li>Dzmitry Bahdanau, Kyunghyun Cho and Yoshua Bengio, <a href="https://arxiv.org/abs/1409.0473"><em>Neural Machine Translation by Jointly Learning to Align and Translate</em></a>, 2014.</li>
   <li>Ashish Vaswani et al., <a href="https://arxiv.org/abs/1706.03762"><em>Attention Is All You Need</em></a>, 2017.</li>
 </ul>]]></content><author><name></name></author><category term="ai-native" /><category term="software-engineering" /><category term="philosophy" /><category term="attention" /><category term="transformers" /><category term="krishnamurti" /><category term="michio-kushi" /><category term="understanding" /><category term="katakamuna" /><category term="civilization" /><summary type="html"><![CDATA[From Michio Kushi’s lost civilization and the spirals of Katakamuna to Krishnamurti and the Transformer, what do we lose when we forget how to look?]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="https://enogrob.github.io/assets/images/posts/attention-is-all-you-need-ai-got-the-message-did-we/01-cover.webp" /><media:content medium="image" url="https://enogrob.github.io/assets/images/posts/attention-is-all-you-need-ai-got-the-message-did-we/01-cover.webp" xmlns:media="http://search.yahoo.com/mrss/" /></entry><entry><title type="html">The Secret of the Sphinx — The Way Back</title><link href="https://enogrob.github.io/knowledge-management/symbolism/visual-learning/2026/12/13/the-secret-of-the-sphinx-the-way-back.html" rel="alternate" type="text/html" title="The Secret of the Sphinx — The Way Back" /><published>2026-12-13T00:00:00+00:00</published><updated>2026-12-13T00:00:00+00:00</updated><id>https://enogrob.github.io/knowledge-management/symbolism/visual-learning/2026/12/13/the-secret-of-the-sphinx-the-way-back</id><content type="html" xml:base="https://enogrob.github.io/knowledge-management/symbolism/visual-learning/2026/12/13/the-secret-of-the-sphinx-the-way-back.html"><![CDATA[<figure class="post-figure">
-  <a href="/assets/images/posts/the-secret-of-the-sphinx-the-way-back/cover-bbfb13dc.webp"><img src="/assets/images/posts/the-secret-of-the-sphinx-the-way-back/cover-bbfb13dc.webp" alt="As Above, So Below. Beside a portrait of Michio Kushi, a traveler and child cross ruins toward the jackal-headed Sphinx. Orion and Canis Major form the Fool and his dog above the pyramids and Anubis." loading="eager" style="width:100%;height:auto;" /></a>
+  <a href="/assets/images/posts/the-secret-of-the-sphinx-the-way-back/cover-zoat.webp"><img src="/assets/images/posts/the-secret-of-the-sphinx-the-way-back/cover-zoat.webp" alt="The Way Back. A traveler and child approach the jackal-headed Sphinx beneath luminous spectral paths and three pyramids. Powered by ZOAT." loading="eager" style="width:100%;height:auto;" /></a>
 </figure>
 
 <h2 id="contents">Contents</h2>
@@ -2552,7 +2552,8 @@ Mermaid Renderer
   <li><a href="#the-tracks-in-the-dust">The tracks in the dust</a></li>
   <li><a href="#the-three-cycles">The three cycles</a></li>
   <li><a href="#the-way-back">The way back</a></li>
-  <li><a href="#the-symbolic-inquiry-in-zoat">The symbolic inquiry in ZOAT</a></li>
+  <li><a href="#the-inquiry-in-zoat">The inquiry in ZOAT</a></li>
+  <li><a href="#creating-the-images-in-zoat">Creating the images in ZOAT</a></li>
   <li><a href="#references">References</a></li>
 </ol>
 
@@ -2608,7 +2609,7 @@ Mermaid Renderer
 
 <p>Through it they watched a craftsman set a stone in a temple wall. He beckoned to his apprentice. Together they watched the stars wheel around the northern sky. The craftsman scratched a mark beside the window to record where the northern point appeared.</p>
 
-<p>The window carried them forward through the generations. The temple remained. The point around which the stars seemed to turn slowly shifted against the distant constellations. A lifetime was too short for the traveler to see the whole change.</p>
+<p>The window carried them forward through the generations. The temple remained. The point around which the stars seemed to turn slowly shifted against the distant constellations. A full cycle of this axial precession takes roughly 26,000 years. A lifetime was too short for the traveler to see the whole change.</p>
 
 <p>The apprentice went away and never came home. His children tended the temple. Their grandchildren repaired its walls. One morning a mason, unaware of the old observations, covered the mark beside the window with a new stone.</p>
 
@@ -2653,16 +2654,10 @@ Mermaid Renderer
 <p><em>The future had been walking beside him all along.</em></p>
 
 <figure class="post-figure">
-  <a href="/assets/images/posts/who-taught-the-traveler-to-read-the-sky/02-mirror.webp?v=1278547f" aria-label="Open As Below, So Above at full size"><img src="/assets/images/posts/who-taught-the-traveler-to-read-the-sky/02-mirror.webp?v=1278547f" alt="As Below, So Above. The Seed of a New World. A girl scatters seeds as she leads the traveler out of the Sphinx. Arcs of light rise from a pyramid reflected in the river to frame a valley of farms and villages." loading="lazy" style="width:100%;height:auto;" /></a>
+  <a href="/assets/images/posts/the-secret-of-the-sphinx-the-way-back/way-back-infograph.webp?v=1278547f" aria-label="Open As Below, So Above at full size"><img src="/assets/images/posts/the-secret-of-the-sphinx-the-way-back/way-back-infograph.webp?v=1278547f" alt="As Below, So Above. A child plants a grain beside the river as a pyramid and the sky are reflected in the water. Observe the cycles, reflect on the sky and renew for those to come." loading="lazy" style="width:100%;height:auto;" /></a>
 </figure>
 
-<h2 id="a-note-on-the-journey">A note on the journey</h2>
-
-<p>The traveler, the child and their passage through time are fictional. The correspondences between the Sphinx and Anubis, the pyramids and the three cycles, and the stars and the Tarot Fool belong to the symbolic reading developed in the earlier essays. They do not establish the original purpose of the monuments or an Anubis-headed Sphinx.</p>
-
-<p>The shifting point in the northern sky evokes axial precession, a cycle of roughly 26,000 years. The daily and annual scenes offer shorter scales of observation.</p>
-
-<h2 id="the-symbolic-inquiry-in-zoat">The symbolic inquiry in ZOAT</h2>
+<h2 id="the-inquiry-in-zoat">The inquiry in ZOAT</h2>
 
 <p>The journey above offers a way to explore how an intention can guide inquiry and creative writing. The following candidate ZOAT expression makes the questions and boundaries visible before a narrative is drafted.</p>
 
@@ -2699,13 +2694,47 @@ Mermaid Renderer
 <span class="n">explain</span> <span class="ss">:understanding</span><span class="p">,</span> <span class="ss">as: :hero_journey</span>
 </code></pre></div></div>
 
-<p>Here the proposed narrative follows the traveler from observation to interpretation, then back to action. The child planting a seed gives the reverse movement a concrete form. The associations between monuments and cycles remain symbolic, and the historical purpose of the monuments remains an open question.</p>
+<p>Here the proposed narrative follows the traveler from observation to interpretation, then back to action. The child planting a seed gives the reverse movement a concrete form. The three scales of time give the journey its rhythm, while the return brings observation into everyday action.</p>
 
 <h3 id="how-to-evaluate-the-example">How to evaluate the example</h3>
 
 <p>A useful experiment would compare a plain-language request with the ZOAT expression using the same source material, model and settings in separate sessions. Review both narratives for historical accuracy, clear labeling of hypotheses, coherence of the return and traceability to the sources. Record any unsupported claims and repeat the comparison before drawing conclusions.</p>
 
-<p><strong>Status:</strong> This is an illustrative, experimental expression. Terms such as <code class="language-plaintext highlighter-rouge">hero_journey</code> are candidate vocabulary interpreted by a language model. The expression alone does not retrieve sources or execute a workflow. No comparative experiment or ZOAT runtime execution is reported here, so the article does not establish a performance advantage.</p>
+<p>The expression is interpreted by a language model. The comparison would help establish which aspects of the process are useful in practice.</p>
+
+<h2 id="creating-the-images-in-zoat">Creating the images in ZOAT</h2>
+
+<p>The cover brings together the sky, the Sphinx and the travelers. The second image follows the return at the riverbank, where the child plants a seed. Each image has its own reading path.</p>
+
+<p>This contextual ZOAT expression describes the visual brief used for the illustrations.</p>
+
+<div class="language-ruby highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">intention</span> <span class="s2">"Visualize the journey of humanity through the Sphinx"</span>
+
+<span class="n">apply_skill</span> <span class="ss">:"zoat-visual-infograph"</span>
+
+<span class="n">cover</span> <span class="k">do</span>
+  <span class="n">synthesize</span> <span class="ss">:sky</span><span class="p">,</span> <span class="ss">:sphinx</span><span class="p">,</span> <span class="ss">:pyramids</span><span class="p">,</span> <span class="ss">:travelers</span>
+  <span class="n">title</span> <span class="s2">"The Secret of the Sphinx — The Way Back"</span>
+  <span class="n">subtitle</span> <span class="s2">"Anubis, the Three Cycles and the Rebirth of Humanity"</span>
+  <span class="kp">include</span> <span class="ss">:zoat_logo</span><span class="p">,</span> <span class="ss">text: </span><span class="s2">"Powered by ZOAT"</span>
+<span class="k">end</span>
+
+<span class="n">context_image</span> <span class="k">do</span>
+  <span class="n">focus</span> <span class="ss">:child_planting_seed</span><span class="p">,</span> <span class="ss">:river_reflection</span>
+  <span class="n">title</span> <span class="s2">"As Below, So Above"</span>
+  <span class="n">explain</span> <span class="ss">:observe</span><span class="p">,</span> <span class="ss">:reflect</span><span class="p">,</span> <span class="ss">:renew</span>
+<span class="k">end</span>
+
+<span class="n">visual_language</span> <span class="k">do</span>
+  <span class="n">use</span> <span class="ss">:luminous_mesh</span><span class="p">,</span> <span class="ss">:integrated_spectrum</span>
+  <span class="n">place</span> <span class="ss">:golden_light</span><span class="p">,</span> <span class="ss">at: :passage_and_seed</span>
+  <span class="n">preserve</span> <span class="ss">:readable_text</span><span class="p">,</span> <span class="ss">:distinct_compositions</span>
+<span class="k">end</span>
+
+<span class="n">explain</span> <span class="ss">:understanding</span><span class="p">,</span> <span class="ss">as: :infograph</span>
+</code></pre></div></div>
+
+<p>The visual guidance informed the briefs. An image-generation tool realized the illustrations, and the ZOAT logo was placed on the cover using the project artwork. The DSL expresses the creative direction and review criteria.</p>
 
 <h2 id="references">References</h2>
 
@@ -2714,6 +2743,12 @@ Mermaid Renderer
 <ul>
   <li>Roberto Nogueira, <a href="https://enogrob.github.io/knowledge-management/symbolism/visual-learning/2026/09/14/the-secret-of-the-sphinx.html">Secret of the Sphinx</a>. The traveler’s three paths through Giza.</li>
   <li>Roberto Nogueira, <a href="https://enogrob.github.io/knowledge-management/symbolism/visual-learning/2026/10/02/beyond-the-sphinx-architecture-for-deep-time.html">Beyond the Sphinx — Architecture for Deep Time</a>. How a monument can carry knowledge across generations.</li>
+</ul>
+
+<h3 id="zoat">ZOAT</h3>
+
+<ul>
+  <li><a href="https://github.com/ezoatworks/zoat">ZOAT language and project</a>.</li>
 </ul>
 
 <h3 id="astronomy">Astronomy</h3>
@@ -2728,7 +2763,7 @@ Mermaid Renderer
   <li>Walter Cruttenden, <em>Lost Star of Myth and Time</em>. The Great Year and the rise and fall of civilizations.</li>
   <li><a href="https://www.youtube.com/watch?v=y4dhdhukQM4&amp;t=216s">Michio Kushi’s Lost Civilization Before the Pyramids (1983)</a>. Video reference, starting at 03:36.</li>
   <li><a href="https://www.youtube.com/watch?v=wjCRS1sXb_o&amp;t=192s">A Civilização Perdida que a História Esqueceu</a>. Video reference, starting at 03:12.</li>
-</ul>]]></content><author><name></name></author><category term="knowledge-management" /><category term="symbolism" /><category term="visual-learning" /><category term="sphinx" /><category term="giza" /><category term="michio-kushi" /><category term="great-year" /><category term="deep-time" /><category term="knowledge-transmission" /><summary type="html"><![CDATA[A traveler and a child lose their way at the Sphinx. Through three cycles of time, they discover how to find their way back and begin again.]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="https://enogrob.github.io/assets/images/posts/the-secret-of-the-sphinx-the-way-back/cover-bbfb13dc.webp" /><media:content medium="image" url="https://enogrob.github.io/assets/images/posts/the-secret-of-the-sphinx-the-way-back/cover-bbfb13dc.webp" xmlns:media="http://search.yahoo.com/mrss/" /></entry><entry><title type="html">What Happens When AI Replaces Experience?</title><link href="https://enogrob.github.io/artificial-intelligence/software-engineering/philosophy/2026/12/12/what-happens-when-ai-replaces-experience.html" rel="alternate" type="text/html" title="What Happens When AI Replaces Experience?" /><published>2026-12-12T00:00:00+00:00</published><updated>2026-12-12T00:00:00+00:00</updated><id>https://enogrob.github.io/artificial-intelligence/software-engineering/philosophy/2026/12/12/what-happens-when-ai-replaces-experience</id><content type="html" xml:base="https://enogrob.github.io/artificial-intelligence/software-engineering/philosophy/2026/12/12/what-happens-when-ai-replaces-experience.html"><![CDATA[<figure class="post-figure" style="margin:1rem 0">
+</ul>]]></content><author><name></name></author><category term="knowledge-management" /><category term="symbolism" /><category term="visual-learning" /><category term="sphinx" /><category term="giza" /><category term="michio-kushi" /><category term="great-year" /><category term="deep-time" /><category term="knowledge-transmission" /><summary type="html"><![CDATA[A traveler and a child lose their way at the Sphinx. Through three cycles of time, they discover how to find their way back and begin again.]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="https://enogrob.github.io/assets/images/posts/the-secret-of-the-sphinx-the-way-back/cover-zoat.webp" /><media:content medium="image" url="https://enogrob.github.io/assets/images/posts/the-secret-of-the-sphinx-the-way-back/cover-zoat.webp" xmlns:media="http://search.yahoo.com/mrss/" /></entry><entry><title type="html">What Happens When AI Replaces Experience?</title><link href="https://enogrob.github.io/artificial-intelligence/software-engineering/philosophy/2026/12/12/what-happens-when-ai-replaces-experience.html" rel="alternate" type="text/html" title="What Happens When AI Replaces Experience?" /><published>2026-12-12T00:00:00+00:00</published><updated>2026-12-12T00:00:00+00:00</updated><id>https://enogrob.github.io/artificial-intelligence/software-engineering/philosophy/2026/12/12/what-happens-when-ai-replaces-experience</id><content type="html" xml:base="https://enogrob.github.io/artificial-intelligence/software-engineering/philosophy/2026/12/12/what-happens-when-ai-replaces-experience.html"><![CDATA[<figure class="post-figure" style="margin:1rem 0">
 <img style="width:100%;height:auto;display:block" src="/assets/images/posts/what-happens-when-ai-replaces-experience/cover.webp" alt="What Happens When AI Replaces Experience? Michio Kushi and two engineers reviewing a payment." width="1600" height="900" />
 <figcaption>Cover illustration adapted from a photograph of <a href="https://commons.wikimedia.org/wiki/File:Michio_Kushi.jpg">Michio Kushi</a> by KushiInstitute, 2007. <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>.</figcaption>
 </figure>
