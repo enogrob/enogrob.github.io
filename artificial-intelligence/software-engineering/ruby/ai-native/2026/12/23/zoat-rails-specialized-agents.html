@@ -196,7 +196,7 @@
 
 <h2 id="from-intention-to-tested-rails">From intention to tested Rails</h2>
 
-<p>The <a href="https://github.com/enogrob/blog-source/tree/main/_examples/zoat-rails-ownership" target="_blank" rel="noopener noreferrer">Rails ownership case study</a> includes the ZOAT expression, a Rails API, database migration, integration tests and a decision trace. The implementation was translated from the design constraints by the author. No ZOAT interpreter or independent Agency Agents runtime generated the application.</p>
+<p>The <a href="https://github.com/enogrob/zoat-rails-ownership" target="_blank" rel="noopener noreferrer">Rails ownership case study</a> includes the ZOAT expression, a Rails API, database migration, integration tests and a decision trace. The implementation was translated from the design constraints by the author. No ZOAT interpreter or independent Agency Agents runtime generated the application.</p>
 
 <h3 id="one-decision--ownership">One decision — ownership</h3>
 
@@ -208,20 +208,20 @@
 
 <p>This is a trace of the design and verification steps. The review perspective identifies what to inspect. The CI run verifies the tests listed below.</p>
 
-<p>The <a href="https://github.com/enogrob/blog-source/blob/8adb66017535881c4255acf68a1c0e771069fabb/_examples/zoat-rails-ownership/app/controllers/api/v1/tasks_controller.rb" target="_blank" rel="noopener noreferrer">task controller</a> scopes updates with this query.</p>
+<p>The <a href="https://github.com/enogrob/zoat-rails-ownership/blob/551c3b84048d625fc9815d7c2de0a7f52685dae9/app/controllers/api/v1/tasks_controller.rb" target="_blank" rel="noopener noreferrer">task controller</a> scopes updates with this query.</p>
 
 <div class="language-ruby highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">task</span> <span class="o">=</span> <span class="no">Task</span><span class="p">.</span><span class="nf">joins</span><span class="p">(</span><span class="ss">:project</span><span class="p">)</span>
            <span class="p">.</span><span class="nf">where</span><span class="p">(</span><span class="ss">projects: </span><span class="p">{</span> <span class="ss">user_id: </span><span class="n">current_user</span><span class="p">.</span><span class="nf">id</span> <span class="p">})</span>
            <span class="p">.</span><span class="nf">find</span><span class="p">(</span><span class="n">params</span><span class="p">[</span><span class="ss">:id</span><span class="p">])</span>
 </code></pre></div></div>
 
-<p>An unscoped lookup by task ID would omit the ownership constraint. The integration test sends a request as a different user, expects a 404, and checks that the task status remains unchanged. See the <a href="https://github.com/enogrob/blog-source/blob/8adb66017535881c4255acf68a1c0e771069fabb/_examples/zoat-rails-ownership/test/integration/ownership_test.rb" target="_blank" rel="noopener noreferrer">integration tests</a>.</p>
+<p>An unscoped lookup by task ID would omit the ownership constraint. The integration test sends a request as a different user, expects a 404, and checks that the task status remains unchanged. See the <a href="https://github.com/enogrob/zoat-rails-ownership/blob/551c3b84048d625fc9815d7c2de0a7f52685dae9/test/integration/ownership_test.rb" target="_blank" rel="noopener noreferrer">integration tests</a>.</p>
 
 <h3 id="observed-verification">Observed verification</h3>
 
 <aside class="semantic-block semantic-block--insight" data-semantic-role="evidence" aria-label="CI evidence">
   <strong>🔬 CI evidence</strong>
-  <p>The <a href="https://github.com/enogrob/blog-source/actions/runs/51308704405" target="_blank" rel="noopener noreferrer">GitHub Actions run</a> for commit <a href="https://github.com/enogrob/blog-source/commit/8adb66017535881c4255acf68a1c0e771069fabb" target="_blank" rel="noopener noreferrer">8adb660</a> reported 9 runs, 19 assertions, 0 failures, 0 errors and 0 skips. The job used Ruby 3.3.14 and Rails 8.0.5.2 with SQLite.</p>
+  <p>The <a href="https://github.com/enogrob/zoat-rails-ownership/actions/runs/51314342284" target="_blank" rel="noopener noreferrer">GitHub Actions run</a> for commit <a href="https://github.com/enogrob/zoat-rails-ownership/commit/551c3b84048d625fc9815d7c2de0a7f52685dae9" target="_blank" rel="noopener noreferrer">551c3b8</a> reported 9 runs, 19 assertions, 0 failures, 0 errors and 0 skips. The job used Ruby 3.3.14 and Rails 8.0.5.2 with SQLite.</p>
 </aside>
 
 <p>The suite covers owner access, cross-user denial, unchanged data after a denied update, invalid status, missing credentials and pagination. Query performance was not benchmarked. The run provides evidence for these tests on this revision.</p>
