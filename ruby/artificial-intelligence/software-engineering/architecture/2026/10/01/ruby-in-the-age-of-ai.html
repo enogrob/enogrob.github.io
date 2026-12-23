@@ -731,7 +731,11 @@ Human intent
 
 <p>This question led to <a href="https://enogrob.github.io/artificial-intelligence/software-engineering/ruby/ai-native/2026/12/21/zoat-beyond-context-engineering.html">ZOAT — The Language of Intent in the Age of AI</a>. The <a href="https://github.com/enogrob/project-zoat" target="_blank" rel="noopener noreferrer">Project ZOAT repository</a> explores Intent-Oriented Programming (IOP), using Ruby-shaped notation to express intention, inquiry, evolving understanding, assessment, and explanation directly to a large language model.</p>
 
-<p>ZOAT looks like a Ruby DSL, but its experimental semantics are interpreted by the LLM. No Ruby runtime, parser, or installed skill is required to try a basic expression in a conversation. The host still determines which tools, sources, permissions, and persistence are available.</p>
+<p>ZOAT is an experimental, LLM-native language for IOP. Its Ruby-shaped expressions are interpreted semantically by the model. No Ruby runtime, parser, or installed skill is required to try a basic expression in a conversation.</p>
+
+<p>The model can interpret the intention, identify relevant specialties, and propose a justified selection of roles. In <a href="https://enogrob.github.io/artificial-intelligence/software-engineering/ruby/ai-native/2026/12/23/zoat-rails-specialized-agents.html">ZOAT Rails Specialized Agents</a>, the Software Architect uses the specification to propose the specialists needed for a Rails API. The case study also distinguishes a Ruby selector operating on explicit requirement flags from contextual selection by an LLM.</p>
+
+<p>The host provides access to sources and tools, enforces permissions, and supports persistent state when available. Independent agent calls and repository changes require an execution environment with the relevant authorization. A proposed selection or generated plan alone does not establish that those actions occurred.</p>
 
 <div class="language-ruby highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">intention</span> <span class="s2">"Understand Rails architecture"</span>
 
@@ -741,7 +745,7 @@ Human intent
 <span class="n">explain</span> <span class="ss">:understanding</span><span class="p">,</span> <span class="ss">as: :mermaid</span>
 </code></pre></div></div>
 
-<p>For specialized orders of understanding, an optional skill such as HOLOFLUX can make the investigation and its sufficiency checks more explicit. It can be supplied when needed; basic ZOAT usage remains independent of it. The linked article explores the distinction and provides examples to try.</p>
+<p>For specialized orders of understanding, the optional <a href="https://github.com/enogrob/project-skills/tree/main/skills/zoat-holoflux" target="_blank" rel="noopener noreferrer">HOLOFLUX skill</a> can guide a scoped investigation and its sufficiency checks. It can be supplied when needed, while basic ZOAT usage remains independent of it. The linked ZOAT article explores this distinction and provides examples to try.</p>
 
 <h2 id="references">References</h2>
 

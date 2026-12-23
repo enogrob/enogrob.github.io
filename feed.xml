@@ -1,4 +1,161 @@
-<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="4.3.4">Jekyll</generator><link href="https://enogrob.github.io/feed.xml" rel="self" type="application/atom+xml" /><link href="https://enogrob.github.io/" rel="alternate" type="text/html" /><updated>2026-12-23T18:32:13+00:00</updated><id>https://enogrob.github.io/feed.xml</id><title type="html">enogrob - Roberto Nogueira’s blog</title><subtitle>Software/Telecommunications Engineer</subtitle><entry xml:lang="en"><title type="html">ZOAT in Practice — Building a Rails API with AI Agents</title><link href="https://enogrob.github.io/artificial-intelligence/software-engineering/ruby/ai-native/2026/12/23/zoat-rails-specialized-agents.html" rel="alternate" type="text/html" title="ZOAT in Practice — Building a Rails API with AI Agents" /><published>2026-12-23T00:00:00+00:00</published><updated>2026-12-23T00:00:00+00:00</updated><id>https://enogrob.github.io/artificial-intelligence/software-engineering/ruby/ai-native/2026/12/23/zoat-rails-specialized-agents</id><content type="html" xml:base="https://enogrob.github.io/artificial-intelligence/software-engineering/ruby/ai-native/2026/12/23/zoat-rails-specialized-agents.html"><![CDATA[<link rel="stylesheet" href="/assets/css/rich-visual.css" />
+<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="4.3.4">Jekyll</generator><link href="https://enogrob.github.io/feed.xml" rel="self" type="application/atom+xml" /><link href="https://enogrob.github.io/" rel="alternate" type="text/html" /><updated>2026-12-23T18:39:25+00:00</updated><id>https://enogrob.github.io/feed.xml</id><title type="html">enogrob - Roberto Nogueira’s blog</title><subtitle>Software/Telecommunications Engineer</subtitle><entry xml:lang="en"><title type="html">ZOAT in Practice — From Game Intent to Agent-Generated Code</title><link href="https://enogrob.github.io/artificial-intelligence/software-engineering/ruby/ai-native/2026/12/23/zoat-game-specialized-agents.html" rel="alternate" type="text/html" title="ZOAT in Practice — From Game Intent to Agent-Generated Code" /><published>2026-12-23T00:00:00+00:00</published><updated>2026-12-23T00:00:00+00:00</updated><id>https://enogrob.github.io/artificial-intelligence/software-engineering/ruby/ai-native/2026/12/23/zoat-game-specialized-agents</id><content type="html" xml:base="https://enogrob.github.io/artificial-intelligence/software-engineering/ruby/ai-native/2026/12/23/zoat-game-specialized-agents.html"><![CDATA[<figure class="post-figure" style="margin:1.5rem 0;">
+  <img src="/assets/images/posts/zoat-game-specialized-agents/cover.webp" alt="ZOAT game agents connect an intention, code and a playable island with a portal." loading="eager" decoding="async" style="width:100%;height:auto;display:block;" />
+</figure>
+
+<h2 id="contents">Contents</h2>
+
+<ol>
+  <li><a href="#the-game-intention">The game intention</a></li>
+  <li><a href="#expressing-the-collaboration">Expressing the collaboration</a></li>
+  <li><a href="#specialists-at-work">Specialists at work</a></li>
+  <li><a href="#from-contributions-to-code">From contributions to code</a></li>
+  <li><a href="#what-actually-ran">What actually ran</a></li>
+  <li><a href="#the-next-integration-step">The next integration step</a></li>
+  <li><a href="#references">References</a></li>
+</ol>
+
+<h2 id="the-game-intention">The game intention</h2>
+
+<p>Build a small 3D island game for the browser. The player moves a character, collects three golden stones and reaches a portal. An earlier playable prototype demonstrated this loop. The experiment here asks how a director could select specialists and turn their contributions into a new implementation.</p>
+
+<p>ZOAT expresses the intention and the requested collaboration in a Ruby-shaped notation interpreted by a language model. Basic use needs no Ruby runtime or installed skill. Actual access to repositories, files and model APIs depends on the host environment.</p>
+
+<h2 id="expressing-the-collaboration">Expressing the collaboration</h2>
+
+<p>The experimental representation used this structure. It describes the requested work and the sources of expertise.</p>
+
+<div class="language-ruby highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">intention</span> <span class="s2">"Criar uma ilha 3D jogável no navegador"</span>
+
+<span class="n">source</span> <span class="ss">:agency</span><span class="p">,</span>
+  <span class="ss">uri: </span><span class="s2">"https://github.com/msitarzewski/agency-agents"</span><span class="p">,</span>
+  <span class="ss">ref: </span><span class="s2">"main"</span>
+
+<span class="n">source</span> <span class="ss">:game_studio</span><span class="p">,</span>
+  <span class="ss">uri: </span><span class="s2">"https://github.com/openai/plugins"</span><span class="p">,</span>
+  <span class="ss">ref: </span><span class="s2">"main"</span>
+
+<span class="n">agent</span> <span class="ss">:game_director</span> <span class="k">do</span>
+  <span class="n">inquire</span> <span class="ss">:game_requirements</span>
+
+  <span class="n">agents</span> <span class="k">do</span>
+    <span class="n">discover</span> <span class="ss">:roles</span><span class="p">,</span> <span class="ss">from: :agency</span><span class="p">,</span> <span class="ss">path: </span><span class="s2">"game-development"</span>
+    <span class="nb">select</span> <span class="ss">:roles</span><span class="p">,</span> <span class="ss">by: :game_requirements</span> <span class="k">do</span>
+      <span class="n">justify</span> <span class="ss">:selected_roles</span>
+    <span class="k">end</span>
+    <span class="n">activate</span> <span class="ss">:selected_roles</span><span class="p">,</span> <span class="ss">when: :relevant</span>
+  <span class="k">end</span>
+<span class="k">end</span>
+
+<span class="n">agent</span> <span class="ss">:web_game_developer</span> <span class="k">do</span>
+  <span class="n">apply_skill</span> <span class="ss">:"three-webgl-game"</span><span class="p">,</span> <span class="ss">from: :game_studio</span><span class="p">,</span>
+    <span class="ss">path: </span><span class="s2">"plugins/game-studio/skills/three-webgl-game/SKILL.md"</span>
+<span class="k">end</span>
+
+<span class="n">assess</span> <span class="ss">:understanding</span><span class="p">,</span> <span class="ss">for: :sufficiency</span>
+</code></pre></div></div>
+
+<p>The Web Game Developer uses domain guidance for Three.js. The selection is based on the game requirements and available role definitions. The expression itself does not dispatch model calls or write files.</p>
+
+<h2 id="specialists-at-work">Specialists at work</h2>
+
+<figure class="post-figure" style="margin:1.5rem 0;">
+  <img src="/assets/images/posts/zoat-game-specialized-agents/context-specialists.webp" alt="The host coordinates the Game Director, Level Designer, Technical Artist, Game Designer and Web Game Developer to produce a code proposal." loading="lazy" decoding="async" style="width:100%;height:auto;display:block;" />
+  <figcaption>The host coordinates the selected specialists and passes their contributions to the developer.</figcaption>
+</figure>
+
+<p>A local selector examined 21 roles from the Agency Agents game-development catalog. It selected three.</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Specialist</th>
+      <th>Contribution</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Level Designer</td>
+      <td>Placed the start, three stones and portal on the island, with a directional hint for the final stone.</td>
+    </tr>
+    <tr>
+      <td>Technical Artist</td>
+      <td>Proposed emissive crystals, a transparent portal, warm lighting and a pixel-ratio limit.</td>
+    </tr>
+    <tr>
+      <td>Game Designer</td>
+      <td>Defined movement, jumping, collection, the HUD, restart and the completion condition.</td>
+    </tr>
+  </tbody>
+</table>
+
+<p>The conversation environment invoked these specialists and passed their contributions to the Web Game Developer. The developer produced a new JavaScript proposal using the existing prototype as context.</p>
+
+<h2 id="from-contributions-to-code">From contributions to code</h2>
+
+<p>One concrete change was the hint shown after collecting two stones. The generated proposal finds the remaining crystal and computes a direction relative to the view.</p>
+
+<div class="language-javascript highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="k">if </span><span class="p">(</span><span class="nx">state</span><span class="p">.</span><span class="nx">count</span> <span class="o">===</span> <span class="mi">2</span><span class="p">)</span> <span class="p">{</span>
+  <span class="kd">const</span> <span class="nx">remaining</span> <span class="o">=</span> <span class="nx">crystals</span><span class="p">.</span><span class="nf">find</span><span class="p">(</span><span class="nx">c</span> <span class="o">=&gt;</span> <span class="o">!</span><span class="nx">c</span><span class="p">.</span><span class="nx">collected</span><span class="p">);</span>
+  <span class="nx">text</span> <span class="o">=</span> <span class="dl">'</span><span class="s1">Falta uma pedra. Procure </span><span class="dl">'</span> <span class="o">+</span> <span class="nf">directionTo</span><span class="p">(</span><span class="nx">remaining</span><span class="p">)</span> <span class="o">+</span> <span class="dl">'</span><span class="s1">.</span><span class="dl">'</span><span class="p">;</span>
+<span class="p">}</span>
+</code></pre></div></div>
+
+<p>The generated file also updates the collection counter and provides a restart path. The proposed code is intended for <code class="language-plaintext highlighter-rouge">src/game.js</code> in the browser project.</p>
+
+<h2 id="what-actually-ran">What actually ran</h2>
+
+<table>
+  <thead>
+    <tr>
+      <th>Step</th>
+      <th>Evidence and status</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Role selection</td>
+      <td>The local selector loaded 21 roles and selected three.</td>
+    </tr>
+    <tr>
+      <td>Specialist contributions</td>
+      <td>Agents were invoked through the conversation environment and their contributions were passed to the developer.</td>
+    </tr>
+    <tr>
+      <td>Code generation</td>
+      <td>The developer produced a new Three.js proposal.</td>
+    </tr>
+    <tr>
+      <td>Static checks</td>
+      <td><code class="language-plaintext highlighter-rouge">node --check</code> and the esbuild bundle passed.</td>
+    </tr>
+    <tr>
+      <td>Interactive playtest</td>
+      <td>Pending for the new proposal. The earlier playable version remains separate.</td>
+    </tr>
+    <tr>
+      <td>Automatic model calls</td>
+      <td>The Node executor stopped before calling the API because <code class="language-plaintext highlighter-rouge">OPENAI_API_KEY</code> and <code class="language-plaintext highlighter-rouge">OPENAI_MODEL</code> were absent.</td>
+    </tr>
+  </tbody>
+</table>
+
+<p>An execution record, <code class="language-plaintext highlighter-rouge">agent-run.json</code>, captures selection, role sources, contributions, checks and the generated file hash. An <code class="language-plaintext highlighter-rouge">explain.md</code> report describes the sequence and limitations. These records let a reader distinguish the semantic request, the host’s coordination and the checks actually performed.</p>
+
+<h2 id="the-next-integration-step">The next integration step</h2>
+
+<p>Review the proposal in a copy of the game, run the build and test movement, collection, the final hint, restart and portal completion in a browser. A passing syntax check and bundle do not establish that the game is playable.</p>
+
+<p>For automatic orchestration, configure the model connection in the host, then verify that each selected role is actually invoked and that the developer receives its outputs. Keep credentials out of the source and execution logs.</p>
+
+<h2 id="references">References</h2>
+
+<ul>
+  <li><a href="https://enogrob.github.io/artificial-intelligence/software-engineering/ruby/ai-native/2026/12/21/zoat-beyond-context-engineering.html">ZOAT — The Language of Intent in the Age of AI</a></li>
+  <li><a href="https://github.com/enogrob/project-zoat">Project ZOAT</a></li>
+  <li><a href="https://github.com/msitarzewski/agency-agents/tree/main/game-development">Agency Agents — Game Development</a></li>
+  <li><a href="https://github.com/openai/plugins/blob/main/plugins/game-studio/skills/three-webgl-game/SKILL.md">Three WebGL Game guidance</a></li>
+  <li><a href="https://threejs.org/docs/">Three.js documentation</a></li>
+</ul>]]></content><author><name></name></author><category term="artificial-intelligence" /><category term="software-engineering" /><category term="ruby" /><category term="ai-native" /><category term="zoat" /><category term="intent-oriented-programming" /><category term="agency-agents" /><category term="three-js" /><category term="game-development" /><category term="agents" /><summary type="html"><![CDATA[Follow a ZOAT game experiment from specialist selection through a generated Three.js proposal and its verification limits.]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="https://enogrob.github.io/assets/images/posts/zoat-game-specialized-agents/cover.webp" /><media:content medium="image" url="https://enogrob.github.io/assets/images/posts/zoat-game-specialized-agents/cover.webp" xmlns:media="http://search.yahoo.com/mrss/" /></entry><entry xml:lang="en"><title type="html">ZOAT in Practice — Building a Rails API with AI Agents</title><link href="https://enogrob.github.io/artificial-intelligence/software-engineering/ruby/ai-native/2026/12/23/zoat-rails-specialized-agents.html" rel="alternate" type="text/html" title="ZOAT in Practice — Building a Rails API with AI Agents" /><published>2026-12-23T00:00:00+00:00</published><updated>2026-12-23T00:00:00+00:00</updated><id>https://enogrob.github.io/artificial-intelligence/software-engineering/ruby/ai-native/2026/12/23/zoat-rails-specialized-agents</id><content type="html" xml:base="https://enogrob.github.io/artificial-intelligence/software-engineering/ruby/ai-native/2026/12/23/zoat-rails-specialized-agents.html"><![CDATA[<link rel="stylesheet" href="/assets/css/rich-visual.css" />
 
 <link rel="stylesheet" href="/assets/css/semantic-blocks.css" />
 
@@ -4106,155 +4263,4 @@ feedback
     <p><strong>Krishnamurti Foundation Trust — <em>Thought and observation</em></strong><br />
 <a href="https://kfoundation.org/media/thought-and-observation/">https://kfoundation.org/media/thought-and-observation/</a></p>
   </li>
-</ul>]]></content><author><name></name></author><category term="artificial-intelligence" /><category term="software-engineering" /><category term="ruby" /><category term="architecture" /><category term="intent-oriented-programming" /><category term="agentic-ai" /><category term="ruby" /><category term="dsl" /><category term="semantic-model" /><category term="society-of-agents" /><category term="david-bohm" /><category term="marvin-minsky" /><category term="krishnamurti" /><summary type="html"><![CDATA[Intent as the organizing semantic center: human purpose unfolds through evidence, constraints, coordinated agency, implementation, verification, observation, and feedback.]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="https://enogrob.github.io/assets/images/posts/intent-oriented-programming/cover.webp" /><media:content medium="image" url="https://enogrob.github.io/assets/images/posts/intent-oriented-programming/cover.webp" xmlns:media="http://search.yahoo.com/mrss/" /></entry><entry><title type="html">Wait… Are We Still Programming?</title><link href="https://enogrob.github.io/software-engineering/artificial-intelligence/ai-native/2026/11/28/wait-are-we-still-programming.html" rel="alternate" type="text/html" title="Wait… Are We Still Programming?" /><published>2026-11-28T00:00:00+00:00</published><updated>2026-11-28T00:00:00+00:00</updated><id>https://enogrob.github.io/software-engineering/artificial-intelligence/ai-native/2026/11/28/wait-are-we-still-programming</id><content type="html" xml:base="https://enogrob.github.io/software-engineering/artificial-intelligence/ai-native/2026/11/28/wait-are-we-still-programming.html"><![CDATA[<figure class="post-figure">
-  <img src="/assets/images/posts/wait-are-we-still-programming/cover.webp" alt="Wait… Are We Still Programming?" loading="eager" style="width:100%;height:auto;" />
-</figure>
-
-<h2 id="contents">Contents</h2>
-
-<ul>
-  <li><a href="#one-idea-many-runtimes">One idea. Many runtimes.</a></li>
-  <li><a href="#but-dont-delete-source-code">But don’t delete source code!</a></li>
-  <li><a href="#which-language-comes-next">Which language comes next?</a></li>
-  <li><a href="#objects-taught-us-something-whats-next">Objects taught us something. What’s next?</a></li>
-  <li><a href="#what-are-we-actually-programming">What are we actually programming?</a></li>
-</ul>
-
-<blockquote>
-  <p><strong>Pencils down. Programming over?</strong> Not even close.</p>
-</blockquote>
-
-<p>In <a href="https://enogrob.github.io/ruby/rails/artificial-intelligence/software-engineering/2026/09/29/pencils-down-intent-up.html">Pencils Down, Intent Up</a>, we explored an unsettling possibility: <strong>AI may be becoming the abstraction closest to human intent.</strong></p>
-
-<p>But if AI writes the code, what exactly are <em>we</em> programming?</p>
-
-<p>Hold that thought.</p>
-
-<h2 id="one-idea-many-runtimes">One idea. Many runtimes.</h2>
-
-<p>Imagine saying:</p>
-
-<blockquote>
-  <p>Build a reliable order service. Never charge a customer twice for the same payment event.</p>
-</blockquote>
-
-<p>A Ruby application? An Elixir service? A Rust component?</p>
-
-<p>Potentially all three—with different trade-offs, designs, and operating environments.</p>
-
-<p><strong>One intention. Multiple possible implementations.</strong></p>
-
-<p>No magic translator guarantees equivalence across languages. Business rules, concurrency, error handling, performance, and tests still matter.</p>
-
-<p>But the interesting shift is this: <strong>the language may become one destination for an idea, rather than where the idea must begin.</strong></p>
-
-<!-- PENDING ILLUSTRATED POSTER 01: One Intention, Many Runtimes. Do not publish until asset is approved and inserted. -->
-
-<h2 id="but-dont-delete-the-source-code">But don’t delete the source code!</h2>
-
-<p>Absolutely not.</p>
-
-<p>Generated code can look convincing and still be wrong.</p>
-
-<p>We need to <strong>read, debug, verify, maintain, and understand</strong> it. That is why readable languages still matter. Ruby’s human-centered design is a reminder that source code is also a medium for understanding.</p>
-
-<p>AI can change who types the code. It does not eliminate the need to know what the code does.</p>
-
-<p><strong>Source code may stop being the first expression of an idea. It remains an important place to inspect what that idea became.</strong></p>
-
-<!-- PENDING ILLUSTRATED POSTER 02: Source Code Still Matters. -->
-
-<h2 id="weve-traveled-a-long-way">We’ve traveled a long way.</h2>
-
-<p>Think about it.</p>
-
-<p><strong>Imperative:</strong> Tell the computer what to do.</p>
-
-<p><strong>Structured:</strong> Organize control flow.</p>
-
-<p><strong>Object-oriented:</strong> Give software objects with state and behavior.</p>
-
-<p><strong>Functional:</strong> Compose functions and transformations.</p>
-
-<p><strong>Declarative:</strong> Describe what should hold.</p>
-
-<p>These are overlapping ways of thinking, not a simple succession in which one replaces the others. Yet each expanded how we express computation.</p>
-
-<p>And now the next question is staring at us.</p>
-
-<p><strong>What if the primary expression of a program is no longer its implementation?</strong></p>
-
-<!-- PENDING ILLUSTRATED POSTER 03: The Long Journey of Programming. -->
-
-<h2 id="which-language-comes-next">Which language comes next?</h2>
-
-<p>Ruby? Python? Something generated by AI?</p>
-
-<p>Or perhaps the language closest to <strong>our own way of expressing what we want</strong>.</p>
-
-<p>Careful: natural language alone is not enough.</p>
-
-<p><strong>Developer:</strong> Build me a fast application.</p>
-
-<p><strong>AI:</strong> How fast?</p>
-
-<p><strong>Developer:</strong> Really fast.</p>
-
-<p><strong>AI:</strong> For whom? Under what load? With which constraints?</p>
-
-<p><strong>Developer:</strong> …Right.</p>
-
-<p>There it is.</p>
-
-<p><strong>Intent is not yet understanding.</strong></p>
-
-<p>To turn a desire into dependable software, we need context, relationships, constraints, evidence, and ways to tell whether the result actually meets the purpose.</p>
-
-<h2 id="objects-taught-us-something-whats-next">Objects taught us something. What’s next?</h2>
-
-<p>Object-oriented programming invited us to organize software around <strong>objects, state, and behavior</strong>.</p>
-
-<p>What if another approach organizes computation around <strong>intent and understanding</strong>?</p>
-
-<p>Not just <em>what I want</em>.</p>
-
-<p>But <em>what I mean, what I know, what remains uncertain, and what would count as a successful realization</em>.</p>
-
-<!-- PENDING ILLUSTRATED POSTER 04: Objects vs. What Comes Next? -->
-
-<p>Is this a new programming paradigm?</p>
-
-<p><strong>Perhaps.</strong> But a paradigm needs more than a compelling slogan. It needs useful semantics, practical examples, reliable implementations, and evidence that it changes engineering practice.</p>
-
-<p>For now, it gives us a powerful question.</p>
-
-<h2 id="what-are-we-actually-programming">What are we actually programming?</h2>
-
-<p>For decades, we learned to translate human ideas into instructions machines could execute.</p>
-
-<p>Now machines are getting better at helping us translate human intentions into software.</p>
-
-<p>That does not make human judgment obsolete. It makes <strong>understanding</strong> more important.</p>
-
-<p>The emerging paradigm I see is <strong>Intent-Oriented Programming (IOP)</strong>: organizing software work around intent and the understanding needed to realize it, while code remains an implementation.</p>
-
-<p>Maybe the next paradigm will not begin with a new syntax.</p>
-
-<p>Maybe it begins with a different question:</p>
-
-<p><strong>Not merely, “How do I program this?”</strong></p>
-
-<p><strong>But, “What do I truly intend—and what must I understand to realize it?”</strong></p>
-
-<p>In the next post, <a href="https://enogrob.github.io/artificial-intelligence/software-engineering/ruby/architecture/2026/12/05/intent-oriented-programming.html">Intent-Oriented Programming</a>, I explore what this paradigm could mean in practice.</p>
-
-<p><em>Pencils down. Intent up. Understanding forward.</em></p>
-
-<hr />
-
-<h3 id="related-reading">Related reading</h3>
-
-<ul>
-  <li><a href="https://enogrob.github.io/ruby/rails/artificial-intelligence/software-engineering/2026/09/29/pencils-down-intent-up.html">Pencils Down, Intent Up</a></li>
-  <li><a href="https://enogrob.github.io/software-engineering/ai-native/2026/10/10/the-ai-native-engineering-journey.html">The AI-Native Engineering Journey</a></li>
-</ul>]]></content><author><name></name></author><category term="software-engineering" /><category term="artificial-intelligence" /><category term="ai-native" /><category term="programming-paradigms" /><category term="software-engineering" /><category term="ai" /><category term="agents" /><category term="ruby" /><category term="elixir" /><category term="rust" /><category term="intent" /><category term="understanding" /><summary type="html"><![CDATA[From writing instructions to expressing intent: could AI be pointing toward a new programming paradigm?]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="https://enogrob.github.io/assets/images/posts/wait-are-we-still-programming/cover.webp" /><media:content medium="image" url="https://enogrob.github.io/assets/images/posts/wait-are-we-still-programming/cover.webp" xmlns:media="http://search.yahoo.com/mrss/" /></entry></feed>
+</ul>]]></content><author><name></name></author><category term="artificial-intelligence" /><category term="software-engineering" /><category term="ruby" /><category term="architecture" /><category term="intent-oriented-programming" /><category term="agentic-ai" /><category term="ruby" /><category term="dsl" /><category term="semantic-model" /><category term="society-of-agents" /><category term="david-bohm" /><category term="marvin-minsky" /><category term="krishnamurti" /><summary type="html"><![CDATA[Intent as the organizing semantic center: human purpose unfolds through evidence, constraints, coordinated agency, implementation, verification, observation, and feedback.]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="https://enogrob.github.io/assets/images/posts/intent-oriented-programming/cover.webp" /><media:content medium="image" url="https://enogrob.github.io/assets/images/posts/intent-oriented-programming/cover.webp" xmlns:media="http://search.yahoo.com/mrss/" /></entry></feed>
