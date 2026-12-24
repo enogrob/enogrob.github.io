@@ -162,7 +162,8 @@
   <span class="n">inquire</span> <span class="ss">:level_constraints</span><span class="p">,</span> <span class="ss">:navigation</span>
   <span class="n">define</span> <span class="ss">:level_plan</span><span class="p">,</span> <span class="ss">from: </span><span class="p">[</span><span class="ss">:game_requirements</span><span class="p">,</span> <span class="ss">:prior_contributions</span><span class="p">]</span>
   <span class="n">disclose</span> <span class="ss">:missing_inputs</span><span class="p">,</span> <span class="ss">:assumptions</span>
-  <span class="n">explain</span> <span class="ss">:layout</span><span class="p">,</span> <span class="ss">as: :level_plan</span>
+  <span class="n">produce</span> <span class="ss">:level_plan</span>
+  <span class="n">explain</span> <span class="ss">:level_plan</span><span class="p">,</span> <span class="ss">as: :layout_summary</span>
 <span class="k">end</span>
 
 <span class="n">agent</span> <span class="ss">:technical_artist</span> <span class="k">do</span>
@@ -174,7 +175,8 @@
   <span class="n">inquire</span> <span class="ss">:visual_constraints</span><span class="p">,</span> <span class="ss">:browser_performance</span>
   <span class="n">define</span> <span class="ss">:visual_plan</span><span class="p">,</span> <span class="ss">from: </span><span class="p">[</span><span class="ss">:game_requirements</span><span class="p">,</span> <span class="ss">:prior_contributions</span><span class="p">]</span>
   <span class="n">disclose</span> <span class="ss">:missing_inputs</span><span class="p">,</span> <span class="ss">:assumptions</span>
-  <span class="n">explain</span> <span class="ss">:materials_and_lighting</span><span class="p">,</span> <span class="ss">as: :visual_plan</span>
+  <span class="n">produce</span> <span class="ss">:visual_plan</span>
+  <span class="n">explain</span> <span class="ss">:visual_plan</span><span class="p">,</span> <span class="ss">as: :visual_summary</span>
 <span class="k">end</span>
 
 <span class="n">execute</span> <span class="ss">:selected_roles</span><span class="p">,</span>
@@ -263,6 +265,10 @@
 </table>
 
 <p>The intended collaboration is progressive: later specialists receive the original intention and available earlier contributions. The director selects roles, and the host mediates the transfer of contributions. The <code class="language-plaintext highlighter-rouge">execute</code> block identifies the selected roles and collects their contributions; the developer receives them through <code class="language-plaintext highlighter-rouge">generate ... from:</code>. Skipped roles remain missing inputs.</p>
+
+<h3 id="role-profiles-and-skills">Role profiles and skills</h3>
+
+<p>The three Agency Agents files are role profiles describing specialist responsibilities. This example uses <code class="language-plaintext highlighter-rouge">apply_skill</code> as candidate notation for supplying each profile as guidance to its corresponding role. The host must read the profile and apply its relevant instructions. The Three WebGL Game source is a packaged skill with a <code class="language-plaintext highlighter-rouge">SKILL.md</code> file. These source formats can supply guidance through different host integrations.</p>
 
 <h3 id="vocabulary-in-practice">Vocabulary in Practice</h3>
 

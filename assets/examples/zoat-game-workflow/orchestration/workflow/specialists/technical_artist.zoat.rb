@@ -14,5 +14,6 @@ agent :technical_artist do
   inquire :visual_constraints, :browser_performance
   define :visual_plan, from: [:game_requirements, :prior_contributions]
   disclose :missing_inputs, :assumptions
-  explain :materials_and_lighting, as: :visual_plan
+  produce :visual_plan
+  explain :visual_plan, as: :visual_summary
 end

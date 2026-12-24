@@ -55,7 +55,8 @@ agent :level_designer do
   inquire :level_constraints, :navigation
   define :level_plan, from: [:game_requirements, :prior_contributions]
   disclose :missing_inputs, :assumptions
-  explain :layout, as: :level_plan
+  produce :level_plan
+  explain :level_plan, as: :layout_summary
 end
 
 agent :technical_artist do
@@ -67,7 +68,8 @@ agent :technical_artist do
   inquire :visual_constraints, :browser_performance
   define :visual_plan, from: [:game_requirements, :prior_contributions]
   disclose :missing_inputs, :assumptions
-  explain :materials_and_lighting, as: :visual_plan
+  produce :visual_plan
+  explain :visual_plan, as: :visual_summary
 end
 
 execute :selected_roles,
