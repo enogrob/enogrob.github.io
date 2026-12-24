@@ -331,6 +331,8 @@ dynamic dispatch
 <span class="k">end</span>
 </code></pre></div></div>
 
+<p>Here <code class="language-plaintext highlighter-rouge">knows :architecture</code> declares the knowledge relevant to the role. Actual access to documents or other knowledge sources depends on the host. Likewise, <code class="language-plaintext highlighter-rouge">uses :github</code> declares a dependency and does not grant credentials or prove a tool call occurred.</p>
+
 <p>The naive interpretation is:</p>
 
 <div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>DSL
@@ -357,7 +359,7 @@ runtime behavior
 <p>That gives us a principle worth keeping:</p>
 
 <blockquote>
-  <p><strong>A successful AI-native DSL should compile into both behavior and understanding.</strong></p>
+  <p><strong>A successful AI-native DSL should compile into both behavior and an inspectable semantic model that can support understanding.</strong></p>
 </blockquote>
 
 <h2 id="one-declaration-many-projections">One declaration, many projections</h2>
@@ -410,9 +412,11 @@ Provenance links
 
 <p>It becomes a <strong>semantic authoring surface</strong>.</p>
 
+<p>Each projection should retain the relevant source relationships and qualifications. A diagram, agent profile or runtime binding can expose a different view of the declaration. Check that material constraints and provenance survive the transformation. Generating a projection does not establish that an agent has understood it.</p>
+
 <h2 id="from-program-database-to-engineering-semantic-graph">From program database to engineering semantic graph</h2>
 
-<p>A program database is necessary, but an agent that spans the SDLC needs something larger.</p>
+<p>A queryable program model can be useful, whether implemented through a program database, language services or another structural index. An agent that spans the SDLC also needs relationships beyond program structure.</p>
 
 <p>It must connect program structure to the history and intent around the program.</p>
 
@@ -441,6 +445,8 @@ Feedback
 </code></pre></div></div>
 
 <p>But the useful representation is not merely chronological.</p>
+
+<p>Each relationship should retain its source, scope and status where available. A test declared to verify a requirement is different from a test run that passed for a particular revision and environment. An incident link may be a hypothesis until evidence establishes the connection.</p>
 
 <p>It should preserve relationships such as:</p>
 
@@ -588,13 +594,13 @@ EVIDENCE
 
 <p>A Skill tells an agent <strong>how to perform a task</strong>.</p>
 
-<p>MCP gives it <strong>access to tools and external systems</strong>.</p>
+<p>MCP can provide a standardized interface to <strong>tools and external systems</strong>. The host must resolve the connection and authorize the requested access.</p>
 
-<p>RAG retrieves <strong>knowledge</strong>.</p>
+<p>RAG retrieves <strong>information</strong> that may inform understanding. Retrieved material still needs source and relevance checks.</p>
 
 <p>A program database exposes <strong>program structure</strong>.</p>
 
-<p>Runtime observability exposes <strong>live execution state</strong>.</p>
+<p>Runtime observability can expose <strong>observed execution state</strong> within the coverage, freshness and permissions of the available telemetry.</p>
 
 <p>An engineering semantic graph connects those layers to <strong>why the system exists and how it evolved</strong>.</p>
 
@@ -642,7 +648,7 @@ Feedback
 
 <p>The DSL should not hide the system behind magic. It should create an explicit model that both humans and agents can inspect.</p>
 
-<p>Something like:</p>
+<p>One possible declarative model is:</p>
 
 <div class="language-ruby highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">engineering_system</span> <span class="ss">:caseflow</span> <span class="k">do</span>
   <span class="n">requirement</span> <span class="ss">:sla_escalation</span> <span class="k">do</span>
@@ -665,9 +671,9 @@ Feedback
 <span class="k">end</span>
 </code></pre></div></div>
 
-<p>That could generate behavior.</p>
+<p>This is illustrative Ruby-shaped vocabulary. A host would need to implement the DSL, resolve its references and enforce permissions before it could generate or run behavior. <code class="language-plaintext highlighter-rouge">verifies :sla_escalation</code> declares a verification relationship. A passing result requires a test execution receipt linked to the relevant revision, environment and test scope.</p>
 
-<p>It could also answer:</p>
+<p>A queryable implementation could also answer:</p>
 
 <div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>Why does this feature exist?
 
@@ -675,7 +681,7 @@ Which evidence justified it?
 
 Which ADR shaped it?
 
-Which tests verify it?
+Which tests are intended to verify it, and which actually passed for this revision?
 
 Which policy constrains it?
 
@@ -694,7 +700,7 @@ Which incidents changed our understanding of it?
 
 <p>Not merely a pleasant DSL.</p>
 
-<p>A language that turns intent into both executable behavior and queryable understanding.</p>
+<p>A language that can connect intent to executable behavior and a queryable semantic model. Understanding remains an inquiry supported by the model and its evidence.</p>
 
 <h2 id="conclusion">Conclusion</h2>
 
