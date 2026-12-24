@@ -189,7 +189,7 @@ Handoffs · Workflows · Tracing · Evaluation
 
 <p>The interesting part is not that the syntax is pleasant. The interesting part is what those words can mean.</p>
 
-<p><code class="language-plaintext highlighter-rouge">knows :product</code> could expand into retrieval, access policy, context assembly, observability, and provenance. <code class="language-plaintext highlighter-rouge">uses :github</code> could expand into tool registration, permission checks, schemas, and runtime bindings. <code class="language-plaintext highlighter-rouge">hands_off_to</code> could become orchestration behavior.</p>
+<p><code class="language-plaintext highlighter-rouge">knows :product</code> could expand into retrieval, access policy, context assembly, observability, and provenance. <code class="language-plaintext highlighter-rouge">uses :github</code> could expand into tool registration, permission checks, schemas, and runtime bindings. <code class="language-plaintext highlighter-rouge">hands_off_to</code> describes a transfer of responsibility to another agent or human, here when confidence is low. A runtime would need to implement that transfer and decide what context to pass.</p>
 
 <p>The language expresses <strong>semantic intention</strong>. The framework decides how that intention becomes machinery.</p>
 
@@ -214,13 +214,13 @@ Handoffs · Workflows · Tracing · Evaluation
   <span class="n">uses</span> <span class="ss">:github</span>
   <span class="n">produces</span> <span class="ss">:discovery_report</span>
 
-  <span class="k">when</span> <span class="n">confidence</span> <span class="o">&lt;</span> <span class="mf">0.70</span> <span class="k">do</span>
+  <span class="n">on</span> <span class="ss">:low_confidence</span> <span class="k">do</span>
     <span class="n">request_more_evidence</span>
   <span class="k">end</span>
 <span class="k">end</span>
 </code></pre></div></div>
 
-<p>The same artifact can be configuration, model, policy, specification, executable program, and extension point.</p>
+<p>In this proposed DSL, the framework would define how to trigger <code class="language-plaintext highlighter-rouge">:low_confidence</code>, including any threshold. The same artifact can be configuration, model, policy, specification, executable program, and extension point.</p>
 
 <p>That matters because the AI domain is not stable. Its vocabulary is still evolving. Ruby lets the language evolve with the domain.</p>
 
@@ -522,6 +522,8 @@ Handoffs · Workflows · Tracing · Evaluation
 → Runtime configuration
 </code></pre></div></div>
 
+<p>Here <code class="language-plaintext highlighter-rouge">produces :discovery_report</code> declares the expected artifact. In ZOAT, <code class="language-plaintext highlighter-rouge">explain :understanding, as: :discovery_report</code> can request a report communicating the current understanding. <code class="language-plaintext highlighter-rouge">hands_off_to</code> describes who takes responsibility next; producing a report alone does not imply a handoff.</p>
+
 <p>That is where the Ruby DSL stops being merely expressive and starts becoming architecturally useful.</p>
 
 <h2 id="a-tiny-executable-prototype">A tiny executable prototype</h2>
@@ -718,7 +720,7 @@ Human intent
 
 <p>And perhaps the next important Ruby framework will not primarily help us write more implementation.</p>
 
-<p>It may help humans and AI express <strong>what software should become</strong>.</p>
+<p>It may help humans and AI express <strong>what software should become</strong>. Ruby can make domain declarations executable through an implementation; ZOAT explores how related vocabulary can express human intention to an LLM, with actual execution dependent on the host.</p>
 
 <div class="language-ruby highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">intent</span> <span class="k">do</span>
   <span class="n">humans</span> <span class="ss">:define_meaning</span>
@@ -728,6 +730,8 @@ Human intent
 </code></pre></div></div>
 
 <h2 id="from-ruby-dsls-to-zoat">From Ruby DSLs to ZOAT</h2>
+
+<p>The Ruby DSL prototype explores executable declarations and generated artifacts. ZOAT explores intention, inquiry and qualified understanding through Ruby-shaped expressions interpreted by an LLM. Domain terms such as <code class="language-plaintext highlighter-rouge">produces</code> and <code class="language-plaintext highlighter-rouge">hands_off_to</code> retain their contextual meaning without becoming mandatory core IOP operations.</p>
 
 <p>This question led to <a href="https://enogrob.github.io/artificial-intelligence/software-engineering/ruby/ai-native/2026/12/21/zoat-beyond-context-engineering.html">ZOAT — The Language of Intent in the Age of AI</a>. The <a href="https://github.com/enogrob/project-zoat" target="_blank" rel="noopener noreferrer">Project ZOAT repository</a> explores Intent-Oriented Programming (IOP), using Ruby-shaped notation to express intention, inquiry, evolving understanding, assessment, and explanation directly to a large language model.</p>
 
