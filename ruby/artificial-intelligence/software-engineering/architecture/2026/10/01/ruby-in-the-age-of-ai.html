@@ -412,9 +412,12 @@ Handoffs · Workflows · Tracing · Evaluation
   <span class="n">skills</span> <span class="ss">:signal_triage</span>
   <span class="n">uses</span> <span class="ss">:observability_platform</span><span class="p">,</span> <span class="ss">:pagerduty</span>
   <span class="n">produces</span> <span class="ss">:triage_summary</span>
-  <span class="n">hands_off_to</span> <span class="ss">:investigation</span>
+  <span class="n">hands_off_to</span> <span class="ss">:investigation</span><span class="p">,</span>
+               <span class="ss">with: :triage_summary</span>
 <span class="k">end</span>
 </code></pre></div></div>
+
+<p>Here <code class="language-plaintext highlighter-rouge">with: :triage_summary</code> is a proposed DSL option for passing the triage summary to the investigation agent when responsibility transfers. A host would need to implement and authorize that transfer.</p>
 
 <p>GitHub Copilot already supports custom agents as Markdown-based agent profiles that can specify prompts, tools, and MCP servers. Agent Skills package instructions, scripts, and other resources in reusable skill directories that Copilot can load for specialized tasks.</p>
 
