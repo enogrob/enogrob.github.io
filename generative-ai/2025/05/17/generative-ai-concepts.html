@@ -66,187 +66,134 @@
 <br>
 <br>
 <article class="post">
-  <p><img src="/assets/images/posts/generative-ai-concepts/cover.webp" alt="Generative AI in a Nutshell - Henrik Kniberg" style="width:100%;height:auto;"></p>
+  <p><img src="/assets/images/posts/generative-ai-concepts/cover.webp" alt="Generative AI in a Nutshell — Henrik Kniberg" style="width:100%;height:auto;"></p>
 
-<h4 id="why-should-you-care-about-generative-ai"><strong>Why Should You Care About Generative AI?</strong></h4>
+<h2 id="why-should-you-care-about-generative-ai">Why should you care about generative AI?</h2>
 
-<p>Imagine this: You’ve got Einstein, a master chef, a data scientist, and a stand-up comedian all hanging out in your basement, ready to help you with whatever you need. That’s Generative AI in a nutshell!</p>
+<p>Generative AI can help draft a report, explain code, brainstorm ideas or interpret an image. Its responses can also be inaccurate, incomplete or biased. Understanding the underlying mechanisms helps us choose appropriate tasks and verify results.</p>
 
-<p>But wait—don’t start celebrating just yet. While Generative AI can be insanely powerful, it also comes with its quirks and flaws. Think of it as your new super-smart buddy who sometimes gets a little too confident—or just flat-out weird.</p>
+<h2 id="attention--relating-information-in-context">Attention — relating information in context</h2>
 
-<p>Ready to dive in? Let’s go head first into the concepts that make Generative AI tick and the limitations that keep it from being perfect.</p>
+<p>Imagine listening for a friend’s voice at a concert. The analogy captures the idea of giving some information more weight. In a Transformer, attention computes context-dependent weights over representations and uses them to combine information. It does not listen or understand in the human sense.</p>
 
-<h3 id="attention-mechanisms---ais-focus-superpower"><strong>Attention Mechanisms - AI’s Focus Superpower</strong></h3>
-<h4 id="whats-the-big-deal"><strong>What’s the Big Deal?</strong></h4>
+<p>Attention helps a model relate tokens across the context it receives. For example, surrounding words can help distinguish a baseball bat from a flying mammal. Attention alone does not guarantee long-range coherence or factual accuracy.</p>
 
-<p>Imagine you’re at a concert, and everyone’s screaming. Yet, somehow, you zero in on the voice of your friend shouting, “They’re playing your song!” That’s <strong>attention</strong>—picking out the important bits and ignoring the noise.</p>
+<p>The original <a href="https://proceedings.neurips.cc/paper_files/paper/2017/file/3f5ee243547dee91fbd053c1c4a845aa-Paper.pdf" target="_blank" rel="noopener noreferrer">Attention Is All You Need</a> describes the Transformer architecture.</p>
 
-<h4 id="why-should-you-care"><strong>Why Should You Care?</strong></h4>
+<h2 id="reasoning--additional-computation-before-an-answer">Reasoning — additional computation before an answer</h2>
 
-<ul>
-  <li>Helps AI process long and complex text without getting lost.</li>
-  <li>Makes the AI capable of distinguishing between subtle differences, like whether “bat” means the flying mammal or the baseball tool.</li>
-  <li>Basically, attention is why modern AI doesn’t just spit out word soup.</li>
-</ul>
+<p>Some reasoning models use additional inference-time computation to work through a problem before responding. This can improve performance on complex tasks, but a structured explanation can still be wrong.</p>
 
-<h4 id="attention-in-action"><strong>Attention in Action:</strong></h4>
+<p>For a freelancer asking about taxes, a useful response would identify the relevant jurisdiction and missing income details, then direct the person to current official guidance. A model’s reasoning does not establish the legal or tax answer.</p>
 
-<p>Think about how ChatGPT generates long responses without losing coherence. That’s attention doing its magic—focusing on what matters and keeping the output on track.</p>
+<h2 id="emergent-capabilities--an-active-research-question">Emergent capabilities — an active research question</h2>
 
-<blockquote>
-  <p><strong>Hot Take:</strong> Check out <a href="https://en.wikipedia.org/wiki/Attention_Is_All_You_Need" target="_blank" rel="noopener noreferrer"><code class="language-plaintext highlighter-rouge">Attention Is All You Need</code></a> by Vaswani et al.—the brainy blueprint that sparked the Transformer revolution and made attention the AI superstar!</p>
-</blockquote>
+<p>A capability can become apparent when a larger model is evaluated on a task that smaller models struggle with. Researchers have studied these patterns as emergent abilities. Some apparent jumps can also depend on the evaluation metric or threshold. Compare the original <a href="https://arxiv.org/abs/2206.07682" target="_blank" rel="noopener noreferrer">emergence study</a> with the <a href="https://arxiv.org/abs/2304.15004" target="_blank" rel="noopener noreferrer">measurement critique</a>.</p>
 
-<h3 id="reasoning---coherent-thinking-before-blabbering"><strong>Reasoning - Coherent Thinking Before Blabbering</strong></h3>
-<p><strong>What’s the Deal?</strong></p>
+<p>A model trained on broad data may perform tasks beyond its explicit training objective. That does not mean it independently learned a new skill during the conversation. Check performance on representative examples before relying on it.</p>
 
-<p>Old models? They were like that friend who blurts out the first thing that comes to mind. Modern AI, though, takes a second to think it through. It’s like pausing before answering a tricky question. This coherence-oriented thinking makes AI responses more structured and logical.</p>
+<h2 id="prompt-engineering-and-prompt-imagination">Prompt engineering and prompt imagination</h2>
 
-<p><strong>Why Should You Care?</strong></p>
-<ul>
-  <li>Produces more coherent and logical responses, especially for complex problems.</li>
-  <li>Less likely to give you a knee-jerk answer that makes no sense.</li>
-  <li>Moves from being a “text generator” to a thoughtful problem solver.</li>
-</ul>
+<p>Prompt imagination is a useful informal name for discovering possible applications, such as using a model as a brainstorming partner. Prompt engineering concerns how to specify the task, context, constraints and expected output.</p>
 
-<p><strong>Real-Life Scenario:</strong></p>
+<p>For example, ask for three ideas for reducing a weekly reporting workload, provide the report format, and ask the model to flag missing inputs. Refine the prompt based on results. A prompt cannot grant tools, access or authority that the host has not provided.</p>
 
-<p>Imagine asking, “How do I file taxes as a freelancer?” Instead of just giving vague advice, reasoning models break down the steps logically and might even consider your location and income type.</p>
+<h2 id="multimodal-models--multiple-kinds-of-input-or-output">Multimodal models — multiple kinds of input or output</h2>
 
-<h3 id="emergent-capabilities---creative-surprises-from-ai"><strong>Emergent Capabilities - Creative Surprises from AI</strong></h3>
-<p><strong>Wait, What Just Happened?</strong></p>
+<p>A multimodal system can work with more than one modality, such as text, images or audio. Capabilities differ. A system that answers questions about an image may not generate images; a transcription system need not synthesize speech. Check the specific model and interface before assuming support for video or other outputs.</p>
 
-<p>Imagine teaching your pet dog to fetch, but one day it walks into the kitchen and makes you a sandwich. That’s <strong>emergent capability</strong>—when AI suddenly shows creative skills that no one expected. These are unexpected abilities that go beyond just processing or predicting text.</p>
+<h2 id="tool-use-and-retrieval">Tool use and retrieval</h2>
 
-<p><strong>Why Should You Care?</strong></p>
+<p>An application can connect a model to tools such as a calculator, search service or code runner. Retrieval can supply relevant documents for a response. The host controls tool access and execution. Retrieved information can be stale or irrelevant, so check the source and its date.</p>
 
-<ul>
-  <li>Models trained for text start generating creative content like poetry or even coding.</li>
-  <li>AI learns new skills on its own just by processing vast amounts of data.</li>
-  <li>Your AI chatbot can suddenly become a storyteller or a creative assistant.</li>
-</ul>
+<h2 id="fine-tuning-and-transfer-learning">Fine-tuning and transfer learning</h2>
 
-<h4 id="mind-blowing-example"><strong>Mind-Blowing Example:</strong></h4>
+<p>Transfer learning reuses knowledge from prior training for a new task. Fine-tuning is one way to adapt a pretrained model using additional training data. It changes model parameters and requires evaluation on held-out examples. Prompting and retrieval can be useful when retraining is unnecessary.</p>
 
-<p>A language model trained to chat suddenly becomes amazing at composing music. It wasn’t designed for that—it just picked it up along the way from training data.</p>
+<h2 id="humanai-collaboration">Human–AI collaboration</h2>
 
-<h3 id="prompt-engineering---taming-the-beast"><strong>Prompt Engineering - Taming the Beast</strong></h3>
-<h4 id="heres-the-trick"><strong>Here’s the Trick:</strong></h4>
+<p>People define the goal, decide which risks are acceptable and verify important outputs. Use AI to draft or explore, then check claims against reliable evidence and test generated code. Keep consequential decisions with the authorized human or process.</p>
 
-<p>Generative AI is like a genie—it’ll grant your wish, but you’d better be specific! Vague requests? You might just get nonsense. Crafting the right prompt is the difference between “Help me with my resume” and “Write a professional resume for a software developer with 5 years of experience.”</p>
+<h2 id="limitations-and-mitigations">Limitations and mitigations</h2>
 
-<h4 id="prompt-engineering-vs-prompt-imagination"><strong>Prompt Engineering vs. Prompt Imagination</strong></h4>
+<table>
+  <thead>
+    <tr>
+      <th>Limitation</th>
+      <th>What to consider</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Training cutoff</td>
+      <td>Training data may omit recent events. Retrieve current sources when needed and check their dates.</td>
+    </tr>
+    <tr>
+      <td>Context and memory</td>
+      <td>A context window is the material available for a request. Conversation history may be truncated or summarized. Persistent memory is a separate host feature with its own scope and retention.</td>
+    </tr>
+    <tr>
+      <td>Hallucinations</td>
+      <td>Plausible claims can be false. Verify important claims against reliable sources or independent checks. Retrieval alone does not guarantee correctness.</td>
+    </tr>
+    <tr>
+      <td>Calculation</td>
+      <td>Use a calculator or tested script for consequential arithmetic and check inputs and units.</td>
+    </tr>
+    <tr>
+      <td>Bias and fairness</td>
+      <td>Evaluate outputs across relevant groups and contexts. Review data, criteria and mitigations with the people affected.</td>
+    </tr>
+    <tr>
+      <td>Cost and latency</td>
+      <td>Measure usage, response time and quality on representative tasks. Model choice, context size and tool calls can affect all three.</td>
+    </tr>
+  </tbody>
+</table>
 
-<ul>
-  <li>
-<strong>Prompt Imagination:</strong> The creative process of coming up with ways to use Generative AI. It’s about <strong>what you can do</strong> with the model. Example: Realizing you can use an AI model as a brainstorming partner.</li>
-  <li>
-<strong>Prompt Engineering:</strong> The technical craft of writing effective prompts to get the desired output. It’s about <strong>how you do it</strong>. Example: Asking an AI to act as a brainstorming coach and generate a list of innovative ideas.</li>
-</ul>
+<h2 id="visual-map">Visual map</h2>
 
-<h4 id="why-should-you-care-1"><strong>Why Should You Care?</strong></h4>
+<p>The categories below describe different aspects of a system. Connections indicate where a design decision can inform another; they do not imply that one capability necessarily produces another.</p>
 
-<ul>
-  <li>Combining imagination with engineering gives you the best results.</li>
-  <li>You’ll discover new applications for AI while also learning how to get the most accurate or creative responses.</li>
-  <li>It’s not just about knowing the tool—it’s about being creative with it.</li>
-</ul>
+<div class="mermaid-diagram">
 
-<h4 id="pro-tips"><strong>Pro Tips:</strong></h4>
-
-<ul>
-  <li>Set the context: “Pretend you’re a marketing expert…”</li>
-  <li>Be clear: “Summarize in three bullet points.”</li>
-  <li>Use role-play: “You are an AI lawyer; draft a contract.”</li>
-  <li>Imagine possibilities: “How could AI help me automate my weekly reports?”</li>
-</ul>
-
-<h3 id="multimodal-models---more-than-just-words"><strong>Multimodal Models - More Than Just Words</strong></h3>
-<h4 id="whats-so-cool-about-it"><strong>What’s So Cool About It?</strong></h4>
-
-<p>Think of AI that doesn’t just talk but can see, hear, and even generate videos. Yep, that’s <strong>multimodal AI</strong>—kind of like your digital Swiss Army knife.</p>
-
-<h4 id="why-should-you-care-2"><strong>Why Should You Care?</strong></h4>
-
-<ul>
-  <li>You can show it a picture and ask questions about it.</li>
-  <li>Convert voice notes to text without lifting a finger.</li>
-  <li>Create videos from written scripts.</li>
-</ul>
-
-<h3 id="human-ai-collaboration---teamwork-makes-the-dream-work"><strong>Human-AI Collaboration - Teamwork Makes the Dream Work</strong></h3>
-<h4 id="why-team-up-with-ai"><strong>Why Team Up with AI?</strong></h4>
-
-<p>Generative AI isn’t here to replace you—it’s here to <strong>help you be awesome</strong>. It’s like a co-pilot for creativity and productivity.</p>
-
-<h3 id="the-dark-side-key-limitations-and-how-to-mitigate-them"><strong>The Dark Side: Key Limitations and How to Mitigate Them</strong></h3>
-
-<h4 id="cutoff-date-living-in-the-past"><strong>Cutoff Date: Living in the Past</strong></h4>
-<ul>
-  <li>
-<strong>Problem:</strong> Generative AI models are trained on data up to a certain date, which means they lack knowledge of recent events.</li>
-  <li>
-<strong>Mitigation:</strong> Use <strong>tools for real-time data retrieval</strong>, like integrating the model with search engines or knowledge bases. Clearly indicate the cutoff date when querying.</li>
-</ul>
-
-<h4 id="lack-of-memory-goldfish-brain-syndrome"><strong>Lack of Memory: Goldfish Brain Syndrome</strong></h4>
-<ul>
-  <li>
-<strong>Problem:</strong> Models can’t remember previous interactions, leading to inconsistent responses in long conversations.</li>
-  <li>
-<strong>Mitigation:</strong> Use <strong>memory frameworks</strong> or conversational history management to maintain context. Break complex tasks into smaller sessions to minimize memory issues.</li>
-</ul>
-
-<h4 id="hallucinations-confidently-wrong"><strong>Hallucinations: Confidently Wrong</strong></h4>
-<ul>
-  <li>
-<strong>Problem:</strong> Sometimes the model generates content that sounds plausible but is factually incorrect.</li>
-  <li>
-<strong>Mitigation:</strong> Cross-check AI-generated information with reliable sources. Use AI models that include <strong>fact-checking modules</strong> or integrate real-time data verification tools.</li>
-</ul>
-
-<h4 id="calculation-issues-not-a-math-genius"><strong>Calculation Issues: Not a Math Genius</strong></h4>
-<ul>
-  <li>
-<strong>Problem:</strong> Generative AI often struggles with accurate arithmetic and numerical reasoning.</li>
-  <li>
-<strong>Mitigation:</strong> Combine AI with <strong>calculation tools or scripting environments</strong> to ensure numeric accuracy. Use models specifically trained for mathematical tasks.</li>
-</ul>
-
-<h4 id="bias-and-ethical-challenges-ai-can-be-a-jerk"><strong>Bias and Ethical Challenges: AI Can Be a Jerk</strong></h4>
-<ul>
-  <li>
-<strong>Problem:</strong> Models can inadvertently reflect biases present in the training data.</li>
-  <li>
-<strong>Mitigation:</strong> Regularly <strong>audit model outputs</strong> for bias. Implement <strong>bias mitigation techniques</strong> during training, like fine-tuning with diverse and balanced datasets.</li>
-</ul>
-
-<h3 id="visualizing-generative-ai-concepts-and-limitations"><strong>Visualizing Generative AI Concepts and Limitations</strong></h3>
-
-<figure class="mermaid-static">
-  <img src="/assets/generated/mermaid/7abedf1cc107089381a0.svg" alt="Mermaid diagram" loading="lazy" decoding="async">
+  <figure class="mermaid-static">
+  <img src="/assets/generated/mermaid/4227f70bff5746b251dc.svg" alt="Mermaid diagram" loading="lazy" decoding="async">
 </figure>
 
-<h3 id="final-takeaway"><strong>Final Takeaway</strong></h3>
+</div>
 
-<p>Generative AI is a super-tool—but like any tool, you’ve got to know how to use it. Understand its strengths, acknowledge its limitations, and always keep your human brain in the loop.</p>
+<h2 id="a-zoat-view-of-humanai-collaboration">A ZOAT view of human–AI collaboration</h2>
 
-<p>Got a story of your AI being a genius—or a total goofball? Share it in the comments!</p>
+<p>This illustrative expression organizes a technical inquiry around intention, evidence and assessment.</p>
 
-<blockquote>
-  <p><strong>Quick Heads-Up:</strong> <em><a href="https://leanpub.com/ainutshell" target="_blank" rel="noopener noreferrer">Generative AI in a Nutshell</a></em> by Henrik Kniberg is sketch-packed and puzzle-driven—grab the <a href="https://leanpub.com/ainutshell" target="_blank" rel="noopener noreferrer">book</a> and dive into the <a href="https://leanpub.com/c/ainutshell" target="_blank" rel="noopener noreferrer">course</a>!</p>
-</blockquote>
+<div class="language-ruby highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">intention</span> <span class="s2">"Understand a complex technical problem"</span>
 
-<p><img src="/assets/images/ainutshell-ebook-cover.png" alt="Generative AI in a Nutshell - Henrik Kniberg"></p>
+<span class="n">inquire</span> <span class="ss">:problem_context</span>
+<span class="n">understand</span> <span class="ss">:constraints</span>
+<span class="n">propose</span> <span class="ss">:solution</span>
 
-<h3 id="references">References</h3>
+<span class="n">validate</span> <span class="ss">:solution</span> <span class="k">do</span>
+  <span class="n">assess</span> <span class="ss">:correctness</span>
+  <span class="n">require_evidence</span> <span class="ss">:supporting_sources</span>
+<span class="k">end</span>
+
+<span class="n">explain</span> <span class="ss">:understanding</span><span class="p">,</span> <span class="ss">as: :report</span>
+</code></pre></div></div>
+
+<p>The notation describes the requested work. Actual tool access, verification and approval depend on the host and the people responsible for the decision.</p>
+
+<h2 id="further-reading">Further reading</h2>
 
 <ul>
-  <li><a href="https://leanpub.com/ainutshell" target="_blank" rel="noopener noreferrer">Kniberg, Henrik. <em>Generative AI in a Nutshell</em>. 2025.</a></li>
-  <li><a href="https://papers.neurips.cc/paper/7181-attention-is-all-you-need.pdf" target="_blank" rel="noopener noreferrer">Vaswani, A., et al. <em>Attention Is All You Need</em>. 2017.</a></li>
-  <li><a href="https://scholar.google.com.br/scholar_url?url=https://arxiv.org/pdf/2302.07730&amp;hl=en&amp;sa=X&amp;ei=hPMpaNPAFPKmieoPt6mz8AY&amp;scisig=AAZF9b_A0xr9qjvLMDrySzeBG2GQ&amp;oi=scholarr" target="_blank" rel="noopener noreferrer">OpenAI. <em>Transformer Models and Their Applications</em>.</a></li>
+  <li><a href="https://leanpub.com/ainutshell" target="_blank" rel="noopener noreferrer">Henrik Kniberg, <em>Generative AI in a Nutshell</em></a></li>
+  <li><a href="https://proceedings.neurips.cc/paper_files/paper/2017/file/3f5ee243547dee91fbd053c1c4a845aa-Paper.pdf" target="_blank" rel="noopener noreferrer">Vaswani et al., <em>Attention Is All You Need</em></a></li>
+  <li><a href="https://arxiv.org/abs/2302.07730" target="_blank" rel="noopener noreferrer">Amatriain et al., <em>Transformer Models: An Introduction and Catalog</em></a></li>
+  <li><a href="https://arxiv.org/abs/2206.07682" target="_blank" rel="noopener noreferrer">Wei et al., <em>Emergent Abilities of Large Language Models</em></a></li>
+  <li><a href="https://arxiv.org/abs/2304.15004" target="_blank" rel="noopener noreferrer">Schaeffer et al., <em>Are Emergent Abilities of Large Language Models a Mirage?</em></a></li>
 </ul>
 
+<p><img src="/assets/images/ainutshell-ebook-cover.png" alt="Generative AI in a Nutshell — Henrik Kniberg"></p>
 
 </article>
 
