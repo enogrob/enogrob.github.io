@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="4.3.4">Jekyll</generator><link href="https://enogrob.github.io/feed.xml" rel="self" type="application/atom+xml" /><link href="https://enogrob.github.io/" rel="alternate" type="text/html" /><updated>2026-12-24T09:24:33+00:00</updated><id>https://enogrob.github.io/feed.xml</id><title type="html">enogrob - Roberto Nogueira’s blog</title><subtitle>Software/Telecommunications Engineer</subtitle><entry xml:lang="en"><title type="html">ZOAT in Practice — From Game Intent to Agent-Generated Code</title><link href="https://enogrob.github.io/artificial-intelligence/software-engineering/ruby/ai-native/2026/12/23/zoat-game-specialized-agents.html" rel="alternate" type="text/html" title="ZOAT in Practice — From Game Intent to Agent-Generated Code" /><published>2026-12-23T00:00:00+00:00</published><updated>2026-12-23T00:00:00+00:00</updated><id>https://enogrob.github.io/artificial-intelligence/software-engineering/ruby/ai-native/2026/12/23/zoat-game-specialized-agents</id><content type="html" xml:base="https://enogrob.github.io/artificial-intelligence/software-engineering/ruby/ai-native/2026/12/23/zoat-game-specialized-agents.html"><![CDATA[<figure class="post-figure" style="margin:1.5rem 0;">
+<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="4.3.4">Jekyll</generator><link href="https://enogrob.github.io/feed.xml" rel="self" type="application/atom+xml" /><link href="https://enogrob.github.io/" rel="alternate" type="text/html" /><updated>2026-12-24T09:31:06+00:00</updated><id>https://enogrob.github.io/feed.xml</id><title type="html">enogrob - Roberto Nogueira’s blog</title><subtitle>Software/Telecommunications Engineer</subtitle><entry xml:lang="en"><title type="html">ZOAT in Practice — From Game Intent to Agent-Generated Code</title><link href="https://enogrob.github.io/artificial-intelligence/software-engineering/ruby/ai-native/2026/12/23/zoat-game-specialized-agents.html" rel="alternate" type="text/html" title="ZOAT in Practice — From Game Intent to Agent-Generated Code" /><published>2026-12-23T00:00:00+00:00</published><updated>2026-12-23T00:00:00+00:00</updated><id>https://enogrob.github.io/artificial-intelligence/software-engineering/ruby/ai-native/2026/12/23/zoat-game-specialized-agents</id><content type="html" xml:base="https://enogrob.github.io/artificial-intelligence/software-engineering/ruby/ai-native/2026/12/23/zoat-game-specialized-agents.html"><![CDATA[<figure class="post-figure" style="margin:1.5rem 0;">
   <img src="/assets/images/posts/zoat-game-specialized-agents/cover.webp" alt="ZOAT game agents connect an intention, code and a playable island with a portal." loading="eager" decoding="async" style="width:100%;height:auto;display:block;" />
 </figure>
 
@@ -149,7 +149,8 @@
 
 <span class="n">explain</span> <span class="ss">:execution</span><span class="p">,</span> <span class="ss">as: :agent_handoff_report</span>
 <span class="n">explain</span> <span class="ss">:deployment</span><span class="p">,</span> <span class="ss">as: :playable_url</span>
-<span class="n">explain</span> <span class="ss">:execution</span><span class="p">,</span> <span class="ss">as: </span><span class="s2">"explain.md"</span></code></pre></figure>
+<span class="n">explain</span> <span class="ss">:execution</span><span class="p">,</span> <span class="ss">as: :execution_report</span>
+<span class="n">save</span> <span class="ss">:execution_report</span><span class="p">,</span> <span class="ss">to: </span><span class="s2">"explain.md"</span></code></pre></figure>
 
 
 </details>
@@ -192,11 +193,25 @@
   </tbody>
 </table>
 
-<p>The intended collaboration is progressive: later specialists receive the original intention and available earlier contributions. The host mediates these handoffs; the director chooses the roles.</p>
+<p>The intended collaboration is progressive: later specialists receive the original intention and available earlier contributions. The director selects roles, and the host mediates the transfer of contributions. The <code class="language-plaintext highlighter-rouge">execute</code> block identifies the selected roles and collects their contributions; the developer receives them through <code class="language-plaintext highlighter-rouge">generate ... from:</code>. Skipped roles remain missing inputs.</p>
+
+<h3 id="handoff-and-artifact-semantics">Handoff and artifact semantics</h3>
+
+<p>The workflow keeps the original intention and available contributions visible. A handoff can also be represented explicitly when responsibility changes hands.</p>
+
+<div class="language-ruby highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">hands_off_to</span> <span class="ss">:web_game_developer</span><span class="p">,</span>
+             <span class="ss">with: :contributions</span>
+</code></pre></div></div>
+
+<p>This is an illustrative DSL expression. The runnable Node.js workflow uses its fixed, host-mediated contribution passing. The expression does not itself invoke an agent.</p>
+
+<p>The <code class="language-plaintext highlighter-rouge">apply_skill</code> declarations supply specialized guidance to the selected roles. <code class="language-plaintext highlighter-rouge">generate</code> requests the game code, while <code class="language-plaintext highlighter-rouge">explain</code> communicates a qualified account of the work. The final <code class="language-plaintext highlighter-rouge">save</code> requests that the execution report be written to <code class="language-plaintext highlighter-rouge">explain.md</code>; the host must bind the report and perform the write.</p>
 
 <h2 id="the-playable-result">The playable result</h2>
 
 <p>The public Sunstone Trail prototype demonstrates the game loop. The later agent-generated JavaScript proposal passed syntax and bundle checks. The revised Node.js host also passed nine offline tests of the handoff workflow, including the case where a role is not selected.</p>
+
+<p>The ZOAT expression describes intention and collaboration. The LLM interprets the specialist guidance, the Node.js runner coordinates its implemented steps, and Sites can build and publish when authorized. Validation checks the resulting evidence. The runner currently implements selection, generation and static checks; Sites and interactive playtesting require separate host actions.</p>
 
 <p>These are distinct results: the screenshot and public game illustrate the playable prototype, while the generated proposal and offline checks demonstrate parts of the agent workflow. The later proposal’s browser playtest and live automated model execution remain unverified.</p>
 
@@ -229,6 +244,10 @@
 </ul>
 
 </details>
+
+<h2 id="conclusion">Conclusion</h2>
+
+<p>This experiment connects IOP with AI domain vocabulary for agents, skills, artifacts, handoffs and validation. The host remains responsible for executing authorized actions and recording their results.</p>
 
 <h2 id="references">References</h2>
 
@@ -1072,18 +1091,20 @@ Treat domain-specific Ruby-shaped blocks as candidate semantic vocabulary, not f
 <summary><strong>Illustrative output — candidate ZOAT representation of a prompt</strong></summary>
 <div class="zoat-result__body">
 
-<pre class="ruby"><code>intention &quot;Review the proposed architecture&quot;
 
-role :senior_software_architect
+<figure class="highlight"><pre><code class="language-ruby" data-lang="ruby"><span class="n">intention</span> <span class="s2">"Review the proposed architecture"</span>
 
-inquire :scalability_risks, :security_risks, :reliability_risks
+<span class="n">role</span> <span class="ss">:senior_software_architect</span>
 
-guardrail &quot;Do not invent requirements&quot;
+<span class="n">inquire</span> <span class="ss">:scalability_risks</span><span class="p">,</span> <span class="ss">:security_risks</span><span class="p">,</span> <span class="ss">:reliability_risks</span>
 
-explain :architecture_review do
-  distinguish :facts, :assumptions
-  include :identified_risks, :recommended_improvements
-end</code></pre>
+<span class="n">guardrail</span> <span class="s2">"Do not invent requirements"</span>
+
+<span class="n">explain</span> <span class="ss">:architecture_review</span> <span class="k">do</span>
+  <span class="n">distinguish</span> <span class="ss">:facts</span><span class="p">,</span> <span class="ss">:assumptions</span>
+  <span class="kp">include</span> <span class="ss">:identified_risks</span><span class="p">,</span> <span class="ss">:recommended_improvements</span>
+<span class="k">end</span></code></pre></figure>
+
 <p><strong>Coverage:</strong> the senior architect role, all three risk categories, fact/assumption distinction, recommendations and prohibition on invented requirements are visible. Candidate semantic coverage is preserved; no architecture was actually reviewed.</p>
 
 </div>
@@ -1112,117 +1133,119 @@ end</code></pre>
 <summary><strong>Copy 6A — skill definition (reader input)</strong></summary>
 <div class="zoat-result__body">
 
-<pre class="ruby"><code>skill :&quot;zoat-philosophical-journey&quot; do
-  version &quot;0.2.0&quot;
 
-  intention &quot;Develop reflective understanding through a living reading journey&quot;
+<figure class="highlight"><pre><code class="language-ruby" data-lang="ruby"><span class="n">skill</span> <span class="ss">:"zoat-philosophical-journey"</span> <span class="k">do</span>
+  <span class="n">version</span> <span class="s2">"0.2.0"</span>
 
-  defaults do
-    mode :interactive
-    approach :socratic
-    pace :adaptive
-    language :learner
-  end
+  <span class="n">intention</span> <span class="s2">"Develop reflective understanding through a living reading journey"</span>
 
-  sources do
-    require :ebook
-    allow :philosophical_works, :scientific_works
-    ground :claims, in: :consulted_sources
-    on_missing :request_authorized_excerpt
-  end
+  <span class="n">defaults</span> <span class="k">do</span>
+    <span class="n">mode</span> <span class="ss">:interactive</span>
+    <span class="n">approach</span> <span class="ss">:socratic</span>
+    <span class="n">pace</span> <span class="ss">:adaptive</span>
+    <span class="n">language</span> <span class="ss">:learner</span>
+  <span class="k">end</span>
 
-  agents do
-    discover :characters, from: :current_narrative
-    discover :philosophers, from: :consulted_passages
-    define :roles, as: :simulated_perspectives
-    introduce :roles, when: :first_encounter
-    activate :roles, when: :relevant_or_requested
-    retain :encountered_roles, for: :later_dialogue
-    show :role, with: [:perspective, :source, :limits]
-    avoid :unencountered_characters_and_spoilers
-  end
+  <span class="n">sources</span> <span class="k">do</span>
+    <span class="nb">require</span> <span class="ss">:ebook</span>
+    <span class="n">allow</span> <span class="ss">:philosophical_works</span><span class="p">,</span> <span class="ss">:scientific_works</span>
+    <span class="n">ground</span> <span class="ss">:claims</span><span class="p">,</span> <span class="ss">in: :consulted_sources</span>
+    <span class="n">on_missing</span> <span class="ss">:request_authorized_excerpt</span>
+  <span class="k">end</span>
 
-  protocol do
-    phase :orientation do
-      inspect :source_structure
-      present :journey_roadmap, spoilers: false
-      explain :interaction_method, :progress_criteria
-      establish :reading_position
-    end
+  <span class="n">agents</span> <span class="k">do</span>
+    <span class="n">discover</span> <span class="ss">:characters</span><span class="p">,</span> <span class="ss">from: :current_narrative</span>
+    <span class="n">discover</span> <span class="ss">:philosophers</span><span class="p">,</span> <span class="ss">from: :consulted_passages</span>
+    <span class="n">define</span> <span class="ss">:roles</span><span class="p">,</span> <span class="ss">as: :simulated_perspectives</span>
+    <span class="n">introduce</span> <span class="ss">:roles</span><span class="p">,</span> <span class="ss">when: :first_encounter</span>
+    <span class="n">activate</span> <span class="ss">:roles</span><span class="p">,</span> <span class="ss">when: :relevant_or_requested</span>
+    <span class="n">retain</span> <span class="ss">:encountered_roles</span><span class="p">,</span> <span class="ss">for: :later_dialogue</span>
+    <span class="n">show</span> <span class="ss">:role</span><span class="p">,</span> <span class="ss">with: </span><span class="p">[</span><span class="ss">:perspective</span><span class="p">,</span> <span class="ss">:source</span><span class="p">,</span> <span class="ss">:limits</span><span class="p">]</span>
+    <span class="n">avoid</span> <span class="ss">:unencountered_characters_and_spoilers</span>
+  <span class="k">end</span>
 
-    phase :encounter do
-      follow :narrative_order
-      orient :reader, with: :current_chapter
-      invite :reading, of: :current_passage
-      introduce :relevant_role, briefly: true
-      identify :current_philosophical_question
-    end
+  <span class="n">protocol</span> <span class="k">do</span>
+    <span class="n">phase</span> <span class="ss">:orientation</span> <span class="k">do</span>
+      <span class="nb">inspect</span> <span class="ss">:source_structure</span>
+      <span class="n">present</span> <span class="ss">:journey_roadmap</span><span class="p">,</span> <span class="ss">spoilers: </span><span class="kp">false</span>
+      <span class="n">explain</span> <span class="ss">:interaction_method</span><span class="p">,</span> <span class="ss">:progress_criteria</span>
+      <span class="n">establish</span> <span class="ss">:reading_position</span>
+    <span class="k">end</span>
 
-    phase :inquiry do
-      progress :challenge,
-        through: [:observe, :question, :compare, :apply, :reconsider],
-        pace: :adaptive
-      question :learner, count: 1
-      wait_for :learner_response
-      assess :learner_response, for: :demonstrated_understanding
-      respond :constructively
-      adapt :next_question, to: :learner_response
-      connect :previous_insights, when: :relevant
-      offer :thought_experiment, when: :helpful
-    end
+    <span class="n">phase</span> <span class="ss">:encounter</span> <span class="k">do</span>
+      <span class="n">follow</span> <span class="ss">:narrative_order</span>
+      <span class="n">orient</span> <span class="ss">:reader</span><span class="p">,</span> <span class="ss">with: :current_chapter</span>
+      <span class="n">invite</span> <span class="ss">:reading</span><span class="p">,</span> <span class="ss">of: :current_passage</span>
+      <span class="n">introduce</span> <span class="ss">:relevant_role</span><span class="p">,</span> <span class="ss">briefly: </span><span class="kp">true</span>
+      <span class="n">identify</span> <span class="ss">:current_philosophical_question</span>
+    <span class="k">end</span>
 
-    phase :reflection do
-      distinguish :text, :interpretation, :learner_observation
-      journal :actual_insights, :open_questions, :revisions
-      review :understanding, against: :prior_responses
-      offer :continue, :deepen, :dialogue, :journal, :pause
-    end
+    <span class="n">phase</span> <span class="ss">:inquiry</span> <span class="k">do</span>
+      <span class="n">progress</span> <span class="ss">:challenge</span><span class="p">,</span>
+        <span class="ss">through: </span><span class="p">[</span><span class="ss">:observe</span><span class="p">,</span> <span class="ss">:question</span><span class="p">,</span> <span class="ss">:compare</span><span class="p">,</span> <span class="ss">:apply</span><span class="p">,</span> <span class="ss">:reconsider</span><span class="p">],</span>
+        <span class="ss">pace: :adaptive</span>
+      <span class="n">question</span> <span class="ss">:learner</span><span class="p">,</span> <span class="ss">count: </span><span class="mi">1</span>
+      <span class="n">wait_for</span> <span class="ss">:learner_response</span>
+      <span class="n">assess</span> <span class="ss">:learner_response</span><span class="p">,</span> <span class="ss">for: :demonstrated_understanding</span>
+      <span class="n">respond</span> <span class="ss">:constructively</span>
+      <span class="n">adapt</span> <span class="ss">:next_question</span><span class="p">,</span> <span class="ss">to: :learner_response</span>
+      <span class="n">connect</span> <span class="ss">:previous_insights</span><span class="p">,</span> <span class="ss">when: :relevant</span>
+      <span class="n">offer</span> <span class="ss">:thought_experiment</span><span class="p">,</span> <span class="ss">when: :helpful</span>
+    <span class="k">end</span>
 
-    phase :detour, when: :reader_requests_dialogue do
-      bookmark :current_reading_position
-      invite :grounded_perspectives, when: :relevant
-      compare :differences, without: :forced_agreement
-      offer :return_to_book
-      restore :bookmark, when: :reader_ready
-    end
+    <span class="n">phase</span> <span class="ss">:reflection</span> <span class="k">do</span>
+      <span class="n">distinguish</span> <span class="ss">:text</span><span class="p">,</span> <span class="ss">:interpretation</span><span class="p">,</span> <span class="ss">:learner_observation</span>
+      <span class="n">journal</span> <span class="ss">:actual_insights</span><span class="p">,</span> <span class="ss">:open_questions</span><span class="p">,</span> <span class="ss">:revisions</span>
+      <span class="n">review</span> <span class="ss">:understanding</span><span class="p">,</span> <span class="ss">against: :prior_responses</span>
+      <span class="n">offer</span> <span class="ss">:continue</span><span class="p">,</span> <span class="ss">:deepen</span><span class="p">,</span> <span class="ss">:dialogue</span><span class="p">,</span> <span class="ss">:journal</span><span class="p">,</span> <span class="ss">:pause</span>
+    <span class="k">end</span>
 
-    phase :continuation do
-      route :deepen, to: :inquiry
-      route :dialogue, to: :detour
-      route :journal, to: :reflection
-      route :pause, to: :checkpoint
-      advance :reading_position, when: :reader_chooses_continue
-      return_to :encounter, after: :advance
-      summarize :checkpoint, at: :chapter_boundary
-      export :checkpoint, when: :requested
-      resume :last_available_checkpoint
-    end
-  end
+    <span class="n">phase</span> <span class="ss">:detour</span><span class="p">,</span> <span class="ss">when: :reader_requests_dialogue</span> <span class="k">do</span>
+      <span class="n">bookmark</span> <span class="ss">:current_reading_position</span>
+      <span class="n">invite</span> <span class="ss">:grounded_perspectives</span><span class="p">,</span> <span class="ss">when: :relevant</span>
+      <span class="n">compare</span> <span class="ss">:differences</span><span class="p">,</span> <span class="ss">without: :forced_agreement</span>
+      <span class="n">offer</span> <span class="ss">:return_to_book</span>
+      <span class="n">restore</span> <span class="ss">:bookmark</span><span class="p">,</span> <span class="ss">when: :reader_ready</span>
+    <span class="k">end</span>
 
-  state do
-    track :reading_position, :detour_bookmark
-    track :encountered_roles, :active_roles
-    track :learner_responses, :journal, :open_questions
-    track :demonstrated_understanding, :consulted_sources
-    persist :only_when_verified_by_host
-  end
+    <span class="n">phase</span> <span class="ss">:continuation</span> <span class="k">do</span>
+      <span class="n">route</span> <span class="ss">:deepen</span><span class="p">,</span> <span class="ss">to: :inquiry</span>
+      <span class="n">route</span> <span class="ss">:dialogue</span><span class="p">,</span> <span class="ss">to: :detour</span>
+      <span class="n">route</span> <span class="ss">:journal</span><span class="p">,</span> <span class="ss">to: :reflection</span>
+      <span class="n">route</span> <span class="ss">:pause</span><span class="p">,</span> <span class="ss">to: :checkpoint</span>
+      <span class="n">advance</span> <span class="ss">:reading_position</span><span class="p">,</span> <span class="ss">when: :reader_chooses_continue</span>
+      <span class="n">return_to</span> <span class="ss">:encounter</span><span class="p">,</span> <span class="ss">after: :advance</span>
+      <span class="n">summarize</span> <span class="ss">:checkpoint</span><span class="p">,</span> <span class="ss">at: :chapter_boundary</span>
+      <span class="n">export</span> <span class="ss">:checkpoint</span><span class="p">,</span> <span class="ss">when: :requested</span>
+      <span class="n">resume</span> <span class="ss">:last_available_checkpoint</span>
+    <span class="k">end</span>
+  <span class="k">end</span>
 
-  constraints do
-    preserve :narrative_continuity, :reader_autonomy
-    avoid :spoilers, :invented_quotations, :invented_progress
-    avoid :reconstructing_or_replacing_the_book
-    distinguish :fictional_roles, :historical_thinkers
-    label :original_simulated_dialogue
-    require :source_grounding_for_external_perspectives
-    disclose :unavailable_sources, :host_limitations
-    avoid :mandatory_agreement
-  end
+  <span class="n">state</span> <span class="k">do</span>
+    <span class="n">track</span> <span class="ss">:reading_position</span><span class="p">,</span> <span class="ss">:detour_bookmark</span>
+    <span class="n">track</span> <span class="ss">:encountered_roles</span><span class="p">,</span> <span class="ss">:active_roles</span>
+    <span class="n">track</span> <span class="ss">:learner_responses</span><span class="p">,</span> <span class="ss">:journal</span><span class="p">,</span> <span class="ss">:open_questions</span>
+    <span class="n">track</span> <span class="ss">:demonstrated_understanding</span><span class="p">,</span> <span class="ss">:consulted_sources</span>
+    <span class="n">persist</span> <span class="ss">:only_when_verified_by_host</span>
+  <span class="k">end</span>
 
-  success do
-    require :independent_reflection, :knowledge_application
-    qualify :progress, by: :actual_learner_responses
-  end
-end</code></pre>
+  <span class="n">constraints</span> <span class="k">do</span>
+    <span class="n">preserve</span> <span class="ss">:narrative_continuity</span><span class="p">,</span> <span class="ss">:reader_autonomy</span>
+    <span class="n">avoid</span> <span class="ss">:spoilers</span><span class="p">,</span> <span class="ss">:invented_quotations</span><span class="p">,</span> <span class="ss">:invented_progress</span>
+    <span class="n">avoid</span> <span class="ss">:reconstructing_or_replacing_the_book</span>
+    <span class="n">distinguish</span> <span class="ss">:fictional_roles</span><span class="p">,</span> <span class="ss">:historical_thinkers</span>
+    <span class="n">label</span> <span class="ss">:original_simulated_dialogue</span>
+    <span class="nb">require</span> <span class="ss">:source_grounding_for_external_perspectives</span>
+    <span class="n">disclose</span> <span class="ss">:unavailable_sources</span><span class="p">,</span> <span class="ss">:host_limitations</span>
+    <span class="n">avoid</span> <span class="ss">:mandatory_agreement</span>
+  <span class="k">end</span>
+
+  <span class="n">success</span> <span class="k">do</span>
+    <span class="nb">require</span> <span class="ss">:independent_reflection</span><span class="p">,</span> <span class="ss">:knowledge_application</span>
+    <span class="n">qualify</span> <span class="ss">:progress</span><span class="p">,</span> <span class="ss">by: :actual_learner_responses</span>
+  <span class="k">end</span>
+<span class="k">end</span></code></pre></figure>
+
 
 </div>
 </details>

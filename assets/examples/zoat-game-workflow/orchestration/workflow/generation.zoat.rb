@@ -20,4 +20,5 @@ end
 
 save :game_code, to: "game.js"
 validate :game_code, using: [:syntax_check, :bundle]
-explain :execution, as: "explain.md"
+explain :execution, as: :execution_report
+save :execution_report, to: "explain.md"

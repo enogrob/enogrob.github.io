@@ -217,7 +217,8 @@
 
 <span class="n">explain</span> <span class="ss">:execution</span><span class="p">,</span> <span class="ss">as: :agent_handoff_report</span>
 <span class="n">explain</span> <span class="ss">:deployment</span><span class="p">,</span> <span class="ss">as: :playable_url</span>
-<span class="n">explain</span> <span class="ss">:execution</span><span class="p">,</span> <span class="ss">as: </span><span class="s2">"explain.md"</span></code></pre></figure>
+<span class="n">explain</span> <span class="ss">:execution</span><span class="p">,</span> <span class="ss">as: :execution_report</span>
+<span class="n">save</span> <span class="ss">:execution_report</span><span class="p">,</span> <span class="ss">to: </span><span class="s2">"explain.md"</span></code></pre></figure>
 
 
 </details>
@@ -260,11 +261,25 @@
   </tbody>
 </table>
 
-<p>The intended collaboration is progressive: later specialists receive the original intention and available earlier contributions. The host mediates these handoffs; the director chooses the roles.</p>
+<p>The intended collaboration is progressive: later specialists receive the original intention and available earlier contributions. The director selects roles, and the host mediates the transfer of contributions. The <code class="language-plaintext highlighter-rouge">execute</code> block identifies the selected roles and collects their contributions; the developer receives them through <code class="language-plaintext highlighter-rouge">generate ... from:</code>. Skipped roles remain missing inputs.</p>
+
+<h3 id="handoff-and-artifact-semantics">Handoff and artifact semantics</h3>
+
+<p>The workflow keeps the original intention and available contributions visible. A handoff can also be represented explicitly when responsibility changes hands.</p>
+
+<div class="language-ruby highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">hands_off_to</span> <span class="ss">:web_game_developer</span><span class="p">,</span>
+             <span class="ss">with: :contributions</span>
+</code></pre></div></div>
+
+<p>This is an illustrative DSL expression. The runnable Node.js workflow uses its fixed, host-mediated contribution passing. The expression does not itself invoke an agent.</p>
+
+<p>The <code class="language-plaintext highlighter-rouge">apply_skill</code> declarations supply specialized guidance to the selected roles. <code class="language-plaintext highlighter-rouge">generate</code> requests the game code, while <code class="language-plaintext highlighter-rouge">explain</code> communicates a qualified account of the work. The final <code class="language-plaintext highlighter-rouge">save</code> requests that the execution report be written to <code class="language-plaintext highlighter-rouge">explain.md</code>; the host must bind the report and perform the write.</p>
 
 <h2 id="the-playable-result">The playable result</h2>
 
 <p>The public Sunstone Trail prototype demonstrates the game loop. The later agent-generated JavaScript proposal passed syntax and bundle checks. The revised Node.js host also passed nine offline tests of the handoff workflow, including the case where a role is not selected.</p>
+
+<p>The ZOAT expression describes intention and collaboration. The LLM interprets the specialist guidance, the Node.js runner coordinates its implemented steps, and Sites can build and publish when authorized. Validation checks the resulting evidence. The runner currently implements selection, generation and static checks; Sites and interactive playtesting require separate host actions.</p>
 
 <p>These are distinct results: the screenshot and public game illustrate the playable prototype, while the generated proposal and offline checks demonstrate parts of the agent workflow. The later proposal’s browser playtest and live automated model execution remain unverified.</p>
 
@@ -298,6 +313,10 @@
 </ul>
 
 </details>
+
+<h2 id="conclusion">Conclusion</h2>
+
+<p>This experiment connects IOP with AI domain vocabulary for agents, skills, artifacts, handoffs and validation. The host remains responsible for executing authorized actions and recording their results.</p>
 
 <h2 id="references">References</h2>
 
