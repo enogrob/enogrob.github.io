@@ -114,9 +114,9 @@
 
 <h2 id="when-voice-becomes-action">When voice becomes action</h2>
 
-<p>On December 14, OpenAI introduced <strong>Skydive</strong>, an interface for interacting with a computer through speech or text.</p>
+<p>On December 14, 2026, OpenAI introduced <strong>Skydive</strong>, an interface for interacting with a computer through speech or text.</p>
 
-<p>According to OpenAI, Skydive can observe the desktop continuously, interact with applications, and begin working while the user is still describing the request. Its initial rollout is limited to eligible plans on macOS. OpenAI also describes ways to interrupt the agent and review certain consequential actions. <a href="https://openai.com/pt-BR/index/meet-skydive/" target="_blank" rel="noopener noreferrer">Read the announcement</a>.</p>
+<p>According to OpenAI, Skydive can observe the desktop continuously, interact with applications, and begin working while the user is still describing the request. The initial rollout targeted eligible plans on macOS. OpenAI’s December 18 update added Windows availability. Current eligibility and promotional access can vary by plan and region; consult the <a href="https://help.openai.com/en/articles/20001745-using-skydive-on-mac-and-windows" target="_blank" rel="noopener noreferrer">current help page</a>. OpenAI also describes stopping the task and taking control. <a href="https://openai.com/pt-BR/index/meet-skydive/" target="_blank" rel="noopener noreferrer">Read the announcement</a>.</p>
 
 <p>The significance, in my view, lies in the combination of several capabilities.</p>
 
@@ -138,6 +138,33 @@
 </blockquote>
 
 <p>An agent with access to the development environment can investigate the project, run tests where permitted, and present the results for review. The engineer remains responsible for decisions and approval.</p>
+
+<p>A spoken intention can evolve while an agent investigates. A candidate ZOAT expression can keep the earlier request and new feedback traceable.</p>
+
+<div class="language-ruby highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">intention</span> <span class="s2">"Investigate the failing tests"</span>
+
+<span class="n">inquire</span> <span class="ss">:repository</span>
+<span class="n">observe</span> <span class="ss">:current_findings</span>
+
+<span class="n">revise</span> <span class="ss">:intention</span><span class="p">,</span> <span class="ss">with: :human_feedback</span>
+
+<span class="n">assess</span> <span class="ss">:understanding</span><span class="p">,</span> <span class="ss">for: :sufficiency</span>
+</code></pre></div></div>
+
+<p>For example, a reviewer might redirect a broad investigation toward one failing test. Preliminary read-only work can stay within an already authorized scope. An incomplete request does not authorize writes, publication or other consequential actions.</p>
+
+<div class="language-ruby highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">agent</span> <span class="ss">:repository_assistant</span> <span class="k">do</span>
+  <span class="n">scope</span> <span class="ss">:repository_analysis</span>
+
+  <span class="n">permit</span> <span class="ss">:read</span>
+  <span class="n">prohibit</span> <span class="ss">:unauthorized_changes</span>
+
+  <span class="n">allow</span> <span class="ss">:human_interruption</span><span class="p">,</span> <span class="ss">:human_redirection</span>
+  <span class="n">preserve</span> <span class="ss">:observed_results</span>
+<span class="k">end</span>
+</code></pre></div></div>
+
+<p>These are contextual expressions. The host must enforce permissions and support interruption or cancellation. Stopping pending work does not undo completed actions. Record what already happened and request separate authorization for any reversal or compensating action.</p>
 
 <h2 id="rethinking-the-software-development-environment">Rethinking the software development environment</h2>
 
@@ -210,6 +237,19 @@
 </table>
 
 <p>Voice agents integrated with enterprise systems could handle a growing share of these interactions.</p>
+
+<p>Consider a customer reporting a connection problem. An authorized diagnostic workflow could gather limited service signals, then escalate an ambiguous or high-impact case to a human specialist. The handoff should carry the customer’s stated problem, checks actually performed, and unresolved questions. Protect personal data and obtain any required consent before sharing recordings or account details.</p>
+
+<div class="language-ruby highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">intention</span> <span class="s2">"Investigate a connection problem"</span>
+
+<span class="n">inquire</span> <span class="ss">:service_status</span><span class="p">,</span> <span class="ss">:authorized_diagnostics</span>
+<span class="n">preserve</span> <span class="ss">:customer_context</span><span class="p">,</span> <span class="ss">:observed_results</span>
+
+<span class="n">hands_off_to</span> <span class="ss">:human_specialist</span><span class="p">,</span>
+  <span class="ss">with: :unresolved_case</span>
+</code></pre></div></div>
+
+<p>This is a proposed handoff. The host must authorize access and transfer only the information appropriate to the recipient. A request to hand off does not prove a specialist accepted the case.</p>
 
 <p>The World Bank has identified the potential for automation to reduce demand for basic contact center jobs while increasing the importance of experienced workers handling complex cases. <a href="https://documents1.worldbank.org/curated/en/099112525160528750/pdf/P505350-7fe90098-b82b-47a4-9f4f-7048c70ead40.pdf" target="_blank" rel="noopener noreferrer">World Bank report</a>.</p>
 
@@ -310,7 +350,7 @@
 <h2 id="references">References</h2>
 
 <ul>
-  <li>OpenAI, <a href="https://openai.com/pt-BR/index/meet-skydive/" target="_blank" rel="noopener noreferrer">Meet Skydive</a>, December 14, 2026.</li>
+  <li>OpenAI, <a href="https://openai.com/index/meet-skydive/" target="_blank" rel="noopener noreferrer">Meet Skydive</a>, December 14, 2026, updated December 18. <a href="https://help.openai.com/en/articles/20001745-using-skydive-on-mac-and-windows" target="_blank" rel="noopener noreferrer">Current availability and usage</a>.</li>
   <li>Microsoft, <a href="https://code.visualstudio.com/docs/configure/accessibility/voice" target="_blank" rel="noopener noreferrer">VS Code Voice Support</a>.</li>
   <li>OpenAI, <a href="https://help.openai.com/en/articles/11369540-using-codex-with-your-chatgpt-plan" target="_blank" rel="noopener noreferrer">Using Codex with your ChatGPT plan</a>.</li>
   <li>Brynjolfsson, Li and Raymond, <a href="https://digitaleconomy.stanford.edu/publication/generative-ai-at-work/" target="_blank" rel="noopener noreferrer">Generative AI at Work</a>.</li>
