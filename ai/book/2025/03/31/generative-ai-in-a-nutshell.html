@@ -68,84 +68,91 @@
 <article class="post">
   <p><img src="/assets/images/posts/generative-ai-in-a-nutshell/cover.webp" alt="Generative AI in a Nutshell" style="width:100%;height:auto;"></p>
 
-<p>Just finished reading <strong>Generative AI in a Nutshell</strong> by <em>Henrik Kniberg</em> — and wow, what a ride!</p>
+<p>I just finished <strong>Generative AI in a Nutshell</strong> by <em>Henrik Kniberg</em>. I enjoyed its short explanations, playful illustrations and practical emphasis on learning by trying things.</p>
 
-<p>This isn’t your typical dry AI manual. It’s short, funny, full of quirky hand-drawn illustrations, and packed with <em>actually useful</em> insights. If you’ve seen Kniberg’s viral <a href="https://www.youtube.com/watch?v=2IK3DFHRFfw" target="_blank" rel="noopener noreferrer">18-minute video</a> on the same topic, this book is the deeper, sketchier, and even more practical version.</p>
+<p>If you have seen Kniberg’s <a href="https://www.youtube.com/watch?v=2IK3DFHRFfw" target="_blank" rel="noopener noreferrer">18-minute video</a>, the book expands on the questions behind it. Here are the ideas I took away and how I would apply them at work.</p>
 
-<p>Here are a few highlights from the book:</p>
+<h2 id="1-ai-feels-surprising">1. AI feels surprising</h2>
 
-<p><strong>1. AI isn’t magic — but it <em>feels</em> like it.</strong></p>
+<p>The autocomplete analogy helps introduce language models that generate text from context. Modern generative systems can also work with images, audio and other modalities, depending on the model. Their fluent responses can still contain errors.</p>
 
-<p>Kniberg describes generative AI as a turbo-charged autocomplete that can code, write, design, and brainstorm like a super intern who occasionally lies with great confidence.</p>
+<h2 id="2-stay-curious-about-the-work">2. Stay curious about the work</h2>
 
-<p><strong>2. Mindset matters more than job titles.</strong></p>
+<p>People may respond to AI with concern, skepticism, enthusiasm or curiosity. These reactions can coexist and change as the work changes. My takeaway is to make room for small experiments while taking legitimate concerns seriously.</p>
 
-<p>According to the book, most people react to AI in one of three ways:</p>
+<p>The familiar claim that people using AI may replace people who do not is a prompt to consider changing skills. It cannot predict an individual’s employment or the effect on a particular profession. Adoption, job design, policy and economic conditions also matter.</p>
 
-<table>
-  <thead>
-    <tr>
-      <th>Reaction</th>
-      <th>Outcome</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td>😱 Panic</td>
-      <td>Fear/freeze</td>
-    </tr>
-    <tr>
-      <td>🙈 Denial</td>
-      <td>Miss the wave</td>
-    </tr>
-    <tr>
-      <td>🤔 Curiosity</td>
-      <td>Learn &amp; grow ✅</td>
-    </tr>
-  </tbody>
-</table>
+<h2 id="3-start-small-and-evaluate">3. Start small and evaluate</h2>
 
-<p>Kniberg’s advice? Stay curious. Test things. Learn by doing.</p>
+<p>Try a bounded task such as summarizing a public document or drafting a test. Define what a useful result looks like, compare the output with the source or a trusted check, and note failures as well as successes. Revise the approach if the evidence warrants another attempt.</p>
 
-<p><strong>3. AI won’t take your job… but people using AI might.</strong></p>
+<h2 id="4-prompting-provides-direction">4. Prompting provides direction</h2>
 
-<p>This one hits home. The book emphasizes that AI isn’t about replacement — it’s about amplification. Those who learn to wield it will be the ones who stay ahead.</p>
+<p>A specific prompt can improve relevance, but it cannot guarantee correctness. Include the task, context, constraints and desired output. Ask the model to identify missing information.</p>
 
-<p><strong>4. You don’t need to be an AI expert — just a good experimenter.</strong></p>
+<p><strong>Before</strong></p>
 
-<p>Kniberg encourages readers to <em>start small and play</em>. Whether it’s summarizing text, writing emails, prototyping designs, or debugging code, every bit of hands-on experience builds confidence and skill.</p>
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>Summarize this report.
+</code></pre></div></div>
 
-<p><strong>5. Prompting is a new superpower.</strong></p>
+<p><strong>After</strong></p>
 
-<p>One of the most useful takeaways: how you <em>talk</em> to AI matters. A vague prompt leads to vague results. A specific, well-contextualized prompt gets you gold. (The book includes great before-and-after examples.)</p>
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>Summarize the report for a Rails engineering team in five bullets.
+Highlight deployment risks and cite the relevant section for each claim.
+If the report does not address a risk, say so.
+</code></pre></div></div>
+
+<p>Check the cited sections and any conclusions against the report. A well-phrased answer can still misrepresent it.</p>
+
+<h2 id="5-keep-human-judgment-in-the-loop">5. Keep human judgment in the loop</h2>
+
+<p>AI can help draft, explore and revise. People remain responsible for selecting the goal, checking evidence and deciding whether consequential work should proceed. The appropriate review depends on the risk and the authority available.</p>
+
+<h2 id="a-learning-loop">A learning loop</h2>
+
+<p>The following map shows how I would use the book’s experimentation mindset. Confidence is not proof of a successful result.</p>
 
 <figure class="mermaid-static">
-  <img src="/assets/generated/mermaid/0f6fafea516311e2522b.svg" alt="Mermaid diagram" loading="lazy" decoding="async">
+  <img src="/assets/generated/mermaid/625b1cd0cefe70ea652e.svg" alt="Mermaid diagram" loading="lazy" decoding="async">
 </figure>
 
-<p>Whether you’re a leader trying to future-proof your team, or a developer wondering what’s next — this book is a quick, insightful read that leaves you more inspired than overwhelmed.</p>
+<h2 id="a-zoat-view-of-experimentation">A ZOAT view of experimentation</h2>
 
-<p>If you want to have a <strong>Einstein in your basement?</strong> Or maybe a super intern? This book is for you.:</p>
+<p>ZOAT can describe the intention and the checks for a proposed experiment.</p>
 
-<p><img src="/assets/images/einstein.png" style="border-radius: 50%;" alt="Einstein in your basement"></p>
+<div class="language-ruby highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">intention</span> <span class="s2">"Discover how AI can improve a bounded work task"</span>
 
-<blockquote>
-  <p><strong>Quick Heads-Up:</strong> <em><a href="https://leanpub.com/ainutshell" target="_blank" rel="noopener noreferrer">Generative AI in a Nutshell</a></em> by Henrik Kniberg is sketch-packed and puzzle-driven—grab the <a href="https://leanpub.com/ainutshell" target="_blank" rel="noopener noreferrer">book</a> and dive into the <a href="https://leanpub.com/c/ainutshell" target="_blank" rel="noopener noreferrer">course</a>!</p>
-</blockquote>
+<span class="n">inquire</span> <span class="ss">:possible_applications</span>
+<span class="n">understand</span> <span class="ss">:task_requirements</span>
+<span class="n">experiment</span> <span class="ss">:selected_application</span>
+<span class="n">observe</span> <span class="ss">:results</span>
 
-<p><img src="/assets/images/ainutshell-ebook-cover.png" alt="Generative AI in a Nutshell - Henrik Kniberg"></p>
+<span class="n">assess</span> <span class="ss">:results</span><span class="p">,</span> <span class="ss">for: :usefulness</span>
+<span class="n">assess</span> <span class="ss">:results</span><span class="p">,</span> <span class="ss">for: :accuracy</span>
+
+<span class="n">correct</span> <span class="ss">:understanding</span><span class="p">,</span> <span class="ss">with: :results</span>
+<span class="n">explain</span> <span class="ss">:understanding</span><span class="p">,</span> <span class="ss">as: :report</span>
+</code></pre></div></div>
+
+<p>This is illustrative notation. A person or authorized host must perform the experiment and supply actual results. Revise understanding only when the observations support a change.</p>
+
+<h2 id="further-reading">Further reading</h2>
+
+<p>For a more technical explanation of attention, reasoning, tools and limitations, see <a href="https://enogrob.github.io/generative-ai/2025/05/17/generative-ai-concepts.html">Generative AI Concepts</a>.</p>
+
+<p><img src="/assets/images/ainutshell-ebook-cover.png" alt="Generative AI in a Nutshell ebook cover by Henrik Kniberg"></p>
 
 <h3 id="references">References</h3>
 
 <ul>
-  <li><a href="https://leanpub.com/ainutshell" target="_blank" rel="noopener noreferrer">Read the Ebook on Leanpub</a></li>
-  <li><a href="https://leanpub.com/c/ainutshell" target="_blank" rel="noopener noreferrer">Explore the Course on Leanpub</a></li>
-  <li><a href="https://www.amazon.com.br/Generative-AI-Nutshell-Survive-English-ebook/dp/B0DSBFN12W/ref=sr_1_1?crid=29C6A83UW97O3&dib=eyJ2IjoiMSJ9.FGBX_12aZdDMT5erK9Bqzl8d92es7eoLS3Xdm-zaLCtanf-fxUSHLTH4iX97Y0terNlU_LaqKlcjKh_ejlV_9HfklHJlEQImpjh_9Nn_Kc4.94AMC1rJmiDRquHpJVYWy_iFY2O78YJyGYhAwtVmLMA&dib_tag=se&keywords=generative+ai+in+a+nutshell&amp;qid=1743464777&amp;sprefix=Generative+AI+in+a+%2Caps%2C481&amp;sr=8-1" target="_blank" rel="noopener noreferrer">Buy on Amazon</a></li>
-  <li><a href="https://www.youtube.com/watch?v=2IK3DFHRFfw" target="_blank" rel="noopener noreferrer">Watch the YouTube Video</a></li>
-  <li><a href="https://blog.crisp.se/wp-content/uploads/2024/01/generative-AI-in-a-nutshell.png" target="_blank" rel="noopener noreferrer">View the Illustration</a></li>
+  <li><a href="https://leanpub.com/ainutshell" target="_blank" rel="noopener noreferrer">Read the ebook on Leanpub</a></li>
+  <li><a href="https://leanpub.com/c/ainutshell" target="_blank" rel="noopener noreferrer">Explore the course on Leanpub</a></li>
+  <li><a href="https://www.youtube.com/watch?v=2IK3DFHRFfw" target="_blank" rel="noopener noreferrer">Watch Kniberg’s video</a></li>
+  <li><a href="https://blog.crisp.se/wp-content/uploads/2024/01/generative-AI-in-a-nutshell.png" target="_blank" rel="noopener noreferrer">View the illustration</a></li>
+  <li><a href="https://www.amazon.com.br/dp/B0DSBFN12W" target="_blank" rel="noopener noreferrer">Buy on Amazon</a></li>
 </ul>
 
-<p>Curious to hear how others are using (or avoiding) generative AI at work. Wins? Struggles? Big questions? Drop them below Let’s learn from each other.</p>
+<p>How have you used generative AI at work? Which experiments helped, and which taught you to change your approach?</p>
 
 </article>
 
