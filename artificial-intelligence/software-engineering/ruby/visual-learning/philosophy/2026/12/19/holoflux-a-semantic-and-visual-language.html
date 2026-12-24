@@ -108,6 +108,7 @@
   <li><a href="#where-intent-oriented-programming-belongs">Where intent-oriented programming belongs</a></li>
   <li><a href="#from-semantic-language-to-visual-language">From semantic language to visual language</a></li>
   <li><a href="#what-holoflux-is-not">What Holoflux is not</a></li>
+  <li><a href="#project-status--from-proposal-to-bounded-ruby-mvp">Project status — from proposal to bounded Ruby MVP</a></li>
   <li><a href="#a-deliberately-small-holoflux-01">A deliberately small Holoflux 0.1</a></li>
   <li><a href="#what-would-make-the-experiment-useful">What would make the experiment useful?</a></li>
   <li><a href="#references">References</a></li>
@@ -139,7 +140,7 @@
 
 <p>It is from <strong>implicit meaning to explicit relationships</strong>.</p>
 
-<p>Holoflux therefore begins with a small set of semantic primitives:</p>
+<p>The proposed Holoflux language begins with a small set of semantic primitives. The table describes architectural vocabulary; runtime support varies. In particular, <code class="language-plaintext highlighter-rouge">field</code> and <code class="language-plaintext highlighter-rouge">correspondence</code> remain exploratory in this proposal.</p>
 
 <table>
   <thead>
@@ -460,7 +461,7 @@ Explicate Artifact
 
 <p>The same explication could instead target an infographic, a narrated explanation, or a queryable graph view.</p>
 
-<p>In a future implementation, this could become a first-class API:</p>
+<p>The earlier <code class="language-plaintext highlighter-rouge">explicate :fear do ... end</code> block is semantic notation. The following is a proposed Ruby API for the same request, not a guarantee that this exact interface is implemented:</p>
 
 <div class="language-ruby highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">view</span> <span class="o">=</span> <span class="n">domain</span><span class="p">.</span><span class="nf">explicate</span><span class="p">(</span><span class="ss">:fear</span><span class="p">)</span> <span class="k">do</span>
   <span class="n">through</span> <span class="ss">:psychological_time</span>
@@ -541,14 +542,14 @@ Explicate Artifact
 
 <p>The language should preserve this distinction.</p>
 
-<p>A future specification could make provenance first-class:</p>
+<p>The following illustrative syntax shows how provenance could accompany a relation. The source identifier and confidence are placeholders, not a verified citation:</p>
 
 <div class="language-ruby highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">relation</span> <span class="ss">:thought</span><span class="p">,</span> <span class="ss">:creates</span><span class="p">,</span> <span class="ss">:observer</span> <span class="k">do</span>
-  <span class="n">status</span> <span class="ss">:reviewed</span>
+  <span class="n">status</span> <span class="ss">:candidate</span>
 
   <span class="n">evidence</span> <span class="k">do</span>
-    <span class="n">source</span> <span class="ss">:brockwood_1970_talk_1</span>
-    <span class="n">confidence</span> <span class="ss">:high</span>
+    <span class="n">source</span> <span class="ss">:example_passage</span>
+    <span class="n">confidence</span> <span class="ss">:unassessed</span>
   <span class="k">end</span>
 <span class="k">end</span>
 </code></pre></div></div>
@@ -751,13 +752,13 @@ representations
   <img src="/assets/generated/mermaid/7369001f596b67fe7fee.svg" alt="Mermaid diagram" loading="lazy" decoding="async">
 </figure>
 
-<p>The artifact can carry stable semantic identifiers rather than only visible labels:</p>
+<p>The artifact can carry stable semantic identifiers rather than only visible labels. This illustrative record has no verified evidence attached:</p>
 
 <div class="language-json highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="p">{</span><span class="w">
   </span><span class="nl">"edge"</span><span class="p">:</span><span class="w"> </span><span class="s2">"thought creates observer"</span><span class="p">,</span><span class="w">
   </span><span class="nl">"relation_id"</span><span class="p">:</span><span class="w"> </span><span class="s2">"krishnamurti.rel.0042"</span><span class="p">,</span><span class="w">
-  </span><span class="nl">"status"</span><span class="p">:</span><span class="w"> </span><span class="s2">"reviewed"</span><span class="p">,</span><span class="w">
-  </span><span class="nl">"evidence"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="s2">"source:brockwood:1970:talk-01"</span><span class="p">],</span><span class="w">
+  </span><span class="nl">"status"</span><span class="p">:</span><span class="w"> </span><span class="s2">"candidate"</span><span class="p">,</span><span class="w">
+  </span><span class="nl">"evidence"</span><span class="p">:</span><span class="w"> </span><span class="p">[],</span><span class="w">
   </span><span class="nl">"explication"</span><span class="p">:</span><span class="w"> </span><span class="s2">"fear-map-v3"</span><span class="w">
 </span><span class="p">}</span><span class="w">
 </span></code></pre></div></div>
@@ -855,7 +856,7 @@ Explicate Artifact
 
 <p>Those are implementation decisions made by the AI interpreter, the Holoflux model, the explication mechanism, and the chosen runtime.</p>
 
-<p>This makes IOP a paradigm <strong>above</strong> Holoflux rather than a competing language.</p>
+<p>Basic IOP can operate independently of Holoflux. When used together, IOP supplies the intention and Holoflux can supply a structured semantic model for inquiry and explication.</p>
 
 <p>Holoflux defines the semantic space. IOP declares why and where we want to move within it. Explication turns that movement into a concrete, inspectable form.</p>
 
@@ -925,7 +926,7 @@ Explicate Artifact
 Holoflux ← semantic graph ← visual editing
 </code></pre></div></div>
 
-<p>A user could move a concept, connect two structures, qualify a relationship, or open its evidence. The visual act would modify the semantic model rather than merely producing a picture.</p>
+<p>A user could move a concept, connect two structures, qualify a relationship, or open its evidence. A layout change can remain a presentation change. An edit to domain meaning should create a proposal with provenance and a review decision before the canonical model changes. Bidirectional editing remains an architectural direction.</p>
 
 <p>That is the larger possibility:</p>
 
@@ -952,6 +953,41 @@ Holoflux ← semantic graph ← visual editing
 <p>The last point is especially important.</p>
 
 <p>Holoflux deliberately works with partial models and partial projections. Its purpose is not to eliminate perspective but to make perspective, provenance, and transformation more explicit.</p>
+
+<h2 id="project-status--from-proposal-to-bounded-ruby-mvp">Project status — from proposal to bounded Ruby MVP</h2>
+
+<p>The <a href="https://github.com/ezoatworks/holoflux" target="_blank" rel="noopener noreferrer">HOLOFLUX repository</a> is the current home for the foundations, implementation and research. The <a href="https://github.com/ezoatworks/holoflux/blob/main/docs/foundations/conceptual-model.md" target="_blank" rel="noopener noreferrer">conceptual model</a> summarizes their relationship</p>
+
+<blockquote>
+  <p>Meaning gives coherence. Understanding makes it intelligible. Intent gives it direction. Insight transforms it. Action embodies it.</p>
+</blockquote>
+
+<table>
+  <thead>
+    <tr>
+      <th>Status</th>
+      <th>Scope</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Established foundations</td>
+      <td>Meaning, understanding, intent, inquiry and unknowns. Basic IOP can also be used independently of HOLOFLUX.</td>
+    </tr>
+    <tr>
+      <td>Implemented prototype</td>
+      <td>A bounded Ruby epistemic MVP with source-grounded review, explicit unknowns, reviewer decisions, validation and audit history.</td>
+    </tr>
+    <tr>
+      <td>Exploratory or planned</td>
+      <td>Bidirectional visual editing, broader operational effects, multiple runtimes and COSMOS integration.</td>
+    </tr>
+  </tbody>
+</table>
+
+<p>The <a href="https://github.com/ezoatworks/holoflux/tree/main/docs/architecture/overview" target="_blank" rel="noopener noreferrer">living architecture</a> distinguishes implemented behavior from proposals. The <a href="https://github.com/ezoatworks/holoflux/blob/main/docs/guides/epistemic-mvp-quickstart.md" target="_blank" rel="noopener noreferrer">MVP quickstart</a> describes an offline synthetic demonstration that preserves an unresolved question after review. It makes no provider calls and does not establish semantic truth. See the <a href="https://github.com/ezoatworks/holoflux/blob/main/docs/architecture/epistemic-mvp.md" target="_blank" rel="noopener noreferrer">release boundary</a> for the exact scope.</p>
+
+<p>The following small DSL remains an illustration of the original language experiment. It does not describe the entire current runtime API.</p>
 
 <h2 id="a-deliberately-small-holoflux-01">A deliberately small Holoflux 0.1</h2>
 
@@ -988,7 +1024,9 @@ Mermaid Renderer
 <span class="k">end</span>
 </code></pre></div></div>
 
-<p>and then unfold through:</p>
+<p>This SDLC example is a simplified projection. Testing can enable deployment without authorizing it. Real deployment may also require approvals, risk checks and environment-specific policies.</p>
+
+<p>The proposed explication notation is</p>
 
 <div class="language-ruby highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">sdlc</span><span class="p">.</span><span class="nf">explicate</span> <span class="ss">as: :mermaid</span>
 </code></pre></div></div>
