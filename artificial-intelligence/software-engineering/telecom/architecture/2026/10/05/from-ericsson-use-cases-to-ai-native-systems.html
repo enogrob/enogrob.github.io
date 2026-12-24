@@ -127,17 +127,17 @@
             → Outcome
 </code></pre></div></div>
 
-<p>The use case turns an intention into a bounded responsibility. It tells the system who participates, what must happen, what is allowed, what is outside the boundary, what counts as success and what evidence must be produced.</p>
+<p>A use case describes an actor’s goal and the system’s observable interactions, including alternative and failure paths. For an AI architecture, we can use that boundary to derive responsibilities, constraints, acceptance criteria and evidence needs. The implementation workflow remains a separate design decision.</p>
 
 <blockquote>
-  <p><strong>A requirement states what should happen. A use case defines the bounded process through which it can happen.</strong></p>
+  <p><strong>A use case connects an actor’s goal to observable system behavior. Its internal workflow and architecture can vary.</strong></p>
 </blockquote>
 
 <h2 id="ivar-jacobson-and-ericsson">Ivar Jacobson and Ericsson</h2>
 
 <p>Before use cases became widely associated with UML, Objectory and the Rational Unified Process, Ivar Jacobson was working at Ericsson on large, real-time telecom systems such as AKE and AXE, including PLEX.</p>
 
-<p>Jacobson is widely credited with introducing use cases in 1986 as a way to specify functional software requirements. The idea emerged from a practical problem: how to understand systems whose behaviour was distributed across software units, processes, signals and hardware.</p>
+<p>Jacobson dates his first use of the term “use case” to 1986 and traces the underlying work to 1967. His <a href="https://doi.org/10.1007/s10270-004-0060-3" target="_blank" rel="noopener noreferrer">own account</a> describes the challenge of modeling telephone calls and relating them to system functions. The connection to modern AI architecture below is an analogy, not a claim of direct historical inheritance.</p>
 
 <p>The historical connection matters because the use case was not created as a decorative documentation technique. It was a way to reason about responsibility:</p>
 
@@ -303,8 +303,12 @@ AI-Native
   </thead>
   <tbody>
     <tr>
-      <td>Specialized knowledge</td>
-      <td>Skill / RAG</td>
+      <td>Specialized procedures</td>
+      <td>Skill</td>
+    </tr>
+    <tr>
+      <td>Retrieved information</td>
+      <td>RAG</td>
     </tr>
     <tr>
       <td>Concrete execution</td>
@@ -312,7 +316,7 @@ AI-Native
     </tr>
     <tr>
       <td>External integration</td>
-      <td>MCP</td>
+      <td>MCP interface to tools or resources</td>
     </tr>
     <tr>
       <td>Known sequence</td>
@@ -367,7 +371,7 @@ AI-Native
   <p>An authorized engineer requests an investigation. The system gathers relevant documentation and telemetry, forms and tests hypotheses, records evidence, produces a report and requests human approval before any risky production change.</p>
 </blockquote>
 
-<p>The use case diagram defines the goal and the system boundary. The sequence below shows how that goal is realized over time, with context directing which capabilities participate at each stage.</p>
+<p>The use case diagram defines the goal and system boundary. The sequence below proposes one way to realize that goal over time. Context guides capability selection, but the host independently authorizes each action. A verified report requires defined acceptance criteria and evidence supporting its conclusions.</p>
 
 <div class="mermaid-diagram mermaid-diagram--medium">
 
@@ -378,6 +382,23 @@ AI-Native
   <p><strong>Legend:</strong> the sequence shows context as an active participant in execution, not merely as information loaded before the agent starts.</p>
 
 </div>
+
+<p>A candidate ZOAT representation makes the responsibility boundary inspectable:</p>
+
+<div class="language-ruby highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">use_case</span> <span class="ss">:incident_investigation</span> <span class="k">do</span>
+  <span class="n">actor</span> <span class="ss">:authorized_engineer</span>
+  <span class="n">intent</span> <span class="s2">"Investigate a production incident"</span>
+
+  <span class="n">responsibility</span> <span class="ss">:collect_evidence</span>
+  <span class="n">responsibility</span> <span class="ss">:evaluate_hypotheses</span>
+  <span class="n">responsibility</span> <span class="ss">:report_findings</span>
+
+  <span class="n">prohibit</span> <span class="ss">:unauthorized_production_changes</span>
+  <span class="n">assess</span> <span class="ss">:report</span><span class="p">,</span> <span class="ss">for: :evidence_sufficiency</span>
+<span class="k">end</span>
+</code></pre></div></div>
+
+<p>This is illustrative Ruby-shaped notation. The host must enforce access and record actual results. Define report acceptance criteria with the engineer, including traceable evidence, qualified hypotheses and unresolved risks. If evidence is insufficient, return a limited report and open questions.</p>
 
 <p>The distributed business process becomes visible:</p>
 
@@ -403,7 +424,7 @@ Connect to observability systems   → MCP
 Compare hypotheses                 → Investigation Agent
 Execute standard checks            → Workflow
 Preserve findings and context      → Memory
-Block unsafe operations            → Hook / Policy
+Check unsafe operations            → Hook / Policy, where supported
 Approve production changes         → Human Actor
 </code></pre></div></div>
 
@@ -453,7 +474,7 @@ Hook ≠ Workflow
 
 <p>Not every responsibility needs to become an agent. Not every capability needs autonomy. Not every document needs to become memory. Not every integration needs to become an MCP server.</p>
 
-<p>The use case must decide.</p>
+<p>The use case guides selection. Skills describe procedures, RAG retrieves information, MCP exposes an integration interface, and agents may coordinate adaptive work. None grants permission by itself. A hook can check or block a supported lifecycle event, while the host must enforce authorization at the actual operation boundary.</p>
 
 <p>Intention should not be confused with a prompt. A prompt is one possible interface to an AI model; an intention is the human or business purpose that gives the system direction.</p>
 
@@ -513,6 +534,8 @@ Intention → Use Case → Context → AI Execution
 Context  = what matters now
 Use Case = why it is being done and where it must stop
 </code></pre></div></div>
+
+<p>A correlation identifier can link observations, decisions and actions across components, much as the earlier FID example links records. Correlation alone does not establish causality or prove an action ran. Retain source provenance and authorization receipts alongside the linked records.</p>
 
 <p>The use case therefore does not replace the distributed function. It gives direction to the function through context, throughout execution.</p>
 
