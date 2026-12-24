@@ -141,6 +141,20 @@
 
 <p><a href="https://github.com/sidekiq/sidekiq/wiki/Best-Practices" target="_blank" rel="noopener noreferrer">Sidekiq’s official best-practices guidance</a> explains why jobs should be idempotent: job execution is at least once, not an exactly-once guarantee. That property is easy to say but demanding to implement at the correct business boundary.</p>
 
+<p>The invariant can be expressed as a candidate ZOAT intention. Its enforcement must cover the actual business effect, including external systems and crash windows.</p>
+
+<div class="language-ruby highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">intention</span> <span class="s2">"Prevent duplicate payment effects"</span>
+
+<span class="n">preserve</span> <span class="ss">:legitimate_retries</span><span class="p">,</span> <span class="ss">:audit_trail</span>
+
+<span class="n">invariant</span> <span class="ss">:single_business_effect_per_event</span>
+
+<span class="n">inquire</span> <span class="ss">:concurrency</span><span class="p">,</span> <span class="ss">:failure_windows</span>
+<span class="n">assess</span> <span class="ss">:understanding</span><span class="p">,</span> <span class="ss">for: :sufficiency</span>
+</code></pre></div></div>
+
+<p><code class="language-plaintext highlighter-rouge">invariant</code> names the condition to preserve. This expression does not enforce it.</p>
+
 <p>Write down the Use Case:</p>
 
 <table>
@@ -230,6 +244,20 @@
   <p>Inspect the worker, relevant models, migrations and specs. Do not edit files or run deployment commands. Identify the business idempotency key, possible duplicate side effects and unverified assumptions. Return a proposed change and tests for human review.</p>
 </blockquote>
 
+<p>A bounded reviewer can be described in ZOAT. The host must enforce the declared scope and permissions before any real tool call.</p>
+
+<div class="language-ruby highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">agent</span> <span class="ss">:engineering_reviewer</span> <span class="k">do</span>
+  <span class="n">scope</span> <span class="ss">:repository_analysis</span>
+
+  <span class="n">permit</span> <span class="ss">:read</span>
+  <span class="n">prohibit</span> <span class="ss">:write</span><span class="p">,</span> <span class="ss">:deploy</span>
+
+  <span class="n">produce</span> <span class="ss">:review_report</span>
+<span class="k">end</span>
+</code></pre></div></div>
+
+<p>This is a proposed role, not an instantiated agent or a completed review.</p>
+
 <p>Once the inquiry is reviewed, a separate, explicitly authorized step may produce a diff. A test runner’s exit code is one observation, not evidence that <em>every relevant</em> case was covered.</p>
 
 <blockquote>
@@ -257,6 +285,17 @@
 <strong>Unknown:</strong> external service semantics, crash windows, concurrency assumptions.<br>
 <strong>Understanding:</strong> the provisional interpretation that can be revised when observations disagree.</p>
 </blockquote>
+
+<p>Execution, verification and outcome answer different questions. A completed diff establishes that a change was made. Passing concurrent tests support the tested behavior under the recorded conditions. Preventing duplicate financial effects in operation requires relevant production evidence and continued attention to external failure paths.</p>
+
+<div class="language-ruby highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">assess</span> <span class="ss">:engineering_change</span> <span class="k">do</span>
+  <span class="n">distinguish</span> <span class="ss">:execution</span><span class="p">,</span> <span class="ss">:verification</span><span class="p">,</span> <span class="ss">:outcome</span>
+  <span class="n">preserve</span> <span class="ss">:remaining_risks</span>
+  <span class="n">inquire</span> <span class="ss">:production_evidence</span>
+<span class="k">end</span>
+</code></pre></div></div>
+
+<p>The semantic view asks what the payment invariant means. The epistemic view asks what evidence supports it. The operational view asks which changes and release actions are authorized. These views can examine the same change independently.</p>
 
 <p>A useful evidence ledger distinguishes:</p>
 
@@ -318,6 +357,20 @@
   <li>
 <strong>Feedback:</strong> observe retry rates and unexpected effects, then revise the understanding.</li>
 </ol>
+
+<p>If a concurrent test fails or production feedback challenges the current explanation, revisit the affected decisions and verification plan. Retain the earlier interpretation and the evidence that changed it.</p>
+
+<div class="language-ruby highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">observe</span> <span class="ss">:test_results</span><span class="p">,</span> <span class="ss">:runtime_feedback</span>
+
+<span class="n">challenge</span> <span class="ss">:current_understanding</span>
+
+<span class="n">identify</span> <span class="ss">:affected_decisions</span>
+<span class="n">revisit</span> <span class="ss">:implementation</span><span class="p">,</span> <span class="ss">:verification</span>
+
+<span class="n">assess</span> <span class="ss">:understanding</span><span class="p">,</span> <span class="ss">for: :sufficiency</span>
+</code></pre></div></div>
+
+<p>These are candidate inquiry expressions. Reopening a decision does not authorize a code change or deployment.</p>
 
 <p>This sequence is a <strong>proposed workflow</strong>, not a report of a completed deployment. The actions may form loops; a failed test or unexpected production observation should return the investigation to an earlier decision. <a href="https://airc.nist.gov/airmf-resources/airmf/5-sec-core/" target="_blank" rel="noopener noreferrer">NIST’s AI Risk Management Framework</a> offers relevant Govern, Map, Measure and Manage perspectives, but it does not mandate the workflow above.</p>
 
