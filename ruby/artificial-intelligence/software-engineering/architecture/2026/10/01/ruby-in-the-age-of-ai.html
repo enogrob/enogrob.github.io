@@ -404,7 +404,16 @@ Handoffs · Workflows · Tracing · Evaluation
 
 <p>The policy describes conditions for a production change. A runtime must check the health results, obtain approval and enforce the freeze before allowing the change. A declaration alone does not enforce those controls.</p>
 
-<p>In the downloadable prototype, <code class="language-plaintext highlighter-rouge">RubyAIDSL::Policy</code> defines its own <code class="language-plaintext highlighter-rouge">require</code> method to record requirements. This overrides the inherited Ruby method in that scope. Keep library loading outside the policy block and use an explicit name such as <code class="language-plaintext highlighter-rouge">requires</code> if the DSL should avoid shadowing Ruby’s <code class="language-plaintext highlighter-rouge">require</code>.</p>
+<p>In the downloadable prototype, <code class="language-plaintext highlighter-rouge">RubyAIDSL::Policy</code> defines its own <code class="language-plaintext highlighter-rouge">require</code> method to record requirements. This overrides the inherited Ruby method in that scope. Keep library loading outside the policy block. For a new executable DSL, prefer <code class="language-plaintext highlighter-rouge">requires</code> to avoid shadowing Ruby’s <code class="language-plaintext highlighter-rouge">require</code>. A future implementation could support the following declaration.</p>
+
+<div class="language-ruby highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">policy</span> <span class="ss">:production_change</span> <span class="k">do</span>
+  <span class="n">requires</span> <span class="ss">:passing_health_checks</span>
+  <span class="n">requires</span> <span class="ss">:on_call_approval</span>
+  <span class="n">freeze_during</span> <span class="ss">:active_incident</span>
+<span class="k">end</span>
+</code></pre></div></div>
+
+<p>The current prototype uses its scoped <code class="language-plaintext highlighter-rouge">require</code> override to record requirements. The alternative spelling would need its own DSL implementation, including support for <code class="language-plaintext highlighter-rouge">freeze_during</code> if used. ZOAT can retain <code class="language-plaintext highlighter-rouge">require</code> as a contextual expression of a policy obligation.</p>
 
 <h2 id="agents-as-first-class-language-concepts">Agents as first-class language concepts</h2>
 
