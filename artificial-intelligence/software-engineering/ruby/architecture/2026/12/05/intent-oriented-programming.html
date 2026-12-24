@@ -726,7 +726,7 @@ Runtime
 
 <p>Intent-Oriented Programming remains the <strong>programming paradigm</strong>: it proposes <code class="language-plaintext highlighter-rouge">intent</code> as a first-class computational unit that carries goals, constraints, evidence, delegation, verification, observation, and revision.</p>
 
-<p>Holoflux provides the <strong>semantic substrate</strong> in which that intent can be interpreted and acted upon. It makes explicit the concepts, relations, contexts, constraints, evidence, and movements that give an intent meaning beyond the latest prompt.</p>
+<p>In this proposed extension, Holoflux provides a <strong>semantic substrate</strong> in which that intent can be interpreted and acted upon. Basic IOP can be used independently of Holoflux. It makes explicit the concepts, relations, contexts, constraints, evidence, and movements that give an intent meaning beyond the latest prompt.</p>
 
 <p>The relationship can be summarized as:</p>
 
@@ -780,11 +780,11 @@ Revised intent
 
 <p>The companion package includes a small dependency-free Ruby prototype that tests this idea.</p>
 
-<p>The declaration:</p>
+<p>The packaged <code class="language-plaintext highlighter-rouge">examples/checkout_intent.rb</code> contains this declaration.</p>
 
 <div class="language-ruby highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="nb">system</span> <span class="o">=</span> <span class="no">IntentSystem</span><span class="p">.</span><span class="nf">define</span> <span class="k">do</span>
   <span class="n">intent</span> <span class="ss">:reduce_checkout_failure</span> <span class="k">do</span>
-    <span class="n">evidence</span> <span class="ss">:support_tickets</span><span class="p">,</span> <span class="ss">:checkout_metrics</span>
+    <span class="n">evidence</span> <span class="ss">:support_tickets</span><span class="p">,</span> <span class="ss">:checkout_metrics</span><span class="p">,</span> <span class="ss">:payment_errors</span>
     <span class="n">outcome</span> <span class="ss">:successful_checkout</span>
 
     <span class="n">constraints</span> <span class="k">do</span>
@@ -794,7 +794,7 @@ Revised intent
 
     <span class="n">delegate</span> <span class="ss">:architecture</span><span class="p">,</span> <span class="ss">:implementation</span><span class="p">,</span> <span class="ss">:verification</span>
     <span class="n">verify</span> <span class="ss">:checkout_contract</span><span class="p">,</span> <span class="ss">:payment_failure_paths</span>
-    <span class="n">observe</span> <span class="ss">:success_rate</span><span class="p">,</span> <span class="ss">:latency</span>
+    <span class="n">observe</span> <span class="ss">:success_rate</span><span class="p">,</span> <span class="ss">:latency</span><span class="p">,</span> <span class="ss">:retry_rate</span>
     <span class="n">revise_from</span> <span class="ss">:incidents</span><span class="p">,</span> <span class="ss">:customer_feedback</span>
   <span class="k">end</span>
 <span class="k">end</span>
@@ -802,7 +802,9 @@ Revised intent
 
 <p>creates an explicit semantic model.</p>
 
-<p>The prototype can serialize that model to JSON and generate a Mermaid view of the intent lifecycle.</p>
+<p>The prototype serializes the model to JSON and generates a partial Mermaid view. The diagram includes evidence, delegates, verification and observations. Outcomes, constraints and revision sources remain in the JSON and are not yet drawn in the diagram.</p>
+
+<p>The prototype’s <code class="language-plaintext highlighter-rouge">Intent</code> class implements a scoped <code class="language-plaintext highlighter-rouge">require</code> method to record constraints. For a new executable Ruby DSL, <code class="language-plaintext highlighter-rouge">requires</code> could avoid shadowing <code class="language-plaintext highlighter-rouge">Kernel#require</code>, which loads libraries. Contextual ZOAT policy expressions can still use <code class="language-plaintext highlighter-rouge">require</code>.</p>
 
 <p>The important experiment is not the syntax.</p>
 
@@ -812,7 +814,7 @@ Revised intent
   <p><strong>the executable declaration and the inspectable semantic model come from the same source.</strong></p>
 </blockquote>
 
-<p>The included tests were run against Ruby 3.3 in the authoring environment.</p>
+<p>The authoring run used Ruby 3.3. The package includes <code class="language-plaintext highlighter-rouge">RUN-RESULTS.md</code> with the recorded test output and <code class="language-plaintext highlighter-rouge">test/intent_system_test.rb</code> for reproducing the checks.</p>
 
 <p><strong><a href="/assets/downloads/intent-oriented-programming-support.zip">Download the Intent-Oriented Programming support package</a></strong></p>
 
