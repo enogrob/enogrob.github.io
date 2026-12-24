@@ -104,7 +104,25 @@
 
 <p><strong>One intention. Multiple possible implementations.</strong></p>
 
+<p>Each implementation should preserve traceable business constraints, acceptance criteria and evidence requirements. The same intent does not guarantee equivalent behavior across runtimes.</p>
+
 <p>No magic translator guarantees equivalence across languages. Business rules, concurrency, error handling, performance, and tests still matter.</p>
+
+<p>A contextual ZOAT expression can make the verification question visible</p>
+
+<div class="language-ruby highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">intention</span> <span class="s2">"Prevent duplicate payment charges"</span>
+
+<span class="n">preserve</span> <span class="ss">:idempotency</span>
+<span class="n">prevent</span> <span class="ss">:duplicate_charge</span>
+
+<span class="n">verify</span> <span class="ss">:payment_retry_behavior</span>
+
+<span class="n">observe</span> <span class="ss">:duplicate_charge_rate</span>
+
+<span class="n">assess</span> <span class="ss">:outcome</span><span class="p">,</span> <span class="ss">against: :intention</span>
+</code></pre></div></div>
+
+<p>This is a proposed semantic request. Tests and observed payment behavior must provide the evidence for an outcome assessment.</p>
 
 <p>But the interesting shift is this: <strong>the language may become one destination for an idea, rather than where the idea must begin.</strong></p>
 
@@ -118,7 +136,7 @@
 
 <p>We need to <strong>read, debug, verify, maintain, and understand</strong> it. That is why readable languages still matter. Ruby’s human-centered design is a reminder that source code is also a medium for understanding.</p>
 
-<p>AI can change who types the code. It does not eliminate the need to know what the code does.</p>
+<p>AI can change who types the code. It does not eliminate the need to know what the code does. Source code remains an inspectable realization of intent. Human review connects the implementation to the constraints and evidence that justified it.</p>
 
 <p><strong>Source code may stop being the first expression of an idea. It remains an important place to inspect what that idea became.</strong></p>
 
@@ -170,6 +188,19 @@
 
 <p>To turn a desire into dependable software, we need context, relationships, constraints, evidence, and ways to tell whether the result actually meets the purpose.</p>
 
+<p>For example, the performance question can begin as an inquiry</p>
+
+<div class="language-ruby highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">intention</span> <span class="s2">"Build a fast application"</span>
+
+<span class="n">inquire</span> <span class="ss">:target_users</span><span class="p">,</span> <span class="ss">:expected_load</span>
+
+<span class="n">inquire</span> <span class="ss">:latency_requirements</span>
+
+<span class="n">assess</span> <span class="ss">:understanding</span><span class="p">,</span> <span class="ss">for: :sufficiency</span>
+</code></pre></div></div>
+
+<p>The performance threshold remains unknown until the requirements are established. The expressions illustrate contextual ZOAT notation; they do not run a benchmark.</p>
+
 <h2 id="objects-taught-us-something-whats-next">Objects taught us something. What’s next?</h2>
 
 <p>Object-oriented programming invited us to organize software around <strong>objects, state, and behavior</strong>.</p>
@@ -211,6 +242,8 @@
 <p><em>Pencils down. Intent up. Understanding forward.</em></p>
 
 <hr>
+
+<p>The <a href="https://github.com/enogrob/project-skills/tree/main/skills/zoat-lang-iop" target="_blank" rel="noopener noreferrer">ZOAT Lang IOP skill</a> explores these ideas through Ruby-shaped semantic expressions for inquiry, evidence and intent.</p>
 
 <h3 id="related-reading">Related reading</h3>
 
