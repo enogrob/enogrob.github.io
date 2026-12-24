@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="4.3.4">Jekyll</generator><link href="https://enogrob.github.io/feed.xml" rel="self" type="application/atom+xml" /><link href="https://enogrob.github.io/" rel="alternate" type="text/html" /><updated>2026-12-24T12:06:42+00:00</updated><id>https://enogrob.github.io/feed.xml</id><title type="html">enogrob - Roberto Nogueira’s blog</title><subtitle>Software/Telecommunications Engineer</subtitle><entry xml:lang="en"><title type="html">ZOAT in Practice — From Game Intent to Agent-Generated Code</title><link href="https://enogrob.github.io/artificial-intelligence/software-engineering/ruby/ai-native/2026/12/23/zoat-game-specialized-agents.html" rel="alternate" type="text/html" title="ZOAT in Practice — From Game Intent to Agent-Generated Code" /><published>2026-12-23T00:00:00+00:00</published><updated>2026-12-23T00:00:00+00:00</updated><id>https://enogrob.github.io/artificial-intelligence/software-engineering/ruby/ai-native/2026/12/23/zoat-game-specialized-agents</id><content type="html" xml:base="https://enogrob.github.io/artificial-intelligence/software-engineering/ruby/ai-native/2026/12/23/zoat-game-specialized-agents.html"><![CDATA[<figure class="post-figure" style="margin:1.5rem 0;">
+<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="4.3.4">Jekyll</generator><link href="https://enogrob.github.io/feed.xml" rel="self" type="application/atom+xml" /><link href="https://enogrob.github.io/" rel="alternate" type="text/html" /><updated>2026-12-24T12:12:58+00:00</updated><id>https://enogrob.github.io/feed.xml</id><title type="html">enogrob - Roberto Nogueira’s blog</title><subtitle>Software/Telecommunications Engineer</subtitle><entry xml:lang="en"><title type="html">ZOAT in Practice — From Game Intent to Agent-Generated Code</title><link href="https://enogrob.github.io/artificial-intelligence/software-engineering/ruby/ai-native/2026/12/23/zoat-game-specialized-agents.html" rel="alternate" type="text/html" title="ZOAT in Practice — From Game Intent to Agent-Generated Code" /><published>2026-12-23T00:00:00+00:00</published><updated>2026-12-23T00:00:00+00:00</updated><id>https://enogrob.github.io/artificial-intelligence/software-engineering/ruby/ai-native/2026/12/23/zoat-game-specialized-agents</id><content type="html" xml:base="https://enogrob.github.io/artificial-intelligence/software-engineering/ruby/ai-native/2026/12/23/zoat-game-specialized-agents.html"><![CDATA[<figure class="post-figure" style="margin:1.5rem 0;">
   <img src="/assets/images/posts/zoat-game-specialized-agents/cover.webp" alt="ZOAT game agents connect an intention, code and a playable island with a portal." loading="eager" decoding="async" style="width:100%;height:auto;display:block;" />
 </figure>
 
@@ -4211,6 +4211,19 @@ Revised intent
 <span class="k">end</span>
 </code></pre></div></div>
 
+<p>For the checkout example, inquiry should also consider what could challenge the current explanation. The following candidate expressions illustrate that request. They are not part of the executable prototype below.</p>
+
+<div class="language-ruby highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">inquire</span> <span class="ss">:competing_failure_causes</span>
+
+<span class="n">identify</span> <span class="ss">:counterevidence</span>
+
+<span class="n">assess</span> <span class="ss">:what_would_change_the_conclusion</span>
+</code></pre></div></div>
+
+<p>Distinguish observed counterevidence from a proposed test. If the logs cannot distinguish competing explanations, retain the unknown and identify the observation that could resolve it.</p>
+
+<p>A diagram, summary or semantic model presents a partial view. Preserve material constraints and unresolved relationships, and identify omissions when a view cannot show them.</p>
+
 <p>This is not meant to replace classes.</p>
 
 <p>It is meant to answer questions classes do not naturally answer:</p>
@@ -4393,13 +4406,13 @@ Runtime
 
 <p>A later development of this idea makes the semantic layer underneath intent more explicit.</p>
 
-<p><a href="https://github.com/enogrob/project-holoflux">Holoflux</a> does <strong>not</strong> replace Intent-Oriented Programming. The two ideas operate at different levels.</p>
+<p><a href="https://github.com/ezoatworks/holoflux">Holoflux</a> does <strong>not</strong> replace Intent-Oriented Programming. The two ideas operate at different levels.</p>
 
 <p>Intent-Oriented Programming remains the <strong>programming paradigm</strong>: it proposes <code class="language-plaintext highlighter-rouge">intent</code> as a first-class computational unit that carries goals, constraints, evidence, delegation, verification, observation, and revision.</p>
 
 <p>In this proposed extension, Holoflux provides a <strong>semantic substrate</strong> in which that intent can be interpreted and acted upon. Basic IOP can be used independently of Holoflux. It makes explicit the concepts, relations, contexts, constraints, evidence, and movements that give an intent meaning beyond the latest prompt.</p>
 
-<p>The relationship can be summarized as:</p>
+<p>When used together, HOLOFLUX can supply domain structure for IOP. The diagram below is one possible integration, not a required runtime dependency. The relationship can be summarized as:</p>
 
 <div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>OOP       → organizes computation around objects
 FP        → organizes computation around functions
@@ -4426,7 +4439,7 @@ execution
 
 <p>The first produces explicate forms such as prose, diagrams, maps, or visual language. The second produces changes in the computational world through agents, tools, code, infrastructure, and runtime actions.</p>
 
-<p>Both return evidence to the semantic model.</p>
+<p>An epistemic intent may conclude with sufficient understanding or a recorded unresolved question. An operational intent requires authorization for action and evidence of its outcome. A successful tool call alone establishes neither. Either mode can return observations to the semantic model when available.</p>
 
 <div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>Human intent
     ↓
@@ -4488,6 +4501,12 @@ Revised intent
 <p>The authoring run used Ruby 3.3. The package includes <code class="language-plaintext highlighter-rouge">RUN-RESULTS.md</code> with the recorded test output and <code class="language-plaintext highlighter-rouge">test/intent_system_test.rb</code> for reproducing the checks.</p>
 
 <p><strong><a href="/assets/downloads/intent-oriented-programming-support.zip">Download the Intent-Oriented Programming support package</a></strong></p>
+
+<h2 id="testing-the-proposed-benefit">Testing the proposed benefit</h2>
+
+<p>The <a href="https://github.com/enogrob/project-skills/blob/main/skills/zoat-lang-iop/references/zoat-comparison-experiment.md">ZOAT comparison experiment</a> describes how to compare a precise natural-language request with an equivalent ZOAT expression. Match the model, sources, tools and task, then assess evidence support, semantic fidelity and unsupported claims across isolated trials.</p>
+
+<p>This tests a specific comparison. It does not establish that IOP or ZOAT is generally superior, and no results are claimed here.</p>
 
 <h2 id="the-deeper-responsibility">The deeper responsibility</h2>
 
