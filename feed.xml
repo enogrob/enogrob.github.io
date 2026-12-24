@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="4.3.4">Jekyll</generator><link href="https://enogrob.github.io/feed.xml" rel="self" type="application/atom+xml" /><link href="https://enogrob.github.io/" rel="alternate" type="text/html" /><updated>2026-12-24T13:18:06+00:00</updated><id>https://enogrob.github.io/feed.xml</id><title type="html">enogrob - Roberto Nogueira’s blog</title><subtitle>Software/Telecommunications Engineer</subtitle><entry xml:lang="en"><title type="html">ZOAT in Practice — From Game Intent to Agent-Generated Code</title><link href="https://enogrob.github.io/artificial-intelligence/software-engineering/ruby/ai-native/2026/12/23/zoat-game-specialized-agents.html" rel="alternate" type="text/html" title="ZOAT in Practice — From Game Intent to Agent-Generated Code" /><published>2026-12-23T00:00:00+00:00</published><updated>2026-12-23T00:00:00+00:00</updated><id>https://enogrob.github.io/artificial-intelligence/software-engineering/ruby/ai-native/2026/12/23/zoat-game-specialized-agents</id><content type="html" xml:base="https://enogrob.github.io/artificial-intelligence/software-engineering/ruby/ai-native/2026/12/23/zoat-game-specialized-agents.html"><![CDATA[<figure class="post-figure" style="margin:1.5rem 0;">
+<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="4.3.4">Jekyll</generator><link href="https://enogrob.github.io/feed.xml" rel="self" type="application/atom+xml" /><link href="https://enogrob.github.io/" rel="alternate" type="text/html" /><updated>2026-12-24T13:24:48+00:00</updated><id>https://enogrob.github.io/feed.xml</id><title type="html">enogrob - Roberto Nogueira’s blog</title><subtitle>Software/Telecommunications Engineer</subtitle><entry xml:lang="en"><title type="html">ZOAT in Practice — From Game Intent to Agent-Generated Code</title><link href="https://enogrob.github.io/artificial-intelligence/software-engineering/ruby/ai-native/2026/12/23/zoat-game-specialized-agents.html" rel="alternate" type="text/html" title="ZOAT in Practice — From Game Intent to Agent-Generated Code" /><published>2026-12-23T00:00:00+00:00</published><updated>2026-12-23T00:00:00+00:00</updated><id>https://enogrob.github.io/artificial-intelligence/software-engineering/ruby/ai-native/2026/12/23/zoat-game-specialized-agents</id><content type="html" xml:base="https://enogrob.github.io/artificial-intelligence/software-engineering/ruby/ai-native/2026/12/23/zoat-game-specialized-agents.html"><![CDATA[<figure class="post-figure" style="margin:1.5rem 0;">
   <img src="/assets/images/posts/zoat-game-specialized-agents/cover.webp" alt="ZOAT game agents connect an intention, code and a playable island with a portal." loading="eager" decoding="async" style="width:100%;height:auto;display:block;" />
 </figure>
 
@@ -3463,7 +3463,7 @@ Mermaid Renderer
 
 <p>Two old friends meet again in Boston. They studied together in Japan. In the years since, one has helped popularize macrobiotics in the West. The other has become an executive in an industry that makes artificial organs.</p>
 
-<p>I keep thinking about how much they must have had to say to each other.</p>
+<p>I keep thinking about how much they must have had to say to each other. The opening draws on Kushi’s account of the reunion; the imagined conversations at the end are my own.</p>
 
 <p>One friend had spent years asking how to replace a vital function when the body could no longer perform it. His friend, the Japanese author and lecturer Michio Kushi (1926–2014), had spent those years asking what allowed the body to sustain that function in the first place. If someone I loved needed an artificial organ tomorrow, I know how grateful I would be for the work of Kushi’s friend.</p>
 
@@ -3513,6 +3513,23 @@ Mermaid Renderer
 
 <p>The first woman gained an hour a day. The second lost a chance to earn a living. She will never get a rejection letter from this company. There was no vacancy to apply for.</p>
 
+<p>A completed claim and a learning opportunity are different outcomes. The assistant can produce a chronology while a new examiner may still need to practice finding contradictions, ask questions and receive feedback from an experienced colleague. Whether the new workflow preserves those opportunities depends on how the team designs it.</p>
+
+<p>One way to frame the inquiry in ZOAT is to assess the work and learning separately.</p>
+
+<div class="language-ruby highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">intention</span> <span class="s2">"Improve claims processing"</span>
+
+<span class="n">inquire</span> <span class="ss">:automation_opportunities</span>
+
+<span class="n">distinguish</span> <span class="ss">:task_completion</span><span class="p">,</span> <span class="ss">:skill_development</span><span class="p">,</span> <span class="ss">:professional_judgment</span>
+<span class="n">identify</span> <span class="ss">:learning_opportunities</span><span class="p">,</span> <span class="ss">:affected_workers</span>
+
+<span class="n">assess</span> <span class="ss">:productivity_gain</span>
+<span class="n">assess</span> <span class="ss">:human_skill_development</span>
+</code></pre></div></div>
+
+<p>For example, a team could ask trainees to review a sample independently, compare their reasoning with the assistant’s draft and discuss discrepancies with a mentor. Feedback can reveal what they have learned. This is a proposed learning design; its effectiveness would need evaluation.</p>
+
 <p>I keep coming back to those two sentences in the file. How many claims did she have to read before she learned to hear the contradiction? And how often did a conversation with a family teach her that she had read something wrong?</p>
 
 <h2 id="back-in-boston">Back in Boston</h2>
@@ -3527,7 +3544,7 @@ Mermaid Renderer
 
 <p>I imagine Kushi’s friend asking what the assistant had actually replaced. An hour of paperwork, I would say. Then I imagine Kushi asking where the first woman learned to do the part the machine still leaves to her.</p>
 
-<p>She learned it on the job.</p>
+<p>She learned it on the job. Repeated encounters, feedback from families and correction by colleagues can help a person develop judgment. If the routine work is delegated, we should ask where those experiences will come from for the next examiner.</p>
 
 <p>When I think about 2033, it’s that empty chair I see.</p>
 
@@ -3547,7 +3564,7 @@ Mermaid Renderer
 
 <ul>
   <li>International Labour Organization (2025). <a href="https://www.ilo.org/publications/generative-ai-and-jobs-refined-global-index-occupational-exposure">Generative AI and Jobs: A Refined Global Index of Occupational Exposure</a>. The index measures which tasks AI could affect. How many vacancies employers leave unfilled remains a separate question.</li>
-  <li>Erik Brynjolfsson, Danielle Li and Lindsey R. Raymond (2023). <a href="https://www.nber.org/papers/w31161">Generative AI at Work</a>. NBER Working Paper 31161. In a study of customer support agents, less experienced workers saw the largest productivity gains from AI assistance.</li>
+  <li>Erik Brynjolfsson, Danielle Li and Lindsey R. Raymond (2023). <a href="https://www.nber.org/papers/w31161">Generative AI at Work</a>. NBER Working Paper 31161. In a study of customer support agents, less experienced workers saw the largest productivity gains from AI assistance. The study measures assistance in a particular setting. It does not establish the employment effects of replacing future entry-level roles or the long-term learning effects of the hypothetical claims workflow above.</li>
 </ul>]]></content><author><name></name></author><category term="artificial-intelligence" /><category term="software-engineering" /><category term="philosophy" /><category term="michio-kushi" /><category term="employment" /><category term="unemployment" /><category term="future-of-work" /><category term="automation" /><summary type="html"><![CDATA[Michio Kushi imagined two human futures. If AI allows fewer people to do the same work, what happens to those still looking for a job?]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="https://enogrob.github.io/assets/images/posts/what-happens-when-ai-replaces-experience/cover.webp" /><media:content medium="image" url="https://enogrob.github.io/assets/images/posts/what-happens-when-ai-replaces-experience/cover.webp" xmlns:media="http://search.yahoo.com/mrss/" /></entry><entry><title type="html">When Understanding Becomes a Computational Objective</title><link href="https://enogrob.github.io/ai-native/software-engineering/philosophy/2026/12/12/when-understanding-becomes-a-computational-objective.html" rel="alternate" type="text/html" title="When Understanding Becomes a Computational Objective" /><published>2026-12-12T00:00:00+00:00</published><updated>2026-12-12T00:00:00+00:00</updated><id>https://enogrob.github.io/ai-native/software-engineering/philosophy/2026/12/12/when-understanding-becomes-a-computational-objective</id><content type="html" xml:base="https://enogrob.github.io/ai-native/software-engineering/philosophy/2026/12/12/when-understanding-becomes-a-computational-objective.html"><![CDATA[<figure class="post-figure">
   <img src="/assets/images/posts/when-understanding-becomes-a-computational-objective/01-cover.webp" alt="Illustrated cover exploring Krishnamurti, David Bohm, inquiry, meaning, and understanding in AI-native software" loading="eager" style="width:100%;height:auto;" />
 </figure>
