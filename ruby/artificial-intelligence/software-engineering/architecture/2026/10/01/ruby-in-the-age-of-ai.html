@@ -354,9 +354,9 @@ Handoffs · Workflows · Tracing · Evaluation
   <span class="k">end</span>
 
   <span class="n">policy</span> <span class="ss">:production_access</span> <span class="k">do</span>
-    <span class="nb">require</span> <span class="ss">:on_call_rotation</span>
-    <span class="nb">require</span> <span class="ss">:mfa</span>
-    <span class="n">require_audit_log</span>
+    <span class="n">requires</span> <span class="ss">:on_call_rotation</span>
+    <span class="n">requires</span> <span class="ss">:mfa</span>
+    <span class="n">requires</span> <span class="ss">:audit_log</span>
   <span class="k">end</span>
 
   <span class="n">postmortem</span> <span class="k">do</span>
