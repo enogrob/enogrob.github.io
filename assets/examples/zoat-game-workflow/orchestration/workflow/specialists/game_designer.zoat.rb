@@ -12,5 +12,6 @@ agent :game_designer do
   inquire :game_requirements
   inquire :player_goals, :core_loop
   define :game_rules, from: :game_requirements
-  explain :mechanics, as: :game_rules
+  produce :game_rules
+  explain :game_rules, as: :mechanics_summary
 end

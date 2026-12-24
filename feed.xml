@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="4.3.4">Jekyll</generator><link href="https://enogrob.github.io/feed.xml" rel="self" type="application/atom+xml" /><link href="https://enogrob.github.io/" rel="alternate" type="text/html" /><updated>2026-12-24T09:31:06+00:00</updated><id>https://enogrob.github.io/feed.xml</id><title type="html">enogrob - Roberto Nogueira’s blog</title><subtitle>Software/Telecommunications Engineer</subtitle><entry xml:lang="en"><title type="html">ZOAT in Practice — From Game Intent to Agent-Generated Code</title><link href="https://enogrob.github.io/artificial-intelligence/software-engineering/ruby/ai-native/2026/12/23/zoat-game-specialized-agents.html" rel="alternate" type="text/html" title="ZOAT in Practice — From Game Intent to Agent-Generated Code" /><published>2026-12-23T00:00:00+00:00</published><updated>2026-12-23T00:00:00+00:00</updated><id>https://enogrob.github.io/artificial-intelligence/software-engineering/ruby/ai-native/2026/12/23/zoat-game-specialized-agents</id><content type="html" xml:base="https://enogrob.github.io/artificial-intelligence/software-engineering/ruby/ai-native/2026/12/23/zoat-game-specialized-agents.html"><![CDATA[<figure class="post-figure" style="margin:1.5rem 0;">
+<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="4.3.4">Jekyll</generator><link href="https://enogrob.github.io/feed.xml" rel="self" type="application/atom+xml" /><link href="https://enogrob.github.io/" rel="alternate" type="text/html" /><updated>2026-12-24T09:37:51+00:00</updated><id>https://enogrob.github.io/feed.xml</id><title type="html">enogrob - Roberto Nogueira’s blog</title><subtitle>Software/Telecommunications Engineer</subtitle><entry xml:lang="en"><title type="html">ZOAT in Practice — From Game Intent to Agent-Generated Code</title><link href="https://enogrob.github.io/artificial-intelligence/software-engineering/ruby/ai-native/2026/12/23/zoat-game-specialized-agents.html" rel="alternate" type="text/html" title="ZOAT in Practice — From Game Intent to Agent-Generated Code" /><published>2026-12-23T00:00:00+00:00</published><updated>2026-12-23T00:00:00+00:00</updated><id>https://enogrob.github.io/artificial-intelligence/software-engineering/ruby/ai-native/2026/12/23/zoat-game-specialized-agents</id><content type="html" xml:base="https://enogrob.github.io/artificial-intelligence/software-engineering/ruby/ai-native/2026/12/23/zoat-game-specialized-agents.html"><![CDATA[<figure class="post-figure" style="margin:1.5rem 0;">
   <img src="/assets/images/posts/zoat-game-specialized-agents/cover.webp" alt="ZOAT game agents connect an intention, code and a playable island with a portal." loading="eager" decoding="async" style="width:100%;height:auto;display:block;" />
 </figure>
 
@@ -81,7 +81,8 @@
   <span class="n">inquire</span> <span class="ss">:game_requirements</span>
   <span class="n">inquire</span> <span class="ss">:player_goals</span><span class="p">,</span> <span class="ss">:core_loop</span>
   <span class="n">define</span> <span class="ss">:game_rules</span><span class="p">,</span> <span class="ss">from: :game_requirements</span>
-  <span class="n">explain</span> <span class="ss">:mechanics</span><span class="p">,</span> <span class="ss">as: :game_rules</span>
+  <span class="n">produce</span> <span class="ss">:game_rules</span>
+  <span class="n">explain</span> <span class="ss">:game_rules</span><span class="p">,</span> <span class="ss">as: :mechanics_summary</span>
 <span class="k">end</span>
 
 <span class="n">agent</span> <span class="ss">:level_designer</span> <span class="k">do</span>
@@ -194,6 +195,51 @@
 </table>
 
 <p>The intended collaboration is progressive: later specialists receive the original intention and available earlier contributions. The director selects roles, and the host mediates the transfer of contributions. The <code class="language-plaintext highlighter-rouge">execute</code> block identifies the selected roles and collects their contributions; the developer receives them through <code class="language-plaintext highlighter-rouge">generate ... from:</code>. Skipped roles remain missing inputs.</p>
+
+<h3 id="vocabulary-in-practice">Vocabulary in Practice</h3>
+
+<table>
+  <thead>
+    <tr>
+      <th>Expression</th>
+      <th>Meaning in this experiment</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">apply_skill</code></td>
+      <td>Supply specialized guidance to a role.</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">produce</code></td>
+      <td>Declare the expected contribution, such as game rules.</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">explain</code></td>
+      <td>Communicate the contribution in a requested form.</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">generate</code></td>
+      <td>Request a new code artifact from available contributions.</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">validate</code></td>
+      <td>Check specified properties or gameplay behaviors.</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">publish</code></td>
+      <td>Request deployment when validation is sufficient and authorization is present.</td>
+    </tr>
+    <tr>
+      <td><code class="language-plaintext highlighter-rouge">observe</code></td>
+      <td>Inspect the deployment result or receipt.</td>
+    </tr>
+  </tbody>
+</table>
+
+<p>These are contextual candidate expressions. The host implements the actions and provides evidence of their results. The <code class="language-plaintext highlighter-rouge">order:</code> list establishes dependency order among selected roles only. Skipped roles remain unselected, and missing contributions must be disclosed.</p>
+
+<p>Publication requires two separate decisions. The validation must be sufficient for the stated game requirements, and the host must have permission to publish with the requested visibility.</p>
 
 <h3 id="handoff-and-artifact-semantics">Handoff and artifact semantics</h3>
 
