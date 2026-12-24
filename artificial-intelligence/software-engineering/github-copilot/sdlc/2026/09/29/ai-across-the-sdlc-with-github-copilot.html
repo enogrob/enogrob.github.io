@@ -153,49 +153,60 @@ GitHub Copilot CLI  = the local agentic Copilot terminal experience
   <thead>
     <tr>
       <th>Product or surface</th>
+      <th>Architectural role</th>
       <th>What it contributes to the SDLC</th>
     </tr>
   </thead>
   <tbody>
     <tr>
       <td><strong>GitHub Copilot in the IDE</strong></td>
+      <td>Execution surface</td>
       <td>Suggestions, Chat, Ask/Plan/Agent workflows, code edits, tests, explanation, repository work</td>
     </tr>
     <tr>
       <td><strong>GitHub Copilot CLI</strong></td>
+      <td>Execution surface</td>
       <td>Local agentic work from the terminal: inspect, modify, run commands, delegate to subagents, use skills, hooks and MCP</td>
     </tr>
     <tr>
       <td><strong>GitHub CLI (<code class="language-plaintext highlighter-rouge">gh</code>)</strong></td>
+      <td>Platform entry point</td>
       <td>GitHub platform CLI; can start and track <strong>Copilot cloud agent</strong> sessions using <code class="language-plaintext highlighter-rouge">gh agent-task</code>
 </td>
     </tr>
     <tr>
       <td><strong>GitHub Copilot app</strong></td>
+      <td>Execution surface</td>
       <td>Desktop application for parallel agent workstreams, GitHub issues/PRs, automations, canvases, local repositories and cloud sandboxes</td>
     </tr>
     <tr>
       <td><strong>GitHub Copilot cloud agent</strong></td>
+      <td>Hosted execution</td>
       <td>Asynchronous agent that can research a repository, make changes and create pull requests in cloud environments</td>
     </tr>
     <tr>
       <td><strong>GitHub Copilot code review</strong></td>
+      <td>Review capability</td>
       <td>AI-assisted PR review on GitHub and supported development surfaces</td>
     </tr>
     <tr>
       <td><strong>GitHub Copilot SDK</strong></td>
+      <td>Application building block</td>
       <td>Programmatic foundation for building custom Copilot-powered applications, agent sessions and integrations</td>
     </tr>
     <tr>
       <td><strong>GitHub MCP Server / MCP integrations</strong></td>
+      <td>Integration</td>
       <td>Connect Copilot-capable clients and agents with GitHub and external tools/data through MCP</td>
     </tr>
     <tr>
       <td><strong>Project HydraFusion (Research Preview)</strong></td>
-      <td>Adaptive multi-model runtime orchestration in Copilot CLI; selects Single, Cascade, or Critique workflows</td>
+      <td>Runtime orchestration</td>
+      <td>Adaptive multi-model runtime orchestration across supported Copilot clients; selects Single, Cascade, or Critique workflows</td>
     </tr>
     <tr>
       <td><strong>GitHub Mobile / GitHub.com entry points</strong></td>
+      <td>Entry points</td>
       <td>Additional places to start, monitor or interact with cloud-agent work</td>
     </tr>
   </tbody>
@@ -207,7 +218,7 @@ GitHub Copilot CLI  = the local agentic Copilot terminal experience
 
 <p><strong>Project HydraFusion is an official GitHub Copilot research preview for adaptive multi-model runtime orchestration.</strong> GitHub introduced it in September 2026 as a runtime layer that creates an execution plan and can choose among models from multiple providers according to the task.</p>
 
-<p>HydraFusion is currently available through <strong>GitHub Copilot CLI</strong> as an experimental model option. A developer enables experimental features, selects <code class="language-plaintext highlighter-rouge">HydraFusion (Research Preview)</code>, and then interacts with Copilot normally while the orchestration happens behind the scenes.</p>
+<p>GitHub announced support for <strong>GitHub Copilot CLI, VS Code, and the GitHub Copilot app</strong>. Its October update also introduced <strong>HydraFusion Max</strong>, tuned for more demanding tasks. Both remain research previews, subject to plan and organization policies. Enable the relevant preview setting and select the available option in the client’s model picker.</p>
 
 <p>Its role is different from Skills, Agents, MCP, Hooks, or Instructions. Those are reusable capabilities, context mechanisms, integrations, or controls. HydraFusion sits closer to the <strong>agentic runtime and model-selection layer</strong>.</p>
 
@@ -216,7 +227,7 @@ GitHub Copilot CLI  = the local agentic Copilot terminal experience
 <div style="max-width:520px; margin:0 auto;">
 
   <figure class="mermaid-static">
-  <img src="/assets/generated/mermaid/c79f3f1a934a345c9051.svg" alt="Mermaid diagram" loading="lazy" decoding="async">
+  <img src="/assets/generated/mermaid/b74845c3c2851db5766b.svg" alt="Mermaid diagram" loading="lazy" decoding="async">
 </figure>
 
 </div>
@@ -242,7 +253,7 @@ GitHub Copilot CLI  = the local agentic Copilot terminal experience
 
 <p>A lot of AI adoption becomes confusing because <strong>product surfaces</strong>, <strong>AI assets</strong>, and <strong>organizational knowledge</strong> are mixed together.</p>
 
-<p>They are related, but they are not the same thing.</p>
+<p>They are related, but they are not the same thing. Within the product landscape, distinguish <strong>execution surfaces</strong> (IDE, CLI, app, cloud agent and review), <strong>runtime orchestration</strong> (HydraFusion), <strong>integration protocols and servers</strong> (MCP), and <strong>application building blocks</strong> (the Copilot SDK). These categories can overlap in a single workflow.</p>
 
 <style>
 .copilot-ecosystem-categories {
@@ -328,10 +339,10 @@ GitHub Copilot CLI  = the local agentic Copilot terminal experience
 
 <h2 id="across-sdlc">Where AI fits across the SDLC</h2>
 
-<p>The companion infographic divides the lifecycle into a beginning, a middle, and what happens after release. That framing is useful because it prevents AI from being reduced to implementation.</p>
+<p>The companion infographic groups activities into discovery, delivery, and operations. The arrows show a common path through delivery. Real teams revisit requirements and architecture during implementation, run tests and security checks throughout, and review changes before and after release. Feedback can enter at any point.</p>
 
 <figure class="mermaid-static">
-  <img src="/assets/generated/mermaid/669df2f4a17d69f05ce2.svg" alt="Mermaid diagram" loading="lazy" decoding="async">
+  <img src="/assets/generated/mermaid/9466549f5cad1cf96fdb.svg" alt="Mermaid diagram" loading="lazy" decoding="async">
 </figure>
 
 <p>A practical mapping looks like this:</p>
@@ -462,11 +473,11 @@ GitHub Copilot CLI  = the local agentic Copilot terminal experience
 
 <p>They are not.</p>
 
-<p>A RAG system can index multiple repositories, architecture documents, incidents, standards, product knowledge, and runbooks. It performs retrieval so the AI receives a focused slice of that knowledge.</p>
+<p>Retrieval-augmented generation (RAG) combines retrieval of relevant context with generation using that context. A RAG system can index multiple repositories, architecture documents, incidents, standards, product knowledge, and runbooks. It performs retrieval so the AI receives a focused slice of that knowledge.</p>
 
 <p>MCP can be one way a Copilot surface or agent <strong>reaches</strong> that RAG system.</p>
 
-<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>RAG = knowledge retrieval architecture
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>RAG = retrieval-augmented generation
 MCP = protocol for exposing tools and context
 </code></pre></div></div>
 
@@ -528,6 +539,27 @@ validate · enforce · record · approve · measure
 
 <p>It should make those controls <strong>discoverable, invocable, explainable, and reusable by agents</strong>.</p>
 
+<h3 id="a-zoat-view-of-a-governed-change">A ZOAT view of a governed change</h3>
+
+<p>The following illustrates how a workflow can express intent, validation, approval, and feedback. ZOAT describes the work. The host must provide the actual tools, permissions, and approval mechanism.</p>
+
+<div class="language-ruby highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">intention</span> <span class="s2">"Deliver a change safely"</span>
+
+<span class="n">understand</span> <span class="ss">:requirements</span><span class="p">,</span> <span class="ss">:architecture</span><span class="p">,</span> <span class="ss">:constraints</span>
+<span class="n">plan</span> <span class="ss">:implementation</span><span class="p">,</span> <span class="ss">:testing</span><span class="p">,</span> <span class="ss">:review</span>
+
+<span class="n">validate</span> <span class="ss">:changes</span> <span class="k">do</span>
+  <span class="nb">test</span> <span class="ss">:correctness</span><span class="p">,</span> <span class="ss">:security</span>
+  <span class="n">review</span> <span class="ss">:architecture</span><span class="p">,</span> <span class="ss">:compliance</span>
+<span class="k">end</span>
+
+<span class="n">require_approval</span> <span class="ss">:production_release</span>
+<span class="n">observe</span> <span class="ss">:production</span><span class="p">,</span> <span class="ss">:engineering_metrics</span>
+<span class="n">learn</span> <span class="ss">:feedback</span><span class="p">,</span> <span class="ss">into: :next_cycle</span>
+</code></pre></div></div>
+
+<p>The release proceeds only when the host verifies the checks and records the required approval. The example is illustrative; each operation needs a host implementation or explicit human handling.</p>
+
 <h2 id="ai-native">From AI-assisted to AI-native</h2>
 
 <p>A useful maturity progression is:</p>
@@ -547,7 +579,7 @@ validate · enforce · record · approve · measure
 
 <p>Applied AI may happen at any one of these stages.</p>
 
-<p>AI Transformation begins when the organization deliberately connects them.</p>
+<p>AI Transformation begins when the organization deliberately connects them. Assess progress with a baseline and periodic measures such as lead time for changes, change failure rate, and time to restore service. Pair these with review findings and adoption data, and interpret trends alongside team and service context.</p>
 
 <h2 id="roadmap">The series roadmap</h2>
 
@@ -656,6 +688,10 @@ validate · enforce · record · approve · measure
   <li>
     <p><strong>GitHub Docs — Copilot Chat in the IDE</strong><br>
 <a href="https://docs.github.com/en/copilot/how-tos/chat-with-copilot/chat-in-ide" target="_blank" rel="noopener noreferrer">https://docs.github.com/en/copilot/how-tos/chat-with-copilot/chat-in-ide</a></p>
+  </li>
+  <li>
+    <p><strong>GitHub Changelog — HydraFusion updates and new Max option</strong><br>
+<a href="https://blog.github.com/changelog/2026-10-14-hydrafusion-updates-and-new-max-option/" target="_blank" rel="noopener noreferrer">https://blog.github.com/changelog/2026-10-14-hydrafusion-updates-and-new-max-option/</a></p>
   </li>
   <li>
     <p><strong>Model Context Protocol</strong><br>
