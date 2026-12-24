@@ -14,5 +14,6 @@ agent :level_designer do
   inquire :level_constraints, :navigation
   define :level_plan, from: [:game_requirements, :prior_contributions]
   disclose :missing_inputs, :assumptions
-  explain :layout, as: :level_plan
+  produce :level_plan
+  explain :level_plan, as: :layout_summary
 end
