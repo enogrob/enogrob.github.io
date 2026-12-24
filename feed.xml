@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="4.3.4">Jekyll</generator><link href="https://enogrob.github.io/feed.xml" rel="self" type="application/atom+xml" /><link href="https://enogrob.github.io/" rel="alternate" type="text/html" /><updated>2026-12-24T12:00:17+00:00</updated><id>https://enogrob.github.io/feed.xml</id><title type="html">enogrob - Roberto Nogueira’s blog</title><subtitle>Software/Telecommunications Engineer</subtitle><entry xml:lang="en"><title type="html">ZOAT in Practice — From Game Intent to Agent-Generated Code</title><link href="https://enogrob.github.io/artificial-intelligence/software-engineering/ruby/ai-native/2026/12/23/zoat-game-specialized-agents.html" rel="alternate" type="text/html" title="ZOAT in Practice — From Game Intent to Agent-Generated Code" /><published>2026-12-23T00:00:00+00:00</published><updated>2026-12-23T00:00:00+00:00</updated><id>https://enogrob.github.io/artificial-intelligence/software-engineering/ruby/ai-native/2026/12/23/zoat-game-specialized-agents</id><content type="html" xml:base="https://enogrob.github.io/artificial-intelligence/software-engineering/ruby/ai-native/2026/12/23/zoat-game-specialized-agents.html"><![CDATA[<figure class="post-figure" style="margin:1.5rem 0;">
+<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="4.3.4">Jekyll</generator><link href="https://enogrob.github.io/feed.xml" rel="self" type="application/atom+xml" /><link href="https://enogrob.github.io/" rel="alternate" type="text/html" /><updated>2026-12-24T12:06:42+00:00</updated><id>https://enogrob.github.io/feed.xml</id><title type="html">enogrob - Roberto Nogueira’s blog</title><subtitle>Software/Telecommunications Engineer</subtitle><entry xml:lang="en"><title type="html">ZOAT in Practice — From Game Intent to Agent-Generated Code</title><link href="https://enogrob.github.io/artificial-intelligence/software-engineering/ruby/ai-native/2026/12/23/zoat-game-specialized-agents.html" rel="alternate" type="text/html" title="ZOAT in Practice — From Game Intent to Agent-Generated Code" /><published>2026-12-23T00:00:00+00:00</published><updated>2026-12-23T00:00:00+00:00</updated><id>https://enogrob.github.io/artificial-intelligence/software-engineering/ruby/ai-native/2026/12/23/zoat-game-specialized-agents</id><content type="html" xml:base="https://enogrob.github.io/artificial-intelligence/software-engineering/ruby/ai-native/2026/12/23/zoat-game-specialized-agents.html"><![CDATA[<figure class="post-figure" style="margin:1.5rem 0;">
   <img src="/assets/images/posts/zoat-game-specialized-agents/cover.webp" alt="ZOAT game agents connect an intention, code and a playable island with a portal." loading="eager" decoding="async" style="width:100%;height:auto;display:block;" />
 </figure>
 
@@ -3564,7 +3564,7 @@ Mermaid Renderer
 
 <p><strong>Inquiry rather than instant closure.</strong> A computational investigation should be allowed to refine the question, examine alternatives, and stop with uncertainty intact.</p>
 
-<p><strong>Provenance rather than persuasive fluency.</strong> A source is not evidence merely because it has been retrieved. Evidence is not a claim. A claim is not automatically accepted understanding. Model-generated text must not silently cross those boundaries.</p>
+<p><strong>Provenance rather than persuasive fluency.</strong> A source is not evidence merely because it has been retrieved. Evidence is not a claim. A claim is not automatically accepted understanding. Model-generated text must not silently cross those boundaries. The <a href="https://github.com/ezoatworks/holoflux/blob/main/docs/architecture/overview/02-semantic.md">HOLOFLUX semantic architecture</a> describes how source, evidence, claim and understanding remain distinct in the bounded runtime.</p>
 
 <p><strong>Relationships rather than isolated facts.</strong> Meaning frequently depends on context, perspective, time, and relations among concepts. Flattening those dimensions into one answer can be misleading.</p>
 
@@ -3589,6 +3589,56 @@ Mermaid Renderer
 <p>An epistemic intent may seek to understand. An operational intent may seek to transform. Both can require constraints, evidence, interpretation, review and revision—but their completion conditions are not interchangeable.</p>
 
 <p>The word <em>insight</em> needs special care. In Krishnamurti’s work, insight carries a human and philosophical significance not reducible to an LLM inference or an automated reframing. In software, we can more modestly speak of <strong>candidate interpretations, discoveries, and revisions</strong>.</p>
+
+<h3 id="what-counts-as-an-outcome">What counts as an outcome?</h3>
+
+<table>
+  <thead>
+    <tr>
+      <th>Outcome</th>
+      <th>Meaning</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Sufficient understanding</td>
+      <td>The available evidence meets the criteria for this intention.</td>
+    </tr>
+    <tr>
+      <td>Explicit unknown</td>
+      <td>The bounded round ends with a recorded unresolved question and a reason for stopping.</td>
+    </tr>
+    <tr>
+      <td>Continued inquiry</td>
+      <td>Further investigation remains appropriate within the available scope.</td>
+    </tr>
+  </tbody>
+</table>
+
+<p>Ending a round with an explicit unknown does not accept a claim or resolve the question. Review and authorization remain separate from the model’s output.</p>
+
+<p>For example, this hypothetical ZOAT expression illustrates a candidate interpretation of system logs. The expressions are contextual notation, not a record of an executed review.</p>
+
+<div class="language-ruby highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">intention</span> <span class="s2">"Understand why the system failed"</span>
+
+<span class="n">observe</span> <span class="ss">:system_logs</span>
+
+<span class="n">claim</span> <span class="ss">:possible_failure_cause</span> <span class="k">do</span>
+  <span class="n">supported_by</span> <span class="ss">:system_logs</span>
+  <span class="n">status</span> <span class="ss">:candidate</span>
+<span class="k">end</span>
+
+<span class="n">unknown</span> <span class="ss">:actual_failure_cause</span> <span class="k">do</span>
+  <span class="n">reason</span> <span class="ss">:insufficient_evidence</span>
+  <span class="n">investigate</span> <span class="ss">:competing_hypotheses</span>
+<span class="k">end</span>
+
+<span class="n">understand</span> <span class="ss">:failure</span>
+
+<span class="n">assess</span> <span class="ss">:understanding</span><span class="p">,</span> <span class="ss">for: :sufficiency</span>
+</code></pre></div></div>
+
+<p>Here <code class="language-plaintext highlighter-rouge">supported_by</code> proposes a relationship to assess. The logs may support or challenge the claim once inspected. The <a href="https://github.com/enogrob/project-skills/tree/main/skills/zoat-lang-iop">ZOAT Lang IOP guidance</a> treats these expressions as contextual candidates.</p>
 
 <div class="semantic-block semantic-block--hypothesis" data-semantic-role="hypothesis">
   <strong>🧩 DESIGN HYPOTHESIS</strong>
@@ -3660,7 +3710,11 @@ Mermaid Renderer
 
 <p>That would make a polished answer only one possible output of a deeper process.</p>
 
-<p>HOLOFLUX is an exploratory effort motivated by questions such as these: how meaning can remain coherent across changing contexts and representations, and how inquiry might become a first-class concern of AI-native software. It is a research and engineering direction, not a claim that artificial systems possess human awareness, nor that philosophical insight has been automated.</p>
+<p>HOLOFLUX is a research and engineering effort motivated by questions such as these: how meaning can remain coherent across changing contexts and representations, and how inquiry might become a first-class concern of AI-native software.</p>
+
+<p>The <a href="https://github.com/ezoatworks/holoflux">HOLOFLUX repository</a> now includes a bounded Ruby epistemic MVP. It demonstrates source-grounded review, explicit unknowns, separate reviewer decisions, and traceable revisions and audit records. A round can end with an unresolved question. The <a href="https://github.com/ezoatworks/holoflux/blob/main/docs/guides/epistemic-mvp-quickstart.md">MVP quickstart</a> describes a synthetic offline demonstration with no provider calls. Its completion does not establish semantic truth.</p>
+
+<p>The broader architecture remains a research direction. It makes no claim that artificial systems possess human awareness or that philosophical insight has been automated.</p>
 
 <div class="semantic-block semantic-block--understanding" data-semantic-role="understanding">
   <strong>🧠 TAKEAWAY</strong>
