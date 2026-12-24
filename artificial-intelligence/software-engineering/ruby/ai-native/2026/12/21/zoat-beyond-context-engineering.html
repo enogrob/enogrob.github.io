@@ -399,8 +399,7 @@ Treat domain-specific Ruby-shaped blocks as candidate semantic vocabulary, not f
 <span class="n">observe</span> <span class="ss">:response_5</span>
 <span class="n">observe</span> <span class="ss">:response_999999</span>
 
-<span class="c1"># Harness</span>
-<span class="n">evaluation</span> <span class="k">do</span>
+<span class="n">harness</span> <span class="k">do</span>
   <span class="n">scenario</span> <span class="ss">:successful_request</span> <span class="k">do</span>
     <span class="n">request</span> <span class="ss">:post_5</span>
     <span class="n">expect</span> <span class="ss">:response</span><span class="p">,</span> <span class="ss">as: :available</span>
@@ -424,7 +423,7 @@ Treat domain-specific Ruby-shaped blocks as candidate semantic vocabulary, not f
 <span class="n">explain</span> <span class="ss">:understanding</span><span class="p">,</span> <span class="ss">as: :text</span>
 </code></pre></div></div>
 
-<p>The guardrails state the boundaries. The harness separates a successful request, a missing resource and a simulated timeout into independent scenarios. Each expectation applies only to its scenario. The host must supply the authorized GET tool and enforce access restrictions. The tool and evaluation expressions, including <code class="language-plaintext highlighter-rouge">scenario</code> and <code class="language-plaintext highlighter-rouge">request</code>, are candidate semantic conventions interpreted by the LLM, with no Ruby runtime required.</p>
+<p>The guardrails state the boundaries. The harness separates a successful request, a missing resource and a simulated timeout into independent scenarios. Each expectation applies only to its scenario. The host must supply the authorized GET tool and enforce access restrictions. Here <code class="language-plaintext highlighter-rouge">harness</code> organizes the scenarios and their assessment criteria. <code class="language-plaintext highlighter-rouge">scenario</code> scopes each case, <code class="language-plaintext highlighter-rouge">request</code> identifies the operation, <code class="language-plaintext highlighter-rouge">simulate</code> introduces the timeout and <code class="language-plaintext highlighter-rouge">expect</code> states the expected outcome. These are contextual candidate expressions interpreted by the LLM, with no Ruby runtime required. The separate <code class="language-plaintext highlighter-rouge">evaluate</code> expression can request an assessment such as the evolution of understanding.</p>
 
 <p>The two direct HTTP requests produced the following observations. The timeout is a separate simulated case.</p>
 
