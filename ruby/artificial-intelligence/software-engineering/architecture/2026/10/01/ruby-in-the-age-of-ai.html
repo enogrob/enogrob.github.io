@@ -279,7 +279,7 @@ Handoffs · Workflows · Tracing · Evaluation
 
 <h2 id="what-an-ai-native-ruby-dsl-could-look-like">What an AI-native Ruby DSL could look like</h2>
 
-<p>A first vocabulary might be surprisingly small:</p>
+<p>A first vocabulary might be surprisingly small. This is a conceptual Ruby DSL. Its declarations become executable when a library implements the methods and their behavior. ZOAT, introduced at the end of this post, uses Ruby-shaped expressions for LLM interpretation; actual tool use and execution require a host.</p>
 
 <div class="language-ruby highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="no">AI</span><span class="p">.</span><span class="nf">define</span> <span class="k">do</span>
   <span class="n">agent</span> <span class="ss">:discovery</span> <span class="k">do</span>
@@ -402,6 +402,10 @@ Handoffs · Workflows · Tracing · Evaluation
 <span class="k">end</span>
 </code></pre></div></div>
 
+<p>The policy describes conditions for a production change. A runtime must check the health results, obtain approval and enforce the freeze before allowing the change. A declaration alone does not enforce those controls.</p>
+
+<p>In the downloadable prototype, <code class="language-plaintext highlighter-rouge">RubyAIDSL::Policy</code> defines its own <code class="language-plaintext highlighter-rouge">require</code> method to record requirements. This overrides the inherited Ruby method in that scope. Keep library loading outside the policy block and use an explicit name such as <code class="language-plaintext highlighter-rouge">requires</code> if the DSL should avoid shadowing Ruby’s <code class="language-plaintext highlighter-rouge">require</code>.</p>
+
 <h2 id="agents-as-first-class-language-concepts">Agents as first-class language concepts</h2>
 
 <p>An agent can become a native concept rather than a pile of configuration:</p>
@@ -427,13 +431,13 @@ Handoffs · Workflows · Tracing · Evaluation
 
 <div class="language-ruby highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">agent</span> <span class="ss">:triage</span> <span class="k">do</span>
   <span class="n">skills</span> <span class="ss">:signal_triage</span>
-  <span class="n">tools</span> <span class="ss">:observability_platform</span>
-  <span class="n">knowledge</span> <span class="ss">:runbooks</span>
+  <span class="n">uses</span> <span class="ss">:observability_platform</span>
+  <span class="n">knows</span> <span class="ss">:runbooks</span>
   <span class="n">produces</span> <span class="ss">:triage_summary</span>
 <span class="k">end</span>
 </code></pre></div></div>
 
-<p>could be compiled into platform-specific artifacts:</p>
+<p>could be compiled into platform-specific artifacts. Here <code class="language-plaintext highlighter-rouge">uses</code> and <code class="language-plaintext highlighter-rouge">knows</code> follow the DSL vocabulary; a Copilot adapter can map them to the target platform’s supported fields and instructions:</p>
 
 <div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>.github/
 ├── agents/
@@ -596,7 +600,14 @@ Mermaid        │ JSON         │ Other targets│
 ruby examples/generate.rb
 </code></pre></div></div>
 
-<p>The generator writes multiple projections from the same semantic model:</p>
+<p>The downloadable package includes example projections in its <code class="language-plaintext highlighter-rouge">generated/</code> directory. Running the generator locally lets you compare them with the declaration. For example, the included <code class="language-plaintext highlighter-rouge">caseflow.md</code> contains this excerpt</p>
+
+<div class="language-markdown highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="gu">## Production Access</span>
+<span class="p">-</span> <span class="gs">**Requires:**</span> on_call_rotation
+<span class="p">-</span> <span class="gs">**Audit Log:**</span> true
+</code></pre></div></div>
+
+<p>The generator writes JSON, Markdown and Mermaid files in the following directory.</p>
 
 <div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>generated/
 ├── caseflow.json
