@@ -192,7 +192,7 @@
   <figcaption>Selection by specialty. The Product Manager joins when requirements need clarification. The illustrated team is a proposal for this case.</figcaption>
 </figure>
 
-<p>The following candidate expression describes contextual discovery and selection. The host must read the source definitions and supply them to the model.</p>
+<p>The following candidate expression describes contextual discovery and selection. The host must read the source definitions and supply them to the model. Select the Product Manager when user needs or acceptance criteria remain unclear; otherwise omit that role. The final understanding step summarizes the proposed selection and its reasons.</p>
 
 <div class="language-ruby highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">intention</span> <span class="s2">"Design a Rails API for projects and tasks"</span>
 
@@ -218,7 +218,9 @@
   <span class="k">end</span>
 <span class="k">end</span>
 
+<span class="n">understand</span> <span class="ss">:specialty_selection</span>
 <span class="n">assess</span> <span class="ss">:understanding</span><span class="p">,</span> <span class="ss">for: :sufficiency</span>
+<span class="n">explain</span> <span class="ss">:understanding</span><span class="p">,</span> <span class="ss">as: :selection_summary</span>
 </code></pre></div></div>
 
 <p>For this case, the architect can request the Backend Architect and Code Reviewer, with the Database Optimizer when schema or query risks warrant separate review. The role definitions can be associated with each agent:</p>
@@ -228,21 +230,25 @@
   <span class="n">apply_skill</span> <span class="ss">:"Backend Architect"</span><span class="p">,</span> <span class="ss">from: :agency</span><span class="p">,</span>
     <span class="ss">path: </span><span class="s2">"engineering/engineering-backend-architect.md"</span>
   <span class="n">inquire</span> <span class="ss">:api_contract</span><span class="p">,</span> <span class="ss">:ownership_rules</span>
+  <span class="n">generate</span> <span class="ss">:authorization_proposal</span><span class="p">,</span> <span class="ss">from: </span><span class="p">[</span><span class="ss">:api_contract</span><span class="p">,</span> <span class="ss">:ownership_rules</span><span class="p">]</span>
 <span class="k">end</span>
 
 <span class="n">agent</span> <span class="ss">:reviewer</span> <span class="k">do</span>
   <span class="n">specialty</span> <span class="ss">:correctness</span><span class="p">,</span> <span class="ss">:security</span><span class="p">,</span> <span class="ss">:test_review</span>
   <span class="n">apply_skill</span> <span class="ss">:"Code Reviewer"</span><span class="p">,</span> <span class="ss">from: :agency</span><span class="p">,</span>
     <span class="ss">path: </span><span class="s2">"engineering/engineering-code-reviewer.md"</span>
-  <span class="n">inquire</span> <span class="ss">:authorization_risks</span><span class="p">,</span> <span class="ss">:test_coverage</span>
+  <span class="n">review</span> <span class="ss">:authorization_proposal</span>
+  <span class="n">identify</span> <span class="ss">:security_risks</span><span class="p">,</span> <span class="ss">:test_coverage_gaps</span>
 <span class="k">end</span>
 
 <span class="n">dialogue</span> <span class="ss">:roundtable</span> <span class="k">do</span>
   <span class="n">invite</span> <span class="ss">:backend</span><span class="p">,</span> <span class="ss">:reviewer</span>
-  <span class="n">compare</span> <span class="ss">:authorization_proposals</span>
+  <span class="n">compare</span> <span class="ss">:authorization_proposal</span><span class="p">,</span> <span class="ss">:security_risks</span>
   <span class="n">identify</span> <span class="ss">:security_gaps</span><span class="p">,</span> <span class="ss">:unresolved_questions</span>
 <span class="k">end</span>
 </code></pre></div></div>
+
+<p>The backend role produces an authorization proposal. The reviewer examines that proposal for security risks and gaps in test coverage. The roundtable compares the proposal with the review findings and records unresolved questions.</p>
 
 <p>These blocks describe semantic requests. Agency Agents provides role definitions that a host can use as skill guidance. The host controls source access, permissions and independent calls. A single model may also consider the perspectives in conversation.</p>
 
