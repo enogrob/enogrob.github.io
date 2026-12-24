@@ -586,6 +586,25 @@
 
 </details>
 
+<h3 id="revisit-a-responsibility-when-evidence-changes">Revisit a responsibility when evidence changes</h3>
+
+<p>The numbers name responsibilities that remain available throughout an inquiry. A small task may need only a few explicitly represented responsibilities. One participant can cover several, and several participants can contribute to one.</p>
+
+<p>When new evidence challenges an interpretation, revisit the affected questions. Retain the earlier interpretation and its sources, record what changed, and check which decisions depend on it. A revision need not restart the whole inquiry.</p>
+
+<h3 id="three-views-of-the-same-inquiry">Three views of the same inquiry</h3>
+
+<p>The semantic view asks what the account means. The epistemic view asks which observations support or challenge it. The operational view asks which actions are available and authorized. They can examine the same inquiry record while answering different questions.</p>
+
+<p>The following Ruby-shaped ZOAT expressions are contextual examples for an LLM to interpret. They do not register agents, persist state or execute tools.</p>
+
+<div class="language-ruby highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">explain</span> <span class="ss">:inquiry</span> <span class="k">do</span>
+  <span class="n">from</span> <span class="ss">:semantic_view</span>
+  <span class="n">from</span> <span class="ss">:epistemic_view</span>
+  <span class="n">from</span> <span class="ss">:operational_view</span>
+<span class="k">end</span>
+</code></pre></div></div>
+
 <h2 id="try-it-with-a-learning-companion">Try it with a learning companion</h2>
 
 <p>Let’s give the journey a concrete creation: <strong>a learning companion that helps a student practice fractions</strong>. A student’s answer is something encountered; an explanation of the difficulty is an interpretation; a new exercise is an outward creation. Its use brings another encounter.</p>
@@ -666,6 +685,20 @@
 <h3 id="let-evidence-change-the-plan">Let evidence change the plan</h3>
 
 <p>Suppose the software tests pass, but an educator finds that the exercises require advanced reading skills. That suggests a design mismatch, not necessarily weak mathematical understanding. Review at <strong>7</strong> reopens interpretation at <strong>3</strong> and planning at <strong>4</strong>; the affected exercises are revised and reviewed again.</p>
+
+<p>The same revision can be expressed as a candidate inquiry. The educator’s finding challenges the interpretation of the wrong answer. Revisit the affected explanation and exercise plan, preserving the earlier account and the evidence that prompted the change.</p>
+
+<div class="language-ruby highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">observe</span> <span class="ss">:educator_feedback</span>
+
+<span class="n">challenge</span> <span class="ss">:previous_interpretation</span>
+
+<span class="n">revisit</span> <span class="ss">:meaning</span><span class="p">,</span> <span class="ss">:structure</span>
+<span class="n">preserve</span> <span class="ss">:previous_interpretation</span><span class="p">,</span> <span class="ss">:feedback_provenance</span>
+
+<span class="n">assess</span> <span class="ss">:understanding</span><span class="p">,</span> <span class="ss">for: :sufficiency</span>
+</code></pre></div></div>
+
+<p>Here <code class="language-plaintext highlighter-rouge">revisit</code> means reopening the affected inquiry. It does not automatically revise a student’s record or authorize a release.</p>
 
 <p><strong>A wrong answer is an observation. “The student doesn’t understand fractions” is a claim that needs support.</strong></p>
 
