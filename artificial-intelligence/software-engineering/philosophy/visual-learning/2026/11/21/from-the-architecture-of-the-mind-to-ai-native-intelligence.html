@@ -363,13 +363,17 @@ the database migration timed out.
 
 <p>So a more careful architecture might require:</p>
 
-<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>SOURCE → PASSAGE → OBSERVATION → EVIDENCE → CLAIM
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>SOURCE → PASSAGE → OBSERVATION
+                         ↓ assess relevance and provenance
+                EVIDENCE supports or challenges a CLAIM
 </code></pre></div></div>
 
 <p>rather than:</p>
 
 <div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>SOURCE → ANSWER
 </code></pre></div></div>
+
+<p>This is a possible relationship, not an automatic promotion path. A retrieved passage may be irrelevant or may challenge the claim. Record provenance and assess its relevance and support before treating it as evidence.</p>
 
 <p>Access to more information does not automatically produce better understanding.</p>
 
@@ -576,11 +580,12 @@ SOURCE B → CLAIM NOT-X
     <span class="n">revise</span>
   <span class="k">end</span>
 
-  <span class="n">act</span> <span class="ss">only_from: :current_understanding</span>
+  <span class="n">act</span> <span class="ss">only_from: :current_understanding</span><span class="p">,</span>
+      <span class="ss">when: :authorized</span>
 <span class="k">end</span>
 </code></pre></div></div>
 
-<p>This is still Ruby-like syntax.</p>
+<p>This is still Ruby-like syntax. The action condition is a candidate expression of an authority boundary. A host must enforce permissions and applicable policies; understanding alone does not authorize action.</p>
 
 <p>But notice what it describes.</p>
 
@@ -589,27 +594,22 @@ SOURCE B → CLAIM NOT-X
 <p>We could make it concrete:</p>
 
 <div class="language-ruby highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">inquiry</span> <span class="s2">"What caused the outage?"</span> <span class="k">do</span>
-  <span class="n">observe</span> <span class="s2">"Health checks started failing at 14:03"</span>
+  <span class="n">observe</span> <span class="ss">:health_check_results</span>
 
-  <span class="n">distinguish</span> <span class="k">do</span>
-    <span class="n">fact</span>       <span class="s2">"Health checks failed"</span>
-    <span class="n">hypothesis</span> <span class="s2">"Database saturation caused the outage"</span>
-    <span class="n">assumption</span> <span class="s2">"Traffic increased immediately beforehand"</span>
+  <span class="n">claim</span> <span class="ss">:database_saturation_caused_outage</span> <span class="k">do</span>
+    <span class="n">status</span> <span class="ss">:candidate</span>
   <span class="k">end</span>
 
-  <span class="n">claim</span> <span class="s2">"Database saturation caused the outage"</span> <span class="k">do</span>
-    <span class="n">confidence</span> <span class="ss">:medium</span>
-  <span class="k">end</span>
-
-  <span class="n">require_evidence</span> <span class="k">do</span>
-    <span class="n">database_metrics</span>
-    <span class="n">request_traces</span>
-    <span class="n">deployment_history</span>
+  <span class="n">unknown</span> <span class="ss">:outage_cause</span> <span class="k">do</span>
+    <span class="n">investigate</span> <span class="ss">:database_metrics</span><span class="p">,</span> <span class="ss">:request_traces</span><span class="p">,</span>
+                <span class="ss">:deployment_history</span>
   <span class="k">end</span>
 
   <span class="n">preserve_unknown</span> <span class="ss">unless: :sufficient_evidence</span>
 <span class="k">end</span>
 </code></pre></div></div>
+
+<p>In this hypothetical example, the observation should point to the health-check results and their timestamp. Database saturation is a candidate explanation. Metrics, traces and deployment history may support or challenge it; the cause stays unknown until the evidence is sufficient. These expressions are contextual notation, not evidence that an investigation ran.</p>
 
 <p>The architecture now exposes distinctions that are usually buried inside a prompt or a generated response.</p>
 
@@ -945,6 +945,10 @@ what is currently understood
 <blockquote>
   <p><strong>to discover whether distinctions developed while investigating the mind can help us design more explicit, inspectable, and epistemically disciplined AI systems.</strong></p>
 </blockquote>
+
+<h2 id="connections-to-holoflux-and-zoat">Connections to HOLOFLUX and ZOAT</h2>
+
+<p>The <a href="https://github.com/ezoatworks/holoflux/blob/main/docs/architecture/epistemic-mvp.md" target="_blank" rel="noopener noreferrer">HOLOFLUX epistemic MVP</a> provides a bounded Ruby implementation of source-grounded review, explicit unknowns and separate reviewer decisions. The <a href="https://github.com/enogrob/project-skills/tree/main/skills/zoat-lang-iop" target="_blank" rel="noopener noreferrer">ZOAT Lang IOP skill</a> documents contextual expressions for inquiry, evidence boundaries, revision and outcome verification. These projects provide concrete directions for the architectural questions here. They do not establish human awareness in a computational system.</p>
 
 <h2 id="references">References</h2>
 
