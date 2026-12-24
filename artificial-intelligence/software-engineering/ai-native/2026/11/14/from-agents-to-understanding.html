@@ -134,9 +134,12 @@
 
   <span class="n">allow</span> <span class="ss">:insight</span>
 
-  <span class="n">act_from</span> <span class="ss">:understanding</span>
+  <span class="n">act_from</span> <span class="ss">:understanding</span><span class="p">,</span>
+    <span class="ss">when: :host_authorized</span>
 <span class="k">end</span>
 </code></pre></div></div>
+
+<p>Any action requires authorization enforced by the host. Understanding alone grants no permission to act.</p>
 
 <p>The movement becomes:</p>
 
@@ -261,6 +264,8 @@ The claim cannot be treated as established merely because it appears in the prim
 
 <p>The reference is now part of the semantic model rather than merely an item in a bibliography.</p>
 
+<p>Retained conversation history and retrieved documents can inform inquiry. Memory records what was retained. Recheck the source, time, and scope before treating a prior interpretation as justified understanding.</p>
+
 <h2 id="6-epistemic-policies">6. Epistemic policies</h2>
 
 <p>Before asking the system to investigate anything, we can describe the rules under which knowledge may be constructed:</p>
@@ -333,7 +338,7 @@ The claim cannot be treated as established merely because it appears in the prim
   <span class="k">end</span>
 
   <span class="n">evidence</span> <span class="ss">:e1</span> <span class="k">do</span>
-    <span class="n">supports</span> <span class="ss">:c2</span>
+    <span class="n">evaluated_for</span> <span class="ss">:c2</span>
     <span class="n">status</span> <span class="ss">:insufficient</span>
     <span class="n">provenance</span> <span class="k">do</span>
       <span class="n">source</span> <span class="ss">:grebennikov_my_world</span>
@@ -352,6 +357,8 @@ The claim cannot be treated as established merely because it appears in the prim
   <span class="n">uncertainty</span> <span class="ss">:high</span>
 <span class="k">end</span>
 </code></pre></div></div>
+
+<p>Here the source documents a reported experience. It does not independently confirm the proposed physical effect. <code class="language-plaintext highlighter-rouge">evaluated_for</code> marks the claim being assessed in this illustrative DSL.</p>
 
 <p>The prose has become a <strong>semantic field</strong> that can be inspected without collapsing observation, claim, evidence, unknown, and uncertainty into one statement.</p>
 
@@ -413,6 +420,10 @@ The claim cannot be treated as established merely because it appears in the prim
 <div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>cause ≠ condition ≠ emergence
 </code></pre></div></div>
 
+<p>When claims appear to conflict, compare their subject, time, environment, and perspective. Different scopes may explain the difference. For a conflict within the same scope, retain both claims, their sources, and the unresolved uncertainty.</p>
+
+<p>Any follow-on action requires separate host authorization. An inquiry conclusion grants no permission by itself.</p>
+
 <h2 id="10-understanding-is-not-the-output">10. Understanding is not the output</h2>
 
 <p>Suppose the inquiry reaches this state:</p>
@@ -439,7 +450,7 @@ Independent reproducibility therefore remains a central unresolved question.
 
 <h2 id="11-cosmos-as-the-orchestration-layer">11. COSMOS as the orchestration layer</h2>
 
-<p>COSMOS coordinates the whole:</p>
+<p>In the proposed architecture, COSMOS would coordinate the components:</p>
 
 <div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>COSMOS = Orchestration of the Whole
 </code></pre></div></div>
@@ -577,6 +588,8 @@ Projection
   <span class="k">end</span>
 <span class="k">end</span>
 </code></pre></div></div>
+
+<p>These COSMOS examples are conceptual contracts. Capability resolution, execution, and permission enforcement require an implemented host. The examples do not demonstrate a runtime execution.</p>
 
 <p>A runtime could resolve <code class="language-plaintext highlighter-rouge">use :retrieval</code> into search, RAG, vector storage, an MCP server, a knowledge graph, or an agent. COSMOS deals with <strong>capabilities</strong>; the runtime deals with implementation.</p>
 
