@@ -397,19 +397,19 @@
 <p>Choiceless awareness is observation without selecting what should remain and what should disappear. It is not indifference, passivity, or concentration on a chosen object.</p>
 
 <figure class="mermaid-static">
-  <img src="/assets/generated/mermaid/672301c31749b079e225.svg" alt="Mermaid diagram" loading="lazy" decoding="async">
+  <img src="/assets/generated/mermaid/f9a047adbacb2d811de8.svg" alt="Mermaid diagram" loading="lazy" decoding="async">
 </figure>
 
-<p>If the self says, “I will practice awareness to eliminate fear,” the motive belongs to the old loop. Awareness has become a strategy of becoming. The diagram therefore does not model attention as a mode selected by the ego.</p>
+<p>The dotted connections indicate conceptual relationships in Krishnamurti’s account. They do not describe steps that reliably produce insight. If the self says, “I will practice awareness to eliminate fear,” the motive belongs to the old loop. Awareness has become a strategy of becoming. The diagram therefore does not model attention as a mode selected by the ego.</p>
 
 <h2 id="9-insight-ends-it-does-not-suppress">9. Insight ends; it does not suppress</h2>
 
-<p>Insight is direct perception of the whole structure of a fact. It is not intellectual agreement, analysis accumulated over time, or a partial conclusion.</p>
+<p>In Krishnamurti’s account, insight is direct perception of the whole structure of a fact. It differs from intellectual agreement, analysis accumulated over time, or a partial conclusion.</p>
 
-<p>In the visual architecture, insight sends no request to <code class="language-plaintext highlighter-rouge">SelfImprovementService</code>. It does not refactor the ego into a better ego. Seeing the falseness of a psychological division is itself the ending of that division.</p>
+<p>In the visual architecture, insight sends no request to <code class="language-plaintext highlighter-rouge">SelfImprovementService</code>. It does not refactor the ego into a better ego. In this account, seeing the falseness of a psychological division is itself the ending of that division. The diagram expresses that interpretation without promising a repeatable intervention.</p>
 
 <figure class="mermaid-static">
-  <img src="/assets/generated/mermaid/506a97dac2e58acf9f6d.svg" alt="Mermaid diagram" loading="lazy" decoding="async">
+  <img src="/assets/generated/mermaid/dd2d73f0b3b4d7d75487.svg" alt="Mermaid diagram" loading="lazy" decoding="async">
 </figure>
 
 <blockquote>
@@ -420,12 +420,12 @@
 
 <h2 id="10-silence-space-intelligence-and-action">10. Silence, space, intelligence, and action</h2>
 
-<p>One conceptual approach informing this model distinguishes the physical brain from the broader meaning of Mind found in Krishnamurti’s vocabulary. The infographic therefore places <strong>Mind / the Ground</strong> outside the object hierarchy.</p>
+<p>One conceptual approach informing this model distinguishes the physical brain from the broader meaning of Mind found in Krishnamurti’s vocabulary. The infographic places <strong>Mind / the Ground</strong> outside the object hierarchy to represent this philosophical interpretation. The placement does not establish an external entity or a scientific finding.</p>
 
 <p>It is not a component possessed by <code class="language-plaintext highlighter-rouge">Brain</code>, not a superclass from which a person inherits, and not an object created by thought. The architecture can only indicate a possibility: when the brain is quiet, intelligence may act through it.</p>
 
 <figure class="mermaid-static">
-  <img src="/assets/generated/mermaid/3277a3cf1930251cf363.svg" alt="Mermaid diagram" loading="lazy" decoding="async">
+  <img src="/assets/generated/mermaid/5a5eaf4cab806896ccc4.svg" alt="Mermaid diagram" loading="lazy" decoding="async">
 </figure>
 
 <h2 id="11-the-same-architecture-expressed-through-ruby">11. The same architecture expressed through Ruby</h2>
@@ -435,7 +435,7 @@
 <p>Ruby gives us a familiar language for visualizing composition, responsibilities, messages, and emergent behavior. It also lets us expose the limits of the metaphor.</p>
 
 <div class="language-ruby highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="k">module</span> <span class="nn">Conditioning</span>
-  <span class="k">def</span> <span class="nf">inherited_patterns</span><span class="p">(</span><span class="o">*</span><span class="n">patterns</span><span class="p">)</span>
+  <span class="k">def</span> <span class="nf">conditioned_patterns</span><span class="p">(</span><span class="o">*</span><span class="n">patterns</span><span class="p">)</span>
     <span class="n">patterns</span><span class="p">.</span><span class="nf">each</span> <span class="k">do</span> <span class="o">|</span><span class="n">pattern</span><span class="o">|</span>
       <span class="n">define_method</span><span class="p">(</span><span class="s2">"conditioned_by_</span><span class="si">#{</span><span class="n">pattern</span><span class="si">}</span><span class="s2">?"</span><span class="p">)</span> <span class="p">{</span> <span class="kp">true</span> <span class="p">}</span>
     <span class="k">end</span>
@@ -445,7 +445,7 @@
 <span class="k">class</span> <span class="nc">ConditionedMind</span>
   <span class="kp">extend</span> <span class="no">Conditioning</span>
 
-  <span class="n">inherited_patterns</span> <span class="ss">:culture</span><span class="p">,</span> <span class="ss">:tradition</span><span class="p">,</span> <span class="ss">:belief</span><span class="p">,</span> <span class="ss">:human_past</span>
+  <span class="n">conditioned_patterns</span> <span class="ss">:culture</span><span class="p">,</span> <span class="ss">:tradition</span><span class="p">,</span> <span class="ss">:belief</span><span class="p">,</span> <span class="ss">:human_past</span>
 
   <span class="k">def</span> <span class="nf">initialize</span><span class="p">(</span><span class="ss">memory: </span><span class="no">MemoryStore</span><span class="p">.</span><span class="nf">new</span><span class="p">)</span>
     <span class="vi">@memory</span> <span class="o">=</span> <span class="n">memory</span>
@@ -458,9 +458,9 @@
 <span class="k">end</span>
 </code></pre></div></div>
 
-<p>Metaprogramming is appropriate here because conditioning often behaves like inherited behavior: patterns operate before we explicitly choose them. Ruby can generate methods dynamically just as culture supplies ready-made responses. But the analogy stops there—human conditioning is not erased by calling <code class="language-plaintext highlighter-rouge">remove_method</code>.</p>
+<p>Here <code class="language-plaintext highlighter-rouge">extend Conditioning</code> gives <code class="language-plaintext highlighter-rouge">ConditionedMind</code> a class-level macro. Calling <code class="language-plaintext highlighter-rouge">conditioned_patterns</code> uses <code class="language-plaintext highlighter-rouge">define_method</code> to create instance methods on the class. Those methods return <code class="language-plaintext highlighter-rouge">true</code> as markers; they do not implement learned responses. The metaphor points to patterns supplied before we explicitly choose them. Human conditioning cannot be erased by calling <code class="language-plaintext highlighter-rouge">remove_method</code>. <code class="language-plaintext highlighter-rouge">MemoryStore</code> and <code class="language-plaintext highlighter-rouge">ThoughtLoop</code> are illustrative dependencies that would need definitions for a runnable example.</p>
 
-<p>The direct-perception branch deliberately avoids a long object pipeline:</p>
+<p>The direct-perception branch deliberately avoids a long object pipeline. <code class="language-plaintext highlighter-rouge">Insight.call</code> passes its input through <code class="language-plaintext highlighter-rouge">ChoicelessAwareness.observe</code> unchanged. The names illustrate the limits of the representation; calling the method does not create insight:</p>
 
 <div class="language-ruby highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="k">class</span> <span class="nc">ChoicelessAwareness</span>
   <span class="k">def</span> <span class="nc">self</span><span class="o">.</span><span class="nf">observe</span><span class="p">(</span><span class="n">fact</span><span class="p">)</span>
@@ -553,9 +553,28 @@
 
 </details>
 
+<h3 id="a-zoat-view-of-the-inquiry">A ZOAT view of the inquiry</h3>
+
+<p>The following candidate expression organizes a reflective inquiry. It can help distinguish observations from interpretations; it cannot produce awareness or insight.</p>
+
+<div class="language-ruby highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">intention</span> <span class="s2">"Explore the movement of psychological conditioning"</span>
+
+<span class="n">inquire</span> <span class="ss">:present_reaction</span>
+<span class="n">observe</span> <span class="ss">:bodily_sensation</span>
+<span class="n">observe</span> <span class="ss">:memory_response</span>
+<span class="n">observe</span> <span class="ss">:self_image</span>
+
+<span class="n">distinguish</span> <span class="ss">:observed_fact</span><span class="p">,</span> <span class="ss">:interpretation</span>
+<span class="n">understand</span> <span class="ss">:conditioning</span>
+<span class="n">assess</span> <span class="ss">:understanding</span><span class="p">,</span> <span class="ss">for: :sufficiency</span>
+<span class="n">explain</span> <span class="ss">:understanding</span><span class="p">,</span> <span class="ss">as: :mermaid</span>
+</code></pre></div></div>
+
+<p>Here <code class="language-plaintext highlighter-rouge">observe</code> asks the reader to attend to what is available. A remembered image or an inferred self-image remains an interpretation unless the reader can identify it in experience. Sufficiency concerns the inquiry’s current understanding, not proof of philosophical claims.</p>
+
 <h2 id="12-a-five-minute-observation-experiment">12. A five-minute observation experiment</h2>
 
-<p>Choose one reaction that appears today—defensiveness, irritation, fear, or the desire to be recognized.</p>
+<p>Choose one reaction that appears today—defensiveness, irritation, fear, or the desire to be recognized. The following prompts are optional ways to explore it. Their order is not a method for achieving a preferred state, and no particular insight is guaranteed.</p>
 
 <ol>
   <li>Name the external fact with as little interpretation as possible.</li>
@@ -567,9 +586,11 @@
   <li>Ask whether the observer is different from what it observes.</li>
 </ol>
 
-<p>The goal is not to produce a preferred state. It is to learn through direct observation.</p>
+<p>The invitation is to notice what happens. Stop or leave a prompt aside if it does not fit the experience.</p>
 
 <h2 id="what-the-architecture-reveals">What the architecture reveals</h2>
+
+<p>These points summarize Krishnamurti’s account as interpreted by this visual model. They are invitations to inquiry, not settled findings about every mind.</p>
 
 <ul>
   <li>The self is not the owner of thought; it is constructed by thought.</li>
@@ -595,7 +616,7 @@
 <p>Krishnamurti’s teachings are used here as an investigative approach to thought, conditioning, psychological time, the observer, and insight—not as a closed doctrine or as the ownership label for the architecture. Hillary Peter Rodrigues’s analysis provides the relational structure that helped translate those concepts into the visual and Ruby-oriented models.</p>
 
 <ul>
-  <li>Hillary Peter Rodrigues, <em>“Insight” and “The Religious Mind” in the Teachings of Jiddu Krishnamurti</em>.</li>
+  <li>Hillary Rodrigues, <a href="https://books.google.com/books/about/Insight_and_Religious_Mind.html?id=Mr4QAQAAIAAJ" target="_blank" rel="noopener noreferrer"><em>Insight and Religious Mind: An Analysis of Krishnamurti’s Thought</em></a> (1990).</li>
   <li><a href="https://kfoundation.org/urgency-of-change-podcast-episode-73-krishnamurti-on-awareness/" target="_blank" rel="noopener noreferrer">Krishnamurti Foundation Trust — On Awareness</a></li>
   <li><a href="https://kfoundation.org/krishnamurti-thought-and-the-awakening-of-intelligence-%C2%B7-from-the-awakening-of-intelligence/" target="_blank" rel="noopener noreferrer">Krishnamurti Foundation Trust — Thought and the Awakening of Intelligence</a></li>
   <li><a href="https://kfoundation.org/krishnamurti-in-saanen-1975-talk-4-time-action-and-fear-transcript/" target="_blank" rel="noopener noreferrer">Krishnamurti Foundation Trust — Time, Action and Fear</a></li>
