@@ -176,6 +176,47 @@ Mode: explanatory
   </div>
 </details>
 
+<details class="zoat-result">
+<summary><strong>Explore interactive help</strong></summary>
+<div class="zoat-result__body">
+
+    <p>After entering ZOAT, send one request at a time in the same conversation.</p>
+
+    <div class="language-ruby highlighter-rouge">
+<div class="highlight"><pre class="highlight"><code><span class="n">help</span>
+</code></pre></div>    </div>
+
+    <p>Shows available help and contextual topics.</p>
+
+    <div class="language-ruby highlighter-rouge">
+<div class="highlight"><pre class="highlight"><code><span class="n">sources</span>
+</code></pre></div>    </div>
+
+    <p>Lists known sources and their access status. Use <code class="language-plaintext highlighter-rouge">help :sources</code> for guidance on this request.</p>
+
+    <div class="language-ruby highlighter-rouge">
+<div class="highlight"><pre class="highlight"><code><span class="n">help</span> <span class="ss">:vocabulary</span>
+</code></pre></div>    </div>
+
+    <p>Shows the vocabulary relevant to the current context.</p>
+
+    <div class="language-ruby highlighter-rouge">
+<div class="highlight"><pre class="highlight"><code><span class="n">help</span> <span class="ss">:vocabulary</span><span class="p">,</span> <span class="ss">topic: :cosmos</span>
+</code></pre></div>    </div>
+
+    <p>Requests a contextual vocabulary view for a discussion about the cosmos. This topic is an open-ended candidate; the model should identify relevant terms from the available context or explain that no terms are available.</p>
+
+    <div class="language-ruby highlighter-rouge">
+<div class="highlight"><pre class="highlight"><code><span class="n">help</span> <span class="ss">:vocabulary</span><span class="p">,</span> <span class="ss">topic: :technical</span>
+</code></pre></div>    </div>
+
+    <p>Requests the documented technical vocabulary lens. Try <code class="language-plaintext highlighter-rouge">topic: :narrative</code> for history or biography.</p>
+
+    <p>Help is read-only and does not initiate research or change the active intention.</p>
+
+  </div>
+</details>
+
 <p><a id="start-with-intention"></a></p>
 
 <h2 id="1-start-with-intention">1. Start with intention</h2>
