@@ -148,18 +148,13 @@
 
 <p><strong>Copy 0 — optional, portable bootstrap prompt</strong></p>
 
-<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>We are experimenting with ZOAT, an experimental Intent-Oriented Programming (IOP) notation written in Ruby-shaped expressions and interpreted semantically by an LLM, not executed as Ruby.
+<div class="language-ruby highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">source</span> <span class="ss">:project_zoat</span><span class="p">,</span>
+  <span class="ss">uri: </span><span class="s2">"https://github.com/enogrob/project-zoat"</span><span class="p">,</span>
+  <span class="ss">ref: </span><span class="s2">"main"</span><span class="p">,</span> <span class="ss">path: </span><span class="s2">"skills"</span>
 
-Public skill source: https://github.com/enogrob/project-zoat/blob/main/skills/zoat-lang-iop/SKILL.md
-Companion: https://github.com/enogrob/project-zoat/blob/main/skills/zoat-lang-iop/iop-language-assistance.zoat
-If you can access these files, read both and apply the relevant guidance to the current intention. Follow the skill's instructions for its entry presentation. If either file is inaccessible, ask me to supply it or use the vocabulary below and disclose the limitation. Record the ref or revision when available.
-After loading the skill and companion, enter interactive mode with `/zoat enter, silent: false`. On successful entry, display the exact banner shown in the expected output block below once, preserving its identity symbols and line breaks. Then wait for my next intention. If the files are unavailable, disclose the limitation and use the fallback vocabulary below without claiming the skill was loaded.
-
-Interpret intention as purpose; inquire as focused investigation; understand as developing qualified understanding; assess as checking sufficiency relative to the intention; evaluate :understanding, with: :evolution as a read-only comparison of available checkpoints; and explain :understanding, as: :kind as a request for a representation.
-
-Distinguish verified or supplied evidence, observations, assumptions, hypotheses, interpretations, unknowns, and corrections. Never pretend that a source, file, URL, skill, tool, saved checkpoint, or host action was actually accessed or executed if it was not. A declared source is not a retrieval receipt. When something is insufficient, state the material gaps rather than inventing facts.
-
-Treat domain-specific Ruby-shaped blocks as candidate semantic vocabulary, not fixed executable grammar. For Mermaid, return editable Mermaid code. For as: :emoticons, pair meaningful icons with concise text labels; preserve evidence status and uncertainty. Preserve the original intention across follow-up messages. For interactive learning requests, wait for the learner's answer before revealing explanations when requested, and distinguish the learner's demonstrated understanding from your own assessment.
+<span class="n">apply_skill</span> <span class="ss">:"zoat-lang-iop"</span><span class="p">,</span>
+  <span class="ss">from: :project_zoat</span><span class="p">,</span>
+  <span class="ss">path: </span><span class="s2">"zoat-lang-iop/SKILL.md"</span>
 </code></pre></div></div>
 
 <details class="zoat-result">
