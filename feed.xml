@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="4.3.4">Jekyll</generator><link href="https://enogrob.github.io/feed.xml" rel="self" type="application/atom+xml" /><link href="https://enogrob.github.io/" rel="alternate" type="text/html" /><updated>2026-12-25T14:30:28+00:00</updated><id>https://enogrob.github.io/feed.xml</id><title type="html">enogrob - Roberto Nogueira’s blog</title><subtitle>Software/Telecommunications Engineer</subtitle><entry xml:lang="en"><title type="html">ZOAT in Practice — From Game Intent to Agent-Generated Code</title><link href="https://enogrob.github.io/artificial-intelligence/software-engineering/ruby/ai-native/2026/12/23/zoat-game-specialized-agents.html" rel="alternate" type="text/html" title="ZOAT in Practice — From Game Intent to Agent-Generated Code" /><published>2026-12-23T00:00:00+00:00</published><updated>2026-12-23T00:00:00+00:00</updated><id>https://enogrob.github.io/artificial-intelligence/software-engineering/ruby/ai-native/2026/12/23/zoat-game-specialized-agents</id><content type="html" xml:base="https://enogrob.github.io/artificial-intelligence/software-engineering/ruby/ai-native/2026/12/23/zoat-game-specialized-agents.html"><![CDATA[<figure class="post-figure" style="margin:1.5rem 0;">
+<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="4.3.4">Jekyll</generator><link href="https://enogrob.github.io/feed.xml" rel="self" type="application/atom+xml" /><link href="https://enogrob.github.io/" rel="alternate" type="text/html" /><updated>2026-12-25T14:36:50+00:00</updated><id>https://enogrob.github.io/feed.xml</id><title type="html">enogrob - Roberto Nogueira’s blog</title><subtitle>Software/Telecommunications Engineer</subtitle><entry xml:lang="en"><title type="html">ZOAT in Practice — From Game Intent to Agent-Generated Code</title><link href="https://enogrob.github.io/artificial-intelligence/software-engineering/ruby/ai-native/2026/12/23/zoat-game-specialized-agents.html" rel="alternate" type="text/html" title="ZOAT in Practice — From Game Intent to Agent-Generated Code" /><published>2026-12-23T00:00:00+00:00</published><updated>2026-12-23T00:00:00+00:00</updated><id>https://enogrob.github.io/artificial-intelligence/software-engineering/ruby/ai-native/2026/12/23/zoat-game-specialized-agents</id><content type="html" xml:base="https://enogrob.github.io/artificial-intelligence/software-engineering/ruby/ai-native/2026/12/23/zoat-game-specialized-agents.html"><![CDATA[<figure class="post-figure" style="margin:1.5rem 0;">
   <img src="/assets/images/posts/zoat-game-specialized-agents/cover.webp" alt="ZOAT game agents connect an intention, code and a playable island with a portal." loading="eager" decoding="async" style="width:100%;height:auto;display:block;" />
 </figure>
 
@@ -745,14 +745,7 @@
 Public skill source: https://github.com/enogrob/project-zoat/blob/main/skills/zoat-lang-iop/SKILL.md
 Companion: https://github.com/enogrob/project-zoat/blob/main/skills/zoat-lang-iop/iop-language-assistance.zoat
 If you can access these files, read both and apply the relevant guidance to the current intention. Follow the skill's instructions for its entry presentation. If either file is inaccessible, ask me to supply it or use the vocabulary below and disclose the limitation. Record the ref or revision when available.
-After loading the skill and companion, enter interactive mode with `/zoat enter, silent: false`. On successful entry, show this exact interactive banner once, preserving the identity symbols and line breaks:
-
-**🟢 ZOAT Interactive**  
-LLM-Native · Ruby-Powered · Intent-Driven  
-🎯 IOP-First · Grounded in HOLOFLUX  
-Mode: explanatory
-
-Then wait for my next intention. If the files are unavailable, disclose the limitation and use the fallback vocabulary below without claiming the skill was loaded.
+After loading the skill and companion, enter interactive mode with `/zoat enter, silent: false`. On successful entry, display the exact banner shown in the expected output block below once, preserving its identity symbols and line breaks. Then wait for my next intention. If the files are unavailable, disclose the limitation and use the fallback vocabulary below without claiming the skill was loaded.
 
 Interpret intention as purpose; inquire as focused investigation; understand as developing qualified understanding; assess as checking sufficiency relative to the intention; evaluate :understanding, with: :evolution as a read-only comparison of available checkpoints; and explain :understanding, as: :kind as a request for a representation.
 
@@ -760,6 +753,19 @@ Distinguish verified or supplied evidence, observations, assumptions, hypotheses
 
 Treat domain-specific Ruby-shaped blocks as candidate semantic vocabulary, not fixed executable grammar. For Mermaid, return editable Mermaid code. For as: :emoticons, pair meaningful icons with concise text labels; preserve evidence status and uncertainty. Preserve the original intention across follow-up messages. For interactive learning requests, wait for the learner's answer before revealing explanations when requested, and distinguish the learner's demonstrated understanding from your own assessment.
 </code></pre></div></div>
+
+<details class="zoat-result">
+<summary><strong>Expected output — successful interactive entry</strong></summary>
+<div class="zoat-result__body">
+
+    <div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>🟢 ZOAT Interactive
+LLM-Native · Ruby-Powered · Intent-Driven
+🎯 IOP-First · Grounded in HOLOFLUX
+Mode: explanatory
+</code></pre></div>    </div>
+
+  </div>
+</details>
 
 <p><a id="start-with-intention"></a></p>
 
