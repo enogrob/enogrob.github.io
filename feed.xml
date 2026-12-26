@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="4.3.4">Jekyll</generator><link href="https://enogrob.github.io/feed.xml" rel="self" type="application/atom+xml" /><link href="https://enogrob.github.io/" rel="alternate" type="text/html" /><updated>2026-12-26T12:49:05+00:00</updated><id>https://enogrob.github.io/feed.xml</id><title type="html">enogrob - Roberto Nogueira’s blog</title><subtitle>Software/Telecommunications Engineer</subtitle><entry xml:lang="en"><title type="html">Infinity in Everyday Life</title><link href="https://enogrob.github.io/knowledge-management/philosophy/2026/12/26/infinity-in-everyday-life.html" rel="alternate" type="text/html" title="Infinity in Everyday Life" /><published>2026-12-26T00:00:00+00:00</published><updated>2026-12-26T00:00:00+00:00</updated><id>https://enogrob.github.io/knowledge-management/philosophy/2026/12/26/infinity-in-everyday-life</id><content type="html" xml:base="https://enogrob.github.io/knowledge-management/philosophy/2026/12/26/infinity-in-everyday-life.html"><![CDATA[<figure>
+<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="4.3.4">Jekyll</generator><link href="https://enogrob.github.io/feed.xml" rel="self" type="application/atom+xml" /><link href="https://enogrob.github.io/" rel="alternate" type="text/html" /><updated>2026-12-26T13:06:20+00:00</updated><id>https://enogrob.github.io/feed.xml</id><title type="html">enogrob - Roberto Nogueira’s blog</title><subtitle>Software/Telecommunications Engineer</subtitle><entry xml:lang="en"><title type="html">Infinity in Everyday Life</title><link href="https://enogrob.github.io/knowledge-management/philosophy/2026/12/26/infinity-in-everyday-life.html" rel="alternate" type="text/html" title="Infinity in Everyday Life" /><published>2026-12-26T00:00:00+00:00</published><updated>2026-12-26T00:00:00+00:00</updated><id>https://enogrob.github.io/knowledge-management/philosophy/2026/12/26/infinity-in-everyday-life</id><content type="html" xml:base="https://enogrob.github.io/knowledge-management/philosophy/2026/12/26/infinity-in-everyday-life.html"><![CDATA[<figure>
   <img src="/assets/images/posts/infinity-in-everyday-life/cover.webp" alt="Illustrated portraits of Yukteswar and Kushi alongside a galaxy, a golden spiral, grains and plants." />
 </figure>
 
@@ -76,6 +76,37 @@
 
 <span class="sr">/zoat enter, silent: false
 </span></code></pre></div></div>
+
+<h3 id="explore-the-architecture-first">Explore the architecture first</h3>
+
+<p>After entering the interactive session, paste this sequence into the chat. It previews the language architecture, source bindings and connected tools before the comparison. The Calibre binding requires authorized Drive access.</p>
+
+<div class="language-ruby highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">help</span> <span class="ss">:architecture</span>
+
+<span class="n">sources</span>
+
+<span class="n">tools</span> <span class="ss">:vidiq</span><span class="p">,</span>
+  <span class="ss">as: :table</span><span class="p">,</span>
+  <span class="ss">with: :capabilities</span>
+
+<span class="n">sources</span> <span class="ss">action: :bind</span><span class="p">,</span>
+  <span class="ss">from: :calibre_drive</span>
+
+<span class="n">list</span> <span class="ss">:ebooks</span><span class="p">,</span> <span class="ss">rag: :calibre</span>
+</code></pre></div></div>
+
+<p>To request a visual overview of the inquiry architecture, continue with</p>
+
+<div class="language-ruby highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">intention</span> <span class="s2">"Understand the architecture of this comparison"</span>
+
+<span class="n">inquire</span> <span class="ss">:architecture</span>
+<span class="n">understand</span> <span class="ss">:architecture</span>
+
+<span class="n">assess</span> <span class="ss">:understanding</span><span class="p">,</span> <span class="ss">for: :sufficiency</span>
+<span class="n">explain</span> <span class="ss">:understanding</span><span class="p">,</span> <span class="ss">as: :mermaid</span>
+</code></pre></div></div>
+
+<p>The host resolves available tools and source bindings. Listing tools does not execute them. If a binding or inventory is unavailable, ask the host to report the limitation.</p>
 
 <h3 id="zoat-sources--calibre">ZOAT sources — Calibre</h3>
 

@@ -147,6 +147,37 @@
 <span class="sr">/zoat enter, silent: false
 </span></code></pre></div></div>
 
+<h3 id="explore-the-architecture-first">Explore the architecture first</h3>
+
+<p>After entering the interactive session, paste this sequence into the chat. It previews the language architecture, source bindings and connected tools before the comparison. The Calibre binding requires authorized Drive access.</p>
+
+<div class="language-ruby highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">help</span> <span class="ss">:architecture</span>
+
+<span class="n">sources</span>
+
+<span class="n">tools</span> <span class="ss">:vidiq</span><span class="p">,</span>
+  <span class="ss">as: :table</span><span class="p">,</span>
+  <span class="ss">with: :capabilities</span>
+
+<span class="n">sources</span> <span class="ss">action: :bind</span><span class="p">,</span>
+  <span class="ss">from: :calibre_drive</span>
+
+<span class="n">list</span> <span class="ss">:ebooks</span><span class="p">,</span> <span class="ss">rag: :calibre</span>
+</code></pre></div></div>
+
+<p>To request a visual overview of the inquiry architecture, continue with</p>
+
+<div class="language-ruby highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">intention</span> <span class="s2">"Understand the architecture of this comparison"</span>
+
+<span class="n">inquire</span> <span class="ss">:architecture</span>
+<span class="n">understand</span> <span class="ss">:architecture</span>
+
+<span class="n">assess</span> <span class="ss">:understanding</span><span class="p">,</span> <span class="ss">for: :sufficiency</span>
+<span class="n">explain</span> <span class="ss">:understanding</span><span class="p">,</span> <span class="ss">as: :mermaid</span>
+</code></pre></div></div>
+
+<p>The host resolves available tools and source bindings. Listing tools does not execute them. If a binding or inventory is unavailable, ask the host to report the limitation.</p>
+
 <h3 id="zoat-sources--calibre">ZOAT sources — Calibre</h3>
 
 <p>Discover sources and establish the Calibre binding. If the host cannot resolve the logical source, authorize the Drive connector and select the collection in the host. A public logical name does not grant access to private files.</p>
