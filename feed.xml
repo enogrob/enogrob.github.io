@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="4.3.4">Jekyll</generator><link href="https://enogrob.github.io/feed.xml" rel="self" type="application/atom+xml" /><link href="https://enogrob.github.io/" rel="alternate" type="text/html" /><updated>2026-12-26T12:10:28+00:00</updated><id>https://enogrob.github.io/feed.xml</id><title type="html">enogrob - Roberto Nogueira’s blog</title><subtitle>Software/Telecommunications Engineer</subtitle><entry xml:lang="en"><title type="html">Infinity in Everyday Life</title><link href="https://enogrob.github.io/knowledge-management/philosophy/2026/12/26/infinity-in-everyday-life.html" rel="alternate" type="text/html" title="Infinity in Everyday Life" /><published>2026-12-26T00:00:00+00:00</published><updated>2026-12-26T00:00:00+00:00</updated><id>https://enogrob.github.io/knowledge-management/philosophy/2026/12/26/infinity-in-everyday-life</id><content type="html" xml:base="https://enogrob.github.io/knowledge-management/philosophy/2026/12/26/infinity-in-everyday-life.html"><![CDATA[<figure>
+<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="4.3.4">Jekyll</generator><link href="https://enogrob.github.io/feed.xml" rel="self" type="application/atom+xml" /><link href="https://enogrob.github.io/" rel="alternate" type="text/html" /><updated>2026-12-26T12:15:54+00:00</updated><id>https://enogrob.github.io/feed.xml</id><title type="html">enogrob - Roberto Nogueira’s blog</title><subtitle>Software/Telecommunications Engineer</subtitle><entry xml:lang="en"><title type="html">Infinity in Everyday Life</title><link href="https://enogrob.github.io/knowledge-management/philosophy/2026/12/26/infinity-in-everyday-life.html" rel="alternate" type="text/html" title="Infinity in Everyday Life" /><published>2026-12-26T00:00:00+00:00</published><updated>2026-12-26T00:00:00+00:00</updated><id>https://enogrob.github.io/knowledge-management/philosophy/2026/12/26/infinity-in-everyday-life</id><content type="html" xml:base="https://enogrob.github.io/knowledge-management/philosophy/2026/12/26/infinity-in-everyday-life.html"><![CDATA[<figure>
   <img src="/assets/images/posts/infinity-in-everyday-life/cover.webp" alt="A luminous network connects a galaxy, a spiral and grains and plants." />
 </figure>
 
@@ -233,22 +233,22 @@
 
 <h3 id="read-and-compare">Read and compare</h3>
 
-<p>The identifiers below are suggested session names.</p>
+<p>Use these source names for the comparison. Replace <code class="language-plaintext highlighter-rouge">FILE_ID</code> with each matching Drive file ID from your authorized session.</p>
 
 <div class="language-ruby highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">source</span> <span class="ss">:video</span><span class="p">,</span>
   <span class="ss">uri: </span><span class="s2">"https://www.youtube.com/watch?v=ksWOnYuPagU"</span>
 
-<span class="n">source</span> <span class="ss">:yukteswar_book</span><span class="p">,</span>
+<span class="n">source</span> <span class="ss">:ciencia_sagrada</span><span class="p">,</span>
   <span class="ss">uri: </span><span class="s2">"https://drive.google.com/file/d/FILE_ID/view"</span>
 
-<span class="n">source</span> <span class="ss">:kushi_book</span><span class="p">,</span>
+<span class="n">source</span> <span class="ss">:book_of_macrobiotics</span><span class="p">,</span>
   <span class="ss">uri: </span><span class="s2">"https://drive.google.com/file/d/FILE_ID/view"</span>
 
 <span class="n">intention</span> <span class="s2">"Compare the talk with Yukteswar and Kushi"</span>
 
 <span class="n">inquire</span> <span class="ss">:transcript</span><span class="p">,</span> <span class="ss">from: :video</span><span class="p">,</span> <span class="ss">using: :vidiq</span>
-<span class="n">inquire</span> <span class="ss">:yukteswar</span><span class="p">,</span> <span class="ss">from: :yukteswar_book</span>
-<span class="n">inquire</span> <span class="ss">:kushi</span><span class="p">,</span> <span class="ss">from: :kushi_book</span>
+<span class="n">inquire</span> <span class="ss">:yukteswar</span><span class="p">,</span> <span class="ss">from: :ciencia_sagrada</span>
+<span class="n">inquire</span> <span class="ss">:kushi</span><span class="p">,</span> <span class="ss">from: :book_of_macrobiotics</span>
 
 <span class="n">understand</span> <span class="ss">:comparison</span>
 
@@ -260,11 +260,13 @@
 
 <h2 id="architecture">Architecture</h2>
 
-<p>The source bindings and tools supply evidence to the inquiry. The comparison remains subject to review.</p>
+<p>The conversational view shows how the video transcript and authorized book reads inform the comparison. The Calibre alias identifies the collection. Persistent indexing remains unverified.</p>
 
 <figure class="mermaid-static">
-  <img src="/assets/generated/mermaid/3f62f47daa164e4e7749.svg" alt="Mermaid diagram" loading="lazy" decoding="async" />
+  <img src="/assets/generated/mermaid/936b084b6a9edf79c63f.svg" alt="Mermaid diagram" loading="lazy" decoding="async" />
 </figure>
+
+<p>The diagram represents the intended workflow. The host must provide transcript and Drive access, and evidence review must distinguish source statements from interpretation.</p>
 
 <h2 id="comparison-in-practice">Comparison in practice</h2>
 
@@ -345,20 +347,27 @@
 
 <h2 id="references">References</h2>
 
-<div style="display:flex; flex-wrap:wrap; gap:1.5rem; align-items:flex-start;">
-  <figure style="flex:1 1 220px; margin:0;">
-    <img src="/assets/images/posts/infinity-in-everyday-life/yukteswar.webp" alt="Cover of A Ciência Sagrada by Swami Sri Yukteswar" style="width:150px; max-width:100%;" />
-    <figcaption><strong>Swami Sri Yukteswar.</strong> <em>A Ciência Sagrada</em>. Chapter 1, sutras 1–6.</figcaption>
-  </figure>
-  <figure style="flex:1 1 220px; margin:0;">
-    <img src="/assets/images/posts/infinity-in-everyday-life/kushi.webp" alt="Cover of The Book of Macrobiotics by Michio Kushi" style="width:150px; max-width:100%;" />
-    <figcaption><strong>Michio Kushi with Alex Jack.</strong> <em>The Book of Macrobiotics: The Universal Way of Health, Happiness, and Peace</em>. Revised and enlarged edition, chapters 1, 2 and 5.</figcaption>
-  </figure>
-</div>
+<figure style="display:flex; align-items:flex-start; gap:1rem; margin:0 0 1.5rem;">
+  <img src="/assets/images/posts/infinity-in-everyday-life/yukteswar.webp" alt="Cover of A Ciência Sagrada by Swami Sri Yukteswar" style="width:110px; max-width:32%; height:auto; flex-shrink:0;" />
+  <figcaption>
+    <strong>Swami Sri Yukteswar</strong><br />
+    <em>A Ciência Sagrada</em><br />
+    Chapter 1 and the introduction on the yugas.
+  </figcaption>
+</figure>
+
+<figure style="display:flex; align-items:flex-start; gap:1rem; margin:0 0 1.5rem;">
+  <img src="/assets/images/posts/infinity-in-everyday-life/kushi.webp" alt="Cover of The Book of Macrobiotics by Michio Kushi" style="width:110px; max-width:32%; height:auto; flex-shrink:0;" />
+  <figcaption>
+    <strong>Michio Kushi with Alex Jack</strong><br />
+    <em>The Book of Macrobiotics: The Universal Way of Health, Happiness, and Peace</em><br />
+    Revised and enlarged edition, chapters 1, 2, 4, 5 and 6.
+  </figcaption>
+</figure>
 
 <ul>
-  <li><a href="https://www.youtube.com/watch?v=ksWOnYuPagU">YouTube talk</a>, transcript passages linked above.</li>
-  <li><a href="https://github.com/enogrob/project-zoat">ZOAT project</a>, interactive language guidance.</li>
+  <li><a href="https://www.youtube.com/watch?v=ksWOnYuPagU">YouTube talk</a> — transcript passages identified by timestamp in the comparison.</li>
+  <li><a href="https://github.com/enogrob/project-zoat">ZOAT project</a> — interactive language guidance.</li>
 </ul>
 
 <h2 id="closing-reflection">Closing reflection</h2>
