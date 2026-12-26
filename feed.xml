@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="4.3.4">Jekyll</generator><link href="https://enogrob.github.io/feed.xml" rel="self" type="application/atom+xml" /><link href="https://enogrob.github.io/" rel="alternate" type="text/html" /><updated>2026-12-26T14:53:14+00:00</updated><id>https://enogrob.github.io/feed.xml</id><title type="html">enogrob - Roberto Nogueira’s blog</title><subtitle>Software/Telecommunications Engineer</subtitle><entry xml:lang="en"><title type="html">Infinity in Everyday Life</title><link href="https://enogrob.github.io/knowledge-management/philosophy/2026/12/26/infinity-in-everyday-life.html" rel="alternate" type="text/html" title="Infinity in Everyday Life" /><published>2026-12-26T00:00:00+00:00</published><updated>2026-12-26T00:00:00+00:00</updated><id>https://enogrob.github.io/knowledge-management/philosophy/2026/12/26/infinity-in-everyday-life</id><content type="html" xml:base="https://enogrob.github.io/knowledge-management/philosophy/2026/12/26/infinity-in-everyday-life.html"><![CDATA[<figure>
+<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="4.3.4">Jekyll</generator><link href="https://enogrob.github.io/feed.xml" rel="self" type="application/atom+xml" /><link href="https://enogrob.github.io/" rel="alternate" type="text/html" /><updated>2026-12-26T15:12:50+00:00</updated><id>https://enogrob.github.io/feed.xml</id><title type="html">enogrob - Roberto Nogueira’s blog</title><subtitle>Software/Telecommunications Engineer</subtitle><entry xml:lang="en"><title type="html">Infinity in Everyday Life</title><link href="https://enogrob.github.io/knowledge-management/philosophy/2026/12/26/infinity-in-everyday-life.html" rel="alternate" type="text/html" title="Infinity in Everyday Life" /><published>2026-12-26T00:00:00+00:00</published><updated>2026-12-26T00:00:00+00:00</updated><id>https://enogrob.github.io/knowledge-management/philosophy/2026/12/26/infinity-in-everyday-life</id><content type="html" xml:base="https://enogrob.github.io/knowledge-management/philosophy/2026/12/26/infinity-in-everyday-life.html"><![CDATA[<figure>
   <img src="/assets/images/posts/infinity-in-everyday-life/cover.webp" alt="Illustrated portraits of Yukteswar and Kushi alongside a galaxy, a golden spiral, grains and plants." />
 </figure>
 
@@ -274,29 +274,52 @@ If the host does not support these filters or titles differ, ask it to search th
 <details>
   <summary>Matching ebooks output</summary>
 
-  <h4 id="calibre--matching-ebooks">Calibre — matching ebooks</h4>
+  <h4 id="calibre--recursive-discovery">Calibre — recursive discovery</h4>
 
   <table>
     <thead>
       <tr>
-        <th>Requested title</th>
-        <th>Matching metadata</th>
-        <th>Format</th>
+        <th>Property</th>
+        <th>Result</th>
       </tr>
     </thead>
     <tbody>
       <tr>
-        <td>A Ciência Sagrada</td>
-        <td>A Ciência Sagrada — Swami Sri Yukteswar</td>
-        <td>https://drive.google.com/file/d/1YiQDwkTs4nYLHN0qk9tGg3zrbi483Bav/view</td>
+        <td>Provider</td>
+        <td>Google Drive</td>
       </tr>
       <tr>
-        <td>The Book of Macrobiotics</td>
-        <td>Book of Macrobiotics — Michio Kushi</td>
-        <td>https://drive.google.com/file/d/1xjY1YovQbXhr9cVwSOv_Cv0UWU6UfvFW/view</td>
+        <td>Scope</td>
+        <td>Recursive</td>
+      </tr>
+      <tr>
+        <td>Folders discovered</td>
+        <td>1,362</td>
+      </tr>
+      <tr>
+        <td>Files discovered</td>
+        <td>958</td>
+      </tr>
+      <tr>
+        <td>PDF files</td>
+        <td>957</td>
+      </tr>
+      <tr>
+        <td>Markdown files</td>
+        <td>1</td>
+      </tr>
+      <tr>
+        <td>Listing errors</td>
+        <td>0</td>
+      </tr>
+      <tr>
+        <td>Inaccessible folders</td>
+        <td>0</td>
       </tr>
     </tbody>
   </table>
+
+  <p>Discovery retrieved file metadata. Full-text indexing remains unverified.</p>
 
 </details>
 <p><br />
