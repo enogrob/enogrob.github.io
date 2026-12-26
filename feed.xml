@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="4.3.4">Jekyll</generator><link href="https://enogrob.github.io/feed.xml" rel="self" type="application/atom+xml" /><link href="https://enogrob.github.io/" rel="alternate" type="text/html" /><updated>2026-12-26T13:24:23+00:00</updated><id>https://enogrob.github.io/feed.xml</id><title type="html">enogrob - Roberto Nogueira’s blog</title><subtitle>Software/Telecommunications Engineer</subtitle><entry xml:lang="en"><title type="html">Infinity in Everyday Life</title><link href="https://enogrob.github.io/knowledge-management/philosophy/2026/12/26/infinity-in-everyday-life.html" rel="alternate" type="text/html" title="Infinity in Everyday Life" /><published>2026-12-26T00:00:00+00:00</published><updated>2026-12-26T00:00:00+00:00</updated><id>https://enogrob.github.io/knowledge-management/philosophy/2026/12/26/infinity-in-everyday-life</id><content type="html" xml:base="https://enogrob.github.io/knowledge-management/philosophy/2026/12/26/infinity-in-everyday-life.html"><![CDATA[<figure>
+<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="4.3.4">Jekyll</generator><link href="https://enogrob.github.io/feed.xml" rel="self" type="application/atom+xml" /><link href="https://enogrob.github.io/" rel="alternate" type="text/html" /><updated>2026-12-26T13:41:16+00:00</updated><id>https://enogrob.github.io/feed.xml</id><title type="html">enogrob - Roberto Nogueira’s blog</title><subtitle>Software/Telecommunications Engineer</subtitle><entry xml:lang="en"><title type="html">Infinity in Everyday Life</title><link href="https://enogrob.github.io/knowledge-management/philosophy/2026/12/26/infinity-in-everyday-life.html" rel="alternate" type="text/html" title="Infinity in Everyday Life" /><published>2026-12-26T00:00:00+00:00</published><updated>2026-12-26T00:00:00+00:00</updated><id>https://enogrob.github.io/knowledge-management/philosophy/2026/12/26/infinity-in-everyday-life</id><content type="html" xml:base="https://enogrob.github.io/knowledge-management/philosophy/2026/12/26/infinity-in-everyday-life.html"><![CDATA[<figure>
   <img src="/assets/images/posts/infinity-in-everyday-life/cover.webp" alt="Illustrated portraits of Yukteswar and Kushi alongside a galaxy, a golden spiral, grains and plants." />
 </figure>
 
@@ -62,7 +62,17 @@
 
 <h2 id="zoat-interactive-workflow">ZOAT interactive workflow</h2>
 
-<p>Open an LLM chat, such as ChatGPT, and paste the bootstrap below. Ask the model to use the linked ZOAT guidance and enter interactive mode. The host needs access to the project and any tools or private collections used in the inquiry.</p>
+<p>For a better interactive experience, install the <a href="https://chromewebstore.google.com/detail/chatgpt/hehggadaopoacecdllhhajmbjkdcmajg">ChatGPT Chrome extension</a> and open it alongside this article.</p>
+
+<ol>
+  <li>Add the extension to Chrome.</li>
+  <li>Open the Extensions menu and pin ChatGPT to the toolbar.</li>
+  <li>Click the pinned ChatGPT icon to open the side panel.</li>
+  <li>Keep this article open beside the chat. You can select passages and explore them in the conversation.</li>
+  <li>Paste the bootstrap below into the chat to enter ZOAT interactive mode.</li>
+</ol>
+
+<p>Ask the model to use the linked ZOAT guidance. The host needs access to the project and any tools or private collections used in the inquiry.</p>
 
 <p>The commands are conversational ZOAT notation. They describe the requested workflow and do not imply a standalone Ruby program or installed CLI.</p>
 
