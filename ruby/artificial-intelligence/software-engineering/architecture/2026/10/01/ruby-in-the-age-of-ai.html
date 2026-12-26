@@ -110,6 +110,8 @@
   <li><a href="#ruby-as-a-semantic-layer">Ruby as a semantic layer</a></li>
   <li><a href="#one-declaration-many-projections">One declaration, many projections</a></li>
   <li><a href="#what-comes-next">What comes next</a></li>
+  <li><a href="#from-ruby-dsls-to-zoat">From Ruby DSLs to ZOAT</a></li>
+  <li><a href="#conclusion">Conclusion</a></li>
 </ol>
 
 <h2 id="ruby-already-did-this-once">Ruby already did this once</h2>
@@ -700,13 +702,7 @@ Workflows · Evaluation · Governance · Software delivery
   <p><strong>Can Ruby become a semantic language for AI-native software?</strong></p>
 </blockquote>
 
-<p>The next practical step is to push the prototype beyond JSON, Markdown, and Mermaid and generate real AI assets—agent profiles, skills, tool bindings, policies, and runtime configuration—from the same source language.</p>
-
-<p>A natural follow-up is:</p>
-
-<blockquote>
-  <p><strong>Building the First AI-Native DSL in Ruby</strong></p>
-</blockquote>
+<p>The next practical step is to extend the prototype beyond JSON, Markdown, and Mermaid to generate AI assets such as agent profiles, skills, tool bindings, policies, and runtime configuration. The following section connects this direction to ZOAT and its approach to expressing intent.</p>
 
 <p>Abstraction tends to move upward:</p>
 
@@ -726,31 +722,6 @@ Human intent
 <p>If AI increasingly handles implementation, the valuable artifact may become the thing that expresses the <strong>intent, constraints, semantics, and structure</strong> of the system.</p>
 
 <p>Ruby can help make that artifact executable.</p>
-
-<h2 id="conclusion">Conclusion</h2>
-
-<p>Rails showed that programming becomes dramatically more powerful when the language moves closer to the problem domain.</p>
-
-<p>AI may now be creating another such domain.</p>
-
-<p>Agents, skills, tools, context, knowledge, policies, memory, evaluation, and orchestration are becoming important primitives of software engineering.</p>
-
-<p>Ruby already possesses one of the most powerful mechanisms for turning domain concepts into executable language: <strong>its tradition of DSLs, backed by metaprogramming</strong>.</p>
-
-<blockquote>
-  <p><strong>If Rails made Ruby feel native to the Web, perhaps DSLs can make Ruby feel native to AI.</strong></p>
-</blockquote>
-
-<p>And perhaps the next important Ruby framework will not primarily help us write more implementation.</p>
-
-<p>It may help humans and AI express <strong>what software should become</strong>. Ruby can make domain declarations executable through an implementation; ZOAT explores how related vocabulary can express human intention to an LLM, with actual execution dependent on the host.</p>
-
-<div class="language-ruby highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">intent</span> <span class="k">do</span>
-  <span class="n">humans</span> <span class="ss">:define_meaning</span>
-  <span class="n">ai</span>     <span class="ss">:reason_and_create</span>
-  <span class="n">ruby</span>   <span class="ss">:make_it_a_language</span>
-<span class="k">end</span>
-</code></pre></div></div>
 
 <h2 id="from-ruby-dsls-to-zoat">From Ruby DSLs to ZOAT</h2>
 
@@ -775,6 +746,18 @@ Human intent
 </code></pre></div></div>
 
 <p>For specialized orders of understanding, the optional <a href="https://github.com/enogrob/project-skills/tree/main/skills/zoat-holoflux" target="_blank" rel="noopener noreferrer">HOLOFLUX skill</a> can guide a scoped investigation and its sufficiency checks. It can be supplied when needed, while basic ZOAT usage remains independent of it. The linked ZOAT article explores this distinction and provides examples to try.</p>
+
+<h2 id="conclusion">Conclusion</h2>
+
+<p>Rails showed how a domain-specific vocabulary can make complex behavior easier to express. Ruby’s blocks and metaprogramming offer a similar opportunity for AI-native software, where agents, knowledge, tools, policies, and workflows need a coherent representation.</p>
+
+<p>The prototype demonstrates one part of that idea. A Ruby implementation can turn declarations into a semantic model and generate JSON, Markdown, and Mermaid artifacts. ZOAT explores a complementary approach in which an LLM interprets Ruby-shaped expressions of intention, inquiry, understanding, and assessment.</p>
+
+<p>The distinction matters in practice. Executable DSLs require implemented behavior, while ZOAT’s access to tools, state, and actions depends on the host. Both approaches benefit from explicit contracts, permissions, and verification of results.</p>
+
+<p>A useful next step is to connect a small, validated Ruby model to a host adapter that generates an agent profile or skill package and records what was actually produced. This would make the relationship between human intent, model interpretation, and executable behavior testable.</p>
+
+<p>If Rails made Ruby feel native to the Web, Ruby’s DSL tradition can help us explore how to make software intent clearer to both humans and AI.</p>
 
 <h2 id="references">References</h2>
 
