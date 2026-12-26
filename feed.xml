@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="4.3.4">Jekyll</generator><link href="https://enogrob.github.io/feed.xml" rel="self" type="application/atom+xml" /><link href="https://enogrob.github.io/" rel="alternate" type="text/html" /><updated>2026-12-26T13:18:28+00:00</updated><id>https://enogrob.github.io/feed.xml</id><title type="html">enogrob - Roberto Nogueira’s blog</title><subtitle>Software/Telecommunications Engineer</subtitle><entry xml:lang="en"><title type="html">Infinity in Everyday Life</title><link href="https://enogrob.github.io/knowledge-management/philosophy/2026/12/26/infinity-in-everyday-life.html" rel="alternate" type="text/html" title="Infinity in Everyday Life" /><published>2026-12-26T00:00:00+00:00</published><updated>2026-12-26T00:00:00+00:00</updated><id>https://enogrob.github.io/knowledge-management/philosophy/2026/12/26/infinity-in-everyday-life</id><content type="html" xml:base="https://enogrob.github.io/knowledge-management/philosophy/2026/12/26/infinity-in-everyday-life.html"><![CDATA[<figure>
+<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="4.3.4">Jekyll</generator><link href="https://enogrob.github.io/feed.xml" rel="self" type="application/atom+xml" /><link href="https://enogrob.github.io/" rel="alternate" type="text/html" /><updated>2026-12-26T13:24:23+00:00</updated><id>https://enogrob.github.io/feed.xml</id><title type="html">enogrob - Roberto Nogueira’s blog</title><subtitle>Software/Telecommunications Engineer</subtitle><entry xml:lang="en"><title type="html">Infinity in Everyday Life</title><link href="https://enogrob.github.io/knowledge-management/philosophy/2026/12/26/infinity-in-everyday-life.html" rel="alternate" type="text/html" title="Infinity in Everyday Life" /><published>2026-12-26T00:00:00+00:00</published><updated>2026-12-26T00:00:00+00:00</updated><id>https://enogrob.github.io/knowledge-management/philosophy/2026/12/26/infinity-in-everyday-life</id><content type="html" xml:base="https://enogrob.github.io/knowledge-management/philosophy/2026/12/26/infinity-in-everyday-life.html"><![CDATA[<figure>
   <img src="/assets/images/posts/infinity-in-everyday-life/cover.webp" alt="Illustrated portraits of Yukteswar and Kushi alongside a galaxy, a golden spiral, grains and plants." />
 </figure>
 
@@ -76,6 +76,17 @@
 
 <span class="sr">/zoat enter, silent: false
 </span></code></pre></div></div>
+
+<h3 id="zoat-architecture-at-a-glance">ZOAT architecture at a glance</h3>
+
+<p>For a quick orientation, request the three architecture layers in the interactive chat. Send each line separately if the host handles one command at a time.</p>
+
+<div class="language-ruby highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">help</span> <span class="ss">:architecture</span><span class="p">,</span> <span class="ss">layer: </span><span class="mi">1</span>
+<span class="n">help</span> <span class="ss">:architecture</span><span class="p">,</span> <span class="ss">layer: </span><span class="mi">2</span>
+<span class="n">help</span> <span class="ss">:architecture</span><span class="p">,</span> <span class="ss">layer: </span><span class="mi">3</span>
+</code></pre></div></div>
+
+<p>The layers describe Core IOP, AI assets and host realization. In this article, source declarations describe the inquiry, the Calibre collection supplies knowledge, and the host resolves Drive access and vidIQ capabilities.</p>
 
 <h3 id="explore-the-architecture-first">Explore the architecture first</h3>
 
