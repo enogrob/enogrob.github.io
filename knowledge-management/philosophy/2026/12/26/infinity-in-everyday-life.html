@@ -348,13 +348,13 @@
 
 <h2 id="architecture">Architecture</h2>
 
-<p>The diagram distinguishes the Drive source <code class="language-plaintext highlighter-rouge">:calibre_drive</code>, the logical Calibre RAG alias <code class="language-plaintext highlighter-rouge">:calibre</code>, and the two ebook source names. The binding describes a collection lookup. Persistent vector indexing remains unverified.</p>
+<p>The diagram separates the source material from the resources used to access and compare it. Calibre is the collection in Drive. A persistent vector index has not been confirmed.</p>
 
 <figure class="mermaid-static">
-  <img src="/assets/generated/mermaid/17abc3ca3bc52f2f8b6d.svg" alt="Mermaid diagram" loading="lazy" decoding="async">
+  <img src="/assets/generated/mermaid/2fef7faae5d9100fa34f.svg" alt="Mermaid diagram" loading="lazy" decoding="async">
 </figure>
 
-<p>Dashed arrows indicate metadata discovery or an optional overview of the transcript. The named <code class="language-plaintext highlighter-rouge">:transcript</code> supplies timestamped evidence to the inquiry. The host must provide authorized Drive reads and transcript access. Evidence review distinguishes source statements from interpretation.</p>
+<p>Dashed arrows show how the books are identified within the collection. The connector requires authorized access. The LLM compares the retrieved passages and captions, keeping source statements separate from interpretation.</p>
 
 <h2 id="comparison-in-practice">Comparison in practice</h2>
 

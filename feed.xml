@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="4.3.4">Jekyll</generator><link href="https://enogrob.github.io/feed.xml" rel="self" type="application/atom+xml" /><link href="https://enogrob.github.io/" rel="alternate" type="text/html" /><updated>2026-12-26T12:42:27+00:00</updated><id>https://enogrob.github.io/feed.xml</id><title type="html">enogrob - Roberto Nogueira’s blog</title><subtitle>Software/Telecommunications Engineer</subtitle><entry xml:lang="en"><title type="html">Infinity in Everyday Life</title><link href="https://enogrob.github.io/knowledge-management/philosophy/2026/12/26/infinity-in-everyday-life.html" rel="alternate" type="text/html" title="Infinity in Everyday Life" /><published>2026-12-26T00:00:00+00:00</published><updated>2026-12-26T00:00:00+00:00</updated><id>https://enogrob.github.io/knowledge-management/philosophy/2026/12/26/infinity-in-everyday-life</id><content type="html" xml:base="https://enogrob.github.io/knowledge-management/philosophy/2026/12/26/infinity-in-everyday-life.html"><![CDATA[<figure>
+<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="4.3.4">Jekyll</generator><link href="https://enogrob.github.io/feed.xml" rel="self" type="application/atom+xml" /><link href="https://enogrob.github.io/" rel="alternate" type="text/html" /><updated>2026-12-26T12:49:05+00:00</updated><id>https://enogrob.github.io/feed.xml</id><title type="html">enogrob - Roberto Nogueira’s blog</title><subtitle>Software/Telecommunications Engineer</subtitle><entry xml:lang="en"><title type="html">Infinity in Everyday Life</title><link href="https://enogrob.github.io/knowledge-management/philosophy/2026/12/26/infinity-in-everyday-life.html" rel="alternate" type="text/html" title="Infinity in Everyday Life" /><published>2026-12-26T00:00:00+00:00</published><updated>2026-12-26T00:00:00+00:00</updated><id>https://enogrob.github.io/knowledge-management/philosophy/2026/12/26/infinity-in-everyday-life</id><content type="html" xml:base="https://enogrob.github.io/knowledge-management/philosophy/2026/12/26/infinity-in-everyday-life.html"><![CDATA[<figure>
   <img src="/assets/images/posts/infinity-in-everyday-life/cover.webp" alt="Illustrated portraits of Yukteswar and Kushi alongside a galaxy, a golden spiral, grains and plants." />
 </figure>
 
@@ -278,13 +278,13 @@
 
 <h2 id="architecture">Architecture</h2>
 
-<p>The diagram distinguishes the Drive source <code class="language-plaintext highlighter-rouge">:calibre_drive</code>, the logical Calibre RAG alias <code class="language-plaintext highlighter-rouge">:calibre</code>, and the two ebook source names. The binding describes a collection lookup. Persistent vector indexing remains unverified.</p>
+<p>The diagram separates the source material from the resources used to access and compare it. Calibre is the collection in Drive. A persistent vector index has not been confirmed.</p>
 
 <figure class="mermaid-static">
-  <img src="/assets/generated/mermaid/17abc3ca3bc52f2f8b6d.svg" alt="Mermaid diagram" loading="lazy" decoding="async" />
+  <img src="/assets/generated/mermaid/2fef7faae5d9100fa34f.svg" alt="Mermaid diagram" loading="lazy" decoding="async" />
 </figure>
 
-<p>Dashed arrows indicate metadata discovery or an optional overview of the transcript. The named <code class="language-plaintext highlighter-rouge">:transcript</code> supplies timestamped evidence to the inquiry. The host must provide authorized Drive reads and transcript access. Evidence review distinguishes source statements from interpretation.</p>
+<p>Dashed arrows show how the books are identified within the collection. The connector requires authorized access. The LLM compares the retrieved passages and captions, keeping source statements separate from interpretation.</p>
 
 <h2 id="comparison-in-practice">Comparison in practice</h2>
 
