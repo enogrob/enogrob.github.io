@@ -379,6 +379,36 @@ To request the source URIs alongside the matching metadata, use this conversatio
 <span class="n">explain</span> <span class="ss">:ebooks</span><span class="p">,</span> <span class="ss">as: :table</span><span class="p">,</span> <span class="ss">with: :uri</span>
 </code></pre></div></div>
 
+<details>
+  <summary>Output — matching ebooks</summary>
+
+  <table>
+    <thead>
+      <tr>
+        <th>Title</th>
+        <th>Author</th>
+        <th>Format</th>
+        <th>Drive URI</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>A Ciência Sagrada</td>
+        <td>Swami Sri Yukteswar</td>
+        <td>PDF</td>
+        <td>Private — available in the authorized session</td>
+      </tr>
+      <tr>
+        <td>The Book of Macrobiotics</td>
+        <td>Michio Kushi</td>
+        <td>PDF</td>
+        <td>Private — available in the authorized session</td>
+      </tr>
+    </tbody>
+  </table>
+
+</details>
+
 <p>Ask the host to return only the two matching titles, with title, author, format and the observed Drive URI. If it cannot expose URIs through this notation, ask the authorized Drive connector for each matching file’s browser link. The <code class="language-plaintext highlighter-rouge">with: :uri</code> option is illustrative and depends on host support. Keep private links in the session or a private catalog.</p>
 
 <p>Both titles were found in Drive metadata. Their contents have not been read at this discovery step. The comparison requires a subsequent authorized read of the matching files. Private file links can be passed to the host privately.</p>
