@@ -351,13 +351,13 @@
 
 <h2 id="architecture">Architecture</h2>
 
-<p>The conversational view follows the intention, source access, inquiry and evidence review. The Calibre alias identifies the collection; persistent indexing remains unverified. The symbols identify roles and the text carries the meaning independently of color.</p>
+<p>The diagram distinguishes the Drive source <code class="language-plaintext highlighter-rouge">:calibre_drive</code>, the logical Calibre RAG alias <code class="language-plaintext highlighter-rouge">:calibre</code>, and the two ebook source names. The binding describes a collection lookup. Persistent vector indexing remains unverified.</p>
 
 <figure class="mermaid-static">
-  <img src="/assets/generated/mermaid/0c3763c4725cfc175ce4.svg" alt="Mermaid diagram" loading="lazy" decoding="async">
+  <img src="/assets/generated/mermaid/17abc3ca3bc52f2f8b6d.svg" alt="Mermaid diagram" loading="lazy" decoding="async">
 </figure>
 
-<p>This diagram represents the intended workflow. The host must provide transcript and Drive access. Evidence review distinguishes source statements from interpretation.</p>
+<p>Dashed arrows indicate metadata discovery or an optional overview of the transcript. The named <code class="language-plaintext highlighter-rouge">:transcript</code> supplies timestamped evidence to the inquiry. The host must provide authorized Drive reads and transcript access. Evidence review distinguishes source statements from interpretation.</p>
 
 <h2 id="comparison-in-practice">Comparison in practice</h2>
 
