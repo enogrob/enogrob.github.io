@@ -176,6 +176,22 @@
 <span class="n">explain</span> <span class="ss">:understanding</span><span class="p">,</span> <span class="ss">as: :mermaid</span>
 </code></pre></div></div>
 
+<p>For browser-based review, the host can also expose the current browser session. Inspect tab metadata first and select a target only if you want a review.</p>
+
+<div class="language-ruby highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">tabs</span>
+
+<span class="n">tabs</span> <span class="ss">where: </span><span class="p">{</span> <span class="ss">domain: </span><span class="s2">"github.com"</span> <span class="p">}</span>
+</code></pre></div></div>
+
+<p>Replace <code class="language-plaintext highlighter-rouge">TAB_ID</code> with the exact identifier returned by the host.</p>
+
+<div class="language-ruby highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">invoke</span> <span class="ss">:zoat_reviewer</span><span class="p">,</span> <span class="ss">tab: </span><span class="s2">"TAB_ID"</span>
+
+<span class="n">explain</span> <span class="ss">:review_report</span><span class="p">,</span> <span class="ss">as: :text</span>
+</code></pre></div></div>
+
+<p>Tab listing does not read page content or invoke the reviewer. The reviewer needs authorized access to the selected page. If the host cannot enumerate tabs, supply the relevant URL or content instead.</p>
+
 <p>The host resolves available tools and source bindings. Listing tools does not execute them. If a binding or inventory is unavailable, ask the host to report the limitation.</p>
 
 <h3 id="zoat-sources--calibre">ZOAT sources — Calibre</h3>
