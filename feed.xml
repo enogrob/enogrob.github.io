@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="4.3.4">Jekyll</generator><link href="https://enogrob.github.io/feed.xml" rel="self" type="application/atom+xml" /><link href="https://enogrob.github.io/" rel="alternate" type="text/html" /><updated>2026-12-26T12:04:20+00:00</updated><id>https://enogrob.github.io/feed.xml</id><title type="html">enogrob - Roberto Nogueira’s blog</title><subtitle>Software/Telecommunications Engineer</subtitle><entry xml:lang="en"><title type="html">Infinity in Everyday Life</title><link href="https://enogrob.github.io/knowledge-management/philosophy/2026/12/26/infinity-in-everyday-life.html" rel="alternate" type="text/html" title="Infinity in Everyday Life" /><published>2026-12-26T00:00:00+00:00</published><updated>2026-12-26T00:00:00+00:00</updated><id>https://enogrob.github.io/knowledge-management/philosophy/2026/12/26/infinity-in-everyday-life</id><content type="html" xml:base="https://enogrob.github.io/knowledge-management/philosophy/2026/12/26/infinity-in-everyday-life.html"><![CDATA[<figure>
+<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="4.3.4">Jekyll</generator><link href="https://enogrob.github.io/feed.xml" rel="self" type="application/atom+xml" /><link href="https://enogrob.github.io/" rel="alternate" type="text/html" /><updated>2026-12-26T12:10:28+00:00</updated><id>https://enogrob.github.io/feed.xml</id><title type="html">enogrob - Roberto Nogueira’s blog</title><subtitle>Software/Telecommunications Engineer</subtitle><entry xml:lang="en"><title type="html">Infinity in Everyday Life</title><link href="https://enogrob.github.io/knowledge-management/philosophy/2026/12/26/infinity-in-everyday-life.html" rel="alternate" type="text/html" title="Infinity in Everyday Life" /><published>2026-12-26T00:00:00+00:00</published><updated>2026-12-26T00:00:00+00:00</updated><id>https://enogrob.github.io/knowledge-management/philosophy/2026/12/26/infinity-in-everyday-life</id><content type="html" xml:base="https://enogrob.github.io/knowledge-management/philosophy/2026/12/26/infinity-in-everyday-life.html"><![CDATA[<figure>
   <img src="/assets/images/posts/infinity-in-everyday-life/cover.webp" alt="A luminous network connects a galaxy, a spiral and grains and plants." />
 </figure>
 
@@ -218,6 +218,17 @@
   </tbody>
 </table>
 
+<p>To request the source URIs alongside the matching metadata, use this conversational command example.</p>
+
+<div class="language-ruby highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">intention</span> <span class="s2">"Find the Drive URIs for A Ciência Sagrada and The Book of Macrobiotics"</span>
+
+<span class="n">list</span> <span class="ss">:ebooks</span><span class="p">,</span> <span class="ss">rag: :calibre</span>
+
+<span class="n">explain</span> <span class="ss">:ebooks</span><span class="p">,</span> <span class="ss">as: :table</span><span class="p">,</span> <span class="ss">with: :uri</span>
+</code></pre></div></div>
+
+<p>Ask the host to return only the two matching titles, with title, author, format and the observed Drive URI. If it cannot expose URIs through this notation, ask the authorized Drive connector for each matching file’s browser link. The <code class="language-plaintext highlighter-rouge">with: :uri</code> option is illustrative and depends on host support. Keep private links in the session or a private catalog.</p>
+
 <p>Both titles were found in Drive metadata. Their contents have not been read at this discovery step. The comparison requires a subsequent authorized read of the matching files. Private file links can be passed to the host privately.</p>
 
 <h3 id="read-and-compare">Read and compare</h3>
@@ -257,34 +268,80 @@
 
 <h2 id="comparison-in-practice">Comparison in practice</h2>
 
+<p>The talk and both books connect human life with a larger cosmic order. The alignments below are interpretive judgments. They do not establish historical influence or equivalence between the traditions.</p>
+
 <table>
   <thead>
     <tr>
-      <th>Question</th>
-      <th>Evidence to inspect</th>
-      <th>Interpretation</th>
+      <th>Theme</th>
+      <th>YouTube talk</th>
+      <th>Yukteswar</th>
+      <th>Kushi</th>
+      <th>Alignment</th>
     </tr>
   </thead>
   <tbody>
     <tr>
-      <td>Is infinity distant?</td>
-      <td>Talk 0:48–1:37; Yukteswar, chapter 1</td>
-      <td>Both invite reflection on unity, through different vocabularies.</td>
+      <td>Infinity</td>
+      <td>0:48–1:37 · Human life manifests infinity</td>
+      <td>Supreme reality underlying creation, chapter 1</td>
+      <td>Infinity as the origin of phenomena, prayers and chapter 2</td>
+      <td>Strong conceptual</td>
     </tr>
     <tr>
-      <td>How is change described?</td>
-      <td>Talk 4:27–7:53; Kushi, chapter 2</td>
-      <td>Complementary movement offers a useful comparison.</td>
+      <td>Cosmic movement</td>
+      <td>3:38–5:54 · Expansion and contraction</td>
+      <td>Ascending and descending yugas, introduction</td>
+      <td>Yin and yang, spiral movement, chapter 2</td>
+      <td>Partial</td>
     </tr>
     <tr>
-      <td>How does the idea reach daily life?</td>
-      <td>Talk 12:59–17:22; Kushi, chapter 5</td>
-      <td>Food and gratitude provide concrete points of discussion.</td>
+      <td>Consciousness</td>
+      <td>6:10–7:34 · Movement toward greater awareness</td>
+      <td>Human understanding through the yuga cycle</td>
+      <td>Spiral of Consciousness, chapter 2</td>
+      <td>Conceptual</td>
+    </tr>
+    <tr>
+      <td>Simplicity</td>
+      <td>7:34–8:10 and 14:31–15:16 · Releasing attachments</td>
+      <td>Spiritual development beyond material perception</td>
+      <td>Natural living and dietary principles, chapters 4–5</td>
+      <td>Partial</td>
+    </tr>
+    <tr>
+      <td>Gratitude</td>
+      <td>15:16–17:22 · Appreciation and service</td>
+      <td>General spiritual correspondence</td>
+      <td>Daily Dedication for One Peaceful World</td>
+      <td>Strong with Kushi</td>
+    </tr>
+    <tr>
+      <td>Arrogance</td>
+      <td>9:17–10:44 · Excessive accumulation</td>
+      <td>No direct equivalent established</td>
+      <td>Seventh stage in Kushi’s account of sickness, chapter 6</td>
+      <td>Strong thematic parallel with Kushi</td>
+    </tr>
+    <tr>
+      <td>Social transformation</td>
+      <td>17:22–19:20 · Begin with individual change</td>
+      <td>Human development through yuga cycles</td>
+      <td>One Peaceful World through changes in daily life</td>
+      <td>Partial</td>
     </tr>
   </tbody>
 </table>
 
-<p>A useful next step is to revisit one passage and ask which part is directly stated, which is an analogy, and which remains uncertain.</p>
+<h3 id="evidence-and-interpretation">Evidence and interpretation</h3>
+
+<ul>
+  <li><strong>Kushi:</strong> The clearest thematic parallels concern infinity, complementary movement, gratitude, arrogance and daily life.</li>
+  <li><strong>Yukteswar:</strong> Cosmic cycles and the development of human understanding offer points of comparison.</li>
+  <li><strong>Scientific evidence:</strong> Physical expansion and contraction do not establish the spiritual conclusions. Kushi’s stages of sickness are part of his framework and do not constitute a validated medical diagnosis.</li>
+</ul>
+
+<p>The transcript and extracted PDF text were accessed for the comparison. References use timestamps and chapter headings. Exact PDF page references were not established. The ZOAT examples describe a conversational workflow and depend on the host’s available tools.</p>
 
 <h2 id="references">References</h2>
 
