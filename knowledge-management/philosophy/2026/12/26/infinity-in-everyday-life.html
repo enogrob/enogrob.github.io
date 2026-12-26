@@ -132,9 +132,9 @@
 
 <h2 id="zoat-interactive-workflow">ZOAT interactive workflow</h2>
 
-<p>The following is a conversational DSL example. It describes the intended inquiry; it requires a host that can access the video transcript and the authorized Drive collection. It is not a standalone Ruby program or a guarantee of an installed CLI.</p>
+<p>Open an LLM chat, such as ChatGPT, and paste the bootstrap below. Ask the model to use the linked ZOAT guidance and enter interactive mode. The host needs access to the project and any tools or private collections used in the inquiry.</p>
 
-<p>Start the interactive session in a ZOAT-capable host.</p>
+<p>The commands are conversational ZOAT notation. They describe the requested workflow and do not imply a standalone Ruby program or installed CLI.</p>
 
 <div class="language-ruby highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">source</span> <span class="ss">:project_zoat</span><span class="p">,</span>
   <span class="ss">uri: </span><span class="s2">"https://github.com/enogrob/project-zoat"</span><span class="p">,</span>
@@ -147,17 +147,152 @@
 <span class="sr">/zoat enter, silent: false
 </span></code></pre></div></div>
 
+<h3 id="zoat-sources--calibre">ZOAT sources — Calibre</h3>
+
 <p>Discover sources and establish the Calibre binding. If the host cannot resolve the logical source, authorize the Drive connector and select the collection in the host. A public logical name does not grant access to private files.</p>
 
-<div class="language-ruby highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">sources</span>
-
-<span class="n">sources</span> <span class="ss">action: :bind</span><span class="p">,</span>
+<div class="language-ruby highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">sources</span> <span class="ss">action: :bind</span><span class="p">,</span>
   <span class="ss">from: :calibre_drive</span>
 
 <span class="n">list</span> <span class="ss">:ebooks</span><span class="p">,</span> <span class="ss">rag: :calibre</span>
 </code></pre></div></div>
 
-<p>Use the names returned by the listing to identify the two books. If needed, provide their authorized file links privately to the host. The identifiers below are suggested session names.</p>
+<p>The listing filters by ebook type and the Calibre collection. For a narrower lookup, try a title or author filter if the host supports it.</p>
+
+<div class="language-ruby highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">list</span> <span class="ss">:ebooks</span><span class="p">,</span>
+  <span class="ss">rag: :calibre</span><span class="p">,</span>
+  <span class="ss">where: </span><span class="p">{</span> <span class="ss">title: </span><span class="s2">"A Ciência Sagrada"</span> <span class="p">}</span>
+
+<span class="n">list</span> <span class="ss">:ebooks</span><span class="p">,</span>
+  <span class="ss">rag: :calibre</span><span class="p">,</span>
+  <span class="ss">where: </span><span class="p">{</span> <span class="ss">author: </span><span class="s2">"Michio Kushi"</span> <span class="p">}</span>
+</code></pre></div></div>
+
+<p>If the host does not support these filters or titles differ, ask it to search the returned metadata. Here is a sample of the catalog metadata reported during discovery.</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Title</th>
+      <th>Author</th>
+      <th>Format</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Practicing Rails</td>
+      <td>Justin Weiss</td>
+      <td>PDF</td>
+    </tr>
+    <tr>
+      <td>Gradual Modularization for Ruby and Rails</td>
+      <td>Stephan Hagemann</td>
+      <td>PDF</td>
+    </tr>
+    <tr>
+      <td>Component Based Rails Applications</td>
+      <td>Stephan Hagemann</td>
+      <td>PDF</td>
+    </tr>
+    <tr>
+      <td>Clean Architecture</td>
+      <td>Robert C. Martin</td>
+      <td>PDF</td>
+    </tr>
+    <tr>
+      <td>Practical Object-Oriented Design in Ruby</td>
+      <td>Sandi Metz</td>
+      <td>PDF</td>
+    </tr>
+    <tr>
+      <td>Beginning Neo4j</td>
+      <td>Chris Kemper</td>
+      <td>PDF</td>
+    </tr>
+    <tr>
+      <td>Programming Erlang</td>
+      <td>Joe Armstrong</td>
+      <td>PDF</td>
+    </tr>
+    <tr>
+      <td>Book of Macrobiotics</td>
+      <td>Michio Kushi</td>
+      <td>PDF</td>
+    </tr>
+  </tbody>
+</table>
+
+<h4 id="source-status-at-discovery">Source status at discovery</h4>
+
+<table>
+  <thead>
+    <tr>
+      <th>Property</th>
+      <th>Status</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Source identifier</td>
+      <td style="text-align: left">calibre_drive</td>
+    </tr>
+    <tr>
+      <td>Collection alias</td>
+      <td style="text-align: left">calibre</td>
+    </tr>
+    <tr>
+      <td>Root author folders</td>
+      <td>398 reported</td>
+    </tr>
+    <tr>
+      <td>Catalog listing</td>
+      <td>Partial</td>
+    </tr>
+    <tr>
+      <td>Ebook contents</td>
+      <td>Unread at discovery</td>
+    </tr>
+    <tr>
+      <td>Persistent RAG indexing</td>
+      <td>Unverified</td>
+    </tr>
+  </tbody>
+</table>
+
+<div class="language-ruby highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">sources</span> <span class="ss">action: :discover</span><span class="p">,</span>
+  <span class="ss">from: :calibre_drive</span><span class="p">,</span>
+  <span class="ss">recursive: </span><span class="kp">true</span>
+</code></pre></div></div>
+
+<h4 id="calibre--matching-ebooks">Calibre — matching ebooks</h4>
+
+<table>
+  <thead>
+    <tr>
+      <th>Requested title</th>
+      <th>Matching metadata</th>
+      <th>Format</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>A Ciência Sagrada</td>
+      <td>A Ciência Sagrada — Swami Sri Yukteswar</td>
+      <td>PDF</td>
+    </tr>
+    <tr>
+      <td>The Book of Macrobiotics</td>
+      <td>Book of Macrobiotics — Michio Kushi</td>
+      <td>PDF</td>
+    </tr>
+  </tbody>
+</table>
+
+<p>Both titles were found in Drive metadata. Their contents have not been read at this discovery step. The comparison requires a subsequent authorized read of the matching files. Private file links can be passed to the host privately.</p>
+
+<h3 id="read-and-compare">Read and compare</h3>
+
+<p>The identifiers below are suggested session names.</p>
 
 <div class="language-ruby highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">source</span> <span class="ss">:video</span><span class="p">,</span>
   <span class="ss">uri: </span><span class="s2">"https://www.youtube.com/watch?v=ksWOnYuPagU"</span>
