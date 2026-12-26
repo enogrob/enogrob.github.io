@@ -1,4 +1,182 @@
-<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="4.3.4">Jekyll</generator><link href="https://enogrob.github.io/feed.xml" rel="self" type="application/atom+xml" /><link href="https://enogrob.github.io/" rel="alternate" type="text/html" /><updated>2026-12-25T15:12:40+00:00</updated><id>https://enogrob.github.io/feed.xml</id><title type="html">enogrob - Roberto Nogueira’s blog</title><subtitle>Software/Telecommunications Engineer</subtitle><entry xml:lang="en"><title type="html">ZOAT in Practice — From Game Intent to Agent-Generated Code</title><link href="https://enogrob.github.io/artificial-intelligence/software-engineering/ruby/ai-native/2026/12/23/zoat-game-specialized-agents.html" rel="alternate" type="text/html" title="ZOAT in Practice — From Game Intent to Agent-Generated Code" /><published>2026-12-23T00:00:00+00:00</published><updated>2026-12-23T00:00:00+00:00</updated><id>https://enogrob.github.io/artificial-intelligence/software-engineering/ruby/ai-native/2026/12/23/zoat-game-specialized-agents</id><content type="html" xml:base="https://enogrob.github.io/artificial-intelligence/software-engineering/ruby/ai-native/2026/12/23/zoat-game-specialized-agents.html"><![CDATA[<figure class="post-figure" style="margin:1.5rem 0;">
+<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="4.3.4">Jekyll</generator><link href="https://enogrob.github.io/feed.xml" rel="self" type="application/atom+xml" /><link href="https://enogrob.github.io/" rel="alternate" type="text/html" /><updated>2026-12-26T11:59:21+00:00</updated><id>https://enogrob.github.io/feed.xml</id><title type="html">enogrob - Roberto Nogueira’s blog</title><subtitle>Software/Telecommunications Engineer</subtitle><entry xml:lang="en"><title type="html">Infinity in Everyday Life</title><link href="https://enogrob.github.io/knowledge-management/philosophy/2026/12/26/infinity-in-everyday-life.html" rel="alternate" type="text/html" title="Infinity in Everyday Life" /><published>2026-12-26T00:00:00+00:00</published><updated>2026-12-26T00:00:00+00:00</updated><id>https://enogrob.github.io/knowledge-management/philosophy/2026/12/26/infinity-in-everyday-life</id><content type="html" xml:base="https://enogrob.github.io/knowledge-management/philosophy/2026/12/26/infinity-in-everyday-life.html"><![CDATA[<figure>
+  <img src="/assets/images/posts/infinity-in-everyday-life/cover.webp" alt="A luminous network connects a galaxy, a spiral and grains and plants." />
+</figure>
+
+<h2 id="contents">Contents</h2>
+
+<ul>
+  <li><a href="#the-question">The question</a></li>
+  <li><a href="#three-perspectives">Three perspectives</a></li>
+  <li><a href="#where-they-meet">Where they meet</a></li>
+  <li><a href="#zoat-interactive-workflow">ZOAT interactive workflow</a></li>
+  <li><a href="#architecture">Architecture</a></li>
+  <li><a href="#comparison-in-practice">Comparison in practice</a></li>
+  <li><a href="#references">References</a></li>
+  <li><a href="#closing-reflection">Closing reflection</a></li>
+</ul>
+
+<h2 id="the-question">The question</h2>
+
+<p>What changes if we understand ourselves as participants in a larger order? The <a href="https://www.youtube.com/watch?v=ksWOnYuPagU">talk</a> opens with a challenge to look for the kingdom of heaven in present experience. Sri Yukteswar explores unity and manifestation through a philosophical account of creation. Michio Kushi brings a related language of change and interdependence into food and daily life.</p>
+
+<p>These are interpretive parallels. They do not establish that the speaker drew directly on either book, or that the metaphysical claims are scientifically demonstrated.</p>
+
+<h2 id="three-perspectives">Three perspectives</h2>
+
+<table>
+  <thead>
+    <tr>
+      <th>Source</th>
+      <th>Central emphasis</th>
+      <th>Where to look</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>[Video talk](https://www.youtube.com/watch?v=ksWOnYuPagU)</td>
+      <td>Infinity as present experience, complementary movement and gratitude</td>
+      <td>0:48–1:37, 4:27–7:53, 15:16–17:22</td>
+    </tr>
+    <tr>
+      <td>Sri Yukteswar, *A Ciência Sagrada*</td>
+      <td>Eternal unity and the manifestation of differentiated forms</td>
+      <td>Chapter 1, sutras 1–6</td>
+    </tr>
+    <tr>
+      <td>Michio Kushi, *The Book of Macrobiotics*</td>
+      <td>Change, complementary tendencies and daily choices</td>
+      <td>Chapters 1–2 and 5</td>
+    </tr>
+  </tbody>
+</table>
+
+<p>The talk also considers simplification and food around <a href="https://www.youtube.com/watch?v=ksWOnYuPagU&amp;t=779s">12:59</a>, then connects individual and social life around <a href="https://www.youtube.com/watch?v=ksWOnYuPagU&amp;t=1059s">17:39</a>. Yukteswar’s account uses a spiritual and philosophical vocabulary. Kushi develops a macrobiotic framework that connects food with a broader way of living. Their vocabularies overlap in places while their purposes differ.</p>
+
+<h2 id="where-they-meet">Where they meet</h2>
+
+<p><strong>Unity and differentiation.</strong> The talk describes human life as an expression of infinity. In Yukteswar’s opening chapter, the supreme reality and the forces associated with manifestation give a framework for discussing unity and multiplicity. Kushi’s account of the order of the universe likewise places everyday processes within a larger pattern.</p>
+
+<p><strong>Change and complementary forces.</strong> The talk discusses expansion and contraction. Yukteswar describes opposing tendencies in manifestation, while Kushi develops yin and yang and the movement of change. These concepts invite comparison, with attention to each author’s own definitions.</p>
+
+<p><strong>Daily life and responsibility.</strong> The talk turns toward simplicity and gratitude. Kushi explicitly connects his framework with food and ways of living. Yukteswar’s opening metaphysics offers a more abstract point of comparison. The resemblance does not validate dietary or medical claims. Seek qualified medical or nutritional advice for health decisions.</p>
+
+<h2 id="zoat-interactive-workflow">ZOAT interactive workflow</h2>
+
+<p>The following is a conversational DSL example. It describes the intended inquiry; it requires a host that can access the video transcript and the authorized Drive collection. It is not a standalone Ruby program or a guarantee of an installed CLI.</p>
+
+<p>Start the interactive session in a ZOAT-capable host.</p>
+
+<div class="language-ruby highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">source</span> <span class="ss">:project_zoat</span><span class="p">,</span>
+  <span class="ss">uri: </span><span class="s2">"https://github.com/enogrob/project-zoat"</span><span class="p">,</span>
+  <span class="ss">ref: </span><span class="s2">"main"</span><span class="p">,</span> <span class="ss">path: </span><span class="s2">"skills"</span>
+
+<span class="n">apply_skill</span> <span class="ss">:"zoat-lang-iop"</span><span class="p">,</span>
+  <span class="ss">from: :project_zoat</span><span class="p">,</span>
+  <span class="ss">path: </span><span class="s2">"zoat-lang-iop/SKILL.md"</span>
+
+<span class="sr">/zoat enter, silent: false
+</span></code></pre></div></div>
+
+<p>Discover sources and establish the Calibre binding. If the host cannot resolve the logical source, authorize the Drive connector and select the collection in the host. A public logical name does not grant access to private files.</p>
+
+<div class="language-ruby highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">sources</span>
+
+<span class="n">sources</span> <span class="ss">action: :bind</span><span class="p">,</span>
+  <span class="ss">from: :calibre_drive</span>
+
+<span class="n">list</span> <span class="ss">:ebooks</span><span class="p">,</span> <span class="ss">rag: :calibre</span>
+</code></pre></div></div>
+
+<p>Use the names returned by the listing to identify the two books. If needed, provide their authorized file links privately to the host. The identifiers below are suggested session names.</p>
+
+<div class="language-ruby highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">source</span> <span class="ss">:video</span><span class="p">,</span>
+  <span class="ss">uri: </span><span class="s2">"https://www.youtube.com/watch?v=ksWOnYuPagU"</span>
+
+<span class="n">source</span> <span class="ss">:yukteswar_book</span><span class="p">,</span>
+  <span class="ss">uri: </span><span class="s2">"https://drive.google.com/file/d/FILE_ID/view"</span>
+
+<span class="n">source</span> <span class="ss">:kushi_book</span><span class="p">,</span>
+  <span class="ss">uri: </span><span class="s2">"https://drive.google.com/file/d/FILE_ID/view"</span>
+
+<span class="n">intention</span> <span class="s2">"Compare the talk with Yukteswar and Kushi"</span>
+
+<span class="n">inquire</span> <span class="ss">:transcript</span><span class="p">,</span> <span class="ss">from: :video</span><span class="p">,</span> <span class="ss">using: :vidiq</span>
+<span class="n">inquire</span> <span class="ss">:yukteswar</span><span class="p">,</span> <span class="ss">from: :yukteswar_book</span>
+<span class="n">inquire</span> <span class="ss">:kushi</span><span class="p">,</span> <span class="ss">from: :kushi_book</span>
+
+<span class="n">understand</span> <span class="ss">:comparison</span>
+
+<span class="n">assess</span> <span class="ss">:comparison</span><span class="p">,</span> <span class="ss">for: :evidence</span>
+<span class="n">explain</span> <span class="ss">:comparison</span><span class="p">,</span> <span class="ss">as: :table</span><span class="p">,</span> <span class="ss">with: :references</span>
+</code></pre></div></div>
+
+<p>Ask the host to report missing access, cite video timestamps and book chapters, and distinguish source statements from interpretation. A transcript agent can help retrieve and organize evidence when the relevant tool is available. Check its actual response before relying on it.</p>
+
+<h2 id="architecture">Architecture</h2>
+
+<p>The source bindings and tools supply evidence to the inquiry. The comparison remains subject to review.</p>
+
+<figure class="mermaid-static">
+  <img src="/assets/generated/mermaid/3f62f47daa164e4e7749.svg" alt="Mermaid diagram" loading="lazy" decoding="async" />
+</figure>
+
+<h2 id="comparison-in-practice">Comparison in practice</h2>
+
+<table>
+  <thead>
+    <tr>
+      <th>Question</th>
+      <th>Evidence to inspect</th>
+      <th>Interpretation</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Is infinity distant?</td>
+      <td>Talk 0:48–1:37; Yukteswar, chapter 1</td>
+      <td>Both invite reflection on unity, through different vocabularies.</td>
+    </tr>
+    <tr>
+      <td>How is change described?</td>
+      <td>Talk 4:27–7:53; Kushi, chapter 2</td>
+      <td>Complementary movement offers a useful comparison.</td>
+    </tr>
+    <tr>
+      <td>How does the idea reach daily life?</td>
+      <td>Talk 12:59–17:22; Kushi, chapter 5</td>
+      <td>Food and gratitude provide concrete points of discussion.</td>
+    </tr>
+  </tbody>
+</table>
+
+<p>A useful next step is to revisit one passage and ask which part is directly stated, which is an analogy, and which remains uncertain.</p>
+
+<h2 id="references">References</h2>
+
+<div style="display:flex; flex-wrap:wrap; gap:1.5rem; align-items:flex-start;">
+  <figure style="flex:1 1 220px; margin:0;">
+    <img src="/assets/images/posts/infinity-in-everyday-life/yukteswar.webp" alt="Cover of A Ciência Sagrada by Swami Sri Yukteswar" style="width:150px; max-width:100%;" />
+    <figcaption><strong>Swami Sri Yukteswar.</strong> <em>A Ciência Sagrada</em>. Chapter 1, sutras 1–6.</figcaption>
+  </figure>
+  <figure style="flex:1 1 220px; margin:0;">
+    <img src="/assets/images/posts/infinity-in-everyday-life/kushi.webp" alt="Cover of The Book of Macrobiotics by Michio Kushi" style="width:150px; max-width:100%;" />
+    <figcaption><strong>Michio Kushi with Alex Jack.</strong> <em>The Book of Macrobiotics: The Universal Way of Health, Happiness, and Peace</em>. Revised and enlarged edition, chapters 1, 2 and 5.</figcaption>
+  </figure>
+</div>
+
+<ul>
+  <li><a href="https://www.youtube.com/watch?v=ksWOnYuPagU">YouTube talk</a>, transcript passages linked above.</li>
+  <li><a href="https://github.com/enogrob/project-zoat">ZOAT project</a>, interactive language guidance.</li>
+</ul>
+
+<h2 id="closing-reflection">Closing reflection</h2>
+
+<p>The comparison offers a way to hold cosmic unity, change and ordinary choices in the same inquiry while keeping their different contexts visible.</p>
+
+<figure>
+  <img src="/assets/images/posts/infinity-in-everyday-life/context.webp" alt="Three labeled source streams converge in a comparison lens. Shared themes do not establish direct influence." />
+  <figcaption>Three perspectives inform the inquiry. The shared themes remain interpretive.</figcaption>
+</figure>]]></content><author><name></name></author><category term="knowledge-management" /><category term="philosophy" /><category term="ZOAT" /><category term="HOLOFLUX" /><category term="macrobiotics" /><category term="philosophy" /><category term="inquiry" /><summary type="html"><![CDATA[A source-grounded comparison of a philosophical talk, Sri Yukteswar and Michio Kushi, with a ZOAT inquiry workflow.]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="https://enogrob.github.io/assets/images/posts/infinity-in-everyday-life/cover.webp" /><media:content medium="image" url="https://enogrob.github.io/assets/images/posts/infinity-in-everyday-life/cover.webp" xmlns:media="http://search.yahoo.com/mrss/" /></entry><entry xml:lang="en"><title type="html">ZOAT in Practice — From Game Intent to Agent-Generated Code</title><link href="https://enogrob.github.io/artificial-intelligence/software-engineering/ruby/ai-native/2026/12/23/zoat-game-specialized-agents.html" rel="alternate" type="text/html" title="ZOAT in Practice — From Game Intent to Agent-Generated Code" /><published>2026-12-23T00:00:00+00:00</published><updated>2026-12-23T00:00:00+00:00</updated><id>https://enogrob.github.io/artificial-intelligence/software-engineering/ruby/ai-native/2026/12/23/zoat-game-specialized-agents</id><content type="html" xml:base="https://enogrob.github.io/artificial-intelligence/software-engineering/ruby/ai-native/2026/12/23/zoat-game-specialized-agents.html"><![CDATA[<figure class="post-figure" style="margin:1.5rem 0;">
   <img src="/assets/images/posts/zoat-game-specialized-agents/cover.webp" alt="ZOAT game agents connect an intention, code and a playable island with a portal." loading="eager" decoding="async" style="width:100%;height:auto;display:block;" />
 </figure>
 
@@ -3877,889 +4055,4 @@ Mermaid Renderer
 
 <h3 id="related-concepts">Related concepts</h3>
 
-<p>Inquiry · Meaning · Understanding · Intent-Oriented Programming · HOLOFLUX · Provenance · Unknowns · Semantic Revision</p>]]></content><author><name></name></author><category term="ai-native" /><category term="software-engineering" /><category term="philosophy" /><category term="ai-native" /><category term="inquiry" /><category term="meaning" /><category term="knowledge" /><category term="understanding" /><category term="krishnamurti" /><category term="bohm" /><category term="IOP" /><category term="HOLOFLUX" /><summary type="html"><![CDATA[From answer-oriented AI to systems that preserve questions, investigate meaning, and revise understanding.]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="https://enogrob.github.io/assets/images/posts/when-understanding-becomes-a-computational-objective/01-cover.webp" /><media:content medium="image" url="https://enogrob.github.io/assets/images/posts/when-understanding-becomes-a-computational-objective/01-cover.webp" xmlns:media="http://search.yahoo.com/mrss/" /></entry><entry><title type="html">Intent-Oriented Programming</title><link href="https://enogrob.github.io/artificial-intelligence/software-engineering/ruby/architecture/2026/12/05/intent-oriented-programming.html" rel="alternate" type="text/html" title="Intent-Oriented Programming" /><published>2026-12-05T00:00:00+00:00</published><updated>2026-12-05T00:00:00+00:00</updated><id>https://enogrob.github.io/artificial-intelligence/software-engineering/ruby/architecture/2026/12/05/intent-oriented-programming</id><content type="html" xml:base="https://enogrob.github.io/artificial-intelligence/software-engineering/ruby/architecture/2026/12/05/intent-oriented-programming.html"><![CDATA[<figure class="post-figure" style="margin:1.5rem 0;">
-  <img src="/assets/images/posts/intent-oriented-programming/cover.webp" alt="Intent-Oriented Programming — a symbolic human form reaches toward a red holoflux of intent, connecting evidence, constraints, outcomes, policies, verification, observation, feedback, agents, architecture, code, tests, and runtime evidence" loading="eager" style="width:100%;height:auto;display:block;object-fit:contain;" />
-  <figcaption>Intent as the organizing semantic center: human purpose unfolds through evidence, constraints, coordinated agency, implementation, verification, observation, and feedback.</figcaption>
-</figure>
-
-<blockquote>
-  <p><strong>If AI can increasingly generate the implementation, should programmers still organize software primarily around implementation structures?</strong></p>
-</blockquote>
-
-<p>Object-oriented programming gave us a powerful organizing idea: model a system as objects with state, identity, relationships, and behavior.</p>
-
-<p>That abstraction changed software because it changed the unit around which programmers thought.</p>
-
-<p>But AI introduces a strange inversion.</p>
-
-<p>A growing part of implementation can now be delegated. Agents can explore repositories, propose architecture, write code, generate tests, review changes, operate tools, and inspect runtime evidence.</p>
-
-<p>If implementation becomes cheaper to produce, perhaps the next important programming abstraction is not another way to organize implementation.</p>
-
-<p>Perhaps it is a way to organize <strong>intent</strong>.</p>
-
-<p>Not intent as a prompt.</p>
-
-<p>Not intent as a ticket.</p>
-
-<p>Not intent as a one-line requirement handed to an agent and forgotten.</p>
-
-<p>But intent as a <strong>living semantic structure</strong>:</p>
-
-<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>Intent
-Evidence
-Constraints
-Outcome
-Policy
-Verification
-Observation
-Feedback
-</code></pre></div></div>
-
-<p>This post explores that possibility.</p>
-
-<p>The philosophical figures used later are <strong>conceptual lenses, not authorities for the programming model</strong>. Bohm, Minsky, and Krishnamurti illuminate different aspects of the problem; the engineering proposal must stand on its own.</p>
-
-<p>I will call it <strong>Intent-Oriented Programming</strong>.</p>
-
-<h2 id="contents">Contents</h2>
-
-<ol>
-  <li><a href="#from-objects-to-intent">From objects to intent</a></li>
-  <li><a href="#intent-is-not-a-prompt">Intent is not a prompt</a></li>
-  <li><a href="#a-programming-unit-for-the-agentic-age">A programming unit for the agentic age</a></li>
-  <li><a href="#bohm-from-implicate-meaning-to-explicate-form">Bohm: from implicate meaning to explicate form</a></li>
-  <li><a href="#minsky-intent-organizes-a-society">Minsky: intent organizes a society</a></li>
-  <li><a href="#krishnamurti-observation-before-interpretation">Krishnamurti: observation before interpretation</a></li>
-  <li><a href="#the-intent-loop">The intent loop</a></li>
-  <li><a href="#what-intent-oriented-programming-might-look-like">What Intent-Oriented Programming might look like</a></li>
-  <li><a href="#why-ruby-is-an-unusually-good-laboratory">Why Ruby is an unusually good laboratory</a></li>
-  <li><a href="#rails-after-convention-over-configuration">Rails after convention over configuration</a></li>
-  <li><a href="#intent-does-not-replace-objects">Intent does not replace objects</a></li>
-  <li><a href="#where-holoflux-fits">Where Holoflux fits</a></li>
-  <li><a href="#a-small-executable-experiment">A small executable experiment</a></li>
-  <li><a href="#the-deeper-responsibility">The deeper responsibility</a></li>
-  <li><a href="#conclusion">Conclusion</a></li>
-  <li><a href="#references">References</a></li>
-</ol>
-
-<h2 id="from-objects-to-intent">From objects to intent</h2>
-
-<p>Object-oriented programming asks questions such as:</p>
-
-<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>What objects exist?
-What state do they hold?
-What behavior do they expose?
-How do they collaborate?
-</code></pre></div></div>
-
-<p>Those remain useful questions.</p>
-
-<p>Intent-Oriented Programming begins one level earlier:</p>
-
-<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>What are we trying to change?
-Why?
-What evidence supports that intention?
-What constraints must survive?
-What outcome would count as success?
-Who or what may act?
-How will the result be verified?
-What will reality tell us afterward?
-</code></pre></div></div>
-
-<figure class="post-figure" style="margin:1.5rem 0;">
-  <img src="/assets/images/posts/intent-oriented-programming/from-objects-to-intent.webp" alt="From Objects to Intent — implementation structures on one side and intent, evidence, constraints, outcome, policy, verification, observation and feedback on the other" loading="lazy" style="width:100%;height:auto;display:block;object-fit:contain;" />
-  <figcaption>The proposal is not to discard implementation structures, but to place a semantic unit above them: intent with evidence, boundaries, outcomes, verification, and observation.</figcaption>
-</figure>
-
-<p>The shift can be summarized like this:</p>
-
-<figure class="mermaid-static">
-  <img src="/assets/generated/mermaid/38d7674ea885bd9399c9.svg" alt="Mermaid diagram" loading="lazy" decoding="async" />
-</figure>
-
-<p>The object is an implementation abstraction.</p>
-
-<p>The intent is an engineering-semantic abstraction.</p>
-
-<p>That distinction matters once AI becomes capable of moving between the two.</p>
-
-<h2 id="intent-is-not-a-prompt">Intent is not a prompt</h2>
-
-<p>A prompt is an instruction given at a moment in time.</p>
-
-<p>An intent should survive the moment.</p>
-
-<p>For example:</p>
-
-<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>"Improve checkout reliability."
-</code></pre></div></div>
-
-<p>is not enough.</p>
-
-<p>A useful intent might carry:</p>
-
-<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>Intent
-  reduce checkout failures
-
-Evidence
-  support tickets
-  abandonment metrics
-  payment errors
-
-Outcome
-  higher successful-checkout rate
-
-Constraints
-  PCI boundaries
-  idempotency
-  no duplicate charges
-
-Verification
-  contract tests
-  failure-path tests
-  reconciliation checks
-
-Observation
-  payment latency
-  retry rate
-  failed-checkout rate
-
-Feedback
-  new incidents
-  customer reports
-  production behavior
-</code></pre></div></div>
-
-<p>The intent is therefore not only <em>what we want</em>.</p>
-
-<p>It also carries <strong>why we believe it matters, what must remain true, and how reality is allowed to disagree with us</strong>.</p>
-
-<p>That last part is crucial.</p>
-
-<h2 id="a-programming-unit-for-the-agentic-age">A programming unit for the agentic age</h2>
-
-<p>Traditional source code is full of implementation units:</p>
-
-<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>class
-function
-object
-module
-service
-component
-</code></pre></div></div>
-
-<p>Intent-Oriented Programming adds another unit above them:</p>
-
-<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>intent
-</code></pre></div></div>
-
-<p>But an intent cannot stand alone.</p>
-
-<p>A minimal structure might be:</p>
-
-<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>Intent
-├── Evidence
-├── Desired outcome
-├── Constraints
-├── Policies
-├── Delegation
-├── Verification
-├── Observation
-└── Feedback
-</code></pre></div></div>
-
-<p>This gives an AI agent something richer than a task description.</p>
-
-<p>It gives the agent an <strong>engineering contract</strong>.</p>
-
-<figure class="mermaid-static">
-  <img src="/assets/generated/mermaid/42a2bde7b37f5ece50ef.svg" alt="Mermaid diagram" loading="lazy" decoding="async" />
-</figure>
-
-<p>The point is not that this exact vocabulary is final.</p>
-
-<p>The point is that we can make <strong>intent itself executable and inspectable</strong>.</p>
-
-<h2 id="bohm-from-implicate-meaning-to-explicate-form">Bohm: from implicate meaning to explicate form</h2>
-
-<p>David Bohm gives us a useful metaphor for this transition.</p>
-
-<p>In his discussion of the <strong>implicate</strong> and <strong>explicate</strong> orders, Bohm describes an order in which patterns may be enfolded and then unfolded into explicit form. His broader idea of the <strong>holomovement</strong> emphasizes movement and wholeness rather than isolated static parts.</p>
-
-<p>I am not claiming software engineering is Bohmian physics.</p>
-
-<p>The metaphor is useful because intent has a similar relationship to implementation.</p>
-
-<p>Intent contains more than a list of instructions.</p>
-
-<p>It can enfold:</p>
-
-<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>purpose
-constraints
-relationships
-trade-offs
-expectations
-possibilities
-</code></pre></div></div>
-
-<p>Implementation unfolds these into explicit structures:</p>
-
-<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>architecture
-code
-tests
-configuration
-deployment
-runtime behavior
-</code></pre></div></div>
-
-<figure class="post-figure" style="margin:1.5rem 0;">
-  <img src="/assets/images/posts/intent-oriented-programming/bohm-unfolding-intent.webp" alt="From Intent to Explicate Form — a conceptual portrait of David Bohm beside intent unfolding through agents into architecture, code, tests, deployment and runtime evidence" loading="lazy" style="width:100%;height:auto;display:block;object-fit:contain;" />
-  <figcaption>Interpretive illustration: Bohm's implicate/explicate vocabulary is used here as a metaphor for meaning unfolding into software form and returning through evidence.</figcaption>
-</figure>
-
-<p>AI changes the economics of this unfolding.</p>
-
-<p>Instead of requiring a human to manually translate every layer:</p>
-
-<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>intent
-  ↓
-design
-  ↓
-implementation
-</code></pre></div></div>
-
-<p>we increasingly have:</p>
-
-<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>intent
-  ↓
-semantic model
-  ↓
-agents
-  ↓
-many possible implementations
-</code></pre></div></div>
-
-<p>And production creates the reverse pressure:</p>
-
-<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>runtime evidence
-  ↓
-incidents
-  ↓
-feedback
-  ↓
-new understanding
-  ↓
-revised intent
-</code></pre></div></div>
-
-<p>Intent-Oriented Programming is therefore not a one-way compiler.</p>
-
-<p>It is a <strong>continuous movement between meaning and form</strong>.</p>
-
-<h2 id="minsky-intent-organizes-a-society">Minsky: intent organizes a society</h2>
-
-<p>Marvin Minsky gives us another essential piece.</p>
-
-<p>In <em>The Society of Mind</em>, intelligence is not treated as one indivisible faculty. It is explained through the interaction of many relatively limited agents.</p>
-
-<p>That maps unusually well to modern agentic engineering.</p>
-
-<p>An intent probably should not be handed to one gigantic agent that is expected to understand the product, architecture, implementation, testing, security, deployment, and production equally well.</p>
-
-<p>A better structure is a <strong>society of specialized agents</strong>.</p>
-
-<figure class="post-figure" style="margin:1.5rem 0;">
-  <img src="/assets/images/posts/intent-oriented-programming/minsky-society-of-agents.webp" alt="Intent Organizes a Society — a conceptual portrait of Marvin Minsky with specialized discovery, architecture, development, testing, security and operations agents" loading="lazy" style="width:100%;height:auto;display:block;object-fit:contain;" />
-  <figcaption>Interpretive illustration: intent coordinates specialized agents with bounded responsibilities rather than assuming one agent is the whole engineering system.</figcaption>
-</figure>
-
-<p>The programming model changes from:</p>
-
-<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>intent
-  ↓
-one agent
-  ↓
-answer
-</code></pre></div></div>
-
-<p>to:</p>
-
-<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>intent
-  ↓
-specialized society
-  ├── discovery
-  ├── architecture
-  ├── implementation
-  ├── testing
-  ├── security
-  └── operations
-</code></pre></div></div>
-
-<p>Each agent can have bounded:</p>
-
-<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>knowledge
-skills
-tools
-permissions
-responsibilities
-evidence requirements
-</code></pre></div></div>
-
-<p>The intent becomes the structure that coordinates them.</p>
-
-<figure class="mermaid-static">
-  <img src="/assets/generated/mermaid/87f5527f5c995c52e506.svg" alt="Mermaid diagram" loading="lazy" decoding="async" />
-</figure>
-
-<p>This is where Intent-Oriented Programming becomes more than a DSL.</p>
-
-<p>It becomes a model for <strong>organized agency</strong>.</p>
-
-<h2 id="krishnamurti-observation-before-interpretation">Krishnamurti: observation before interpretation</h2>
-
-<p>There is also an epistemological problem.</p>
-
-<p>An AI system can accumulate enormous amounts of knowledge:</p>
-
-<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>documentation
-ADRs
-tickets
-code
-tests
-incident history
-RAG
-memory
-previous agent conclusions
-</code></pre></div></div>
-
-<p>But accumulated knowledge is not identical to what is happening now.</p>
-
-<p>Krishnamurti repeatedly distinguished observation from the concepts, memories, and judgments through which we interpret what we see. In the language of engineering, that suggests a discipline that is surprisingly practical:</p>
-
-<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>what is happening
-      ≠
-what we know
-      ≠
-what we think it means
-      ≠
-what remains unknown
-</code></pre></div></div>
-
-<figure class="post-figure" style="margin:1.5rem 0;">
-  <img src="/assets/images/posts/intent-oriented-programming/krishnamurti-observation.webp" alt="Observation Before Interpretation — a conceptual portrait of J. Krishnamurti beside observation, knowledge, inference and unknowns" loading="lazy" style="width:100%;height:auto;display:block;object-fit:contain;" />
-  <figcaption>Interpretive illustration: observation, accumulated knowledge, inference, and the unknown should remain distinguishable in an agentic engineering system.</figcaption>
-</figure>
-
-<p>This has direct consequences for AI systems.</p>
-
-<p>An agent looking at a failing production service should not collapse:</p>
-
-<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>RAG result
-historical incident
-current trace
-model hypothesis
-</code></pre></div></div>
-
-<p>into one undifferentiated “understanding.”</p>
-
-<p>A better model keeps them distinct:</p>
-
-<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>Observed evidence
-Historical knowledge
-Inference
-Unknowns
-</code></pre></div></div>
-
-<p>That gives us another principle for Intent-Oriented Programming:</p>
-
-<blockquote>
-  <p><strong>Intent must remain revisable in the presence of observation.</strong></p>
-</blockquote>
-
-<p>If reality contradicts the original assumption, the system should not merely optimize harder toward the original intent.</p>
-
-<p>It should be able to question it.</p>
-
-<h2 id="the-intent-loop">The intent loop</h2>
-
-<p>These three lenses now meet.</p>
-
-<p>Bohm gives us a metaphor for movement between implicit meaning and explicit form.</p>
-
-<p>Minsky gives us a model for coordinated specialized agency.</p>
-
-<p>Krishnamurti reminds us not to confuse accumulated representation with direct observation.</p>
-
-<p>Together they suggest a programming loop:</p>
-
-<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>Intent
-  ↓
-Semantic structure
-  ↓
-Society of agents
-  ↓
-Implementation
-  ↓
-Observation
-  ↓
-Evidence
-  ↓
-Learning
-  ↓
-Revised intent
-</code></pre></div></div>
-
-<p>The key difference from a conventional development pipeline is that <strong>intent is not immutable</strong>.</p>
-
-<p>It is a living part of the system.</p>
-
-<h2 id="what-intent-oriented-programming-might-look-like">What Intent-Oriented Programming might look like</h2>
-
-<p>Ruby makes the idea easy to experiment with.</p>
-
-<p>Imagine:</p>
-
-<div class="language-ruby highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">intent</span> <span class="ss">:reduce_checkout_failure</span> <span class="k">do</span>
-  <span class="n">evidence</span> <span class="ss">:support_tickets</span><span class="p">,</span>
-           <span class="ss">:checkout_metrics</span><span class="p">,</span>
-           <span class="ss">:payment_errors</span>
-
-  <span class="n">outcome</span> <span class="ss">:successful_checkout</span>
-
-  <span class="n">constraints</span> <span class="k">do</span>
-    <span class="nb">require</span> <span class="ss">:pci_compliance</span>
-    <span class="n">preserve</span> <span class="ss">:idempotency</span>
-    <span class="n">prevent</span> <span class="ss">:duplicate_charge</span>
-  <span class="k">end</span>
-
-  <span class="n">delegate</span> <span class="ss">:architecture</span><span class="p">,</span>
-           <span class="ss">:implementation</span><span class="p">,</span>
-           <span class="ss">:verification</span>
-
-  <span class="n">verify</span> <span class="ss">:checkout_contract</span><span class="p">,</span>
-         <span class="ss">:payment_failure_paths</span><span class="p">,</span>
-         <span class="ss">:reconciliation</span>
-
-  <span class="n">observe</span> <span class="ss">:checkout_success_rate</span><span class="p">,</span>
-          <span class="ss">:payment_latency</span><span class="p">,</span>
-          <span class="ss">:retry_rate</span>
-
-  <span class="n">revise_from</span> <span class="ss">:incidents</span><span class="p">,</span>
-              <span class="ss">:customer_feedback</span><span class="p">,</span>
-              <span class="ss">:runtime_evidence</span>
-<span class="k">end</span>
-</code></pre></div></div>
-
-<p>For the checkout example, inquiry should also consider what could challenge the current explanation. The following candidate expressions illustrate that request. They are not part of the executable prototype below.</p>
-
-<div class="language-ruby highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">inquire</span> <span class="ss">:competing_failure_causes</span>
-
-<span class="n">identify</span> <span class="ss">:counterevidence</span>
-
-<span class="n">assess</span> <span class="ss">:what_would_change_the_conclusion</span>
-</code></pre></div></div>
-
-<p>Distinguish observed counterevidence from a proposed test. If the logs cannot distinguish competing explanations, retain the unknown and identify the observation that could resolve it.</p>
-
-<p>A diagram, summary or semantic model presents a partial view. Preserve material constraints and unresolved relationships, and identify omissions when a view cannot show them.</p>
-
-<p>This is not meant to replace classes.</p>
-
-<p>It is meant to answer questions classes do not naturally answer:</p>
-
-<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>Why does this behavior exist?
-Which evidence justified it?
-Which constraints must never be violated?
-What outcome are we optimizing?
-Who may act on it?
-How do we know the implementation is acceptable?
-Which runtime observations should challenge our assumptions?
-</code></pre></div></div>
-
-<p>The compiler—or framework—could project this one intent into many artifacts:</p>
-
-<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>agent tasks
-architecture prompts
-policy checks
-test plans
-observability configuration
-documentation
-semantic graph
-evaluation criteria
-review context
-</code></pre></div></div>
-
-<p>That is where the programming model becomes interesting.</p>
-
-<h2 id="why-ruby-is-an-unusually-good-laboratory">Why Ruby is an unusually good laboratory</h2>
-
-<p>Ruby has a long history of creating languages inside the language.</p>
-
-<p>Rails:</p>
-
-<div class="language-ruby highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">has_many</span> <span class="ss">:orders</span>
-</code></pre></div></div>
-
-<p>RSpec:</p>
-
-<div class="language-ruby highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">expect</span><span class="p">(</span><span class="n">order</span><span class="p">).</span><span class="nf">to</span> <span class="n">be_valid</span>
-</code></pre></div></div>
-
-<p>Rake:</p>
-
-<div class="language-ruby highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">task</span> <span class="ss">deploy: :environment</span>
-</code></pre></div></div>
-
-<p>Bundler:</p>
-
-<div class="language-ruby highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">gem</span> <span class="s2">"rails"</span>
-</code></pre></div></div>
-
-<p>These APIs do more than shorten code.</p>
-
-<p>They turn infrastructure into <strong>domain vocabulary</strong>.</p>
-
-<p>Intent-Oriented Programming needs exactly that ability.</p>
-
-<p>Its primitives are not primarily machine operations.</p>
-
-<p>They are engineering concepts:</p>
-
-<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>intent
-evidence
-constraint
-outcome
-policy
-delegate
-verify
-observe
-revise
-</code></pre></div></div>
-
-<p>Ruby can make these executable without making them look like configuration plumbing.</p>
-
-<p>But the AI age adds a new requirement.</p>
-
-<p>The DSL must not hide meaning behind runtime magic.</p>
-
-<p>It should produce an explicit semantic representation that agents can inspect.</p>
-
-<p>So the design goal becomes:</p>
-
-<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>Ruby expressiveness
-        +
-explicit semantic model
-        +
-machine inspectability
-</code></pre></div></div>
-
-<p>Not just beautiful syntax.</p>
-
-<h2 id="rails-after-convention-over-configuration">Rails after convention over configuration</h2>
-
-<p>Rails may have an equally interesting opportunity.</p>
-
-<p>Convention over configuration historically reduced human cognitive load.</p>
-
-<p>The agentic interpretation could be:</p>
-
-<blockquote>
-  <p><strong>Convention over configuration gives agents a more predictable semantic environment.</strong></p>
-</blockquote>
-
-<p>A Rails application already encodes a large amount of structure:</p>
-
-<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>routes
-controllers
-models
-associations
-validations
-jobs
-transactions
-migrations
-policies
-tests
-events
-deployment conventions
-</code></pre></div></div>
-
-<p>If Rails made these relationships more explicitly queryable, an agent could ask:</p>
-
-<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>What can change an Order?
-
-Which business rule protects this transition?
-
-Which jobs can eventually modify this model?
-
-Which request specs verify this endpoint?
-
-Which migration introduced this field?
-
-Which runtime signal should reveal a failure here?
-</code></pre></div></div>
-
-<p>That is a larger opportunity than simply adding an AI assistant to Rails.</p>
-
-<p>It suggests <strong>Rails itself as a semantic environment for agents</strong>.</p>
-
-<h2 id="intent-does-not-replace-objects">Intent does not replace objects</h2>
-
-<p>A new abstraction does not need to destroy the previous one.</p>
-
-<p>SQL did not eliminate data structures.</p>
-
-<p>Rails did not eliminate HTTP.</p>
-
-<p>Objects did not eliminate functions.</p>
-
-<p>Intent does not eliminate objects.</p>
-
-<p>The layers can coexist:</p>
-
-<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>Intent
-   ↓
-Engineering semantics
-   ↓
-Architecture
-   ↓
-Objects / services / modules
-   ↓
-Functions / data
-   ↓
-Runtime
-</code></pre></div></div>
-
-<p>Intent-Oriented Programming would sit above implementation structures.</p>
-
-<p>Its purpose would be to preserve <strong>why</strong> those structures exist and connect them to evidence and observation.</p>
-
-<p>That is why the name matters.</p>
-
-<p>This is not “prompt-oriented programming.”</p>
-
-<p>The intent is durable.</p>
-
-<p>The prompt is transient.</p>
-
-<h2 id="where-holoflux-fits">Where Holoflux fits</h2>
-
-<p>A later development of this idea makes the semantic layer underneath intent more explicit.</p>
-
-<p><a href="https://github.com/ezoatworks/holoflux">Holoflux</a> does <strong>not</strong> replace Intent-Oriented Programming. The two ideas operate at different levels.</p>
-
-<p>Intent-Oriented Programming remains the <strong>programming paradigm</strong>: it proposes <code class="language-plaintext highlighter-rouge">intent</code> as a first-class computational unit that carries goals, constraints, evidence, delegation, verification, observation, and revision.</p>
-
-<p>In this proposed extension, Holoflux provides a <strong>semantic substrate</strong> in which that intent can be interpreted and acted upon. Basic IOP can be used independently of Holoflux. It makes explicit the concepts, relations, contexts, constraints, evidence, and movements that give an intent meaning beyond the latest prompt.</p>
-
-<p>When used together, HOLOFLUX can supply domain structure for IOP. The diagram below is one possible integration, not a required runtime dependency. The relationship can be summarized as:</p>
-
-<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>OOP       → organizes computation around objects
-FP        → organizes computation around functions
-IOP       → organizes computation around intent
-Holoflux  → provides the semantic space in which intent operates
-</code></pre></div></div>
-
-<p>That distinction matters because an intent should not invent the meaning of the domain every time it executes. It should navigate a structured semantic environment, select relevant evidence, coordinate action, and remain open to correction by observation.</p>
-
-<p>There are at least two useful modes of intent:</p>
-
-<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>Epistemic intent
-    ↓
-understand · explain · compare · visualize
-    ↓
-explication
-
-Operational intent
-    ↓
-change · create · migrate · optimize · deploy
-    ↓
-execution
-</code></pre></div></div>
-
-<p>The first produces explicate forms such as prose, diagrams, maps, or visual language. The second produces changes in the computational world through agents, tools, code, infrastructure, and runtime actions.</p>
-
-<p>An epistemic intent may conclude with sufficient understanding or a recorded unresolved question. An operational intent requires authorization for action and evidence of its outcome. A successful tool call alone establishes neither. Either mode can return observations to the semantic model when available.</p>
-
-<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>Human intent
-    ↓
-Intent-Oriented Programming
-    ↓
-Holoflux semantic space
-    ↓
-Explication / Execution
-    ↓
-Artifact or changed world
-    ↓
-Observation + evidence
-    ↓
-Revised semantic model
-    ↓
-Revised intent
-</code></pre></div></div>
-
-<p>This strengthens the original proposal rather than narrowing it. IOP remains the paradigm that organizes computation around intent; Holoflux explains the semantic environment that makes such intent durable, inspectable, and revisable.</p>
-
-<h2 id="a-small-executable-experiment">A small executable experiment</h2>
-
-<p>The companion package includes a small dependency-free Ruby prototype that tests this idea.</p>
-
-<p>The packaged <code class="language-plaintext highlighter-rouge">examples/checkout_intent.rb</code> contains this declaration.</p>
-
-<div class="language-ruby highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="nb">system</span> <span class="o">=</span> <span class="no">IntentSystem</span><span class="p">.</span><span class="nf">define</span> <span class="k">do</span>
-  <span class="n">intent</span> <span class="ss">:reduce_checkout_failure</span> <span class="k">do</span>
-    <span class="n">evidence</span> <span class="ss">:support_tickets</span><span class="p">,</span> <span class="ss">:checkout_metrics</span><span class="p">,</span> <span class="ss">:payment_errors</span>
-    <span class="n">outcome</span> <span class="ss">:successful_checkout</span>
-
-    <span class="n">constraints</span> <span class="k">do</span>
-      <span class="nb">require</span> <span class="ss">:pci_compliance</span>
-      <span class="n">preserve</span> <span class="ss">:idempotency</span>
-    <span class="k">end</span>
-
-    <span class="n">delegate</span> <span class="ss">:architecture</span><span class="p">,</span> <span class="ss">:implementation</span><span class="p">,</span> <span class="ss">:verification</span>
-    <span class="n">verify</span> <span class="ss">:checkout_contract</span><span class="p">,</span> <span class="ss">:payment_failure_paths</span>
-    <span class="n">observe</span> <span class="ss">:success_rate</span><span class="p">,</span> <span class="ss">:latency</span><span class="p">,</span> <span class="ss">:retry_rate</span>
-    <span class="n">revise_from</span> <span class="ss">:incidents</span><span class="p">,</span> <span class="ss">:customer_feedback</span>
-  <span class="k">end</span>
-<span class="k">end</span>
-</code></pre></div></div>
-
-<p>creates an explicit semantic model.</p>
-
-<p>The prototype serializes the model to JSON and generates a partial Mermaid view. The diagram includes evidence, delegates, verification and observations. Outcomes, constraints and revision sources remain in the JSON and are not yet drawn in the diagram.</p>
-
-<p>The prototype’s <code class="language-plaintext highlighter-rouge">Intent</code> class implements a scoped <code class="language-plaintext highlighter-rouge">require</code> method to record constraints. For a new executable Ruby DSL, <code class="language-plaintext highlighter-rouge">requires</code> could avoid shadowing <code class="language-plaintext highlighter-rouge">Kernel#require</code>, which loads libraries. Contextual ZOAT policy expressions can still use <code class="language-plaintext highlighter-rouge">require</code>.</p>
-
-<p>The important experiment is not the syntax.</p>
-
-<p>It is the invariant:</p>
-
-<blockquote>
-  <p><strong>the executable declaration and the inspectable semantic model come from the same source.</strong></p>
-</blockquote>
-
-<p>The authoring run used Ruby 3.3. The package includes <code class="language-plaintext highlighter-rouge">RUN-RESULTS.md</code> with the recorded test output and <code class="language-plaintext highlighter-rouge">test/intent_system_test.rb</code> for reproducing the checks.</p>
-
-<p><strong><a href="/assets/downloads/intent-oriented-programming-support.zip">Download the Intent-Oriented Programming support package</a></strong></p>
-
-<h2 id="testing-the-proposed-benefit">Testing the proposed benefit</h2>
-
-<p>The <a href="https://github.com/enogrob/project-skills/blob/main/skills/zoat-lang-iop/references/zoat-comparison-experiment.md">ZOAT comparison experiment</a> describes how to compare a precise natural-language request with an equivalent ZOAT expression. Match the model, sources, tools and task, then assess evidence support, semantic fidelity and unsupported claims across isolated trials.</p>
-
-<p>This tests a specific comparison. It does not establish that IOP or ZOAT is generally superior, and no results are claimed here.</p>
-
-<h2 id="the-deeper-responsibility">The deeper responsibility</h2>
-
-<p>The AI age creates a temptation to focus entirely on generation:</p>
-
-<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>How much code can the agent write?
-How quickly?
-How autonomously?
-</code></pre></div></div>
-
-<p>Intent-Oriented Programming asks a different set of questions:</p>
-
-<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>Does the system still know why this code exists?
-
-Can it distinguish evidence from inference?
-
-Can it preserve constraints across agent handoffs?
-
-Can runtime evidence challenge the original plan?
-
-Can humans inspect the semantic structure that guided the agents?
-
-Can a new agent inherit the intent without reconstructing it from fragments?
-</code></pre></div></div>
-
-<p>Those questions are less spectacular than autonomous code generation.</p>
-
-<p>They may be more important.</p>
-
-<p>Because the challenge of agentic software is not merely producing more implementation.</p>
-
-<p>It is preserving <strong>meaning while implementation becomes increasingly fluid</strong>.</p>
-
-<figure class="post-figure" style="margin:1.5rem 0;">
-  <img src="/assets/images/posts/intent-oriented-programming/intent-loop-conclusion.webp" alt="The Intent Loop — a red holoflux at the center of a circular engineering cycle connecting intent, semantic structure, society of agents, implementation, observation, evidence, learning, and revised intent" loading="lazy" style="width:100%;height:auto;display:block;object-fit:contain;" />
-  <figcaption>A closing synthesis: intent becomes a living loop that moves through structure, coordinated agency, implementation, observation, evidence, learning, and revised intent.</figcaption>
-</figure>
-
-<h2 id="conclusion">Conclusion</h2>
-
-<p>Object-oriented programming helped us organize implementation around objects.</p>
-
-<p>The agentic era gives us a reason to explore another organizing principle above implementation:</p>
-
-<blockquote>
-  <p><strong>intent.</strong></p>
-</blockquote>
-
-<p>Intent-Oriented Programming would treat intent as a first-class, executable, inspectable engineering structure.</p>
-
-<p>It would carry:</p>
-
-<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>evidence
-constraints
-outcomes
-policies
-delegation
-verification
-observation
-feedback
-</code></pre></div></div>
-
-<p>AI agents could then unfold that structure into implementations.</p>
-
-<p>A society of specialized agents could collaborate around it.</p>
-
-<p>Runtime evidence could challenge it.</p>
-
-<p>Humans could inspect it.</p>
-
-<p>And the intent itself could evolve.</p>
-
-<p>The result is not programming without code.</p>
-
-<p>It is programming where code is no longer the only—or even the highest—artifact that matters.</p>
-
-<p>Perhaps the next programming question is therefore not:</p>
-
-<blockquote>
-  <p>What objects should this system contain?</p>
-</blockquote>
-
-<p>But:</p>
-
-<blockquote>
-  <p><strong>What intention is this system trying to make real, what must remain true while it does so, and what evidence will tell us whether we were right?</strong></p>
-</blockquote>
-
-<p>That is a different starting point.</p>
-
-<p>And AI may finally make it practical.</p>
-
-<h2 id="references">References</h2>
-
-<ul>
-  <li>
-    <p><strong>David Bohm — <em>The Implicate Order: A New Order for Physics</em></strong><br />
-<a href="https://www.religion-online.org/article/the-implicate-order-a-new-order-for-physics/">https://www.religion-online.org/article/the-implicate-order-a-new-order-for-physics/</a></p>
-  </li>
-  <li>
-    <p><strong>Marvin Minsky — <em>The Society of Mind</em></strong><br />
-<a href="https://mitpressbookstore.mit.edu/book/9780671657130">https://mitpressbookstore.mit.edu/book/9780671657130</a></p>
-  </li>
-  <li>
-    <p><strong>MIT Press — Marvin Minsky / <em>Perceptrons</em> and society theories of mind</strong><br />
-<a href="https://mitpress.mit.edu/9780262534772/perceptrons/">https://mitpress.mit.edu/9780262534772/perceptrons/</a></p>
-  </li>
-  <li>
-    <p><strong>Krishnamurti Foundation Trust — <em>The Core of Krishnamurti’s Teachings</em></strong><br />
-<a href="https://kfoundation.org/core-of-the-teachings/">https://kfoundation.org/core-of-the-teachings/</a></p>
-  </li>
-  <li>
-    <p><strong>Krishnamurti Foundation Trust — <em>Thought and observation</em></strong><br />
-<a href="https://kfoundation.org/media/thought-and-observation/">https://kfoundation.org/media/thought-and-observation/</a></p>
-  </li>
-</ul>]]></content><author><name></name></author><category term="artificial-intelligence" /><category term="software-engineering" /><category term="ruby" /><category term="architecture" /><category term="intent-oriented-programming" /><category term="agentic-ai" /><category term="ruby" /><category term="dsl" /><category term="semantic-model" /><category term="society-of-agents" /><category term="david-bohm" /><category term="marvin-minsky" /><category term="krishnamurti" /><summary type="html"><![CDATA[Intent as the organizing semantic center: human purpose unfolds through evidence, constraints, coordinated agency, implementation, verification, observation, and feedback.]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="https://enogrob.github.io/assets/images/posts/intent-oriented-programming/cover.webp" /><media:content medium="image" url="https://enogrob.github.io/assets/images/posts/intent-oriented-programming/cover.webp" xmlns:media="http://search.yahoo.com/mrss/" /></entry></feed>
+<p>Inquiry · Meaning · Understanding · Intent-Oriented Programming · HOLOFLUX · Provenance · Unknowns · Semantic Revision</p>]]></content><author><name></name></author><category term="ai-native" /><category term="software-engineering" /><category term="philosophy" /><category term="ai-native" /><category term="inquiry" /><category term="meaning" /><category term="knowledge" /><category term="understanding" /><category term="krishnamurti" /><category term="bohm" /><category term="IOP" /><category term="HOLOFLUX" /><summary type="html"><![CDATA[From answer-oriented AI to systems that preserve questions, investigate meaning, and revise understanding.]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="https://enogrob.github.io/assets/images/posts/when-understanding-becomes-a-computational-objective/01-cover.webp" /><media:content medium="image" url="https://enogrob.github.io/assets/images/posts/when-understanding-becomes-a-computational-objective/01-cover.webp" xmlns:media="http://search.yahoo.com/mrss/" /></entry></feed>
