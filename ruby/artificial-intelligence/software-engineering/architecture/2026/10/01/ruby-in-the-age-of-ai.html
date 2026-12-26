@@ -752,6 +752,51 @@ Human intent
 
 <p>The host provides access to sources and tools, enforces permissions, and supports persistent state when available. Independent agent calls and repository changes require an execution environment with the relevant authorization. A proposed selection or generated plan alone does not establish that those actions occurred.</p>
 
+<h3 id="quick-start--start-zoat-interactive-mode">Quick Start — start ZOAT interactive mode</h3>
+
+<p>For a better interactive experience, install the <a href="https://chromewebstore.google.com/detail/chatgpt/hehggadaopoacecdllhhajmbjkdcmajg" target="_blank" rel="noopener noreferrer">ChatGPT Chrome extension</a> and open it alongside this article.</p>
+
+<ol>
+  <li>Add the extension to Chrome.</li>
+  <li>Open the Extensions menu and pin ChatGPT to the toolbar.</li>
+  <li>Click the pinned ChatGPT icon to open the side panel.</li>
+  <li>Keep this article open beside the chat. You can select passages and explore them in the conversation.</li>
+  <li>Paste the bootstrap below into the chat to enter ZOAT interactive mode.</li>
+</ol>
+
+<p>For a host that can read GitHub sources, use the following conversational
+notation to request the skill and enter interactive mode.</p>
+
+<div class="language-ruby highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">source</span> <span class="ss">:project_zoat</span><span class="p">,</span>
+  <span class="ss">uri: </span><span class="s2">"https://github.com/enogrob/project-zoat"</span><span class="p">,</span>
+  <span class="ss">ref: </span><span class="s2">"main"</span><span class="p">,</span> <span class="ss">path: </span><span class="s2">"skills"</span>
+
+<span class="n">apply_skill</span> <span class="ss">:"zoat-lang-iop"</span><span class="p">,</span>
+  <span class="ss">from: :project_zoat</span><span class="p">,</span>
+  <span class="ss">path: </span><span class="s2">"zoat-lang-iop/SKILL.md"</span>
+
+<span class="sr">/zoat enter, silent: false
+</span></code></pre></div></div>
+
+<p>Example interactive banner</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>ZOAT Interactive
+LLM-Native · Ruby-Powered · Intent-Driven
+IOP-First · Grounded in HOLOFLUX
+Mode: explanatory
+</code></pre></div></div>
+
+<p>For minimal unsolicited feedback, use <code class="language-plaintext highlighter-rouge">/zoat enter, silent: true</code>.
+You can then ask <code class="language-plaintext highlighter-rouge">help :architecture</code> or start with
+<code class="language-plaintext highlighter-rouge">intention "Understand Core IOP"</code>.</p>
+
+<p>These are conversational conventions for an LLM host. They do not install
+native slash commands or start a Ruby runtime. The host must be able to read
+the files and interpret the request.</p>
+
+<p>For hosts without GitHub access, provide the complete
+<code class="language-plaintext highlighter-rouge">skills/zoat-lang-iop</code> directory, including the companion file.</p>
+
 <div class="language-ruby highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">intention</span> <span class="s2">"Understand Rails architecture"</span>
 
 <span class="n">inquire</span> <span class="ss">:components</span><span class="p">,</span> <span class="ss">:dependencies</span><span class="p">,</span> <span class="ss">:design_decisions</span>
