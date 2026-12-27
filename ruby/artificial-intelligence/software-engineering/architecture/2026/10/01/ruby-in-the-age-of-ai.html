@@ -769,11 +769,10 @@ notation to request the skill and enter interactive mode.</p>
 
 <div class="language-ruby highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">source</span> <span class="ss">:project_zoat</span><span class="p">,</span>
   <span class="ss">uri: </span><span class="s2">"https://github.com/enogrob/project-zoat"</span><span class="p">,</span>
-  <span class="ss">ref: </span><span class="s2">"main"</span><span class="p">,</span> <span class="ss">path: </span><span class="s2">"skills"</span>
+  <span class="ss">ref: </span><span class="s2">"main"</span><span class="p">,</span> <span class="ss">catalog: </span><span class="s2">"catalogs/skills.zoat"</span>
 
-<span class="n">apply_skill</span> <span class="ss">:"zoat-lang-iop"</span><span class="p">,</span>
-  <span class="ss">from: :project_zoat</span><span class="p">,</span>
-  <span class="ss">path: </span><span class="s2">"zoat-lang-iop/SKILL.md"</span>
+<span class="n">apply_skill</span> <span class="ss">:zoat_lang_iop</span><span class="p">,</span>
+  <span class="ss">from: :project_zoat</span>
 
 <span class="sr">/zoat enter, silent: false
 </span></code></pre></div></div>
@@ -807,7 +806,7 @@ the files and interpret the request.</p>
 <span class="n">explain</span> <span class="ss">:understanding</span><span class="p">,</span> <span class="ss">as: :mermaid</span>
 </code></pre></div></div>
 
-<p>For specialized orders of understanding, the optional <a href="https://github.com/enogrob/project-zoat/tree/main/skills/zoat-holoflux" target="_blank" rel="noopener noreferrer">HOLOFLUX skill</a> can guide a scoped investigation and its sufficiency checks. It can be supplied when needed, while basic ZOAT usage remains independent of it. The linked ZOAT article explores this distinction and provides examples to try.</p>
+<p>For specialized orders of understanding, the optional <a href="https://github.com/enogrob/project-zoat/tree/main/.skills/zoat-holoflux" target="_blank" rel="noopener noreferrer">HOLOFLUX skill</a> can guide a scoped investigation and its sufficiency checks. It can be supplied when needed, while basic ZOAT usage remains independent of it. The linked ZOAT article explores this distinction and provides examples to try.</p>
 
 <h2 id="conclusion">Conclusion</h2>
 

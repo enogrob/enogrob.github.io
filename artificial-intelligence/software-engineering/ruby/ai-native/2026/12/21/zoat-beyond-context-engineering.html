@@ -144,17 +144,16 @@
 
 <h2 id="start-experimenting">Start experimenting</h2>
 
-<p>No Ruby installation or private repository access is required for conversational use. For the full vocabulary, supply the public <a href="https://github.com/enogrob/project-zoat/tree/main/skills/zoat-lang-iop" target="_blank" rel="noopener noreferrer">zoat-lang-iop skill</a> to your host when available. Paste this optional setup once into a capable LLM, then try the examples. Send follow-up turns separately. All sample outputs are editorial illustrations, not recorded executions.</p>
+<p>No Ruby installation or private repository access is required for conversational use. For the full vocabulary, supply the public <a href="https://github.com/enogrob/project-zoat/tree/main/.skills/zoat-lang-iop" target="_blank" rel="noopener noreferrer">zoat-lang-iop skill</a> to your host when available. Paste this optional setup once into a capable LLM, then try the examples. Send follow-up turns separately. All sample outputs are editorial illustrations, not recorded executions.</p>
 
 <p><strong>Copy 0 — optional, portable bootstrap prompt</strong></p>
 
 <div class="language-ruby highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">source</span> <span class="ss">:project_zoat</span><span class="p">,</span>
   <span class="ss">uri: </span><span class="s2">"https://github.com/enogrob/project-zoat"</span><span class="p">,</span>
-  <span class="ss">ref: </span><span class="s2">"main"</span><span class="p">,</span> <span class="ss">path: </span><span class="s2">"skills"</span>
+  <span class="ss">ref: </span><span class="s2">"main"</span><span class="p">,</span> <span class="ss">catalog: </span><span class="s2">"catalogs/skills.zoat"</span>
 
-<span class="n">apply_skill</span> <span class="ss">:"zoat-lang-iop"</span><span class="p">,</span>
-  <span class="ss">from: :project_zoat</span><span class="p">,</span>
-  <span class="ss">path: </span><span class="s2">"zoat-lang-iop/SKILL.md"</span>
+<span class="n">apply_skill</span> <span class="ss">:zoat_lang_iop</span><span class="p">,</span>
+  <span class="ss">from: :project_zoat</span>
 
 <span class="sr">/zoat enter, silent: false
 </span></code></pre></div></div>

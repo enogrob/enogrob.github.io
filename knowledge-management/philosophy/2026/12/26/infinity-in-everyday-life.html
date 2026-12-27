@@ -148,11 +148,10 @@
 
 <div class="language-ruby highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">source</span> <span class="ss">:project_zoat</span><span class="p">,</span>
   <span class="ss">uri: </span><span class="s2">"https://github.com/enogrob/project-zoat"</span><span class="p">,</span>
-  <span class="ss">ref: </span><span class="s2">"main"</span><span class="p">,</span> <span class="ss">path: </span><span class="s2">"skills"</span>
+  <span class="ss">ref: </span><span class="s2">"main"</span><span class="p">,</span> <span class="ss">catalog: </span><span class="s2">"catalogs/skills.zoat"</span>
 
-<span class="n">apply_skill</span> <span class="ss">:"zoat-lang-iop"</span><span class="p">,</span>
-  <span class="ss">from: :project_zoat</span><span class="p">,</span>
-  <span class="ss">path: </span><span class="s2">"zoat-lang-iop/SKILL.md"</span>
+<span class="n">apply_skill</span> <span class="ss">:zoat_lang_iop</span><span class="p">,</span>
+  <span class="ss">from: :project_zoat</span>
 
 <span class="sr">/zoat enter, silent: false
 </span></code></pre></div></div>

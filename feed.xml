@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="4.3.4">Jekyll</generator><link href="https://enogrob.github.io/feed.xml" rel="self" type="application/atom+xml" /><link href="https://enogrob.github.io/" rel="alternate" type="text/html" /><updated>2026-12-27T03:40:34+00:00</updated><id>https://enogrob.github.io/feed.xml</id><title type="html">enogrob - Roberto Nogueira’s blog</title><subtitle>Software/Telecommunications Engineer</subtitle><entry xml:lang="en"><title type="html">Infinity in Everyday Life</title><link href="https://enogrob.github.io/knowledge-management/philosophy/2026/12/26/infinity-in-everyday-life.html" rel="alternate" type="text/html" title="Infinity in Everyday Life" /><published>2026-12-26T00:00:00+00:00</published><updated>2026-12-26T00:00:00+00:00</updated><id>https://enogrob.github.io/knowledge-management/philosophy/2026/12/26/infinity-in-everyday-life</id><content type="html" xml:base="https://enogrob.github.io/knowledge-management/philosophy/2026/12/26/infinity-in-everyday-life.html"><![CDATA[<figure>
+<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="4.3.4">Jekyll</generator><link href="https://enogrob.github.io/feed.xml" rel="self" type="application/atom+xml" /><link href="https://enogrob.github.io/" rel="alternate" type="text/html" /><updated>2026-12-27T09:10:58+00:00</updated><id>https://enogrob.github.io/feed.xml</id><title type="html">enogrob - Roberto Nogueira’s blog</title><subtitle>Software/Telecommunications Engineer</subtitle><entry xml:lang="en"><title type="html">Infinity in Everyday Life</title><link href="https://enogrob.github.io/knowledge-management/philosophy/2026/12/26/infinity-in-everyday-life.html" rel="alternate" type="text/html" title="Infinity in Everyday Life" /><published>2026-12-26T00:00:00+00:00</published><updated>2026-12-26T00:00:00+00:00</updated><id>https://enogrob.github.io/knowledge-management/philosophy/2026/12/26/infinity-in-everyday-life</id><content type="html" xml:base="https://enogrob.github.io/knowledge-management/philosophy/2026/12/26/infinity-in-everyday-life.html"><![CDATA[<figure>
   <img src="/assets/images/posts/infinity-in-everyday-life/cover.webp" alt="Illustrated portraits of Yukteswar and Kushi alongside a galaxy, a golden spiral, grains and plants." />
 </figure>
 
@@ -78,11 +78,10 @@
 
 <div class="language-ruby highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">source</span> <span class="ss">:project_zoat</span><span class="p">,</span>
   <span class="ss">uri: </span><span class="s2">"https://github.com/enogrob/project-zoat"</span><span class="p">,</span>
-  <span class="ss">ref: </span><span class="s2">"main"</span><span class="p">,</span> <span class="ss">path: </span><span class="s2">"skills"</span>
+  <span class="ss">ref: </span><span class="s2">"main"</span><span class="p">,</span> <span class="ss">catalog: </span><span class="s2">"catalogs/skills.zoat"</span>
 
-<span class="n">apply_skill</span> <span class="ss">:"zoat-lang-iop"</span><span class="p">,</span>
-  <span class="ss">from: :project_zoat</span><span class="p">,</span>
-  <span class="ss">path: </span><span class="s2">"zoat-lang-iop/SKILL.md"</span>
+<span class="n">apply_skill</span> <span class="ss">:zoat_lang_iop</span><span class="p">,</span>
+  <span class="ss">from: :project_zoat</span>
 
 <span class="sr">/zoat enter, silent: false
 </span></code></pre></div></div>
@@ -1257,17 +1256,16 @@ Ask the host to return only the two matching titles, with title, author, format 
 
 <h2 id="start-experimenting">Start experimenting</h2>
 
-<p>No Ruby installation or private repository access is required for conversational use. For the full vocabulary, supply the public <a href="https://github.com/enogrob/project-zoat/tree/main/skills/zoat-lang-iop">zoat-lang-iop skill</a> to your host when available. Paste this optional setup once into a capable LLM, then try the examples. Send follow-up turns separately. All sample outputs are editorial illustrations, not recorded executions.</p>
+<p>No Ruby installation or private repository access is required for conversational use. For the full vocabulary, supply the public <a href="https://github.com/enogrob/project-zoat/tree/main/.skills/zoat-lang-iop">zoat-lang-iop skill</a> to your host when available. Paste this optional setup once into a capable LLM, then try the examples. Send follow-up turns separately. All sample outputs are editorial illustrations, not recorded executions.</p>
 
 <p><strong>Copy 0 — optional, portable bootstrap prompt</strong></p>
 
 <div class="language-ruby highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">source</span> <span class="ss">:project_zoat</span><span class="p">,</span>
   <span class="ss">uri: </span><span class="s2">"https://github.com/enogrob/project-zoat"</span><span class="p">,</span>
-  <span class="ss">ref: </span><span class="s2">"main"</span><span class="p">,</span> <span class="ss">path: </span><span class="s2">"skills"</span>
+  <span class="ss">ref: </span><span class="s2">"main"</span><span class="p">,</span> <span class="ss">catalog: </span><span class="s2">"catalogs/skills.zoat"</span>
 
-<span class="n">apply_skill</span> <span class="ss">:"zoat-lang-iop"</span><span class="p">,</span>
-  <span class="ss">from: :project_zoat</span><span class="p">,</span>
-  <span class="ss">path: </span><span class="s2">"zoat-lang-iop/SKILL.md"</span>
+<span class="n">apply_skill</span> <span class="ss">:zoat_lang_iop</span><span class="p">,</span>
+  <span class="ss">from: :project_zoat</span>
 
 <span class="sr">/zoat enter, silent: false
 </span></code></pre></div></div>
