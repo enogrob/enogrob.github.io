@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="4.3.4">Jekyll</generator><link href="https://enogrob.github.io/feed.xml" rel="self" type="application/atom+xml" /><link href="https://enogrob.github.io/" rel="alternate" type="text/html" /><updated>2026-12-27T09:10:58+00:00</updated><id>https://enogrob.github.io/feed.xml</id><title type="html">enogrob - Roberto Nogueira’s blog</title><subtitle>Software/Telecommunications Engineer</subtitle><entry xml:lang="en"><title type="html">Infinity in Everyday Life</title><link href="https://enogrob.github.io/knowledge-management/philosophy/2026/12/26/infinity-in-everyday-life.html" rel="alternate" type="text/html" title="Infinity in Everyday Life" /><published>2026-12-26T00:00:00+00:00</published><updated>2026-12-26T00:00:00+00:00</updated><id>https://enogrob.github.io/knowledge-management/philosophy/2026/12/26/infinity-in-everyday-life</id><content type="html" xml:base="https://enogrob.github.io/knowledge-management/philosophy/2026/12/26/infinity-in-everyday-life.html"><![CDATA[<figure>
+<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="4.3.4">Jekyll</generator><link href="https://enogrob.github.io/feed.xml" rel="self" type="application/atom+xml" /><link href="https://enogrob.github.io/" rel="alternate" type="text/html" /><updated>2026-12-27T09:30:25+00:00</updated><id>https://enogrob.github.io/feed.xml</id><title type="html">enogrob - Roberto Nogueira’s blog</title><subtitle>Software/Telecommunications Engineer</subtitle><entry xml:lang="en"><title type="html">Infinity in Everyday Life</title><link href="https://enogrob.github.io/knowledge-management/philosophy/2026/12/26/infinity-in-everyday-life.html" rel="alternate" type="text/html" title="Infinity in Everyday Life" /><published>2026-12-26T00:00:00+00:00</published><updated>2026-12-26T00:00:00+00:00</updated><id>https://enogrob.github.io/knowledge-management/philosophy/2026/12/26/infinity-in-everyday-life</id><content type="html" xml:base="https://enogrob.github.io/knowledge-management/philosophy/2026/12/26/infinity-in-everyday-life.html"><![CDATA[<figure>
   <img src="/assets/images/posts/infinity-in-everyday-life/cover.webp" alt="Illustrated portraits of Yukteswar and Kushi alongside a galaxy, a golden spiral, grains and plants." />
 </figure>
 
@@ -1218,10 +1218,17 @@ Ask the host to return only the two matching titles, with title, author, format 
   <figcaption>Ruby DSLs and ZOAT share an expressive vocabulary. Their execution models differ. Illustration: Zoatworks.</figcaption>
 </figure>
 
-<section class="rv" aria-label="From Ruby objects to intent">
-  <h3 class="rv__heading">From Ruby objects to intent</h3>
-  <div class="rv-grid">
-    <article class="rv-card"><h4 class="rv-card__title">OOP = data + behaviour</h4><p class="rv-card__body">Object-Oriented Programming brings data and behaviour together in objects.</p></article><article class="rv-card"><h4 class="rv-card__title">IOP = intent + understanding</h4><p class="rv-card__body">ZOAT explores Intent-Oriented Programming by bringing intent and understanding together.</p></article>
+<section aria-label="From Ruby objects to intent" style="margin: 1.5rem 0;">
+  <h3>From Ruby objects to intent</h3>
+  <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr)); gap: 1rem;">
+    <article style="background: #fff4cc; color: #43351a; border: 1px solid #e7d28a; border-radius: 12px; padding: 1.2rem;">
+      <h4 style="color: inherit; margin: 0 0 0.5rem;">OOP = data + behaviour</h4>
+      <p style="color: inherit; margin: 0;">Object-Oriented Programming brings data and behaviour together in objects.</p>
+    </article>
+    <article style="background: #e1f3df; color: #203e29; border: 1px solid #a9d3a4; border-radius: 12px; padding: 1.2rem;">
+      <h4 style="color: inherit; margin: 0 0 0.5rem;">IOP = intent + understanding</h4>
+      <p style="color: inherit; margin: 0;">ZOAT explores Intent-Oriented Programming by bringing intent and understanding together.</p>
+    </article>
   </div>
 </section>
 
