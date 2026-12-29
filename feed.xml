@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="4.3.4">Jekyll</generator><link href="https://enogrob.github.io/feed.xml" rel="self" type="application/atom+xml" /><link href="https://enogrob.github.io/" rel="alternate" type="text/html" /><updated>2026-12-29T15:53:08+00:00</updated><id>https://enogrob.github.io/feed.xml</id><title type="html">enogrob - Roberto Nogueira’s blog</title><subtitle>Software/Telecommunications Engineer</subtitle><entry xml:lang="en"><title type="html">ZOAT in ChatGPT</title><link href="https://enogrob.github.io/artificial-intelligence/software-engineering/ruby/ai-native/2026/12/28/zoat-in-chatgpt.html" rel="alternate" type="text/html" title="ZOAT in ChatGPT" /><published>2026-12-28T15:00:00+00:00</published><updated>2026-12-28T15:00:00+00:00</updated><id>https://enogrob.github.io/artificial-intelligence/software-engineering/ruby/ai-native/2026/12/28/zoat-in-chatgpt</id><content type="html" xml:base="https://enogrob.github.io/artificial-intelligence/software-engineering/ruby/ai-native/2026/12/28/zoat-in-chatgpt.html"><![CDATA[<figure class="post-figure" style="margin: 1.5rem 0;">
+<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="4.3.4">Jekyll</generator><link href="https://enogrob.github.io/feed.xml" rel="self" type="application/atom+xml" /><link href="https://enogrob.github.io/" rel="alternate" type="text/html" /><updated>2026-12-29T16:04:15+00:00</updated><id>https://enogrob.github.io/feed.xml</id><title type="html">enogrob - Roberto Nogueira’s blog</title><subtitle>Software/Telecommunications Engineer</subtitle><entry xml:lang="en"><title type="html">ZOAT in ChatGPT</title><link href="https://enogrob.github.io/artificial-intelligence/software-engineering/ruby/ai-native/2026/12/28/zoat-in-chatgpt.html" rel="alternate" type="text/html" title="ZOAT in ChatGPT" /><published>2026-12-28T15:00:00+00:00</published><updated>2026-12-28T15:00:00+00:00</updated><id>https://enogrob.github.io/artificial-intelligence/software-engineering/ruby/ai-native/2026/12/28/zoat-in-chatgpt</id><content type="html" xml:base="https://enogrob.github.io/artificial-intelligence/software-engineering/ruby/ai-native/2026/12/28/zoat-in-chatgpt.html"><![CDATA[<figure class="post-figure" style="margin: 1.5rem 0;">
   <a href="https://chatgpt.com/plugins/plugins_6b32b54c1b6481918228bb17287510ea">
     <img src="/assets/images/posts/zoat-in-chatgpt/cover.png" alt="ZOAT in ChatGPT. An illustrated Plugins panel shows the ZOAT listing and the @ZOAT entry point." loading="eager" style="width:100%;height:auto;display:block;" />
   </a>
@@ -112,47 +112,9 @@
 
 <h2 id="the-announcement-dsl">The announcement DSL</h2>
 
-<p>The following script expresses the editorial workflow used to prepare this post. RAG names describe collections; the host must resolve sources and permissions. The access assessment names the RAG scope once using conversational ZOAT shorthand. For a Ruby-shaped call, use <code class="language-plaintext highlighter-rouge">rags(...)</code> with parentheses around its arguments. The conditional block uses <code class="language-plaintext highlighter-rouge">:any_failure</code> for any failed result in the preceding assessment. Here, required access that is denied, unbound or unverified fails the access requirement. The more specific <code class="language-plaintext highlighter-rouge">:any_not_accessible</code> condition can also be used for access checks. If any resource is inaccessible or unverified, it requests interruption of the normal workflow followed by a report of the failures. When all resources are verified accessible, the block is skipped. The conditional interruption and reporting pattern, along with the cover and context options, are proposed conversational conventions. The host must supply access evidence and distinguish unknown access from denial. A successful access check does not establish document retrieval; test retrieval separately when needed.</p>
+<p>The scripts after the conclusion express the editorial workflow used to prepare this post. RAG names describe collections; the host must resolve sources and permissions. The access assessment names the RAG scope once using conversational ZOAT shorthand. For a Ruby-shaped call, use <code class="language-plaintext highlighter-rouge">rags(...)</code> with parentheses around its arguments. The conditional block uses <code class="language-plaintext highlighter-rouge">:any_failure</code> for any failed result in the preceding assessment. Here, required access that is denied, unbound or unverified fails the access requirement. The more specific <code class="language-plaintext highlighter-rouge">:any_not_accessible</code> condition can also be used for access checks. If any resource is inaccessible or unverified, it requests interruption of the normal workflow followed by a report of the failures. When all resources are verified accessible, the block is skipped. The conditional interruption and reporting pattern, along with the cover and context options, are proposed conversational conventions. The host must supply access evidence and distinguish unknown access from denial. A successful access check does not establish document retrieval; test retrieval separately when needed.</p>
 
-<pre><code class="language-zoat">source :project_zoat,
-  uri: "https://github.com/enogrob/project-zoat",
-  ref: "main",
-  catalog: "catalogs/skills.zoat"
-
-apply_skill :zoat_lang_iop, from: :project_zoat
-apply_skill :zoat_holoflux, from: :project_zoat
-apply_skill :zoat_visual_infograph, from: :project_zoat
-
-intention "Create a complete post announcing the ZOAT
-  ChatGPT plugin and introducing ZOAT through deep understanding."
-
-assess :access, rags :zoat_knowledge, :blog_history, :ruby_dsl_reference
-
-on :any_failure do
-  interrupt :workflow
-  report :assessment
-end
-
-inquire :intent_oriented_programming, rag: :zoat_knowledge
-inquire :zoat_architecture, rag: :zoat_knowledge
-inquire :zoat_lang_iop_guide, from: :zoat_project_docs
-inquire :ruby_dsl, rag: :ruby_dsl_reference
-inquire :previous_zoat_announcements, rag: :blog_history
-
-source :zoat_chatgpt_plugin,
-  uri: "https://chatgpt.com/plugins/plugins_6b32b54c1b6481918228bb17287510ea"
-inquire :plugin_capabilities, from: :zoat_chatgpt_plugin
-
-deep_understand :zoat_chatgpt_announcement
-
-assess :understanding, for: :sufficiency
-
-explain :understanding, as: :article
-explain :understanding, as: :infograph, with: :cover
-explain :understanding, as: :infograph, with: :context, for: :conclusion
-
-assess :understanding, for: :sufficiency
-</code></pre>
+<p>The article, cover and architecture scripts are collected after the conclusion.</p>
 
 <p>The <a href="https://github.com/enogrob/project-zoat/blob/main/catalogs/rags.zoat">RAG catalog</a> defines these profiles. Retrieving blog history and Ruby documentation requires the host to access the corresponding sources. The guide, HOLOFLUX guidance and plugin metadata informed this article.</p>
 
@@ -166,6 +128,127 @@ assess :understanding, for: :sufficiency
   </a>
   <figcaption>ZOAT Architecture: the intent loop, optional HOLOFLUX inquiry, AI assets and host capabilities. Illustration: Zoatworks.</figcaption>
 </figure>
+
+<p>The illustration follows the <a href="https://github.com/enogrob/project-zoat#architecture">ZOAT architecture</a>. Agents may use skills, consult sources and use RAG profiles. RAG profiles reference logical sources. Core IOP and the AI domain request capabilities from the external host, which controls access. Interactive help and optional review support the representation. The connections are conceptual. The Intent Loop illustrates how an intention can guide understanding and assessment, with further inquiry when needed. Deep Understand requests the experimental HOLOFLUX profile to investigate consequential unknowns and revise supported claims. The diagram is a teaching view of these relationships.</p>
+
+<h3 id="zoat-scripts">ZOAT scripts</h3>
+
+<p>The three scripts describe the cover, architecture illustration and article text. The visual briefs and Intent Loop are proposed conversational conventions that require host support.</p>
+
+<details>
+  <summary>ZOAT script for the cover infographic</summary>
+
+  <pre><code class="language-zoat">source :project_zoat,
+  uri: "https://github.com/enogrob/project-zoat",
+  ref: "main",
+  catalog: "catalogs/skills.zoat"
+
+apply_skill :zoat_lang_iop, from: :project_zoat
+apply_skill :zoat_holoflux, from: :project_zoat
+apply_skill :zoat_visual_infograph, from: :project_zoat
+
+intention "Create the cover for ZOAT in ChatGPT,
+  announcing ZOAT as a ChatGPT plugin and expressing
+  its Ruby-inspired, AI-native language of intent."
+
+source :announcement,
+  uri: "https://github.com/enogrob/blog-source/blob/main/_posts/2026-12-28-zoat-in-chatgpt.md"
+
+source :zoat_logo,
+  uri: "https://raw.githubusercontent.com/enogrob/project-zoat/main/images/zoat.png"
+
+inquire :zoat_identity, from: :announcement
+inquire :ruby_inspiration, from: :announcement
+inquire :plugin_experience, from: :announcement
+
+inspect :zoat_logo
+inspect :cover_visual_references
+
+deep_understand :zoat_chatgpt_announcement
+
+assess :understanding, for: :sufficiency
+
+on :any_failure do
+  interrupt :workflow
+  report :assessment
+end
+
+visual_brief do
+  title "ZOAT in ChatGPT"
+  subtitle "The LLM AI-Native Language of Intent"
+  highlight "as a ChatGPT plugin"
+
+  title_position :top_center
+  title_scale :dominant
+
+  depict :ruby_gemstone,
+    at: :lower_left,
+    field: :ruby_red
+
+  use :zoat_logo,
+    at: :center_left
+
+  connect :ruby_gemstone, :zoat_logo,
+    through: :golden_organic_filaments,
+    meaning: :ruby_inspired_semantic_notation
+
+  depict :chatgpt_plugins_panel,
+    at: :right,
+    status: :illustrative
+
+  panel_content do
+    heading "Plugins"
+    search "ZOAT"
+    listing "ZOAT LLM AI-Native Language"
+    icon :zoat_logo
+  end
+
+  highlight "Type @ZOAT to start",
+    at: :below_plugin_panel
+
+  attribution "Crafted by Zoatworks",
+    at: :bottom_center
+
+  use :golden_organic_filaments
+  use :luminous_network_connections
+  use :full_spectrum_color, with: :central_yellow_emphasis
+  use :bright_editorial_background
+  use :clear_typographic_hierarchy
+
+  preserve :logo_proportions
+  preserve :visual_identity
+  preserve :text_readability
+
+  avoid :invented_logos
+  avoid :architecture_diagrams
+  avoid :unverified_plugin_claims
+
+  create :original_composition
+end
+
+explain :understanding, as: :infograph, with: :cover
+
+assess :image, against: :visual_brief
+
+on :any_failure do
+  report :assessment
+  revisit :intent_loop
+end
+
+intent_loop do
+  inquire :visual_gaps, from: :assessment
+  revise :visual_brief, from: :visual_gaps
+  preserve :accepted_elements
+
+  explain :understanding, as: :infograph, with: :cover
+  assess :image, against: :visual_brief
+
+  stop :when_sufficient
+  stop :when_no_progress
+end
+</code></pre>
+
+</details>
 
 <details>
   <summary>ZOAT script for the architecture infographic</summary>
@@ -294,7 +377,47 @@ end
 
 </details>
 
-<p>The illustration follows the <a href="https://github.com/enogrob/project-zoat#architecture">ZOAT architecture</a>. Agents may use skills, consult sources and use RAG profiles. RAG profiles reference logical sources. Core IOP and the AI domain request capabilities from the external host, which controls access. Interactive help and optional review support the representation. The connections are conceptual. The Intent Loop illustrates how an intention can guide understanding and assessment, with further inquiry when needed. Deep Understand requests the experimental HOLOFLUX profile to investigate consequential unknowns and revise supported claims. The diagram is a teaching view of these relationships.</p>
+<details>
+  <summary>ZOAT script for the article</summary>
+
+  <pre><code class="language-zoat">source :project_zoat,
+  uri: "https://github.com/enogrob/project-zoat",
+  ref: "main",
+  catalog: "catalogs/skills.zoat"
+
+apply_skill :zoat_lang_iop, from: :project_zoat
+apply_skill :zoat_holoflux, from: :project_zoat
+apply_skill :zoat_visual_infograph, from: :project_zoat
+
+intention "Write the article ZOAT in ChatGPT, announcing the
+  ZOAT ChatGPT plugin and introducing ZOAT through deep understanding."
+
+assess :access, rags :zoat_knowledge, :blog_history, :ruby_dsl_reference
+
+on :any_failure do
+  interrupt :workflow
+  report :assessment
+end
+
+inquire :intent_oriented_programming, rag: :zoat_knowledge
+inquire :zoat_architecture, rag: :zoat_knowledge
+inquire :zoat_lang_iop_guide, from: :project_zoat
+inquire :ruby_dsl, rag: :ruby_dsl_reference
+inquire :previous_zoat_announcements, rag: :blog_history
+
+source :zoat_chatgpt_plugin,
+  uri: "https://chatgpt.com/plugins/plugins_6b32b54c1b6481918228bb17287510ea"
+inquire :plugin_capabilities, from: :zoat_chatgpt_plugin
+
+deep_understand :zoat_chatgpt_announcement
+
+assess :understanding, for: :sufficiency
+
+explain :understanding, as: :article
+assess :understanding, for: :sufficiency
+</code></pre>
+
+</details>
 
 <p>Explore the <a href="https://github.com/enogrob/project-zoat">ZOAT repository</a>, the <a href="https://github.com/enogrob/project-zoat/blob/main/docs/zoat-lang-iop-guide.md">Lang IOP Guide</a>, and the <a href="https://chatgpt.com/plugins/plugins_6b32b54c1b6481918228bb17287510ea">ChatGPT plugin</a>.</p>
 
