@@ -180,47 +180,47 @@
 
 <h2 id="the-announcement-dsl">The announcement DSL</h2>
 
-<p>The following script expresses the editorial workflow used to prepare this post. RAG names describe collections; the host must resolve sources and permissions. The access assessment names the RAG scope once with <code class="language-plaintext highlighter-rouge">rags(...)</code>. The conditional block uses <code class="language-plaintext highlighter-rouge">:any_failure</code> for any failed result in the preceding assessment. Here, required access that is denied, unbound or unverified fails the access requirement. The more specific <code class="language-plaintext highlighter-rouge">:any_not_accessible</code> condition can also be used for access checks. If any resource is inaccessible or unverified, it requests interruption of the normal workflow followed by a report of the failures. When all resources are verified accessible, the block is skipped. The conditional interruption and reporting pattern, along with the cover and context options, are proposed conversational conventions. The host must supply access evidence and distinguish unknown access from denial. A successful access check does not establish document retrieval; test retrieval separately when needed.</p>
+<p>The following script expresses the editorial workflow used to prepare this post. RAG names describe collections; the host must resolve sources and permissions. The access assessment names the RAG scope once using conversational ZOAT shorthand. For a Ruby-shaped call, use <code class="language-plaintext highlighter-rouge">rags(...)</code> with parentheses around its arguments. The conditional block uses <code class="language-plaintext highlighter-rouge">:any_failure</code> for any failed result in the preceding assessment. Here, required access that is denied, unbound or unverified fails the access requirement. The more specific <code class="language-plaintext highlighter-rouge">:any_not_accessible</code> condition can also be used for access checks. If any resource is inaccessible or unverified, it requests interruption of the normal workflow followed by a report of the failures. When all resources are verified accessible, the block is skipped. The conditional interruption and reporting pattern, along with the cover and context options, are proposed conversational conventions. The host must supply access evidence and distinguish unknown access from denial. A successful access check does not establish document retrieval; test retrieval separately when needed.</p>
 
-<div class="language-ruby highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">source</span> <span class="ss">:project_zoat</span><span class="p">,</span>
-  <span class="ss">uri: </span><span class="s2">"https://github.com/enogrob/project-zoat"</span><span class="p">,</span>
-  <span class="ss">ref: </span><span class="s2">"main"</span><span class="p">,</span>
-  <span class="ss">catalog: </span><span class="s2">"catalogs/skills.zoat"</span>
+<pre><code class="language-zoat">source :project_zoat,
+  uri: "https://github.com/enogrob/project-zoat",
+  ref: "main",
+  catalog: "catalogs/skills.zoat"
 
-<span class="n">apply_skill</span> <span class="ss">:zoat_lang_iop</span><span class="p">,</span> <span class="ss">from: :project_zoat</span>
-<span class="n">apply_skill</span> <span class="ss">:zoat_holoflux</span><span class="p">,</span> <span class="ss">from: :project_zoat</span>
-<span class="n">apply_skill</span> <span class="ss">:zoat_visual_infograph</span><span class="p">,</span> <span class="ss">from: :project_zoat</span>
+apply_skill :zoat_lang_iop, from: :project_zoat
+apply_skill :zoat_holoflux, from: :project_zoat
+apply_skill :zoat_visual_infograph, from: :project_zoat
 
-<span class="n">intention</span> <span class="s2">"Create a complete post announcing the ZOAT
-  ChatGPT plugin and introducing ZOAT through deep understanding."</span>
+intention "Create a complete post announcing the ZOAT
+  ChatGPT plugin and introducing ZOAT through deep understanding."
 
-<span class="n">assess</span> <span class="ss">:access</span><span class="p">,</span> <span class="n">rags</span><span class="p">(</span><span class="ss">:zoat_knowledge</span><span class="p">,</span> <span class="ss">:blog_history</span><span class="p">,</span> <span class="ss">:ruby_dsl_reference</span><span class="p">)</span>
+assess :access, rags :zoat_knowledge, :blog_history, :ruby_dsl_reference
 
-<span class="n">on</span> <span class="ss">:any_failure</span> <span class="k">do</span>
-  <span class="n">interrupt</span> <span class="ss">:workflow</span>
-  <span class="n">report</span> <span class="ss">:assessment</span>
-<span class="k">end</span>
+on :any_failure do
+  interrupt :workflow
+  report :assessment
+end
 
-<span class="n">inquire</span> <span class="ss">:intent_oriented_programming</span><span class="p">,</span> <span class="ss">rag: :zoat_knowledge</span>
-<span class="n">inquire</span> <span class="ss">:zoat_architecture</span><span class="p">,</span> <span class="ss">rag: :zoat_knowledge</span>
-<span class="n">inquire</span> <span class="ss">:zoat_lang_iop_guide</span><span class="p">,</span> <span class="ss">from: :zoat_project_docs</span>
-<span class="n">inquire</span> <span class="ss">:ruby_dsl</span><span class="p">,</span> <span class="ss">rag: :ruby_dsl_reference</span>
-<span class="n">inquire</span> <span class="ss">:previous_zoat_announcements</span><span class="p">,</span> <span class="ss">rag: :blog_history</span>
+inquire :intent_oriented_programming, rag: :zoat_knowledge
+inquire :zoat_architecture, rag: :zoat_knowledge
+inquire :zoat_lang_iop_guide, from: :zoat_project_docs
+inquire :ruby_dsl, rag: :ruby_dsl_reference
+inquire :previous_zoat_announcements, rag: :blog_history
 
-<span class="n">source</span> <span class="ss">:zoat_chatgpt_plugin</span><span class="p">,</span>
-  <span class="ss">uri: </span><span class="s2">"https://chatgpt.com/plugins/plugins_6b32b54c1b6481918228bb17287510ea"</span>
-<span class="n">inquire</span> <span class="ss">:plugin_capabilities</span><span class="p">,</span> <span class="ss">from: :zoat_chatgpt_plugin</span>
+source :zoat_chatgpt_plugin,
+  uri: "https://chatgpt.com/plugins/plugins_6b32b54c1b6481918228bb17287510ea"
+inquire :plugin_capabilities, from: :zoat_chatgpt_plugin
 
-<span class="n">deep_understand</span> <span class="ss">:zoat_chatgpt_announcement</span>
+deep_understand :zoat_chatgpt_announcement
 
-<span class="n">assess</span> <span class="ss">:understanding</span><span class="p">,</span> <span class="ss">for: :sufficiency</span>
+assess :understanding, for: :sufficiency
 
-<span class="n">explain</span> <span class="ss">:understanding</span><span class="p">,</span> <span class="ss">as: :article</span>
-<span class="n">explain</span> <span class="ss">:understanding</span><span class="p">,</span> <span class="ss">as: :infograph</span><span class="p">,</span> <span class="ss">with: :cover</span>
-<span class="n">explain</span> <span class="ss">:understanding</span><span class="p">,</span> <span class="ss">as: :infograph</span><span class="p">,</span> <span class="ss">with: :context</span><span class="p">,</span> <span class="ss">for: :conclusion</span>
+explain :understanding, as: :article
+explain :understanding, as: :infograph, with: :cover
+explain :understanding, as: :infograph, with: :context, for: :conclusion
 
-<span class="n">assess</span> <span class="ss">:understanding</span><span class="p">,</span> <span class="ss">for: :sufficiency</span>
-</code></pre></div></div>
+assess :understanding, for: :sufficiency
+</code></pre>
 
 <p>The <a href="https://github.com/enogrob/project-zoat/blob/main/catalogs/rags.zoat" target="_blank" rel="noopener noreferrer">RAG catalog</a> defines these profiles. Retrieving blog history and Ruby documentation requires the host to access the corresponding sources. The guide, HOLOFLUX guidance and plugin metadata informed this article.</p>
 
