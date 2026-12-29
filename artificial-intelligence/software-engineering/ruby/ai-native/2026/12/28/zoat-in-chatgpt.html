@@ -107,13 +107,17 @@
 
 <h3 id="option-2--zoat-interactive-workflow">Option 2 — ZOAT interactive workflow</h3>
 
-<p>You can also ask ChatGPT to use the public <a href="https://github.com/enogrob/project-zoat" target="_blank" rel="noopener noreferrer">ZOAT project</a> guidance. This is useful when exploring an article or starting a conversation from the project source. See <a href="https://enogrob.github.io/knowledge-management/philosophy/2026/12/26/infinity-in-everyday-life.html">Infinity in Everyday Life</a> for a longer example.</p>
+<p>For a better interactive experience, install the <a href="https://chromewebstore.google.com/detail/chatgpt/hehggadaopoacecdllhhajmbjkdcmajg" target="_blank" rel="noopener noreferrer">ChatGPT Chrome extension</a> and open it alongside an article you want to explore.</p>
 
 <ol>
-  <li>Open ChatGPT. To explore a web article alongside the chat, open the ChatGPT side panel in Chrome and keep the article in the current tab.</li>
-  <li>Paste the bootstrap below into the chat.</li>
-  <li>Check whether the host could access the project guidance, then enter your intention and continue the inquiry.</li>
+  <li>Add the extension to Chrome.</li>
+  <li>Open the Extensions menu and pin ChatGPT to the toolbar.</li>
+  <li>Click the pinned ChatGPT icon to open the side panel.</li>
+  <li>Keep the article open beside the chat. You can select passages and explore them in the conversation.</li>
+  <li>Paste the bootstrap below into the chat to enter ZOAT interactive mode.</li>
 </ol>
+
+<p>Ask the model to use the linked ZOAT guidance. The host needs access to the project and any tools or private collections used in the inquiry.</p>
 
 <div class="language-ruby highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">source</span> <span class="ss">:project_zoat</span><span class="p">,</span>
   <span class="ss">uri: </span><span class="s2">"https://github.com/enogrob/project-zoat"</span><span class="p">,</span>
@@ -125,7 +129,11 @@
 <span class="sr">/zoat enter, silent: false
 </span></code></pre></div></div>
 
-<p>For an overview, request <code class="language-plaintext highlighter-rouge">help :architecture</code> or try the Rails example above. The notation describes a conversational workflow. Access to repository files, page content and other tools depends on the host. If access is unavailable, provide the relevant guidance or passage in the chat.</p>
+<p>The commands are conversational ZOAT notation. They describe the requested workflow and do not imply a standalone Ruby program or installed CLI.</p>
+
+<p>For an overview, request <code class="language-plaintext highlighter-rouge">help :architecture</code> or try the Rails example above. Check whether the host could access the project guidance before relying on it.</p>
+
+<p>See <a href="https://enogrob.github.io/knowledge-management/philosophy/2026/12/26/infinity-in-everyday-life.html">Infinity in Everyday Life</a> for a worked example of exploring sources with this workflow.</p>
 
 <p>The <a href="https://github.com/enogrob/project-zoat/blob/main/docs/zoat-lang-iop-guide.md" target="_blank" rel="noopener noreferrer">ZOAT Lang IOP Guide</a> offers a progressive learning path covering inquiry, evidence, sources, skills, collaboration and host governance.</p>
 
