@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="4.3.4">Jekyll</generator><link href="https://enogrob.github.io/feed.xml" rel="self" type="application/atom+xml" /><link href="https://enogrob.github.io/" rel="alternate" type="text/html" /><updated>2026-12-29T17:47:33+00:00</updated><id>https://enogrob.github.io/feed.xml</id><title type="html">enogrob - Roberto Nogueira’s blog</title><subtitle>Software/Telecommunications Engineer</subtitle><entry xml:lang="en"><title type="html">ZOAT in ChatGPT</title><link href="https://enogrob.github.io/artificial-intelligence/software-engineering/ruby/ai-native/2026/12/28/zoat-in-chatgpt.html" rel="alternate" type="text/html" title="ZOAT in ChatGPT" /><published>2026-12-28T15:00:00+00:00</published><updated>2026-12-28T15:00:00+00:00</updated><id>https://enogrob.github.io/artificial-intelligence/software-engineering/ruby/ai-native/2026/12/28/zoat-in-chatgpt</id><content type="html" xml:base="https://enogrob.github.io/artificial-intelligence/software-engineering/ruby/ai-native/2026/12/28/zoat-in-chatgpt.html"><![CDATA[<figure class="post-figure" style="margin: 1.5rem 0;">
+<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="4.3.4">Jekyll</generator><link href="https://enogrob.github.io/feed.xml" rel="self" type="application/atom+xml" /><link href="https://enogrob.github.io/" rel="alternate" type="text/html" /><updated>2026-12-29T18:11:35+00:00</updated><id>https://enogrob.github.io/feed.xml</id><title type="html">enogrob - Roberto Nogueira’s blog</title><subtitle>Software/Telecommunications Engineer</subtitle><entry xml:lang="en"><title type="html">ZOAT in ChatGPT</title><link href="https://enogrob.github.io/artificial-intelligence/software-engineering/ruby/ai-native/2026/12/28/zoat-in-chatgpt.html" rel="alternate" type="text/html" title="ZOAT in ChatGPT" /><published>2026-12-28T15:00:00+00:00</published><updated>2026-12-28T15:00:00+00:00</updated><id>https://enogrob.github.io/artificial-intelligence/software-engineering/ruby/ai-native/2026/12/28/zoat-in-chatgpt</id><content type="html" xml:base="https://enogrob.github.io/artificial-intelligence/software-engineering/ruby/ai-native/2026/12/28/zoat-in-chatgpt.html"><![CDATA[<figure class="post-figure" style="margin: 1.5rem 0;">
   <a href="https://chatgpt.com/plugins/plugins_6b32b54c1b6481918228bb17287510ea">
     <img src="/assets/images/posts/zoat-in-chatgpt/cover.png" alt="ZOAT in ChatGPT. An illustrated Plugins panel shows the ZOAT listing and the @ZOAT entry point." loading="eager" style="width:100%;height:auto;display:block;" />
   </a>
@@ -440,8 +440,9 @@
 <span class="n">apply_skill</span> <span class="ss">:zoat_holoflux</span><span class="p">,</span> <span class="ss">from: :project_zoat</span>
 <span class="n">apply_skill</span> <span class="ss">:zoat_visual_infograph</span><span class="p">,</span> <span class="ss">from: :project_zoat</span>
 
-<span class="n">intention</span> <span class="s2">"Create a ZOAT architecture infographic for the post
-  ZOAT in ChatGPT, using the project's visual identity."</span>
+<span class="n">intention</span> <span class="s2">"Create a ZOAT architecture infographic for the
+  ZOAT in ChatGPT article, expressing its three architectural
+  layers through a luminous organic visual language."</span>
 
 <span class="n">source</span> <span class="ss">:announcement</span><span class="p">,</span>
   <span class="ss">uri: </span><span class="s2">"https://github.com/enogrob/blog-source/blob/main/_posts/2026-12-28-zoat-in-chatgpt.md"</span>
@@ -452,6 +453,27 @@
 <span class="n">source</span> <span class="ss">:holoflux_logo</span><span class="p">,</span>
   <span class="ss">uri: </span><span class="s2">"https://raw.githubusercontent.com/enogrob/project-zoat/main/images/holoflux.png"</span>
 
+<span class="n">source</span> <span class="ss">:visual_references</span><span class="p">,</span>
+  <span class="ss">uri: </span><span class="s2">"https://github.com/enogrob/project-zoat"</span><span class="p">,</span>
+  <span class="ss">ref: </span><span class="s2">"main"</span><span class="p">,</span>
+  <span class="ss">path: </span><span class="s2">".skills/zoat-visual-infograph/assets/references"</span>
+
+<span class="nb">inspect</span> <span class="ss">:semantic_continuity</span><span class="p">,</span>
+  <span class="ss">from: :visual_references</span><span class="p">,</span>
+  <span class="ss">file: </span><span class="s2">"context-semantic-continuity.webp"</span>
+
+<span class="nb">inspect</span> <span class="ss">:intent_loop_style</span><span class="p">,</span>
+  <span class="ss">from: :visual_references</span><span class="p">,</span>
+  <span class="ss">file: </span><span class="s2">"context-iop-intent-loop.webp"</span>
+
+<span class="nb">inspect</span> <span class="ss">:zoat_project_style</span><span class="p">,</span>
+  <span class="ss">from: :visual_references</span><span class="p">,</span>
+  <span class="ss">file: </span><span class="s2">"cover-project-zoat.webp"</span>
+
+<span class="nb">select</span> <span class="ss">:semantic_continuity</span><span class="p">,</span> <span class="ss">as: :primary_visual_reference</span>
+<span class="nb">select</span> <span class="ss">:intent_loop_style</span><span class="p">,</span> <span class="ss">:zoat_project_style</span><span class="p">,</span>
+  <span class="ss">as: :supporting_visual_references</span>
+
 <span class="n">inquire</span> <span class="ss">:zoat_architecture</span><span class="p">,</span> <span class="ss">from: :announcement</span>
 <span class="n">inquire</span> <span class="ss">:ai_asset_relationships</span><span class="p">,</span> <span class="ss">from: :announcement</span>
 <span class="n">inquire</span> <span class="ss">:holoflux_role</span><span class="p">,</span> <span class="ss">from: :announcement</span>
@@ -459,8 +481,14 @@
 <span class="nb">inspect</span> <span class="ss">:zoat_logo</span>
 <span class="nb">inspect</span> <span class="ss">:holoflux_logo</span>
 
-<span class="n">deep_understand</span> <span class="ss">:zoat_architecture</span>
+<span class="n">identify</span> <span class="ss">:visual_grammar</span><span class="p">,</span>
+  <span class="ss">from: </span><span class="p">[</span><span class="ss">:primary_visual_reference</span><span class="p">,</span> <span class="ss">:supporting_visual_references</span><span class="p">]</span>
 
+<span class="n">preserve</span> <span class="ss">:luminous_flows</span><span class="p">,</span> <span class="ss">:organic_mesh</span><span class="p">,</span> <span class="ss">:integrated_spectrum</span>
+<span class="n">exclude</span> <span class="ss">:reference_titles</span><span class="p">,</span> <span class="ss">:reference_labels</span><span class="p">,</span> <span class="ss">:reference_logos</span>
+<span class="n">exclude</span> <span class="ss">:reference_compositions</span><span class="p">,</span> <span class="ss">:reference_qr_codes</span>
+
+<span class="n">deep_understand</span> <span class="ss">:zoat_architecture</span>
 <span class="n">assess</span> <span class="ss">:understanding</span><span class="p">,</span> <span class="ss">for: :sufficiency</span>
 
 <span class="n">on</span> <span class="ss">:any_failure</span> <span class="k">do</span>
@@ -469,88 +497,165 @@
 <span class="k">end</span>
 
 <span class="n">visual_brief</span> <span class="k">do</span>
-  <span class="n">title</span> <span class="s2">"ZOAT Architecture"</span>
-  <span class="n">title_position</span> <span class="ss">:top_left</span>
+  <span class="n">title</span> <span class="s2">"ZOAT Architecture"</span><span class="p">,</span>
+    <span class="ss">at: :top_left</span><span class="p">,</span>
+    <span class="ss">layout: :single_line</span>
+
+  <span class="nb">format</span> <span class="ss">:landscape</span><span class="p">,</span> <span class="ss">aspect_ratio: </span><span class="s2">"16:9"</span>
+
+  <span class="n">typography</span> <span class="k">do</span>
+    <span class="n">title_style</span> <span class="ss">:bold_sans_serif</span>
+    <span class="n">title_color</span> <span class="ss">:deep_navy</span>
+    <span class="n">title_underline</span> <span class="ss">:thin_spectrum_gradient</span>
+    <span class="n">label_style</span> <span class="ss">:bold_sans_serif</span>
+    <span class="n">concept_style</span> <span class="ss">:bold_italic</span>
+    <span class="n">preserve</span> <span class="ss">:readability</span><span class="p">,</span> <span class="ss">:contrast</span>
+  <span class="k">end</span>
+
+  <span class="n">background</span> <span class="k">do</span>
+    <span class="n">field</span> <span class="ss">:bright_white</span>
+    <span class="n">preserve</span> <span class="ss">:negative_space</span>
+  <span class="k">end</span>
+
+  <span class="n">apply</span> <span class="ss">:visual_grammar</span><span class="p">,</span>
+    <span class="ss">to: :zoat_architecture</span><span class="p">,</span>
+    <span class="ss">scope: :style_only</span>
 
   <span class="n">depict</span> <span class="ss">:core_iop</span><span class="p">,</span>
     <span class="ss">at: :upper_center</span><span class="p">,</span>
     <span class="ss">field: :golden_yellow</span><span class="p">,</span>
-    <span class="ss">concepts: </span><span class="s2">"Intent, Understand, Assess"</span>
+    <span class="ss">shape: :flattened_organic_lens</span><span class="p">,</span>
+    <span class="ss">heading: </span><span class="s2">"CORE IOP"</span>
 
-  <span class="n">use</span> <span class="ss">:zoat_logo</span><span class="p">,</span> <span class="ss">at: :core_iop</span>
+  <span class="n">use</span> <span class="ss">:zoat_logo</span><span class="p">,</span>
+    <span class="ss">at: :top_of_core_iop</span><span class="p">,</span>
+    <span class="ss">scale: :compact</span><span class="p">,</span>
+    <span class="ss">preserve: :original_proportions</span><span class="p">,</span>
+    <span class="ss">show_label: </span><span class="kp">false</span>
 
   <span class="n">depict</span> <span class="ss">:intent_loop</span><span class="p">,</span>
     <span class="ss">within: :core_iop</span><span class="p">,</span>
+    <span class="ss">layout: :horizontal</span><span class="p">,</span>
     <span class="ss">path: </span><span class="p">[</span><span class="ss">:intent</span><span class="p">,</span> <span class="ss">:understand</span><span class="p">,</span> <span class="ss">:assess</span><span class="p">,</span> <span class="ss">:intent</span><span class="p">]</span>
+
+  <span class="n">render</span> <span class="ss">:intent_loop</span><span class="p">,</span>
+    <span class="ss">nodes: :white_gold_outlined_capsules</span><span class="p">,</span>
+    <span class="ss">forward: :short_golden_arrows</span><span class="p">,</span>
+    <span class="ss">returning: :curved_golden_arrow</span>
+
+  <span class="n">label</span> <span class="ss">:intent_loop</span><span class="p">,</span> <span class="s2">"Intent Loop"</span>
 
   <span class="n">depict</span> <span class="ss">:ai_domain</span><span class="p">,</span>
     <span class="ss">at: :lower_left</span><span class="p">,</span>
     <span class="ss">field: :green_turquoise</span><span class="p">,</span>
-    <span class="ss">concepts: </span><span class="s2">"Skills, Sources, Agents, RAG"</span>
+    <span class="ss">accents: </span><span class="p">[</span><span class="ss">:cyan</span><span class="p">,</span> <span class="ss">:violet</span><span class="p">],</span>
+    <span class="ss">shape: :wide_asymmetric_lens</span><span class="p">,</span>
+    <span class="ss">heading: </span><span class="s2">"AI DOMAIN"</span>
+
+  <span class="n">arrange</span> <span class="ss">:ai_domain</span><span class="p">,</span>
+    <span class="ss">skills: :upper_center</span><span class="p">,</span>
+    <span class="ss">sources: :middle_left</span><span class="p">,</span>
+    <span class="ss">agents: :middle_right</span><span class="p">,</span>
+    <span class="ss">rag: :lower_center</span>
 
   <span class="n">connect</span> <span class="ss">:agents</span><span class="p">,</span> <span class="ss">:skills</span>
   <span class="n">connect</span> <span class="ss">:agents</span><span class="p">,</span> <span class="ss">:sources</span>
-  <span class="n">connect</span> <span class="ss">:agents</span><span class="p">,</span> <span class="ss">:rag_profiles</span>
-  <span class="n">connect</span> <span class="ss">:rag_profiles</span><span class="p">,</span> <span class="ss">:logical_sources</span>
+  <span class="n">connect</span> <span class="ss">:agents</span><span class="p">,</span> <span class="ss">:rag</span>
+  <span class="n">connect</span> <span class="ss">:rag</span><span class="p">,</span> <span class="ss">:sources</span>
+
+  <span class="n">render</span> <span class="ss">:ai_domain_connections</span><span class="p">,</span> <span class="ss">style: :fine_white_arrows</span>
+  <span class="n">avoid</span> <span class="ss">:additional_ai_domain_arrows</span>
+
+  <span class="n">connect</span> <span class="ss">:ai_domain</span><span class="p">,</span> <span class="ss">:core_iop</span><span class="p">,</span>
+    <span class="ss">label: </span><span class="s2">"Uses core concepts"</span><span class="p">,</span>
+    <span class="ss">style: :curved_golden_arrow</span>
 
   <span class="n">depict</span> <span class="ss">:host_realization</span><span class="p">,</span>
     <span class="ss">at: :right</span><span class="p">,</span>
     <span class="ss">field: :electric_blue</span><span class="p">,</span>
-    <span class="ss">concepts: </span><span class="s2">"Capabilities, Permissions, MCP"</span>
+    <span class="ss">shape: :wide_organic_lens</span><span class="p">,</span>
+    <span class="ss">heading: </span><span class="s2">"HOST REALIZATION"</span>
 
-  <span class="n">connect</span> <span class="ss">:core_iop</span><span class="p">,</span> <span class="ss">:ai_domain</span><span class="p">,</span>
-    <span class="ss">to: :host_realization</span><span class="p">,</span>
-    <span class="ss">through: :capability_requests</span>
+  <span class="n">use</span> <span class="ss">:crystalline_forms</span><span class="p">,</span>
+    <span class="ss">within: :host_realization</span><span class="p">,</span>
+    <span class="ss">at: :upper_edge</span><span class="p">,</span>
+    <span class="ss">style: :translucent_blue</span>
+
+  <span class="n">arrange</span> <span class="ss">:host_realization</span><span class="p">,</span>
+    <span class="ss">concepts: </span><span class="p">[</span><span class="s2">"Capabilities"</span><span class="p">,</span> <span class="s2">"Permissions"</span><span class="p">,</span> <span class="s2">"MCP"</span><span class="p">],</span>
+    <span class="ss">layout: :horizontal</span>
+
+  <span class="n">connect</span> <span class="ss">:core_iop</span><span class="p">,</span> <span class="ss">:host_realization</span><span class="p">,</span>
+    <span class="ss">label: </span><span class="s2">"Capability requests"</span><span class="p">,</span>
+    <span class="ss">style: :dashed_orange_arrow</span>
 
   <span class="n">depict</span> <span class="ss">:holoflux</span><span class="p">,</span>
     <span class="ss">at: :upper_right</span><span class="p">,</span>
-    <span class="ss">role: </span><span class="s2">"Deep Understand"</span><span class="p">,</span>
+    <span class="ss">field: :ruby_red</span><span class="p">,</span>
+    <span class="ss">border: :golden_yellow</span><span class="p">,</span>
+    <span class="ss">shape: :horizontal_capsule</span><span class="p">,</span>
+    <span class="ss">heading: </span><span class="s2">"Deep Understand"</span><span class="p">,</span>
+    <span class="ss">subtitle: </span><span class="s2">"HOLOFLUX"</span><span class="p">,</span>
+    <span class="ss">description: </span><span class="s2">"Investigate evidence · Revise understanding"</span><span class="p">,</span>
     <span class="ss">status: :optional_experimental</span>
 
-  <span class="n">use</span> <span class="ss">:holoflux_logo</span><span class="p">,</span> <span class="ss">at: :holoflux</span>
+  <span class="n">use</span> <span class="ss">:holoflux_logo</span><span class="p">,</span>
+    <span class="ss">at: :top_of_holoflux</span><span class="p">,</span>
+    <span class="ss">focus: :red_network_sphere</span><span class="p">,</span>
+    <span class="ss">scale: :compact</span>
+
+  <span class="n">connect</span> <span class="ss">:core_iop</span><span class="p">,</span> <span class="ss">:holoflux</span><span class="p">,</span>
+    <span class="ss">style: :dashed_orange_arrow</span>
 
   <span class="n">depict</span> <span class="ss">:zoat_interactive</span><span class="p">,</span>
     <span class="ss">at: :bottom_center</span><span class="p">,</span>
-    <span class="ss">concepts: </span><span class="s2">"Interactive help, Reviewer"</span>
+    <span class="ss">field: :violet_magenta</span><span class="p">,</span>
+    <span class="ss">shape: :wide_flattened_lens</span><span class="p">,</span>
+    <span class="ss">heading: </span><span class="s2">"ZOAT INTERACTIVE"</span><span class="p">,</span>
+    <span class="ss">concepts: </span><span class="p">[</span><span class="s2">"Interactive help"</span><span class="p">,</span> <span class="s2">"Reviewer (optional)"</span><span class="p">]</span>
 
-  <span class="n">use</span> <span class="ss">:golden_organic_filaments</span>
-  <span class="n">use</span> <span class="ss">:luminous_network_connections</span>
-  <span class="n">use</span> <span class="ss">:full_spectrum_color</span>
-  <span class="n">use</span> <span class="ss">:bright_editorial_background</span>
+  <span class="n">use</span> <span class="ss">:medium_density_triangulated_mesh</span>
+  <span class="n">use</span> <span class="ss">:fine_golden_filaments</span>
+  <span class="n">use</span> <span class="ss">:fine_curved_orbits</span>
+  <span class="n">use</span> <span class="ss">:small_golden_nodes</span>
+  <span class="n">use</span> <span class="ss">:translucent_spectrum_flows</span>
+  <span class="n">use</span> <span class="ss">:central_golden_nexus</span>
 
-  <span class="n">preserve</span> <span class="ss">:logo_proportions</span>
-  <span class="n">preserve</span> <span class="ss">:conceptual_relationships</span>
-  <span class="n">preserve</span> <span class="ss">:visual_identity</span>
+  <span class="n">unify</span> <span class="ss">:visual_fields</span><span class="p">,</span> <span class="ss">through: :organic_network</span>
 
-  <span class="n">avoid</span> <span class="ss">:invented_logos</span>
-  <span class="n">avoid</span> <span class="ss">:unreadable_labels</span>
+  <span class="n">preserve</span> <span class="ss">:conceptual_relationships</span><span class="p">,</span> <span class="ss">:logo_proportions</span>
+  <span class="n">preserve</span> <span class="ss">:label_readability</span><span class="p">,</span> <span class="ss">:visual_identity</span>
+
+  <span class="n">avoid</span> <span class="ss">:duplicate_logo_text</span><span class="p">,</span> <span class="ss">:oversized_logos</span>
+  <span class="n">avoid</span> <span class="ss">:heavy_borders</span><span class="p">,</span> <span class="ss">:excessive_glow</span><span class="p">,</span> <span class="ss">:overly_dense_mesh</span>
+  <span class="n">avoid</span> <span class="ss">:rectangular_cards</span><span class="p">,</span> <span class="ss">:extraneous_text</span>
 
   <span class="n">create</span> <span class="ss">:original_composition</span>
 <span class="k">end</span>
 
-<span class="n">explain</span> <span class="ss">:understanding</span><span class="p">,</span> <span class="ss">as: :infograph</span><span class="p">,</span> <span class="ss">with: :context</span>
-
-<span class="n">assess</span> <span class="ss">:image</span><span class="p">,</span> <span class="ss">against: :visual_brief</span>
-
-<span class="n">on</span> <span class="ss">:any_failure</span> <span class="k">do</span>
-  <span class="n">report</span> <span class="ss">:assessment</span>
-  <span class="n">revisit</span> <span class="ss">:intent_loop</span>
-<span class="k">end</span>
-
 <span class="n">intent_loop</span> <span class="k">do</span>
+  <span class="n">explain</span> <span class="ss">:understanding</span><span class="p">,</span> <span class="ss">as: :infograph</span><span class="p">,</span> <span class="ss">with: :context</span><span class="p">,</span>
+    <span class="ss">reference_images: </span><span class="p">[</span>
+      <span class="ss">:semantic_continuity</span><span class="p">,</span> <span class="ss">:intent_loop_style</span><span class="p">,</span> <span class="ss">:zoat_project_style</span><span class="p">,</span>
+      <span class="ss">:zoat_logo</span><span class="p">,</span> <span class="ss">:holoflux_logo</span>
+    <span class="p">]</span>
+
+  <span class="n">assess</span> <span class="ss">:image</span><span class="p">,</span> <span class="ss">against: :visual_brief</span><span class="p">,</span>
+    <span class="ss">for: </span><span class="p">[</span><span class="ss">:composition</span><span class="p">,</span> <span class="ss">:visual_grammar</span><span class="p">,</span> <span class="ss">:label_accuracy</span><span class="p">,</span>
+          <span class="ss">:logo_fidelity</span><span class="p">,</span> <span class="ss">:connection_accuracy</span><span class="p">,</span> <span class="ss">:readability</span><span class="p">]</span>
+
   <span class="n">inquire</span> <span class="ss">:visual_gaps</span><span class="p">,</span> <span class="ss">from: :assessment</span>
-
-  <span class="n">revise</span> <span class="ss">:visual_brief</span><span class="p">,</span> <span class="ss">from: :visual_gaps</span>
-
-  <span class="n">preserve</span> <span class="ss">:accepted_elements</span>
-
-  <span class="n">explain</span> <span class="ss">:understanding</span><span class="p">,</span> <span class="ss">as: :infograph</span><span class="p">,</span> <span class="ss">with: :context</span>
-
-  <span class="n">assess</span> <span class="ss">:image</span><span class="p">,</span> <span class="ss">against: :visual_brief</span>
 
   <span class="n">stop</span> <span class="ss">:when_sufficient</span>
   <span class="n">stop</span> <span class="ss">:when_no_progress</span>
+  <span class="n">stop</span> <span class="ss">:after</span><span class="p">,</span> <span class="ss">iterations: </span><span class="mi">5</span>
+
+  <span class="n">revise</span> <span class="ss">:visual_brief</span><span class="p">,</span> <span class="ss">from: :visual_gaps</span>
+  <span class="n">preserve</span> <span class="ss">:accepted_elements</span>
 <span class="k">end</span>
+
+<span class="n">report</span> <span class="ss">:assessment</span>
+<span class="n">present</span> <span class="ss">:final_image</span>
 </code></pre></div>  </div>
 
 </details>]]></content><author><name></name></author><category term="artificial-intelligence" /><category term="software-engineering" /><category term="ruby" /><category term="ai-native" /><category term="zoat" /><category term="chatgpt" /><category term="plugins" /><category term="intent-oriented-programming" /><category term="ruby" /><category term="holoflux" /><category term="deep-understanding" /><summary type="html"><![CDATA[Explore ZOAT in ChatGPT, its Ruby-shaped intent notation, HOLOFLUX inquiry, and three-layer architecture.]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="https://enogrob.github.io/assets/images/posts/zoat-in-chatgpt/cover.png" /><media:content medium="image" url="https://enogrob.github.io/assets/images/posts/zoat-in-chatgpt/cover.png" xmlns:media="http://search.yahoo.com/mrss/" /></entry><entry xml:lang="en"><title type="html">Infinity in Everyday Life</title><link href="https://enogrob.github.io/knowledge-management/philosophy/2026/12/26/infinity-in-everyday-life.html" rel="alternate" type="text/html" title="Infinity in Everyday Life" /><published>2026-12-26T00:00:00+00:00</published><updated>2026-12-26T00:00:00+00:00</updated><id>https://enogrob.github.io/knowledge-management/philosophy/2026/12/26/infinity-in-everyday-life</id><content type="html" xml:base="https://enogrob.github.io/knowledge-management/philosophy/2026/12/26/infinity-in-everyday-life.html"><![CDATA[<figure>
