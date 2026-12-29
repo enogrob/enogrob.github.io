@@ -358,7 +358,12 @@
 
   <span class="n">use</span> <span class="ss">:zoat_logo</span><span class="p">,</span>
     <span class="ss">at: :center_left</span><span class="p">,</span>
+    <span class="ss">scale: :slightly_larger</span><span class="p">,</span>
     <span class="ss">fidelity: :preserve_sphere_and_network_pattern</span>
+
+  <span class="n">emphasize</span> <span class="ss">:zoat_logo</span><span class="p">,</span>
+    <span class="ss">relative_to: :ruby_gemstone</span><span class="p">,</span>
+    <span class="ss">preserve: :panel_and_text_readability</span>
 
   <span class="n">connect</span> <span class="ss">:ruby_gemstone</span><span class="p">,</span> <span class="ss">:zoat_logo</span><span class="p">,</span>
     <span class="ss">through: :golden_organic_filaments</span><span class="p">,</span>
@@ -410,7 +415,8 @@
 <span class="n">review</span> <span class="k">do</span>
   <span class="nb">inspect</span> <span class="ss">:actual_result</span>
   <span class="n">assess</span> <span class="ss">:title_alignment</span><span class="p">,</span> <span class="ss">:title_gradient</span><span class="p">,</span> <span class="ss">:text_readability</span>
-  <span class="n">assess</span> <span class="ss">:logo_fidelity</span><span class="p">,</span> <span class="ss">:organic_connections</span><span class="p">,</span> <span class="ss">:palette_integration</span>
+  <span class="n">assess</span> <span class="ss">:logo_fidelity</span><span class="p">,</span> <span class="ss">:logo_prominence</span>
+  <span class="n">assess</span> <span class="ss">:organic_connections</span><span class="p">,</span> <span class="ss">:palette_integration</span>
 <span class="k">end</span>
 
 <span class="n">on</span> <span class="ss">:any_failure</span> <span class="k">do</span>
@@ -563,62 +569,6 @@
 </code></pre></div>  </div>
 
 </details>
-<p><br></p>
-
-<h2 id="conclusion">Conclusion</h2>
-
-<p>ZOAT offers a way to make the purpose of an AI conversation explicit and to refine understanding through inquiry. HOLOFLUX supplies guidance for examining evidence and unknowns. The host remains responsible for actual capabilities and authorization.</p>
-
-<figure class="post-figure" style="margin: 1.5rem 0;">
-  <a href="/assets/images/posts/zoat-in-chatgpt/architecture.png">
-    <img src="/assets/images/posts/zoat-in-chatgpt/architecture.png" alt="ZOAT Architecture showing Core IOP and its intent loop, HOLOFLUX Deep Understand, AI Domain, Host Realization and ZOAT Interactive." loading="lazy" style="width:100%;height:auto;display:block;">
-  </a>
-  <figcaption>ZOAT Architecture: the intent loop, optional HOLOFLUX inquiry, AI assets and host capabilities. Illustration: Zoatworks.</figcaption>
-</figure>
-
-<p>The illustration follows the <a href="https://github.com/enogrob/project-zoat#architecture" target="_blank" rel="noopener noreferrer">ZOAT architecture</a>. Agents may use skills, consult sources and use RAG profiles. RAG profiles reference logical sources. Core IOP and the AI domain request capabilities from the external host, which controls access. Interactive help and optional review support the representation. The connections are conceptual. The Intent Loop illustrates how an intention can guide understanding and assessment, with further inquiry when needed. Deep Understand requests the experimental HOLOFLUX profile to investigate consequential unknowns and revise supported claims. The diagram is a teaching view of these relationships.</p>
-
-<h2 id="references">References</h2>
-
-<ul>
-  <li><a href="https://github.com/enogrob/project-zoat#architecture" target="_blank" rel="noopener noreferrer">ZOAT project repository and architecture</a></li>
-  <li><a href="https://github.com/enogrob/project-zoat/blob/main/docs/zoat-lang-iop-guide.md" target="_blank" rel="noopener noreferrer">ZOAT Lang IOP Guide</a></li>
-  <li><a href="https://github.com/enogrob/project-zoat/blob/main/catalogs/rags.zoat" target="_blank" rel="noopener noreferrer">ZOAT RAG catalog</a></li>
-  <li><a href="https://github.com/enogrob/project-zoat/blob/main/.skills/zoat-holoflux/SKILL.md" target="_blank" rel="noopener noreferrer">HOLOFLUX skill guidance</a></li>
-  <li><a href="https://github.com/enogrob/project-zoat/blob/main/.skills/zoat-visual-infograph/SKILL.md" target="_blank" rel="noopener noreferrer">Visual Infograph guidance</a></li>
-  <li><a href="https://chatgpt.com/plugins/plugins_6b32b54c1b6481918228bb17287510ea" target="_blank" rel="noopener noreferrer">ZOAT ChatGPT plugin</a></li>
-</ul>
-
-<p><em>Crafted by Zoatworks — Turning Complexity into Understanding</em></p>
-
-<h2 id="roberto-nogueiras-blog">Roberto Nogueira’s blog</h2>
-
-<table>
-  <tr>
-    <td width="100"><a href="https://enogrob.github.io/about/"><img src="/assets/images/enogrob.png" width="90" alt="Roberto Nogueira"></a></td>
-    <td>
-<strong><a href="https://enogrob.github.io/">enogrob — Roberto Nogueira’s blog</a></strong><br>
-Software and Telecommunications Engineer<br>
-<a href="mailto:enogrob@gmail.com">enogrob@gmail.com</a>
-</td>
-  </tr>
-</table>
-
-<h2 id="related-reading">Related reading</h2>
-
-<ul>
-  <li><a href="/artificial-intelligence/software-engineering/ruby/ai-native/2026/12/21/zoat-beyond-context-engineering.html">ZOAT — The Language of Intent in the Age of AI</a></li>
-  <li><a href="/ruby/artificial-intelligence/software-engineering/architecture/2026/10/01/ruby-in-the-age-of-ai.html">Ruby in the Age of AI</a></li>
-</ul>
-
-<h2 id="shoutout--zoat">Shoutout — ZOAT</h2>
-
-<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 1.25rem; margin: 1rem 0;">
-  <figure style="flex: 0 0 140px; max-width: 100%; margin: 0;">
-    <img src="/assets/images/posts/ruby-in-the-age-of-ai/ruby-zoat.webp" alt="A red Ruby gemstone connects through a golden network to the green ZOAT sphere." loading="lazy" style="display: block; width: 100%; height: auto; border-radius: 8px;">
-  </figure>
-  <p style="flex: 1 1 240px; margin: 0;">Ruby made intent easier to express through readable domain languages. <strong>What happens when that idea meets ChatGPT?</strong> The <a href="https://chatgpt.com/plugins/plugins_6b32b54c1b6481918228bb17287510ea" target="_blank" rel="noopener noreferrer">ZOAT ChatGPT plugin</a> brings ZOAT’s experimental, Ruby-shaped language of intent into an interactive conversation. Type <code>@ZOAT</code> to begin if your account has access.</p>
-</div>
 
 </article>
 
