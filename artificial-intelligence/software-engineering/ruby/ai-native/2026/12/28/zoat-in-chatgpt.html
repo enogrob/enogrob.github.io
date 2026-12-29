@@ -52,7 +52,7 @@
         
 <link rel="stylesheet" href="/assets/css/static-mermaid.css">
 
-<a href="_posts/2026-12-28-zoat-in-chatgpt.md" target="_blank" rel="noopener">Edit this page</a>
+<a href="https://github.com/enogrob/blog-source/edit/main/_posts/2026-12-28-zoat-in-chatgpt.md" target="_blank" rel="noopener noopener noreferrer">Edit this page</a>
 
 <br>
 <nav class="translation-controls" aria-label="Article language">
@@ -73,11 +73,11 @@
   <figcaption>ZOAT in ChatGPT. The Plugins panel is an illustration. Access depends on your account. Illustration: Zoatworks.</figcaption>
 </figure>
 
-<p>ZOAT is now available as a ChatGPT plugin for interactive exploration. The plugin brings the project’s language guidance into a conversation, making it easier to experiment with Intent-Oriented Programming (IOP).</p>
+<p>ZOAT is available as a private ChatGPT plugin for accounts with access. The plugin brings the project’s language guidance into a conversation, making it easier to experiment with Intent-Oriented Programming (IOP).</p>
 
 <p><strong><a href="https://chatgpt.com/plugins/plugins_6b32b54c1b6481918228bb17287510ea" target="_blank" rel="noopener noreferrer">Open the ZOAT ChatGPT plugin</a></strong></p>
 
-<p>The inspected plugin release is version 0.3.0 and is currently private. Availability depends on your ChatGPT account’s access.</p>
+<p>The release reviewed for this article was version 0.3.0. If the plugin is unavailable to your account, use the repository-based workflow below.</p>
 
 <h2 id="what-is-zoat">What is ZOAT?</h2>
 
@@ -180,7 +180,7 @@
 
 <h2 id="the-announcement-dsl">The announcement DSL</h2>
 
-<p>The following script expresses the editorial workflow used to prepare this post. RAG names describe collections; the host must resolve sources and permissions. The cover and context options are proposed editorial instructions interpreted by the host, not guaranteed native commands.</p>
+<p>The following script expresses the editorial workflow used to prepare this post. RAG names describe collections; the host must resolve sources and permissions. The conditional report block and the cover and context options are proposed conversational conventions. The host must check access and report failures or unknown access when the condition applies.</p>
 
 <div class="language-ruby highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">source</span> <span class="ss">:project_zoat</span><span class="p">,</span>
   <span class="ss">uri: </span><span class="s2">"https://github.com/enogrob/project-zoat"</span><span class="p">,</span>
@@ -194,9 +194,9 @@
 <span class="n">intention</span> <span class="s2">"Create a complete post announcing the ZOAT
   ChatGPT plugin and introducing ZOAT through deep understanding."</span>
 
-<span class="n">rags</span> <span class="ss">:zoat_knowledge</span>
-<span class="n">rags</span> <span class="ss">:blog_history</span>
-<span class="n">rags</span> <span class="ss">:ruby_dsl_reference</span>
+<span class="n">report</span> <span class="ss">:access_failures</span><span class="p">,</span> <span class="ss">when: :any_not_accessible</span> <span class="k">do</span>
+  <span class="n">rags</span> <span class="ss">:zoat_knowledge</span><span class="p">,</span> <span class="ss">:blog_history</span><span class="p">,</span> <span class="ss">:ruby_dsl_reference</span>
+<span class="k">end</span>
 
 <span class="n">inquire</span> <span class="ss">:intent_oriented_programming</span><span class="p">,</span> <span class="ss">rag: :zoat_knowledge</span>
 <span class="n">inquire</span> <span class="ss">:zoat_architecture</span><span class="p">,</span> <span class="ss">rag: :zoat_knowledge</span>
@@ -212,9 +212,9 @@
 
 <span class="n">assess</span> <span class="ss">:understanding</span><span class="p">,</span> <span class="ss">for: :sufficiency</span>
 
-<span class="n">explicate</span> <span class="ss">:understanding</span><span class="p">,</span> <span class="ss">as: :article</span>
-<span class="n">explicate</span> <span class="ss">:understanding</span><span class="p">,</span> <span class="ss">as: :infograph</span><span class="p">,</span> <span class="ss">with: :cover</span>
-<span class="n">explicate</span> <span class="ss">:understanding</span><span class="p">,</span> <span class="ss">as: :infograph</span><span class="p">,</span> <span class="ss">with: :context</span><span class="p">,</span> <span class="ss">for: :conclusion</span>
+<span class="n">explain</span> <span class="ss">:understanding</span><span class="p">,</span> <span class="ss">as: :article</span>
+<span class="n">explain</span> <span class="ss">:understanding</span><span class="p">,</span> <span class="ss">as: :infograph</span><span class="p">,</span> <span class="ss">with: :cover</span>
+<span class="n">explain</span> <span class="ss">:understanding</span><span class="p">,</span> <span class="ss">as: :infograph</span><span class="p">,</span> <span class="ss">with: :context</span><span class="p">,</span> <span class="ss">for: :conclusion</span>
 
 <span class="n">assess</span> <span class="ss">:understanding</span><span class="p">,</span> <span class="ss">for: :sufficiency</span>
 </code></pre></div></div>
