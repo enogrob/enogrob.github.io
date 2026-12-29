@@ -203,10 +203,9 @@
 
 <p>The three scripts describe the cover, architecture illustration and article text. The visual briefs and Intent Loop are proposed conversational conventions that require host support.</p>
 
-<details>
-  <summary>ZOAT script for the cover infographic</summary>
+<h3 id="cover-infographic-script">Cover infographic script</h3>
 
-  <pre><code class="language-zoat">source :project_zoat,
+<pre><code class="language-zoat">source :project_zoat,
   uri: "https://github.com/enogrob/project-zoat",
   ref: "main",
   catalog: "catalogs/skills.zoat"
@@ -316,134 +315,134 @@ intent_loop do
 end
 </code></pre>
 
-</details>
-
 <details>
   <summary>ZOAT script for the architecture infographic</summary>
 
-  <pre><code class="language-zoat">source :project_zoat,
-  uri: "https://github.com/enogrob/project-zoat",
-  ref: "main",
-  catalog: "catalogs/skills.zoat"
+  <div class="language-ruby highlighter-rouge">
+<div class="highlight"><pre class="highlight"><code><span class="n">source</span> <span class="ss">:project_zoat</span><span class="p">,</span>
+  <span class="ss">uri: </span><span class="s2">"https://github.com/enogrob/project-zoat"</span><span class="p">,</span>
+  <span class="ss">ref: </span><span class="s2">"main"</span><span class="p">,</span>
+  <span class="ss">catalog: </span><span class="s2">"catalogs/skills.zoat"</span>
 
-apply_skill :zoat_lang_iop, from: :project_zoat
-apply_skill :zoat_holoflux, from: :project_zoat
-apply_skill :zoat_visual_infograph, from: :project_zoat
+<span class="n">apply_skill</span> <span class="ss">:zoat_lang_iop</span><span class="p">,</span> <span class="ss">from: :project_zoat</span>
+<span class="n">apply_skill</span> <span class="ss">:zoat_holoflux</span><span class="p">,</span> <span class="ss">from: :project_zoat</span>
+<span class="n">apply_skill</span> <span class="ss">:zoat_visual_infograph</span><span class="p">,</span> <span class="ss">from: :project_zoat</span>
 
-intention "Create a ZOAT architecture infographic for the post
-  ZOAT in ChatGPT, using the project's visual identity."
+<span class="n">intention</span> <span class="s2">"Create a ZOAT architecture infographic for the post
+  ZOAT in ChatGPT, using the project's visual identity."</span>
 
-source :announcement,
-  uri: "https://github.com/enogrob/blog-source/blob/main/_posts/2026-12-28-zoat-in-chatgpt.md"
+<span class="n">source</span> <span class="ss">:announcement</span><span class="p">,</span>
+  <span class="ss">uri: </span><span class="s2">"https://github.com/enogrob/blog-source/blob/main/_posts/2026-12-28-zoat-in-chatgpt.md"</span>
 
-source :zoat_logo,
-  uri: "https://raw.githubusercontent.com/enogrob/project-zoat/main/images/zoat.png"
+<span class="n">source</span> <span class="ss">:zoat_logo</span><span class="p">,</span>
+  <span class="ss">uri: </span><span class="s2">"https://raw.githubusercontent.com/enogrob/project-zoat/main/images/zoat.png"</span>
 
-source :holoflux_logo,
-  uri: "https://raw.githubusercontent.com/enogrob/project-zoat/main/images/holoflux.png"
+<span class="n">source</span> <span class="ss">:holoflux_logo</span><span class="p">,</span>
+  <span class="ss">uri: </span><span class="s2">"https://raw.githubusercontent.com/enogrob/project-zoat/main/images/holoflux.png"</span>
 
-inquire :zoat_architecture, from: :announcement
-inquire :ai_asset_relationships, from: :announcement
-inquire :holoflux_role, from: :announcement
+<span class="n">inquire</span> <span class="ss">:zoat_architecture</span><span class="p">,</span> <span class="ss">from: :announcement</span>
+<span class="n">inquire</span> <span class="ss">:ai_asset_relationships</span><span class="p">,</span> <span class="ss">from: :announcement</span>
+<span class="n">inquire</span> <span class="ss">:holoflux_role</span><span class="p">,</span> <span class="ss">from: :announcement</span>
 
-inspect :zoat_logo
-inspect :holoflux_logo
+<span class="nb">inspect</span> <span class="ss">:zoat_logo</span>
+<span class="nb">inspect</span> <span class="ss">:holoflux_logo</span>
 
-deep_understand :zoat_architecture
+<span class="n">deep_understand</span> <span class="ss">:zoat_architecture</span>
 
-assess :understanding, for: :sufficiency
+<span class="n">assess</span> <span class="ss">:understanding</span><span class="p">,</span> <span class="ss">for: :sufficiency</span>
 
-on :any_failure do
-  interrupt :workflow
-  report :assessment
-end
+<span class="n">on</span> <span class="ss">:any_failure</span> <span class="k">do</span>
+  <span class="n">interrupt</span> <span class="ss">:workflow</span>
+  <span class="n">report</span> <span class="ss">:assessment</span>
+<span class="k">end</span>
 
-visual_brief do
-  title "ZOAT Architecture"
-  title_position :top_left
+<span class="n">visual_brief</span> <span class="k">do</span>
+  <span class="n">title</span> <span class="s2">"ZOAT Architecture"</span>
+  <span class="n">title_position</span> <span class="ss">:top_left</span>
 
-  depict :core_iop,
-    at: :upper_center,
-    field: :golden_yellow,
-    concepts: "Intent, Understand, Assess"
+  <span class="n">depict</span> <span class="ss">:core_iop</span><span class="p">,</span>
+    <span class="ss">at: :upper_center</span><span class="p">,</span>
+    <span class="ss">field: :golden_yellow</span><span class="p">,</span>
+    <span class="ss">concepts: </span><span class="s2">"Intent, Understand, Assess"</span>
 
-  use :zoat_logo, at: :core_iop
+  <span class="n">use</span> <span class="ss">:zoat_logo</span><span class="p">,</span> <span class="ss">at: :core_iop</span>
 
-  depict :intent_loop,
-    within: :core_iop,
-    path: [:intent, :understand, :assess, :intent]
+  <span class="n">depict</span> <span class="ss">:intent_loop</span><span class="p">,</span>
+    <span class="ss">within: :core_iop</span><span class="p">,</span>
+    <span class="ss">path: </span><span class="p">[</span><span class="ss">:intent</span><span class="p">,</span> <span class="ss">:understand</span><span class="p">,</span> <span class="ss">:assess</span><span class="p">,</span> <span class="ss">:intent</span><span class="p">]</span>
 
-  depict :ai_domain,
-    at: :lower_left,
-    field: :green_turquoise,
-    concepts: "Skills, Sources, Agents, RAG"
+  <span class="n">depict</span> <span class="ss">:ai_domain</span><span class="p">,</span>
+    <span class="ss">at: :lower_left</span><span class="p">,</span>
+    <span class="ss">field: :green_turquoise</span><span class="p">,</span>
+    <span class="ss">concepts: </span><span class="s2">"Skills, Sources, Agents, RAG"</span>
 
-  connect :agents, :skills
-  connect :agents, :sources
-  connect :agents, :rag_profiles
-  connect :rag_profiles, :logical_sources
+  <span class="n">connect</span> <span class="ss">:agents</span><span class="p">,</span> <span class="ss">:skills</span>
+  <span class="n">connect</span> <span class="ss">:agents</span><span class="p">,</span> <span class="ss">:sources</span>
+  <span class="n">connect</span> <span class="ss">:agents</span><span class="p">,</span> <span class="ss">:rag_profiles</span>
+  <span class="n">connect</span> <span class="ss">:rag_profiles</span><span class="p">,</span> <span class="ss">:logical_sources</span>
 
-  depict :host_realization,
-    at: :right,
-    field: :electric_blue,
-    concepts: "Capabilities, Permissions, MCP"
+  <span class="n">depict</span> <span class="ss">:host_realization</span><span class="p">,</span>
+    <span class="ss">at: :right</span><span class="p">,</span>
+    <span class="ss">field: :electric_blue</span><span class="p">,</span>
+    <span class="ss">concepts: </span><span class="s2">"Capabilities, Permissions, MCP"</span>
 
-  connect :core_iop, :ai_domain,
-    to: :host_realization,
-    through: :capability_requests
+  <span class="n">connect</span> <span class="ss">:core_iop</span><span class="p">,</span> <span class="ss">:ai_domain</span><span class="p">,</span>
+    <span class="ss">to: :host_realization</span><span class="p">,</span>
+    <span class="ss">through: :capability_requests</span>
 
-  depict :holoflux,
-    at: :upper_right,
-    role: "Deep Understand",
-    status: :optional_experimental
+  <span class="n">depict</span> <span class="ss">:holoflux</span><span class="p">,</span>
+    <span class="ss">at: :upper_right</span><span class="p">,</span>
+    <span class="ss">role: </span><span class="s2">"Deep Understand"</span><span class="p">,</span>
+    <span class="ss">status: :optional_experimental</span>
 
-  use :holoflux_logo, at: :holoflux
+  <span class="n">use</span> <span class="ss">:holoflux_logo</span><span class="p">,</span> <span class="ss">at: :holoflux</span>
 
-  depict :zoat_interactive,
-    at: :bottom_center,
-    concepts: "Interactive help, Reviewer"
+  <span class="n">depict</span> <span class="ss">:zoat_interactive</span><span class="p">,</span>
+    <span class="ss">at: :bottom_center</span><span class="p">,</span>
+    <span class="ss">concepts: </span><span class="s2">"Interactive help, Reviewer"</span>
 
-  use :golden_organic_filaments
-  use :luminous_network_connections
-  use :full_spectrum_color
-  use :bright_editorial_background
+  <span class="n">use</span> <span class="ss">:golden_organic_filaments</span>
+  <span class="n">use</span> <span class="ss">:luminous_network_connections</span>
+  <span class="n">use</span> <span class="ss">:full_spectrum_color</span>
+  <span class="n">use</span> <span class="ss">:bright_editorial_background</span>
 
-  preserve :logo_proportions
-  preserve :conceptual_relationships
-  preserve :visual_identity
+  <span class="n">preserve</span> <span class="ss">:logo_proportions</span>
+  <span class="n">preserve</span> <span class="ss">:conceptual_relationships</span>
+  <span class="n">preserve</span> <span class="ss">:visual_identity</span>
 
-  avoid :invented_logos
-  avoid :unreadable_labels
+  <span class="n">avoid</span> <span class="ss">:invented_logos</span>
+  <span class="n">avoid</span> <span class="ss">:unreadable_labels</span>
 
-  create :original_composition
-end
+  <span class="n">create</span> <span class="ss">:original_composition</span>
+<span class="k">end</span>
 
-explain :understanding, as: :infograph, with: :context
+<span class="n">explain</span> <span class="ss">:understanding</span><span class="p">,</span> <span class="ss">as: :infograph</span><span class="p">,</span> <span class="ss">with: :context</span>
 
-assess :image, against: :visual_brief
+<span class="n">assess</span> <span class="ss">:image</span><span class="p">,</span> <span class="ss">against: :visual_brief</span>
 
-on :any_failure do
-  report :assessment
-  revisit :intent_loop
-end
+<span class="n">on</span> <span class="ss">:any_failure</span> <span class="k">do</span>
+  <span class="n">report</span> <span class="ss">:assessment</span>
+  <span class="n">revisit</span> <span class="ss">:intent_loop</span>
+<span class="k">end</span>
 
-intent_loop do
-  inquire :visual_gaps, from: :assessment
+<span class="n">intent_loop</span> <span class="k">do</span>
+  <span class="n">inquire</span> <span class="ss">:visual_gaps</span><span class="p">,</span> <span class="ss">from: :assessment</span>
 
-  revise :visual_brief, from: :visual_gaps
+  <span class="n">revise</span> <span class="ss">:visual_brief</span><span class="p">,</span> <span class="ss">from: :visual_gaps</span>
 
-  preserve :accepted_elements
+  <span class="n">preserve</span> <span class="ss">:accepted_elements</span>
 
-  explain :understanding, as: :infograph, with: :context
+  <span class="n">explain</span> <span class="ss">:understanding</span><span class="p">,</span> <span class="ss">as: :infograph</span><span class="p">,</span> <span class="ss">with: :context</span>
 
-  assess :image, against: :visual_brief
+  <span class="n">assess</span> <span class="ss">:image</span><span class="p">,</span> <span class="ss">against: :visual_brief</span>
 
-  stop :when_sufficient
-  stop :when_no_progress
-end
-</code></pre>
+  <span class="n">stop</span> <span class="ss">:when_sufficient</span>
+  <span class="n">stop</span> <span class="ss">:when_no_progress</span>
+<span class="k">end</span>
+</code></pre></div>  </div>
 
 </details>
+<p><br></p>
 
 <details>
   <summary>ZOAT script for the article</summary>
