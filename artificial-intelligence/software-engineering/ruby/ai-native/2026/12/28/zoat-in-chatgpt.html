@@ -180,7 +180,7 @@
 
 <h2 id="the-announcement-dsl">The announcement DSL</h2>
 
-<p>The following script expresses the editorial workflow used to prepare this post. RAG names describe collections; the host must resolve sources and permissions. The conditional report block and the cover and context options are proposed conversational conventions. The host must check access and report failures or unknown access when the condition applies.</p>
+<p>The following script expresses the editorial workflow used to prepare this post. RAG names describe collections; the host must resolve sources and permissions. The access assessment declares the RAG scope once. The conditional report refers to the preceding assessment and stays silent when all resources are verified accessible. The assessment and report pattern, along with the cover and context options, are proposed conversational conventions. The host must supply access evidence and distinguish unknown access from denial.</p>
 
 <div class="language-ruby highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">source</span> <span class="ss">:project_zoat</span><span class="p">,</span>
   <span class="ss">uri: </span><span class="s2">"https://github.com/enogrob/project-zoat"</span><span class="p">,</span>
@@ -194,9 +194,11 @@
 <span class="n">intention</span> <span class="s2">"Create a complete post announcing the ZOAT
   ChatGPT plugin and introducing ZOAT through deep understanding."</span>
 
-<span class="n">report</span> <span class="ss">:access_failures</span><span class="p">,</span> <span class="ss">when: :any_not_accessible</span> <span class="k">do</span>
+<span class="n">assess</span> <span class="ss">:access</span> <span class="k">do</span>
   <span class="n">rags</span> <span class="ss">:zoat_knowledge</span><span class="p">,</span> <span class="ss">:blog_history</span><span class="p">,</span> <span class="ss">:ruby_dsl_reference</span>
 <span class="k">end</span>
+
+<span class="n">report</span> <span class="ss">:assessment</span><span class="p">,</span> <span class="ss">when: :any_not_accessible</span>
 
 <span class="n">inquire</span> <span class="ss">:intent_oriented_programming</span><span class="p">,</span> <span class="ss">rag: :zoat_knowledge</span>
 <span class="n">inquire</span> <span class="ss">:zoat_architecture</span><span class="p">,</span> <span class="ss">rag: :zoat_knowledge</span>
