@@ -466,9 +466,34 @@
 <span class="n">explain</span> <span class="ss">:understanding</span>
 <span class="n">assess</span> <span class="ss">:understanding</span><span class="p">,</span> <span class="ss">for: :sufficiency</span>
 
-<span class="n">explicate</span> <span class="ss">:understanding</span><span class="p">,</span> <span class="ss">as: :infograph</span> <span class="k">do</span>
+<span class="n">explicate</span> <span class="ss">:understanding</span><span class="p">,</span> <span class="ss">as: :infograph</span><span class="p">,</span> <span class="ss">for: :cover</span> <span class="k">do</span>
+  <span class="n">title</span> <span class="s2">"HOLOFLUX — The Movement of Life"</span>
+  <span class="n">subtitle</span> <span class="s2">"A walk through nature"</span>
+
   <span class="n">preserve</span> <span class="ss">:order</span>
   <span class="n">preserve</span> <span class="ss">:inquire</span>
+
+  <span class="n">render</span> <span class="ss">:all_inquiries</span><span class="p">,</span> <span class="ss">as: :text</span>
+  <span class="kp">include</span> <span class="ss">:inquiry_names</span><span class="p">,</span> <span class="ss">:short_descriptions</span>
+  <span class="n">illustrate</span> <span class="ss">:each_inquiry</span><span class="p">,</span> <span class="ss">with: :natural_analogy</span>
+
+  <span class="n">layout</span> <span class="ss">:portrait</span>
+  <span class="n">compose</span> <span class="ss">:central_tree</span>
+
+  <span class="n">place</span> <span class="ss">:openmind</span><span class="p">,</span> <span class="ss">at: :top</span>
+  <span class="n">place</span> <span class="ss">:folding</span><span class="p">,</span> <span class="ss">at: :left</span><span class="p">,</span> <span class="ss">inquiries: </span><span class="mi">1</span><span class="o">..</span><span class="mi">9</span>
+  <span class="n">place</span> <span class="ss">:unfolding</span><span class="p">,</span> <span class="ss">at: :right</span><span class="p">,</span> <span class="ss">inquiries: </span><span class="mi">10</span><span class="o">..</span><span class="mi">19</span>
+  <span class="n">place</span> <span class="ss">:realization</span><span class="p">,</span> <span class="ss">:discernment</span><span class="p">,</span> <span class="ss">:coherence</span><span class="p">,</span> <span class="ss">at: :bottom</span>
+
+  <span class="n">connect</span> <span class="ss">:inquiries</span><span class="p">,</span> <span class="ss">with: :luminous_flow</span>
+  <span class="n">use</span> <span class="ss">:organic_mesh</span><span class="p">,</span> <span class="ss">:spectral_colors</span>
+  <span class="n">emphasize</span> <span class="ss">:yellow</span><span class="p">,</span> <span class="ss">at: :center</span>
+
+  <span class="k">ensure</span> <span class="ss">:all_inquiries_visible</span>
+  <span class="k">ensure</span> <span class="ss">:text_readability</span>
+  <span class="k">ensure</span> <span class="ss">:correct_sequence</span>
+
+  <span class="kp">include</span> <span class="ss">:interpretation_note</span>
 <span class="k">end</span>
 </code></pre></div></div>
 
