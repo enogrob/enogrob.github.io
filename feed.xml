@@ -1,4 +1,385 @@
-<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="4.3.4">Jekyll</generator><link href="https://enogrob.github.io/feed.xml" rel="self" type="application/atom+xml" /><link href="https://enogrob.github.io/" rel="alternate" type="text/html" /><updated>2026-12-29T18:11:35+00:00</updated><id>https://enogrob.github.io/feed.xml</id><title type="html">enogrob - Roberto Nogueira’s blog</title><subtitle>Software/Telecommunications Engineer</subtitle><entry xml:lang="en"><title type="html">ZOAT in ChatGPT</title><link href="https://enogrob.github.io/artificial-intelligence/software-engineering/ruby/ai-native/2026/12/28/zoat-in-chatgpt.html" rel="alternate" type="text/html" title="ZOAT in ChatGPT" /><published>2026-12-28T15:00:00+00:00</published><updated>2026-12-28T15:00:00+00:00</updated><id>https://enogrob.github.io/artificial-intelligence/software-engineering/ruby/ai-native/2026/12/28/zoat-in-chatgpt</id><content type="html" xml:base="https://enogrob.github.io/artificial-intelligence/software-engineering/ruby/ai-native/2026/12/28/zoat-in-chatgpt.html"><![CDATA[<figure class="post-figure" style="margin: 1.5rem 0;">
+<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="4.3.4">Jekyll</generator><link href="https://enogrob.github.io/feed.xml" rel="self" type="application/atom+xml" /><link href="https://enogrob.github.io/" rel="alternate" type="text/html" /><updated>2026-12-30T07:47:48+00:00</updated><id>https://enogrob.github.io/feed.xml</id><title type="html">enogrob - Roberto Nogueira’s blog</title><subtitle>Software/Telecommunications Engineer</subtitle><entry xml:lang="en"><title type="html">ZOAT — An Evolving Language</title><link href="https://enogrob.github.io/artificial-intelligence/software-engineering/ruby/ai-native/2026/12/30/zoat-an-evolving-language.html" rel="alternate" type="text/html" title="ZOAT — An Evolving Language" /><published>2026-12-30T07:00:00+00:00</published><updated>2026-12-30T07:00:00+00:00</updated><id>https://enogrob.github.io/artificial-intelligence/software-engineering/ruby/ai-native/2026/12/30/zoat-an-evolving-language</id><content type="html" xml:base="https://enogrob.github.io/artificial-intelligence/software-engineering/ruby/ai-native/2026/12/30/zoat-an-evolving-language.html"><![CDATA[<figure class="post-figure" style="margin: 1.5rem 0;">
+  <a href="https://github.com/enogrob/project-zoat#language-evolution-module">
+    <img src="/assets/images/posts/zoat-an-evolving-language/cover.webp" alt="ZOAT — An Evolving Language. Ruby-red fragments form a golden network and flow into the green ZOAT sphere." loading="eager" style="width:100%;height:auto;display:block;" />
+  </a>
+  <figcaption>ZOAT: an evolving language for evolving understanding. Original AI-generated illustration using the project's visual references.</figcaption>
+</figure>
+
+<p>What if a language could learn from the limitations encountered while using it?</p>
+
+<p>In <a href="https://enogrob.github.io/artificial-intelligence/software-engineering/ruby/ai-native/2026/12/28/zoat-in-chatgpt.html">ZOAT in ChatGPT</a>, I introduced ZOAT as a Ruby-inspired, AI-native language of intent. It expresses intention, inquiry, evolving understanding and coherent realization through Intent-Oriented Programming (IOP).</p>
+
+<p>Today, ZOAT adds a complementary capability: <strong>the evolution of the language itself</strong>.</p>
+
+<p>The experimental <a href="https://github.com/enogrob/project-zoat/blob/main/.skills/zoat-lang-iop/language-evolution.zoat">Language Evolution Module</a> is now part of the repository’s Lang IOP guidance (content version 0.1.76). It identifies genuine language gaps, investigates relevant constructs from other languages and proposes improvements when they are needed.</p>
+
+<p>It is not an autonomous self-modifying compiler. Evolution is grounded in evidence, bounded experimentation, explicit human approval and verified incorporation.</p>
+
+<blockquote>
+  <p><strong>Key idea</strong></p>
+
+  <p>ZOAT is no longer concerned only with evolving understanding. It also provides a governed way to evolve the language we use to express that understanding.</p>
+</blockquote>
+
+<h2 id="contents">Contents</h2>
+
+<ul>
+  <li><a href="#why-an-evolving-language">Why an evolving language?</a></li>
+  <li><a href="#the-updated-architecture">The updated architecture</a></li>
+  <li><a href="#how-language-evolution-works">How language evolution works</a></li>
+  <li><a href="#use-case--inferring-and-updating">Use case — inferring and updating</a></li>
+  <li><a href="#from-proposal-to-incorporation">From proposal to incorporation</a></li>
+  <li><a href="#try-it-in-chatgpt">Try it in ChatGPT</a></li>
+  <li><a href="#conclusion">Conclusion</a></li>
+  <li><a href="#references">References</a></li>
+</ul>
+
+<h2 id="why-an-evolving-language">Why an evolving language?</h2>
+
+<p>A language is a way of expressing a model of thought. Ruby’s blocks, symbols and method calls make it particularly attractive for building expressive domain-specific languages. Yet other programming and formal languages offer complementary ways to express computation, reasoning and structures.</p>
+
+<p>ZOAT can learn from those approaches without importing an entire language or abandoning its Ruby-shaped notation.</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Reference language</th>
+      <th>Construct to investigate</th>
+      <th>Potential relevance to ZOAT</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Ruby</td>
+      <td>Blocks, method chaining and <code class="language-plaintext highlighter-rouge">then</code></td>
+      <td>Composition and readable DSLs</td>
+    </tr>
+    <tr>
+      <td>Elixir / F#</td>
+      <td>Pipes</td>
+      <td>State or result flow</td>
+    </tr>
+    <tr>
+      <td>Prolog / Datalog</td>
+      <td>Facts, rules and inference</td>
+      <td>Explicit relationships and derivation</td>
+    </tr>
+    <tr>
+      <td>Eiffel</td>
+      <td>Preconditions, postconditions and invariants</td>
+      <td>Conditions for valid behavior</td>
+    </tr>
+    <tr>
+      <td>Erlang / OTP</td>
+      <td>Supervision</td>
+      <td>Coordinating failure recovery</td>
+    </tr>
+    <tr>
+      <td>Cypher</td>
+      <td>Graph patterns</td>
+      <td>Investigating relationships</td>
+    </tr>
+  </tbody>
+</table>
+
+<p>These are sources of inspiration, not a list of constructs already incorporated into ZOAT. The research scope can include syntax, operators, semantics, types, composition, concurrency, modularity, constraints and execution models, depending on the need. An LLM’s textual interpretation does not supply the formal guarantees of an external language or runtime.</p>
+
+<p>The principle is simple: <strong>prefer the smallest useful change, and reuse the existing language whenever it suffices.</strong></p>
+
+<h2 id="the-updated-architecture">The updated architecture</h2>
+
+<p>Language Evolution is a cross-cutting module that contributes to the existing three architectural layers, not a fourth execution layer.</p>
+
+<figure class="mermaid-static">
+  <img src="/assets/generated/mermaid/8b67400b9d14018db321.svg" alt="Mermaid diagram" loading="lazy" decoding="async" />
+</figure>
+
+<table>
+  <thead>
+    <tr>
+      <th>Layer</th>
+      <th>Responsibility</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Core IOP</td>
+      <td>Intention, inquiry, understanding, assessment and explanation</td>
+    </tr>
+    <tr>
+      <td>AI Domain</td>
+      <td>Sources, skills, agents, RAG and their relationships</td>
+    </tr>
+    <tr>
+      <td>Host Realization</td>
+      <td>Actual capabilities, authorization, execution, persistence and observed results</td>
+    </tr>
+  </tbody>
+</table>
+
+<p>The dotted relationships represent proposals or requests, not performed execution. If a required host capability is unavailable, the corresponding action remains blocked.</p>
+
+<section class="rv" aria-label="Three kinds of evolution">
+  <h3 class="rv__heading">Three kinds of evolution</h3>
+  <div class="rv-grid">
+    <article class="rv-card"><h4 class="rv-card__title">Intent Loop</h4><p class="rv-card__body">Refines understanding against the active intention and its sufficiency criteria.</p></article><article class="rv-card"><h4 class="rv-card__title">HOLOFLUX</h4><p class="rv-card__body">Deepens and reconstructs the relationships within understanding as evidence changes.</p></article><article class="rv-card"><h4 class="rv-card__title">Language Evolution</h4><p class="rv-card__body">Investigates whether the language itself needs a new or improved way to express a recurring need.</p></article>
+  </div>
+</section>
+
+<p>HOLOFLUX can be used when deeper inquiry is required and its guidance is available. Language Evolution is concerned with a different question: <strong>does the language itself need to change?</strong></p>
+
+<h2 id="how-language-evolution-works">How language evolution works</h2>
+
+<p>Normal usage can reveal an awkward representation, a repeated pattern or a capability that is difficult to express. Before inventing a construct, ZOAT checks the current vocabulary and existing Ruby-shaped approaches.</p>
+
+<p>If a real gap remains, the module can investigate relevant paradigms and formulate a portable, versioned proposal. It can also be invoked explicitly.</p>
+
+<figure class="mermaid-static">
+  <img src="/assets/generated/mermaid/db0ef503235af4ec1314.svg" alt="Mermaid diagram" loading="lazy" decoding="async" />
+</figure>
+
+<p><strong>Implicit evolution</strong> starts during an ordinary task when the existing language genuinely limits expressiveness. The assistant proposes a candidate without silently modifying the active vocabulary, and continues the original inquiry where possible.</p>
+
+<p><strong>Explicit evolution</strong> starts with a direct request:</p>
+
+<div class="language-ruby highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">evolve</span> <span class="ss">:zoat</span><span class="p">,</span> <span class="ss">explore: :inference</span>
+</code></pre></div></div>
+
+<p>This does not install an inference engine. It asks the module to investigate the need.</p>
+
+<h2 id="use-case--inferring-and-updating">Use case — inferring and updating</h2>
+
+<p>Consider an illustrative Rails, PostgreSQL and Sidekiq payment-event investigation. A batch report states that 120 distinct event IDs were published and 117 distinct IDs from the same batch were confirmed. We assume, for this exercise, that the two counts refer to the same consistent window and that confirmed IDs are a subset of published IDs.</p>
+
+<p>The objective is to determine the confirmation gap without mistaking missing confirmation for loss of payment processing.</p>
+
+<h3 id="1-begin-with-the-current-language">1. Begin with the current language</h3>
+
+<div class="language-ruby highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">intention</span> <span class="s2">"Understand the payment event confirmation gap"</span>
+<span class="n">observe</span> <span class="s2">"120 distinct events were published"</span><span class="p">,</span>
+  <span class="ss">id: :published_count</span><span class="p">,</span> <span class="ss">source: :batch_report_v1</span>
+<span class="n">observe</span> <span class="s2">"117 distinct events were confirmed"</span><span class="p">,</span>
+  <span class="ss">id: :confirmed_count</span><span class="p">,</span> <span class="ss">source: :batch_report_v1</span>
+
+<span class="n">understand</span> <span class="ss">:confirmation_gap</span>
+
+<span class="n">assess</span> <span class="ss">:understanding</span><span class="p">,</span> <span class="ss">for: :sufficiency</span>
+<span class="n">explain</span> <span class="ss">:understanding</span>
+</code></pre></div></div>
+
+<p>The counts imply a difference of three under the stated assumptions. They do not establish whether those events are queued, processed without acknowledgment, failed, duplicated elsewhere or lost.</p>
+
+<blockquote>
+  <p><strong>Unknown</strong></p>
+
+  <p>The underlying event states and the reason for the missing confirmations are unresolved. A worker restart alone does not prove that the jobs were lost.</p>
+</blockquote>
+
+<p>Suppose the investigation expands: additional reports arrive, previous observations are corrected and numerous conclusions depend on the same evidence. Existing <code class="language-plaintext highlighter-rouge">observe</code>, <code class="language-plaintext highlighter-rouge">correct</code>, <code class="language-plaintext highlighter-rouge">understand</code> and <code class="language-plaintext highlighter-rouge">assess</code> can already express such an inquiry. The potential gap is not the ability to subtract; it is the need for a concise, repeatable representation of <strong>named, traceable inferences and their dependencies</strong>.</p>
+
+<p>If that need is substantial, ZOAT may suggest investigating an extension. This is an example of implicit evolution. The ordinary investigation need not stop.</p>
+
+<h3 id="2-explore-the-candidate-explicitly">2. Explore the candidate explicitly</h3>
+
+<div class="language-ruby highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">evolve</span> <span class="ss">:zoat</span><span class="p">,</span> <span class="ss">explore: :inference</span>
+</code></pre></div></div>
+
+<p>A research pass can compare Ruby transformations, Prolog’s relational reasoning and Datalog’s rules. These provide different ways to describe derivation and dependency. The result might be a versioned proposal, not necessarily a new expression if an existing pattern is adequate.</p>
+
+<p>One illustrative proposal is a Ruby-shaped <code class="language-plaintext highlighter-rouge">infer</code> expression with an identified conclusion, ordered input references, an explicit derivation and recorded dependency information:</p>
+
+<div class="language-ruby highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="c1"># Experimental candidate — not canonical ZOAT.</span>
+<span class="n">infer</span> <span class="ss">:unconfirmed_count</span><span class="p">,</span>
+  <span class="ss">from: </span><span class="p">[</span><span class="ss">:published_count</span><span class="p">,</span> <span class="ss">:confirmed_count</span><span class="p">],</span>
+  <span class="ss">using: :difference</span>
+</code></pre></div></div>
+
+<p>For this example, the proposed contract is narrow: check that the observed counts are comparable, subtract the second from the first and report the result as a conditional inference. Keep the input IDs and revisions attached to it. When comparability is unknown, the result must remain unresolved rather than manufacturing a number.</p>
+
+<h3 id="3-new-evidence-changes-the-inference">3. New evidence changes the inference</h3>
+
+<p>A hypothetical corrected report arrives: 119 distinct event IDs were confirmed in the same batch and window, not 117. The current language already provides a correction expression.</p>
+
+<div class="language-ruby highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">correct</span> <span class="ss">:confirmed_count</span><span class="p">,</span>
+  <span class="ss">to: </span><span class="s2">"119 distinct events were confirmed"</span><span class="p">,</span>
+  <span class="ss">reason: :report_correction</span><span class="p">,</span>
+  <span class="ss">source: :batch_report_v2</span>
+</code></pre></div></div>
+
+<p>The proposed inference contract marks conclusions dependent on the superseded observation as stale. In this example the candidate is explicitly requested again, rather than assuming that a runtime automatically recomputes results.</p>
+
+<div class="language-ruby highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="c1"># Experimental candidate — explicit recomputation.</span>
+<span class="n">infer</span> <span class="ss">:unconfirmed_count</span><span class="p">,</span>
+  <span class="ss">from: </span><span class="p">[</span><span class="ss">:published_count</span><span class="p">,</span> <span class="ss">:confirmed_count</span><span class="p">],</span>
+  <span class="ss">using: :difference</span>
+
+<span class="n">understand</span> <span class="ss">:confirmation_gap</span>
+
+<span class="n">assess</span> <span class="ss">:understanding</span><span class="p">,</span> <span class="ss">for: :sufficiency</span>
+</code></pre></div></div>
+
+<table>
+  <thead>
+    <tr>
+      <th>Observation or inference</th>
+      <th>Before revision</th>
+      <th>After revision</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Published IDs</td>
+      <td>120</td>
+      <td>120</td>
+    </tr>
+    <tr>
+      <td>Confirmed IDs</td>
+      <td>117</td>
+      <td>119</td>
+    </tr>
+    <tr>
+      <td>Inferred confirmation gap</td>
+      <td>3</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>Previous inference</td>
+      <td>Current under v1</td>
+      <td>Superseded; retain provenance</td>
+    </tr>
+    <tr>
+      <td>Actual processing outcome</td>
+      <td>Unknown</td>
+      <td>Still unknown</td>
+    </tr>
+  </tbody>
+</table>
+
+<figure class="mermaid-static">
+  <img src="/assets/generated/mermaid/382b0ebc294f5d307af1.svg" alt="Mermaid diagram" loading="lazy" decoding="async" />
+</figure>
+
+<p>The first result was not necessarily a mistake given the original inputs. But after the correction it can no longer be presented as the current result. The change illustrates why dependency and revision semantics may matter in an AI-native language.</p>
+
+<p>Notice the two distinct evolutions: the <strong>understanding</strong> changes from three unconfirmed IDs to one; the <strong>language</strong> may evolve to make the derivation and dependency handling easier to express.</p>
+
+<h2 id="from-proposal-to-incorporation">From proposal to incorporation</h2>
+
+<p>The example <code class="language-plaintext highlighter-rouge">infer</code> above is <strong>not newly incorporated grammar</strong>. Its proposal needs a stable ID and revision, a source-backed need, alternatives, a semantic contract, positive and negative cases, compatibility analysis and acceptance criteria.</p>
+
+<p>An example of an illustrative proposal record:</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Field</th>
+      <th>Proposed value</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>ID / revision</td>
+      <td><code class="language-plaintext highlighter-rouge">inference_001</code> / <code class="language-plaintext highlighter-rouge">1</code></td>
+    </tr>
+    <tr>
+      <td>Scope</td>
+      <td>Core IOP</td>
+    </tr>
+    <tr>
+      <td>Candidate</td>
+      <td><code class="language-plaintext highlighter-rouge">infer</code> with named input references and recorded dependencies</td>
+    </tr>
+    <tr>
+      <td>Expected behavior</td>
+      <td>Produce a qualified derivation or retain uncertainty</td>
+    </tr>
+    <tr>
+      <td>Revision rule</td>
+      <td>Mark dependent results stale after corrected evidence; recompute explicitly</td>
+    </tr>
+    <tr>
+      <td>Compatibility</td>
+      <td>Reuse <code class="language-plaintext highlighter-rouge">observe</code>, <code class="language-plaintext highlighter-rouge">correct</code>, <code class="language-plaintext highlighter-rouge">understand</code> and <code class="language-plaintext highlighter-rouge">assess</code>; do not replace them</td>
+    </tr>
+    <tr>
+      <td>Status</td>
+      <td>Illustrative proposal; checks and incorporation not performed</td>
+    </tr>
+  </tbody>
+</table>
+
+<p>Before approving it, a maintainer should test input ordering, matched batch scope, missing evidence, repeated references and superseded dependencies. Compare with the baseline workflow. If the existing language is sufficient, reject or defer the proposal.</p>
+
+<p>The module provides an explicit interface to make that process practical. Substitute the actual ID and revision returned by your proposal session for these illustrative identifiers:</p>
+
+<div class="language-ruby highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">evolve</span> <span class="ss">:zoat</span><span class="p">,</span> <span class="ss">action: :review</span><span class="p">,</span> <span class="ss">proposal: :inference_001</span>
+<span class="n">evolve</span> <span class="ss">:zoat</span><span class="p">,</span> <span class="ss">action: :trial</span><span class="p">,</span> <span class="ss">proposal: :inference_001</span><span class="p">,</span> <span class="ss">revision: </span><span class="mi">1</span>
+<span class="n">evolve</span> <span class="ss">:zoat</span><span class="p">,</span> <span class="ss">action: :export</span><span class="p">,</span> <span class="ss">proposal: :inference_001</span>
+</code></pre></div></div>
+
+<p>After the exact candidate has passed applicable checks, an authorized maintainer can approve and request incorporation:</p>
+
+<div class="language-ruby highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">evolve</span> <span class="ss">:zoat</span><span class="p">,</span>
+  <span class="ss">action: :incorporate</span><span class="p">,</span>
+  <span class="ss">proposal: :inference_001</span><span class="p">,</span>
+  <span class="ss">revision: </span><span class="mi">1</span>
+</code></pre></div></div>
+
+<p>This requests a coherent change to the canonical and plugin skill distributions, vocabulary/help, README, guide and affected documents. The module also requires rechecking the repository base, versioning the change, verifying applicable Ruby syntax and acceptance checks, and reading back the actual write receipt. Missing authorization or a failed check leaves the proposal unincorporated.</p>
+
+<p>The <a href="https://github.com/enogrob/project-zoat/blob/main/examples/language-evolution/proposal-template.md">portable proposal template</a> supports handing off a proposal between sessions. A trial is limited to its agreed context; a proposal is not an installed language feature.</p>
+
+<h2 id="try-it-in-chatgpt">Try it in ChatGPT</h2>
+
+<p>Use the current project guidance rather than assuming that an existing plugin installation already contains the latest module:</p>
+
+<div class="language-ruby highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">source</span> <span class="ss">:project_zoat</span><span class="p">,</span>
+  <span class="ss">uri: </span><span class="s2">"https://github.com/enogrob/project-zoat"</span><span class="p">,</span>
+  <span class="ss">ref: </span><span class="s2">"main"</span><span class="p">,</span>
+  <span class="ss">catalog: </span><span class="s2">"catalogs/skills.zoat"</span>
+
+<span class="n">apply_skill</span> <span class="ss">:zoat_lang_iop</span><span class="p">,</span> <span class="ss">from: :project_zoat</span>
+
+<span class="n">help</span> <span class="ss">:evolution</span>
+</code></pre></div></div>
+
+<p>Then explore a different type of construction:</p>
+
+<div class="language-ruby highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">evolve</span> <span class="ss">:zoat</span><span class="p">,</span> <span class="ss">explore: :pipes</span>
+</code></pre></div></div>
+
+<p>Ask whether Ruby’s existing method chaining is sufficient before proposing a new pipeline expression. The host needs actual access to the project sources. The notation does not imply a Ruby runtime, installed commands, persistent memory or authorization to modify a repository.</p>
+
+<p>The <a href="https://github.com/enogrob/project-zoat/commit/62f360b15188421bd88129f1310c29ee5960e5d7">repository change introducing the module</a> was written and its files read back; parser validation was unavailable in that environment. A new plugin release was not established by that commit.</p>
+
+<h2 id="conclusion">Conclusion</h2>
+
+<figure class="post-figure" style="margin: 1.5rem 0;">
+  <img src="/assets/images/posts/zoat-an-evolving-language/context.webp" alt="Three architectural layers connected by a Language Evolution feedback loop: identify gap, discover, propose, validate, approve and incorporate. Human approval precedes incorporation." loading="lazy" style="width:100%;height:auto;display:block;" />
+  <figcaption>Language Evolution spans Core IOP, AI Domain and Host Realization. Its reviewed feedback loop is a mechanism for governed improvement, not automatic self-modification. Original AI-generated illustration using the project's visual references.</figcaption>
+</figure>
+
+<p>A language need not grow by accumulating keywords. It can evolve by becoming more precise about the intentions, relationships and difficulties that matter in real use.</p>
+
+<p>IOP keeps intention at the center. HOLOFLUX deepens understanding. The Language Evolution Module investigates when and how the notation itself should change, drawing on the broader world of programming languages without discarding ZOAT’s identity.</p>
+
+<p>The objective is not a larger language. It is a language that can become more expressive while remaining simple, coherent and open to revision.</p>
+
+<p><strong>ZOAT — An evolving language for evolving understanding.</strong></p>
+
+<h2 id="references">References</h2>
+
+<ul>
+  <li>Roberto Nogueira, <a href="https://github.com/enogrob/project-zoat#language-evolution-module">ZOAT project — architecture and Language Evolution</a>.</li>
+  <li><a href="https://github.com/enogrob/project-zoat/blob/main/docs/zoat-lang-iop-guide.md#language-evolution-module">ZOAT Lang IOP — Interactive Learning Guide</a>.</li>
+  <li><a href="https://github.com/enogrob/project-zoat/blob/main/.skills/zoat-lang-iop/language-evolution.zoat">Language Evolution contract</a> and <a href="https://github.com/enogrob/project-zoat/blob/main/examples/language-evolution/proposal-template.md">portable proposal template</a>.</li>
+  <li><a href="https://github.com/enogrob/project-zoat/blob/main/docs/zoat-core-iop-ontology.md">ZOAT Core IOP ontology</a>.</li>
+  <li><a href="https://docs.ruby-lang.org/en/3.3/">Ruby documentation</a> and <a href="https://hexdocs.pm/elixir/Kernel.html#%7C%3E/2">Elixir pipe operator</a>.</li>
+  <li>Microsoft Learn, <a href="https://learn.microsoft.com/en-us/dotnet/fsharp/language-reference/functions/">F# function composition and pipelines</a>.</li>
+  <li><a href="https://www.swi-prolog.org/pldoc/man?section=tabling">SWI-Prolog documentation — tabling</a> and <a href="https://souffle-lang.org/docs/datalog/">Soufflé — Datalog</a>.</li>
+  <li>Eiffel Software, <a href="https://www.eiffel.com/values/design-by-contract/introduction/">Design by Contract</a>; <a href="https://www.erlang.org/doc/system/design_principles.html">Erlang/OTP design principles</a>; Neo4j, <a href="https://neo4j.com/docs/cypher-manual/current/patterns/">Cypher graph patterns</a>.</li>
+  <li><a href="https://github.com/enogrob/project-zoat/blob/main/.skills/zoat-visual-infograph/references/README.md">ZOAT Visual Infograph reference catalog</a>: cover-project-zoat and context-semantic-continuity inspired the visual treatment; the official ZOAT logo was supplied as a brand reference.</li>
+</ul>]]></content><author><name></name></author><category term="artificial-intelligence" /><category term="software-engineering" /><category term="ruby" /><category term="ai-native" /><category term="zoat" /><category term="intent-oriented-programming" /><category term="language-evolution" /><category term="ruby" /><category term="holoflux" /><category term="inference" /><summary type="html"><![CDATA[Discover ZOAT's new Language Evolution Module, its cross-cutting architecture, and a worked example of inference and revision.]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="https://enogrob.github.io/assets/images/posts/zoat-an-evolving-language/cover.webp" /><media:content medium="image" url="https://enogrob.github.io/assets/images/posts/zoat-an-evolving-language/cover.webp" xmlns:media="http://search.yahoo.com/mrss/" /></entry><entry xml:lang="en"><title type="html">ZOAT in ChatGPT</title><link href="https://enogrob.github.io/artificial-intelligence/software-engineering/ruby/ai-native/2026/12/28/zoat-in-chatgpt.html" rel="alternate" type="text/html" title="ZOAT in ChatGPT" /><published>2026-12-28T15:00:00+00:00</published><updated>2026-12-28T15:00:00+00:00</updated><id>https://enogrob.github.io/artificial-intelligence/software-engineering/ruby/ai-native/2026/12/28/zoat-in-chatgpt</id><content type="html" xml:base="https://enogrob.github.io/artificial-intelligence/software-engineering/ruby/ai-native/2026/12/28/zoat-in-chatgpt.html"><![CDATA[<figure class="post-figure" style="margin: 1.5rem 0;">
   <a href="https://chatgpt.com/plugins/plugins_6b32b54c1b6481918228bb17287510ea">
     <img src="/assets/images/posts/zoat-in-chatgpt/cover.png" alt="ZOAT in ChatGPT. An illustrated Plugins panel shows the ZOAT listing and the @ZOAT entry point." loading="eager" style="width:100%;height:auto;display:block;" />
   </a>
@@ -4691,113 +5072,4 @@ Mermaid Renderer
 <ul>
   <li><a href="https://www.youtube.com/watch?v=y4dhdhukQM4&amp;t=216s">Michio Kushi’s Lost Civilization Before the Pyramids (1983)</a>. Video reference, starting at 03:36.</li>
   <li><a href="https://www.youtube.com/watch?v=wjCRS1sXb_o&amp;t=192s">A Civilização Perdida que a História Esqueceu</a>. Video reference, starting at 03:12.</li>
-</ul>]]></content><author><name></name></author><category term="knowledge-management" /><category term="symbolism" /><category term="visual-learning" /><category term="sphinx" /><category term="giza" /><category term="michio-kushi" /><category term="great-year" /><category term="deep-time" /><category term="knowledge-transmission" /><summary type="html"><![CDATA[Jackal tracks lead a lost traveler to the Sphinx. Guided by Sirius and the three cycles, he finds a way back toward the creation of a new world.]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="https://enogrob.github.io/assets/images/posts/the-secret-of-the-sphinx-the-way-back/cover-spectrum.webp" /><media:content medium="image" url="https://enogrob.github.io/assets/images/posts/the-secret-of-the-sphinx-the-way-back/cover-spectrum.webp" xmlns:media="http://search.yahoo.com/mrss/" /></entry><entry><title type="html">What Happens When AI Replaces Experience?</title><link href="https://enogrob.github.io/artificial-intelligence/software-engineering/philosophy/2026/12/12/what-happens-when-ai-replaces-experience.html" rel="alternate" type="text/html" title="What Happens When AI Replaces Experience?" /><published>2026-12-12T00:00:00+00:00</published><updated>2026-12-12T00:00:00+00:00</updated><id>https://enogrob.github.io/artificial-intelligence/software-engineering/philosophy/2026/12/12/what-happens-when-ai-replaces-experience</id><content type="html" xml:base="https://enogrob.github.io/artificial-intelligence/software-engineering/philosophy/2026/12/12/what-happens-when-ai-replaces-experience.html"><![CDATA[<figure class="post-figure" style="margin:1rem 0">
-<img style="width:100%;height:auto;display:block" src="/assets/images/posts/what-happens-when-ai-replaces-experience/cover.webp" alt="What Happens When AI Replaces Experience? Michio Kushi and two engineers reviewing a payment." width="1600" height="900" />
-<figcaption>Cover illustration adapted from a photograph of <a href="https://commons.wikimedia.org/wiki/File:Michio_Kushi.jpg">Michio Kushi</a> by KushiInstitute, 2007. <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>.</figcaption>
-</figure>
-
-<p>Two old friends meet again in Boston. They studied together in Japan. In the years since, one has helped popularize macrobiotics in the West. The other has become an executive in an industry that makes artificial organs.</p>
-
-<p>I keep thinking about how much they must have had to say to each other. The opening draws on Kushi’s account of the reunion; the imagined conversations at the end are my own.</p>
-
-<p>One friend had spent years asking how to replace a vital function when the body could no longer perform it. His friend, the Japanese author and lecturer Michio Kushi (1926–2014), had spent those years asking what allowed the body to sustain that function in the first place. If someone I loved needed an artificial organ tomorrow, I know how grateful I would be for the work of Kushi’s friend.</p>
-
-<p>What stayed with me after watching <a href="https://www.youtube.com/watch?v=DK3OkAGqI_0">the account of their reunion</a> was a question about success. Once we become very good at replacing a human capacity, how much attention do we still give to the conditions that allow it to develop?</p>
-
-<h2 id="contents">Contents</h2>
-
-<ul>
-  <li><a href="#from-the-body-to-the-mind">From the body to the mind</a></li>
-  <li><a href="#why-2033">Why 2033?</a></li>
-  <li><a href="#the-job-that-never-opens">The job that never opens</a></li>
-  <li><a href="#back-in-boston">Back in Boston</a></li>
-  <li><a href="#references">References</a></li>
-</ul>
-
-<h2 id="from-the-body-to-the-mind">From the body to the mind</h2>
-
-<p>In <a href="https://michiokushi.substack.com/p/rise-of-the-new-human-race-a-1984">a published transcript of his 1984 lecture</a>, Kushi gave that question a chronology. He looked back to <strong>1950</strong>, the beginning of what he called the electronic age. By <strong>1980</strong>, he believed humanity had crossed a threshold. A machine could now take over a function inside a living body. He called this <em>Bionation</em>.</p>
-
-<p>Then he looked ahead. What would happen when the intervention moved from the body to the mind?</p>
-
-<p>For <strong>2000</strong>, he imagined <em>Psychonation</em>, an age in which technology could influence attention, emotion and behavior. For <strong>2020</strong>, he imagined something more radical. Under <em>Ultra-Psychonation</em>, even a person’s memories and convictions might become things someone else could deliberately alter.</p>
-
-<p>These were Kushi’s own terms and speculative dates. What interests me about the sequence is how the question of consent changes along the way. I can ask for a device to help my heart keep its rhythm. How would I know to ask for help if the intervention itself shaped what I wanted?</p>
-
-<h2 id="why-2033">Why 2033?</h2>
-
-<p>Kushi told his audience that a group of scientists had used some 12,000 years of human history to project the course of civilization. In his telling, the computer produced results year by year until it reached <strong>2033</strong>. Then it stopped.</p>
-
-<p>He said the researchers had taken that silence to mean that civilization as they knew it might end. I could find no identifiable model or published results in the account that would let us check the story. A computer reaching the end of its output tells us very little about when a civilization might reach the end of its own.</p>
-
-<p>Kushi also imagined humanity dividing into what he called two species. One would cultivate its natural capacities and its relationship with the living world. The other would depend increasingly on artificial substitutes.</p>
-
-<p>I find his division hard to accept literally. Think of someone who regains independence through a prosthetic hand. Which of Kushi’s two futures does that person belong to?</p>
-
-<p>That difficulty is what brought me back to the two friends. A technology can give someone more freedom. The question I want to carry into the age of artificial intelligence is <strong>whose freedom grows when a machine takes over the work</strong>.</p>
-
-<h2 id="the-job-that-never-opens">The job that never opens</h2>
-
-<p>Imagine a woman who has spent twenty years handling insurance claims. She can tell when two perfectly ordinary sentences in a file contradict each other. She knows which question to ask a family that has already explained a loss three times.</p>
-
-<p>Her employer introduces an AI assistant. It reads the file, assembles a chronology and drafts a reply. For the first time in years, she can finish her calls without staying late to catch up on paperwork.</p>
-
-<p>Then a colleague retires. Management looks at the number of claims the team now handles and decides to leave the position vacant.</p>
-
-<p>Somewhere else, another experienced claims examiner is looking for work.</p>
-
-<p>The first woman gained an hour a day. The second lost a chance to earn a living. She will never get a rejection letter from this company. There was no vacancy to apply for.</p>
-
-<p>A completed claim and a learning opportunity are different outcomes. The assistant can produce a chronology while a new examiner may still need to practice finding contradictions, ask questions and receive feedback from an experienced colleague. Whether the new workflow preserves those opportunities depends on how the team designs it.</p>
-
-<p>One way to frame the inquiry in ZOAT is to assess the work and learning separately.</p>
-
-<div class="language-ruby highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">intention</span> <span class="s2">"Improve claims processing"</span>
-
-<span class="n">inquire</span> <span class="ss">:automation_opportunities</span>
-
-<span class="n">distinguish</span> <span class="ss">:task_completion</span><span class="p">,</span> <span class="ss">:skill_development</span><span class="p">,</span> <span class="ss">:professional_judgment</span>
-<span class="n">identify</span> <span class="ss">:learning_opportunities</span><span class="p">,</span> <span class="ss">:affected_workers</span>
-
-<span class="n">assess</span> <span class="ss">:productivity_gain</span>
-<span class="n">assess</span> <span class="ss">:human_skill_development</span>
-</code></pre></div></div>
-
-<p>For example, a team could ask trainees to review a sample independently, compare their reasoning with the assistant’s draft and discuss discrepancies with a mentor. Feedback can reveal what they have learned. This is a proposed learning design; its effectiveness would need evaluation.</p>
-
-<p>I keep coming back to those two sentences in the file. How many claims did she have to read before she learned to hear the contradiction? And how often did a conversation with a family teach her that she had read something wrong?</p>
-
-<h2 id="back-in-boston">Back in Boston</h2>
-
-<p>I imagine the two friends meeting again today. I would like to sit down with them and tell them about the two women.</p>
-
-<p>One gets home in time to have dinner with her family. The other spends the evening searching for a position that, a year earlier, she might have filled. Both have the same skill. Both could make good use of the same technology.</p>
-
-<figure class="post-figure" style="margin:1.5rem 0">
-<img src="/assets/images/posts/what-happens-when-ai-replaces-experience/two-lives.webp" alt="AI saves an insurance examiner an hour for dinner with her family. An empty chair separates her from another examiner searching for a job the insurer never advertised. Who shares in the savings?" width="1672" height="941" style="width:100%;height:auto;display:block" loading="lazy" decoding="async" />
-</figure>
-
-<p>I imagine Kushi’s friend asking what the assistant had actually replaced. An hour of paperwork, I would say. Then I imagine Kushi asking where the first woman learned to do the part the machine still leaves to her.</p>
-
-<p>She learned it on the job. Repeated encounters, feedback from families and correction by colleagues can help a person develop judgment. If the routine work is delegated, we should ask where those experiences will come from for the next examiner.</p>
-
-<p>When I think about 2033, it’s that empty chair I see.</p>
-
-<p><strong>If the next person never gets to sit there, where will she acquire the experience we still count on?</strong></p>
-
-<h2 id="references">References</h2>
-
-<h3 id="michio-kushi">Michio Kushi</h3>
-
-<ul>
-  <li><a href="https://en.wikipedia.org/wiki/Michio_Kushi">Michio Kushi (1926–2014)</a> · A biographical overview of his life and work in macrobiotics.</li>
-  <li><a href="https://www.youtube.com/watch?v=DK3OkAGqI_0">The reunion in Boston (video)</a> · The story of the two friends that opens this essay.</li>
-  <li><a href="https://michiokushi.substack.com/p/rise-of-the-new-human-race-a-1984">Michio Kushi’s 1984 lecture (transcript)</a> · Kushi’s account of <em>Bionation</em> and the projection he describes for 2033.</li>
-</ul>
-
-<h3 id="ai-employment-and-learning-on-the-job">AI, employment and learning on the job</h3>
-
-<ul>
-  <li>International Labour Organization (2025). <a href="https://www.ilo.org/publications/generative-ai-and-jobs-refined-global-index-occupational-exposure">Generative AI and Jobs: A Refined Global Index of Occupational Exposure</a>. The index measures which tasks AI could affect. How many vacancies employers leave unfilled remains a separate question.</li>
-  <li>Erik Brynjolfsson, Danielle Li and Lindsey R. Raymond (2023). <a href="https://www.nber.org/papers/w31161">Generative AI at Work</a>. NBER Working Paper 31161. In a study of customer support agents, less experienced workers saw the largest productivity gains from AI assistance. The study measures assistance in a particular setting. It does not establish the employment effects of replacing future entry-level roles or the long-term learning effects of the hypothetical claims workflow above.</li>
-</ul>]]></content><author><name></name></author><category term="artificial-intelligence" /><category term="software-engineering" /><category term="philosophy" /><category term="michio-kushi" /><category term="employment" /><category term="unemployment" /><category term="future-of-work" /><category term="automation" /><summary type="html"><![CDATA[Michio Kushi imagined two human futures. If AI allows fewer people to do the same work, what happens to those still looking for a job?]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="https://enogrob.github.io/assets/images/posts/what-happens-when-ai-replaces-experience/cover.webp" /><media:content medium="image" url="https://enogrob.github.io/assets/images/posts/what-happens-when-ai-replaces-experience/cover.webp" xmlns:media="http://search.yahoo.com/mrss/" /></entry></feed>
+</ul>]]></content><author><name></name></author><category term="knowledge-management" /><category term="symbolism" /><category term="visual-learning" /><category term="sphinx" /><category term="giza" /><category term="michio-kushi" /><category term="great-year" /><category term="deep-time" /><category term="knowledge-transmission" /><summary type="html"><![CDATA[Jackal tracks lead a lost traveler to the Sphinx. Guided by Sirius and the three cycles, he finds a way back toward the creation of a new world.]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="https://enogrob.github.io/assets/images/posts/the-secret-of-the-sphinx-the-way-back/cover-spectrum.webp" /><media:content medium="image" url="https://enogrob.github.io/assets/images/posts/the-secret-of-the-sphinx-the-way-back/cover-spectrum.webp" xmlns:media="http://search.yahoo.com/mrss/" /></entry></feed>
