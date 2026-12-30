@@ -445,6 +445,19 @@
 
 <p>These are <strong>interpretive natural analogies</strong>, not fixed biological stages, scientific claims about HOLOFLUX, or replacements for its source-defined inquiry questions.</p>
 
+<h3 id="source-access-and-skill-initialization">Source access and skill initialization</h3>
+
+<p>Before interpreting this example, the host must access and read Lang IOP and its required companion using an authorized source connector. The Lang IOP guidance then requests resolution of the project catalog, verification of actual source access, and reading of each requested skill and its required companions. Stop the dependent walk if a required resource is unavailable. A GitHub repository is a source; direct repository access does not imply a RAG retrieval.</p>
+
+<p>For an explicit source check, the documented conversational request is</p>
+
+<div class="language-ruby highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">sources</span> <span class="ss">action: :check</span><span class="p">,</span> <span class="ss">from: :project_zoat</span>
+</code></pre></div></div>
+
+<p>This checks the existing binding through the host when supported. The check alone does not establish that skills were applied. A resource report should distinguish declared, resolved, read and applied resources. The bootstrap rule is documented in <a href="https://github.com/enogrob/project-zoat/blob/7d73e32c85d7041265c36bdaf5b003b3f9efe0da/.skills/zoat-lang-iop/SKILL.md" target="_blank" rel="noopener noreferrer">Lang IOP</a> and its <a href="https://github.com/enogrob/project-zoat/blob/7d73e32c85d7041265c36bdaf5b003b3f9efe0da/.skills/zoat-lang-iop/iop-language-assistance.zoat" target="_blank" rel="noopener noreferrer">companion</a>.</p>
+
+<p>In the access test for this update, the GitHub connector successfully read the catalog and the three requested SKILL.md files. Full skill application, automatic execution of the guard and a new infographic generation were not verified by that access test.</p>
+
 <h3 id="5-assess-the-actual-gain">5. Assess the actual gain</h3>
 
 <p>A single Ruby-shaped expression can express the same selected walk in multiple forms:</p>
