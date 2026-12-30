@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="4.3.4">Jekyll</generator><link href="https://enogrob.github.io/feed.xml" rel="self" type="application/atom+xml" /><link href="https://enogrob.github.io/" rel="alternate" type="text/html" /><updated>2026-12-30T12:48:29+00:00</updated><id>https://enogrob.github.io/feed.xml</id><title type="html">enogrob - Roberto Nogueira’s blog</title><subtitle>Software/Telecommunications Engineer</subtitle><entry xml:lang="en"><title type="html">ZOAT — An Evolving Language</title><link href="https://enogrob.github.io/artificial-intelligence/software-engineering/ruby/ai-native/2026/12/30/zoat-an-evolving-language.html" rel="alternate" type="text/html" title="ZOAT — An Evolving Language" /><published>2026-12-30T07:00:00+00:00</published><updated>2026-12-30T07:00:00+00:00</updated><id>https://enogrob.github.io/artificial-intelligence/software-engineering/ruby/ai-native/2026/12/30/zoat-an-evolving-language</id><content type="html" xml:base="https://enogrob.github.io/artificial-intelligence/software-engineering/ruby/ai-native/2026/12/30/zoat-an-evolving-language.html"><![CDATA[<figure class="post-figure" style="margin: 1.5rem 0;">
+<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="4.3.4">Jekyll</generator><link href="https://enogrob.github.io/feed.xml" rel="self" type="application/atom+xml" /><link href="https://enogrob.github.io/" rel="alternate" type="text/html" /><updated>2026-12-30T13:46:43+00:00</updated><id>https://enogrob.github.io/feed.xml</id><title type="html">enogrob - Roberto Nogueira’s blog</title><subtitle>Software/Telecommunications Engineer</subtitle><entry xml:lang="en"><title type="html">ZOAT — An Evolving Language</title><link href="https://enogrob.github.io/artificial-intelligence/software-engineering/ruby/ai-native/2026/12/30/zoat-an-evolving-language.html" rel="alternate" type="text/html" title="ZOAT — An Evolving Language" /><published>2026-12-30T07:00:00+00:00</published><updated>2026-12-30T07:00:00+00:00</updated><id>https://enogrob.github.io/artificial-intelligence/software-engineering/ruby/ai-native/2026/12/30/zoat-an-evolving-language</id><content type="html" xml:base="https://enogrob.github.io/artificial-intelligence/software-engineering/ruby/ai-native/2026/12/30/zoat-an-evolving-language.html"><![CDATA[<figure class="post-figure" style="margin: 1.5rem 0;">
   <a href="https://github.com/enogrob/project-zoat#language-evolution-module">
     <img src="/assets/images/posts/zoat-an-evolving-language/cover.webp" alt="ZOAT Evolves, with ZOAT in crystalline spectrum colors and Evolves in deep navy. Python, Elixir, Prolog, Haskell, Rust, Go, F#, Smalltalk and Lisp join a luminous infinity motif in a colorful flux toward a central Ruby gemstone representing Ruby-shaped notation. The flux continues toward and envelops the luminous green ZOAT sphere; a golden Evolving Loop represents feedback." loading="eager" style="width:100%;height:auto;display:block;" />
   </a>
@@ -334,7 +334,7 @@
 
 <h3 id="4-try-the-flow--walk-through-nature">4. Try the flow — WALK THROUGH NATURE</h3>
 
-<p>The following script loads the project guidance, sets a short intention and requests a complete HOLOFLUX inquiry. The explanation of the resulting understanding precedes the infographic. The visual skill supplies the presentation guidance, and the host must make the reference images available to the generator.</p>
+<p>This example requests a complete HOLOFLUX inquiry and carries its results into an infographic. The <code class="language-plaintext highlighter-rouge">preserve</code> block is experimental conversational notation. The host must provide the selected reference images to the generator.</p>
 
 <div class="language-ruby highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">source</span> <span class="ss">:project_zoat</span><span class="p">,</span>
   <span class="ss">uri: </span><span class="s2">"https://github.com/enogrob/project-zoat"</span><span class="p">,</span>
@@ -348,30 +348,32 @@
 <span class="n">source</span> <span class="ss">:visual_reference_directory</span><span class="p">,</span>
   <span class="ss">uri: </span><span class="s2">"https://github.com/enogrob/project-zoat/tree/main/.skills/zoat-visual-infograph/assets/references"</span>
 
-<span class="n">intention</span> <span class="s2">"Discover the archetypes of nature."</span>
+<span class="n">intention</span> <span class="s2">"Walk Through Nature — A HOLOFLUX inquiry into nature."</span>
 
-<span class="n">understand</span> <span class="ss">:nature</span> <span class="k">do</span>
-  <span class="n">with</span> <span class="ss">:holoflux</span> <span class="k">do</span>
-    <span class="n">inquire</span> <span class="ss">:nature</span><span class="p">,</span> <span class="ss">path: :complete</span>
-  <span class="k">end</span>
-<span class="k">end</span>
-
-<span class="n">assess</span> <span class="ss">:understanding</span><span class="p">,</span> <span class="ss">for: :purpose</span>
+<span class="c1"># Visual target: white background, central tree, numbered inquiries 0–22.</span>
+<span class="n">walk</span> <span class="ss">:holoflux</span><span class="p">,</span>
+  <span class="ss">through: :nature</span><span class="p">,</span>
+  <span class="ss">path: :complete</span><span class="p">,</span>
+  <span class="ss">with: </span><span class="p">[</span><span class="ss">:names</span><span class="p">,</span> <span class="ss">:descriptions</span><span class="p">,</span> <span class="ss">:order</span><span class="p">,</span> <span class="ss">:relationships</span><span class="p">,</span> <span class="ss">:synthesis</span><span class="p">]</span>
 
 <span class="n">explain</span> <span class="ss">:understanding</span>
 
-<span class="n">explicate</span> <span class="ss">:understanding</span><span class="p">,</span> <span class="ss">as: :infograph</span>
+<span class="n">explicate</span> <span class="ss">:understanding</span><span class="p">,</span> <span class="ss">as: :infograph</span> <span class="k">do</span>
+  <span class="n">preserve</span> <span class="ss">:names</span>
+  <span class="n">preserve</span> <span class="ss">:descriptions</span>
+  <span class="n">preserve</span> <span class="ss">:order</span>
+  <span class="n">preserve</span> <span class="ss">:relationships</span>
+  <span class="n">preserve</span> <span class="ss">:synthesis</span>
+<span class="k">end</span>
 </code></pre></div></div>
 
-<p>In this conversational trial, the host read the HOLOFLUX contract and used the complete inquiry sequence as guidance. The infographic was generated from the nature theme and inquiry labels, using the inspected <code class="language-plaintext highlighter-rouge">cover-holoflux.webp</code> reference for color, typography and visual connections. The source declaration alone does not deliver image pixels to the generator.</p>
-
-<p>The generated image shows the 23 inquiry names from Open Mind through Coherence with short descriptions. It is an interpretive illustration of relationships among organisms, energy, water and matter. It does not establish that each inquiry was independently completed or that the notation was executed by a Ruby runtime. The <code class="language-plaintext highlighter-rouge">as: :infograph</code> handoff is a requested visual realization and depends on host support.</p>
+<p>The white-background illustration shows the numbered inquiries from 0 to 22. Layout may vary between generations. The image demonstrates visible numbering and labels; descriptions and relationships still require review. The notation expresses the requested handoff and has not been verified as executable Ruby.</p>
 
 <figure class="post-figure" style="margin: 1.5rem 0;">
   <a href="/assets/images/posts/zoat-an-evolving-language/walk-through-nature-test.webp">
     <img src="/assets/images/posts/zoat-an-evolving-language/walk-through-nature-test.webp" alt="Walk Through Nature: a luminous tree and surrounding ecosystem with labels and brief descriptions for the 23 HOLOFLUX inquiries, from Open Mind to Coherence." loading="lazy" style="width:100%;height:auto;display:block;" />
   </a>
-  <figcaption>WALK THROUGH NATURE — A HOLOFLUX inquiry into nature. AI-generated illustration from the conversational trial, using the inspected HOLOFLUX cover as a style reference.</figcaption>
+  <figcaption>WALK THROUGH NATURE — A HOLOFLUX inquiry into nature. White-background version from the conversational trial, with inquiries numbered 0–22.</figcaption>
 </figure>
 
 <h3 id="5-assess-the-actual-gain">5. Assess the actual gain</h3>
