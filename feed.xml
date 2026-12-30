@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="4.3.4">Jekyll</generator><link href="https://enogrob.github.io/feed.xml" rel="self" type="application/atom+xml" /><link href="https://enogrob.github.io/" rel="alternate" type="text/html" /><updated>2026-12-30T14:40:06+00:00</updated><id>https://enogrob.github.io/feed.xml</id><title type="html">enogrob - Roberto Nogueira’s blog</title><subtitle>Software/Telecommunications Engineer</subtitle><entry xml:lang="en"><title type="html">ZOAT — An Evolving Language</title><link href="https://enogrob.github.io/artificial-intelligence/software-engineering/ruby/ai-native/2026/12/30/zoat-an-evolving-language.html" rel="alternate" type="text/html" title="ZOAT — An Evolving Language" /><published>2026-12-30T07:00:00+00:00</published><updated>2026-12-30T07:00:00+00:00</updated><id>https://enogrob.github.io/artificial-intelligence/software-engineering/ruby/ai-native/2026/12/30/zoat-an-evolving-language</id><content type="html" xml:base="https://enogrob.github.io/artificial-intelligence/software-engineering/ruby/ai-native/2026/12/30/zoat-an-evolving-language.html"><![CDATA[<figure class="post-figure" style="margin: 1.5rem 0;">
+<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="4.3.4">Jekyll</generator><link href="https://enogrob.github.io/feed.xml" rel="self" type="application/atom+xml" /><link href="https://enogrob.github.io/" rel="alternate" type="text/html" /><updated>2026-12-30T14:46:04+00:00</updated><id>https://enogrob.github.io/feed.xml</id><title type="html">enogrob - Roberto Nogueira’s blog</title><subtitle>Software/Telecommunications Engineer</subtitle><entry xml:lang="en"><title type="html">ZOAT — An Evolving Language</title><link href="https://enogrob.github.io/artificial-intelligence/software-engineering/ruby/ai-native/2026/12/30/zoat-an-evolving-language.html" rel="alternate" type="text/html" title="ZOAT — An Evolving Language" /><published>2026-12-30T07:00:00+00:00</published><updated>2026-12-30T07:00:00+00:00</updated><id>https://enogrob.github.io/artificial-intelligence/software-engineering/ruby/ai-native/2026/12/30/zoat-an-evolving-language</id><content type="html" xml:base="https://enogrob.github.io/artificial-intelligence/software-engineering/ruby/ai-native/2026/12/30/zoat-an-evolving-language.html"><![CDATA[<figure class="post-figure" style="margin: 1.5rem 0;">
   <a href="https://github.com/enogrob/project-zoat#language-evolution-module">
     <img src="/assets/images/posts/zoat-an-evolving-language/cover.webp" alt="ZOAT Evolves, with ZOAT in crystalline spectrum colors and Evolves in deep navy. Python, Elixir, Prolog, Haskell, Rust, Go, F#, Smalltalk and Lisp join a luminous infinity motif in a colorful flux toward a central Ruby gemstone representing Ruby-shaped notation. The flux continues toward and envelops the luminous green ZOAT sphere; a golden Evolving Loop represents feedback." loading="eager" style="width:100%;height:auto;display:block;" />
   </a>
@@ -334,7 +334,7 @@
 
 <h3 id="4-try-the-flow--walk-through-nature">4. Try the flow — WALK THROUGH NATURE</h3>
 
-<p>The first test isolates the traversal itself. It asks HOLOFLUX to walk through nature’s complete inquiry path and return names and descriptions. It does not request emoticons, illustrations or an infographic; those belong to later presentation experiments.</p>
+<p>This complete setup loads the inquiry and visual guidance and declares the reference collection, but deliberately stops before requesting an infographic. The first experiment is still the textual traversal and explanation; the visual skill and reference source are prepared for a later, separate rendering step.</p>
 
 <div class="language-ruby highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">source</span> <span class="ss">:project_zoat</span><span class="p">,</span>
   <span class="ss">uri: </span><span class="s2">"https://github.com/enogrob/project-zoat"</span><span class="p">,</span>
@@ -343,6 +343,10 @@
 
 <span class="n">apply_skill</span> <span class="ss">:zoat_lang_iop</span><span class="p">,</span> <span class="ss">from: :project_zoat</span>
 <span class="n">apply_skill</span> <span class="ss">:zoat_holoflux</span><span class="p">,</span> <span class="ss">from: :project_zoat</span>
+<span class="n">apply_skill</span> <span class="ss">:zoat_visual_infograph</span><span class="p">,</span> <span class="ss">from: :project_zoat</span>
+
+<span class="n">source</span> <span class="ss">:visual_reference_directory</span><span class="p">,</span>
+  <span class="ss">uri: </span><span class="s2">"https://github.com/enogrob/project-zoat/tree/main/.skills/zoat-visual-infograph/assets/references"</span>
 
 <span class="n">intention</span> <span class="s2">"Discover the archetypes of nature."</span>
 
@@ -350,9 +354,12 @@
   <span class="ss">through: :nature</span><span class="p">,</span>
   <span class="ss">path: :complete</span><span class="p">,</span>
   <span class="ss">with: </span><span class="p">[</span><span class="ss">:names</span><span class="p">,</span> <span class="ss">:description</span><span class="p">]</span>
+
+<span class="n">assess</span> <span class="ss">:understanding</span><span class="p">,</span> <span class="ss">for: :purpose</span>
+<span class="n">explain</span> <span class="ss">:understanding</span>
 </code></pre></div></div>
 
-<p>In the conversational trial, the response covered the complete sequence from Open Mind through Coherence and provided a nature-focused description for each movement. The result was textual: no emoticons, illustrations or infographic were requested or produced in this step. This isolates the behavior being tested—the walk request—rather than allowing a later visual-generation step to obscure whether the traversal returned the requested content.</p>
+<p>The <code class="language-plaintext highlighter-rouge">walk</code> form is an experimental conversational interface described by the project guidance; it is not canonical executable Ruby. The HOLOFLUX contract describes one evolving understanding across selected inquiries. The assessment and explanation examine and present that accumulated understanding after the walk. Loading <code class="language-plaintext highlighter-rouge">zoat_visual_infograph</code> and declaring the reference directory prepares the visual guidance and its reference collection, but does not itself request or generate an infographic. No emoticons, illustrations or infographic are requested in this first experiment. A later visual step can consume the explained understanding and inspect selected reference images before rendering.</p>
 
 <h3 id="5-assess-the-actual-gain">5. Assess the actual gain</h3>
 
@@ -401,7 +408,7 @@
   </tbody>
 </table>
 
-<p>The gain under investigation is <strong>expressive reuse</strong>: the same inquiry structure can be explored through different subjects without restating the traversal each time. In this text-only conversational trial, the walk request returned the 23 movement names and nature-focused descriptions. It did not test visual realization, interactive state, runtime execution, parser acceptance, automatic advancement or persistence; those remain separate acceptance checks.</p>
+<p>The gain under investigation is <strong>expressive reuse</strong>: the same inquiry structure can be explored through different subjects without restating the traversal each time. This text-only trial combines the experimental <code class="language-plaintext highlighter-rouge">walk</code> request with a subsequent assessment and explanation of the accumulated understanding. It does not test visual realization, interactive state, runtime execution, parser acceptance, automatic advancement or persistence; those remain separate acceptance checks.</p>
 
 <p>If existing ZOAT notation plus the visual-learning guidance already expresses these choices with comparable clarity, the Evolving Loop should reuse it rather than add a redundant construct. Otherwise, a bounded proposal can capture the potential gain.</p>
 
