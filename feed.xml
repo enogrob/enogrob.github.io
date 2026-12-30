@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="4.3.4">Jekyll</generator><link href="https://enogrob.github.io/feed.xml" rel="self" type="application/atom+xml" /><link href="https://enogrob.github.io/" rel="alternate" type="text/html" /><updated>2026-12-30T08:38:54+00:00</updated><id>https://enogrob.github.io/feed.xml</id><title type="html">enogrob - Roberto Nogueira’s blog</title><subtitle>Software/Telecommunications Engineer</subtitle><entry xml:lang="en"><title type="html">ZOAT — An Evolving Language</title><link href="https://enogrob.github.io/artificial-intelligence/software-engineering/ruby/ai-native/2026/12/30/zoat-an-evolving-language.html" rel="alternate" type="text/html" title="ZOAT — An Evolving Language" /><published>2026-12-30T07:00:00+00:00</published><updated>2026-12-30T07:00:00+00:00</updated><id>https://enogrob.github.io/artificial-intelligence/software-engineering/ruby/ai-native/2026/12/30/zoat-an-evolving-language</id><content type="html" xml:base="https://enogrob.github.io/artificial-intelligence/software-engineering/ruby/ai-native/2026/12/30/zoat-an-evolving-language.html"><![CDATA[<figure class="post-figure" style="margin: 1.5rem 0;">
+<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="4.3.4">Jekyll</generator><link href="https://enogrob.github.io/feed.xml" rel="self" type="application/atom+xml" /><link href="https://enogrob.github.io/" rel="alternate" type="text/html" /><updated>2026-12-30T08:54:26+00:00</updated><id>https://enogrob.github.io/feed.xml</id><title type="html">enogrob - Roberto Nogueira’s blog</title><subtitle>Software/Telecommunications Engineer</subtitle><entry xml:lang="en"><title type="html">ZOAT — An Evolving Language</title><link href="https://enogrob.github.io/artificial-intelligence/software-engineering/ruby/ai-native/2026/12/30/zoat-an-evolving-language.html" rel="alternate" type="text/html" title="ZOAT — An Evolving Language" /><published>2026-12-30T07:00:00+00:00</published><updated>2026-12-30T07:00:00+00:00</updated><id>https://enogrob.github.io/artificial-intelligence/software-engineering/ruby/ai-native/2026/12/30/zoat-an-evolving-language</id><content type="html" xml:base="https://enogrob.github.io/artificial-intelligence/software-engineering/ruby/ai-native/2026/12/30/zoat-an-evolving-language.html"><![CDATA[<figure class="post-figure" style="margin: 1.5rem 0;">
   <a href="https://github.com/enogrob/project-zoat#language-evolution-module">
     <img src="/assets/images/posts/zoat-an-evolving-language/cover.webp" alt="ZOAT EVOLVES. Python, Elixir, Prolog, Haskell, Rust, Go, F#, Smalltalk and Lisp feed a colorful flux toward a central Ruby gemstone representing Ruby-shaped notation. The flux continues toward and envelops the luminous green ZOAT sphere; a golden Evolving Loop represents feedback." loading="eager" style="width:100%;height:auto;display:block;" />
   </a>
@@ -121,7 +121,7 @@
 <p>Language Evolution is a cross-cutting module that contributes to the existing three architectural layers, not a fourth execution layer.</p>
 
 <figure class="mermaid-static">
-  <img src="/assets/generated/mermaid/0c054a5f78ca93edfc57.svg" alt="Mermaid diagram" loading="lazy" decoding="async" />
+  <img src="/assets/generated/mermaid/4af4021e32d845ecb194.svg" alt="Mermaid diagram" loading="lazy" decoding="async" />
 </figure>
 
 <table>
@@ -200,7 +200,7 @@
 </table>
 
 <figure class="mermaid-static">
-  <img src="/assets/generated/mermaid/4be3f1ae345b82f1cb94.svg" alt="Mermaid diagram" loading="lazy" decoding="async" />
+  <img src="/assets/generated/mermaid/1bb0b20fcb9e2ba966b4.svg" alt="Mermaid diagram" loading="lazy" decoding="async" />
 </figure>
 
 <p><strong>Implicit evolution</strong> starts during an ordinary task when the existing language genuinely limits expressiveness. The assistant proposes a candidate without silently modifying the active vocabulary, and continues the original inquiry where possible.</p>
@@ -352,7 +352,7 @@
 </code></pre></div></div>
 
 <figure class="mermaid-static">
-  <img src="/assets/generated/mermaid/806d368160fa8af56c57.svg" alt="Mermaid diagram" loading="lazy" decoding="async" />
+  <img src="/assets/generated/mermaid/8b49f0fca0a4781226dc.svg" alt="Mermaid diagram" loading="lazy" decoding="async" />
 </figure>
 
 <p>The dashed link is historical evidence, not a current dependency. Gold identifies components still reachable from PostgreSQL in the corrected inventory; gray identifies those whose earlier inferred impact is no longer supported by that graph. Checkout remains because it has another path through Pricing and Catalog.</p>
