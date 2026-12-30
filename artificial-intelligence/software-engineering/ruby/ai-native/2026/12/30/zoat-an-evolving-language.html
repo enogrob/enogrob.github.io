@@ -190,7 +190,7 @@
 <p>Language Evolution is a cross-cutting module that contributes to the existing three architectural layers, not a fourth execution layer.</p>
 
 <figure class="mermaid-static">
-  <img src="/assets/generated/mermaid/6bd5dc6efd86095bc237.svg" alt="Mermaid diagram" loading="lazy" decoding="async">
+  <img src="/assets/generated/mermaid/0c054a5f78ca93edfc57.svg" alt="Mermaid diagram" loading="lazy" decoding="async">
 </figure>
 
 <table>
@@ -272,137 +272,243 @@
 </table>
 
 <figure class="mermaid-static">
-  <img src="/assets/generated/mermaid/db0ef503235af4ec1314.svg" alt="Mermaid diagram" loading="lazy" decoding="async">
+  <img src="/assets/generated/mermaid/4be3f1ae345b82f1cb94.svg" alt="Mermaid diagram" loading="lazy" decoding="async">
 </figure>
 
 <p><strong>Implicit evolution</strong> starts during an ordinary task when the existing language genuinely limits expressiveness. The assistant proposes a candidate without silently modifying the active vocabulary, and continues the original inquiry where possible.</p>
 
 <p><strong>Explicit evolution</strong> starts with a direct request:</p>
 
-<div class="language-ruby highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">evolve</span> <span class="ss">:zoat</span><span class="p">,</span> <span class="ss">explore: :inference</span>
+<div class="language-ruby highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">evolve</span> <span class="ss">:zoat</span><span class="p">,</span> <span class="ss">explore: :incremental_inference</span>
 </code></pre></div></div>
 
 <p>This does not install an inference engine. It asks the module to investigate the need.</p>
 
 <h2 id="use-case--inferring-and-updating">Use case — inferring and updating</h2>
 
-<p>Consider an illustrative Rails, PostgreSQL and Sidekiq payment-event investigation. A batch report states that 120 distinct event IDs were published and 117 distinct IDs from the same batch were confirmed. We assume, for this exercise, that the two counts refer to the same consistent window and that confirmed IDs are a subset of published IDs.</p>
+<h3 id="when-one-corrected-fact-changes-an-entire-understanding">When one corrected fact changes an entire understanding</h3>
 
-<p>The objective is to determine the confirmation gap without mistaking missing confirmation for loss of payment processing.</p>
+<p>Imagine an incident investigation in a Rails payment platform. PostgreSQL is unavailable. The objective is to identify services that <strong>may be affected through direct or indirect dependencies</strong>, not to assert that they have actually failed.</p>
+
+<p>A versioned inventory supplies these nine dependency relationships:</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Consumer</th>
+      <th>Depends on</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Checkout</td>
+      <td>Pricing, Payments</td>
+    </tr>
+    <tr>
+      <td>Pricing</td>
+      <td>Catalog</td>
+    </tr>
+    <tr>
+      <td>Catalog</td>
+      <td>PostgreSQL</td>
+    </tr>
+    <tr>
+      <td>Payments</td>
+      <td>Queue</td>
+    </tr>
+    <tr>
+      <td>Queue</td>
+      <td>PostgreSQL</td>
+    </tr>
+    <tr>
+      <td>Reporting</td>
+      <td>Payments</td>
+    </tr>
+    <tr>
+      <td>Notifications</td>
+      <td>Queue</td>
+    </tr>
+    <tr>
+      <td>Search</td>
+      <td>Catalog</td>
+    </tr>
+  </tbody>
+</table>
+
+<p>Eight components are reachable as dependents of PostgreSQL. Checkout has two routes to it: through Pricing and Catalog, and through Payments and Queue.</p>
+
+<p>Now suppose an engineer discovers that the inventory is wrong: Queue depends on Redis, <strong>not</strong> PostgreSQL. One relationship changes. Which earlier conclusions should be withdrawn, and which remain supported?</p>
 
 <h3 id="1-begin-with-the-current-language">1. Begin with the current language</h3>
 
-<div class="language-ruby highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">intention</span> <span class="s2">"Understand the payment event confirmation gap"</span>
-<span class="n">observe</span> <span class="s2">"120 distinct events were published"</span><span class="p">,</span>
-  <span class="ss">id: :published_count</span><span class="p">,</span> <span class="ss">source: :batch_report_v1</span>
-<span class="n">observe</span> <span class="s2">"117 distinct events were confirmed"</span><span class="p">,</span>
-  <span class="ss">id: :confirmed_count</span><span class="p">,</span> <span class="ss">source: :batch_report_v1</span>
+<div class="language-ruby highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">intention</span> <span class="s2">"Identify potential impact of the PostgreSQL outage"</span>
+<span class="n">observe</span> <span class="s2">"Checkout depends on Pricing and Payments;
+  Pricing on Catalog; Catalog on PostgreSQL;
+  Payments on Queue; Reporting on Payments;
+  Notifications on Queue; Search on Catalog"</span><span class="p">,</span>
+  <span class="ss">id: :service_dependencies</span><span class="p">,</span> <span class="ss">source: :inventory_v1</span>
+<span class="n">observe</span> <span class="s2">"Queue depends on PostgreSQL"</span><span class="p">,</span>
+  <span class="ss">id: :queue_dependency</span><span class="p">,</span> <span class="ss">source: :inventory_v1</span>
 
-<span class="n">understand</span> <span class="ss">:confirmation_gap</span>
+<span class="n">understand</span> <span class="ss">:incident_impact</span>
 
 <span class="n">assess</span> <span class="ss">:understanding</span><span class="p">,</span> <span class="ss">for: :sufficiency</span>
 <span class="n">explain</span> <span class="ss">:understanding</span>
 </code></pre></div></div>
 
-<p>The counts imply a difference of three under the stated assumptions. They do not establish whether those events are queued, processed without acknowledgment, failed, duplicated elsewhere or lost.</p>
+<p>Current ZOAT can investigate the relationships, interpret the evidence and explain a result. For one small investigation, no extension is required. But when many named conclusions are reused across incident reports, runbooks and revised inventories, manually describing how each derived result must be revisited becomes an increasingly important concern.</p>
 
-<blockquote>
-  <p><strong>Unknown</strong></p>
+<p>Here the limitation is not graph traversal: Ruby can already implement that. The gap is a reusable <strong>language-level contract for recursive inference, evidence dependencies and revision</strong>. ZOAT detects this during the task (implicit evolution), then investigates it explicitly.</p>
 
-  <p>The underlying event states and the reason for the missing confirmations are unresolved. A worker restart alone does not prove that the jobs were lost.</p>
-</blockquote>
+<h3 id="2-discover-a-feature-from-prolog">2. Discover a feature from Prolog</h3>
 
-<p>Suppose the investigation expands: additional reports arrive, previous observations are corrected and numerous conclusions depend on the same evidence. Existing <code class="language-plaintext highlighter-rouge">observe</code>, <code class="language-plaintext highlighter-rouge">correct</code>, <code class="language-plaintext highlighter-rouge">understand</code> and <code class="language-plaintext highlighter-rouge">assess</code> can already express such an inquiry. The potential gap is not the ability to subtract; it is the need for a concise, repeatable representation of <strong>named, traceable inferences and their dependencies</strong>.</p>
-
-<p>If that need is substantial, ZOAT may suggest investigating an extension. This is an example of implicit activation of the Evolving Loop. The ordinary investigation need not stop.</p>
-
-<h3 id="2-explore-the-candidate-explicitly">2. Explore the candidate explicitly</h3>
-
-<div class="language-ruby highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">evolve</span> <span class="ss">:zoat</span><span class="p">,</span> <span class="ss">explore: :inference</span>
+<div class="language-ruby highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">evolve</span> <span class="ss">:zoat</span><span class="p">,</span> <span class="ss">explore: :incremental_inference</span>
 </code></pre></div></div>
 
-<p>A research pass can compare Ruby transformations, Prolog’s relational reasoning and Datalog’s rules. These provide different ways to describe derivation and dependency. The result might be a versioned proposal, not necessarily a new expression if an existing pattern is adequate.</p>
+<p>Prolog can express direct and recursive relationships as logical rules. <a href="https://www.swi-prolog.org/pldoc/man?section=tabling-incremental" target="_blank" rel="noopener noreferrer">SWI-Prolog’s incremental tabling</a> provides a particularly relevant model: a change to an incremental dynamic predicate invalidates dependent tables, which are reevaluated when accessed.</p>
 
-<p>One illustrative proposal is a Ruby-shaped <code class="language-plaintext highlighter-rouge">infer</code> expression with an identified conclusion, ordered input references, an explicit derivation and recorded dependency information:</p>
+<p>For example, the following Prolog notation expresses transitive dependencies:</p>
 
-<div class="language-ruby highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="c1"># Experimental candidate — not canonical ZOAT.</span>
-<span class="n">infer</span> <span class="ss">:unconfirmed_count</span><span class="p">,</span>
-  <span class="ss">from: </span><span class="p">[</span><span class="ss">:published_count</span><span class="p">,</span> <span class="ss">:confirmed_count</span><span class="p">],</span>
-  <span class="ss">using: :difference</span>
+<div class="language-prolog highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="p">:-</span> <span class="ss">dynamic</span> <span class="ss">depends_on</span><span class="o">/</span><span class="m">2</span> <span class="ss">as</span> <span class="ss">incremental</span><span class="p">.</span>
+<span class="p">:-</span> <span class="ss">table</span> <span class="ss">transitively_depends_on</span><span class="o">/</span><span class="m">2</span> <span class="ss">as</span> <span class="ss">incremental</span><span class="p">.</span>
+
+<span class="ss">transitively_depends_on</span><span class="p">(</span><span class="nv">Service</span><span class="p">,</span> <span class="nv">Provider</span><span class="p">)</span> <span class="p">:-</span>
+    <span class="ss">depends_on</span><span class="p">(</span><span class="nv">Service</span><span class="p">,</span> <span class="nv">Provider</span><span class="p">).</span>
+
+<span class="ss">transitively_depends_on</span><span class="p">(</span><span class="nv">Service</span><span class="p">,</span> <span class="nv">Provider</span><span class="p">)</span> <span class="p">:-</span>
+    <span class="ss">depends_on</span><span class="p">(</span><span class="nv">Service</span><span class="p">,</span> <span class="nv">Intermediate</span><span class="p">),</span>
+    <span class="ss">transitively_depends_on</span><span class="p">(</span><span class="nv">Intermediate</span><span class="p">,</span> <span class="nv">Provider</span><span class="p">).</span>
 </code></pre></div></div>
 
-<p>For this example, the proposed contract is narrow: check that the observed counts are comparable, subtract the second from the first and report the result as a conditional inference. Keep the input IDs and revisions attached to it. When comparability is unknown, the result must remain unresolved rather than manufacturing a number.</p>
+<p>The valuable idea is not Prolog syntax itself. It is the combination of a <strong>reusable derivation rule and a defined policy for invalidating and refreshing dependent answers</strong> when input facts change. Ruby-shaped ZOAT could express that idea without introducing a Prolog runtime or claiming its formal guarantees.</p>
 
-<h3 id="3-new-evidence-changes-the-inference">3. New evidence changes the inference</h3>
+<h3 id="3-shape-a-candidate-in-ruby-notation">3. Shape a candidate in Ruby notation</h3>
 
-<p>A hypothetical corrected report arrives: 119 distinct event IDs were confirmed in the same batch and window, not 117. The current language already provides a correction expression.</p>
-
-<div class="language-ruby highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">correct</span> <span class="ss">:confirmed_count</span><span class="p">,</span>
-  <span class="ss">to: </span><span class="s2">"119 distinct events were confirmed"</span><span class="p">,</span>
-  <span class="ss">reason: :report_correction</span><span class="p">,</span>
-  <span class="ss">source: :batch_report_v2</span>
+<div class="language-ruby highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="c1"># Experimental proposal — not canonical ZOAT.</span>
+<span class="n">infer</span> <span class="ss">:potentially_affected</span><span class="p">,</span>
+  <span class="ss">from: </span><span class="p">[</span><span class="ss">:service_dependencies</span><span class="p">,</span> <span class="ss">:queue_dependency</span><span class="p">],</span>
+  <span class="ss">using: :transitive_dependents</span><span class="p">,</span>
+  <span class="ss">of: :postgresql</span><span class="p">,</span>
+  <span class="ss">refresh: :on_query</span>
 </code></pre></div></div>
 
-<p>The proposed inference contract marks conclusions dependent on the superseded observation as stale. In this example the candidate is explicitly requested again, rather than assuming that a runtime automatically recomputes results.</p>
+<p>The proposed <code class="language-plaintext highlighter-rouge">infer</code> contract is explicit:</p>
 
-<div class="language-ruby highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="c1"># Experimental candidate — explicit recomputation.</span>
-<span class="n">infer</span> <span class="ss">:unconfirmed_count</span><span class="p">,</span>
-  <span class="ss">from: </span><span class="p">[</span><span class="ss">:published_count</span><span class="p">,</span> <span class="ss">:confirmed_count</span><span class="p">],</span>
-  <span class="ss">using: :difference</span>
+<ul>
+  <li>Define a named inference with a bounded, versioned evidence set and a reusable derivation.</li>
+  <li>Follow direct and indirect dependency paths in that set; avoid duplicate results and terminate on cycles.</li>
+  <li>Exclude the starting provider from its own dependent set, even if a cycle exists.</li>
+  <li>If a referenced observation is corrected, mark dependent results stale. A subsequent <code class="language-plaintext highlighter-rouge">infer :potentially_affected</code> requests a fresh result using the same rule and current evidence.</li>
+  <li>Preserve the prior inference and its provenance. A removed result is no longer supported by the current inventory; it is not proof that the service is healthy.</li>
+  <li>If the specified evidence cannot be accessed or reliably represented, leave the inference unresolved. Do not invent dependency paths.</li>
+</ul>
 
-<span class="n">understand</span> <span class="ss">:confirmation_gap</span>
+<p>The initial expected result is eight distinct components: Catalog, Checkout, Notifications, Payments, Pricing, Queue, Reporting and Search.</p>
+
+<h3 id="4-update-the-evidence-not-every-conclusion">4. Update the evidence, not every conclusion</h3>
+
+<p>A corrected inventory identifies Redis as Queue’s actual provider. Use the existing ZOAT correction expression and request the same named inference again.</p>
+
+<div class="language-ruby highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">correct</span> <span class="ss">:queue_dependency</span><span class="p">,</span>
+  <span class="ss">to: </span><span class="s2">"Queue depends on Redis"</span><span class="p">,</span>
+  <span class="ss">reason: :inventory_correction</span><span class="p">,</span>
+  <span class="ss">source: :inventory_v2</span>
+
+<span class="c1"># Experimental: re-query the previously declared inference.</span>
+<span class="n">infer</span> <span class="ss">:potentially_affected</span>
+
+<span class="n">understand</span> <span class="ss">:incident_impact</span>
 
 <span class="n">assess</span> <span class="ss">:understanding</span><span class="p">,</span> <span class="ss">for: :sufficiency</span>
+<span class="n">explain</span> <span class="ss">:understanding</span>
 </code></pre></div></div>
+
+<figure class="mermaid-static">
+  <img src="/assets/generated/mermaid/806d368160fa8af56c57.svg" alt="Mermaid diagram" loading="lazy" decoding="async">
+</figure>
+
+<p>The dashed link is historical evidence, not a current dependency. Gold identifies components still reachable from PostgreSQL in the corrected inventory; gray identifies those whose earlier inferred impact is no longer supported by that graph. Checkout remains because it has another path through Pricing and Catalog.</p>
 
 <table>
   <thead>
     <tr>
-      <th>Observation or inference</th>
-      <th>Before revision</th>
-      <th>After revision</th>
+      <th>Inference result</th>
+      <th>Inventory v1</th>
+      <th>Inventory v2</th>
     </tr>
   </thead>
   <tbody>
     <tr>
-      <td>Published IDs</td>
-      <td>120</td>
-      <td>120</td>
+      <td>Potentially affected components</td>
+      <td>8</td>
+      <td>4</td>
     </tr>
     <tr>
-      <td>Confirmed IDs</td>
-      <td>117</td>
-      <td>119</td>
+      <td>Still supported</td>
+      <td>Catalog, Checkout, Pricing, Search</td>
+      <td>Catalog, Checkout, Pricing, Search</td>
     </tr>
     <tr>
-      <td>Inferred confirmation gap</td>
-      <td>3</td>
-      <td>1</td>
+      <td>Withdrawn after correction</td>
+      <td>—</td>
+      <td>Notifications, Payments, Queue, Reporting</td>
     </tr>
     <tr>
-      <td>Previous inference</td>
-      <td>Current under v1</td>
-      <td>Superseded; retain provenance</td>
+      <td>Known actual failures</td>
+      <td>Not established</td>
+      <td>Still not established</td>
     </tr>
     <tr>
-      <td>Actual processing outcome</td>
-      <td>Unknown</td>
-      <td>Still unknown</td>
+      <td>Evidence changed</td>
+      <td>Initial inventory</td>
+      <td>One corrected relationship</td>
     </tr>
   </tbody>
 </table>
 
-<figure class="mermaid-static">
-  <img src="/assets/generated/mermaid/382b0ebc294f5d307af1.svg" alt="Mermaid diagram" loading="lazy" decoding="async">
-</figure>
+<h3 id="5-assess-the-actual-gain">5. Assess the actual gain</h3>
 
-<p>The first result was not necessarily a mistake given the original inputs. But after the correction it can no longer be presented as the current result. The change illustrates why dependency and revision semantics may matter in an AI-native language.</p>
+<p><strong>One corrected observation changes four derived conclusions, while Checkout’s alternate dependency path preserves its inclusion.</strong> The proposed feature makes this dependency behavior part of an explicitly reusable language construct rather than requiring a fresh derivation description for each inquiry.</p>
 
-<p>Notice the two distinct evolutions: the <strong>understanding</strong> changes from three unconfirmed IDs to one; the <strong>language</strong> may evolve to make the derivation and dependency handling easier to express.</p>
+<table>
+  <thead>
+    <tr>
+      <th>Comparison</th>
+      <th>Current inquiry</th>
+      <th>Proposed inference</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Express the derivation</td>
+      <td>Describe dependency traversal in the inquiry or use Ruby</td>
+      <td>Declare one named rule</td>
+    </tr>
+    <tr>
+      <td>Handle a correction</td>
+      <td>Request renewed analysis and check previous conclusions</td>
+      <td>Invalidate the dependent inference; re-query the same rule</td>
+    </tr>
+    <tr>
+      <td>Preserve alternate paths</td>
+      <td>Explicitly investigate remaining evidence</td>
+      <td>Part of the transitive rule’s proposed contract</td>
+    </tr>
+    <tr>
+      <td>Reuse in later reports</td>
+      <td>Re-express or refer to the earlier reasoning</td>
+      <td>Reference a named, versioned result</td>
+    </tr>
+  </tbody>
+</table>
+
+<p>A separate, small fixed-point graph calculation reproduced both sets (8 before; 4 after), retained Checkout via its alternate route, and checked duplicate edges, a cycle and an unrelated dependency. This is evidence for the example’s expected semantics, not an execution of ZOAT, Prolog or a performance benchmark. The candidate still needs a Ruby parser check, a bounded ZOAT semantic trial, compatibility review and exact-revision approval. Without a reliable evaluator, it remains conversational notation.</p>
+
+<p>The language’s gain is compositional expressiveness and explicit update semantics, not a claim of faster computation or greater accuracy than an equivalent Ruby implementation. If a native Ruby graph traversal with existing ZOAT expressions proves equally adequate in the intended workflow, the Evolving Loop should reuse that approach.</p>
 
 <h2 id="from-proposal-to-incorporation">From proposal to incorporation</h2>
 
-<p>The example <code class="language-plaintext highlighter-rouge">infer</code> above is <strong>not newly incorporated grammar</strong>. Its proposal needs a stable ID and revision, a source-backed need, alternatives, a semantic contract, positive and negative cases, compatibility analysis and acceptance criteria.</p>
+<p>The incremental <code class="language-plaintext highlighter-rouge">infer</code> example above is <strong>not newly incorporated grammar</strong>. Its proposal needs a stable ID and revision, a source-backed need, alternatives, a semantic contract, positive and negative cases, compatibility analysis and acceptance criteria.</p>
 
 <p>An example of an illustrative proposal record:</p>
 
@@ -417,7 +523,7 @@
     <tr>
       <td>ID / revision</td>
       <td>
-<code class="language-plaintext highlighter-rouge">inference_001</code> / <code class="language-plaintext highlighter-rouge">1</code>
+<code class="language-plaintext highlighter-rouge">incremental_inference_001</code> / <code class="language-plaintext highlighter-rouge">1</code>
 </td>
     </tr>
     <tr>
@@ -427,15 +533,16 @@
     <tr>
       <td>Candidate</td>
       <td>
-<code class="language-plaintext highlighter-rouge">infer</code> with named input references and recorded dependencies</td>
+<code class="language-plaintext highlighter-rouge">infer</code> with a named recursive rule, explicit input references and <code class="language-plaintext highlighter-rouge">refresh: :on_query</code>
+</td>
     </tr>
     <tr>
       <td>Expected behavior</td>
-      <td>Produce a qualified derivation or retain uncertainty</td>
+      <td>Derive a deduplicated transitive dependent set or retain uncertainty if evidence is unavailable</td>
     </tr>
     <tr>
       <td>Revision rule</td>
-      <td>Mark dependent results stale after corrected evidence; recompute explicitly</td>
+      <td>Mark dependent results stale after <code class="language-plaintext highlighter-rouge">correct</code>; reevaluate the same rule when re-queried, retaining prior provenance</td>
     </tr>
     <tr>
       <td>Compatibility</td>
@@ -443,25 +550,25 @@
     </tr>
     <tr>
       <td>Status</td>
-      <td>Illustrative proposal; checks and incorporation not performed</td>
+      <td>Illustrative proposal; independent reference graph checks passed, candidate/runtime checks and incorporation not performed</td>
     </tr>
   </tbody>
 </table>
 
-<p>Before approving it, a maintainer should test input ordering, matched batch scope, missing evidence, repeated references and superseded dependencies. Compare with the baseline workflow. If the existing language is sufficient, reject or defer the proposal.</p>
+<p>Before approving it, a maintainer should test dependency direction, cycle termination, duplicate paths, alternative-path preservation, missing or conflicting evidence, stale-result handling and scope. Compare with the baseline workflow and the independent graph calculation. If the existing language is sufficient, reject or defer the proposal.</p>
 
 <p>The module provides an explicit interface to make that process practical. Substitute the actual ID and revision returned by your proposal session for these illustrative identifiers:</p>
 
-<div class="language-ruby highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">evolve</span> <span class="ss">:zoat</span><span class="p">,</span> <span class="ss">action: :review</span><span class="p">,</span> <span class="ss">proposal: :inference_001</span>
-<span class="n">evolve</span> <span class="ss">:zoat</span><span class="p">,</span> <span class="ss">action: :trial</span><span class="p">,</span> <span class="ss">proposal: :inference_001</span><span class="p">,</span> <span class="ss">revision: </span><span class="mi">1</span>
-<span class="n">evolve</span> <span class="ss">:zoat</span><span class="p">,</span> <span class="ss">action: :export</span><span class="p">,</span> <span class="ss">proposal: :inference_001</span>
+<div class="language-ruby highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">evolve</span> <span class="ss">:zoat</span><span class="p">,</span> <span class="ss">action: :review</span><span class="p">,</span> <span class="ss">proposal: :incremental_inference_001</span>
+<span class="n">evolve</span> <span class="ss">:zoat</span><span class="p">,</span> <span class="ss">action: :trial</span><span class="p">,</span> <span class="ss">proposal: :incremental_inference_001</span><span class="p">,</span> <span class="ss">revision: </span><span class="mi">1</span>
+<span class="n">evolve</span> <span class="ss">:zoat</span><span class="p">,</span> <span class="ss">action: :export</span><span class="p">,</span> <span class="ss">proposal: :incremental_inference_001</span>
 </code></pre></div></div>
 
 <p>After the exact candidate has passed applicable checks, an authorized maintainer can approve and request incorporation:</p>
 
 <div class="language-ruby highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">evolve</span> <span class="ss">:zoat</span><span class="p">,</span>
   <span class="ss">action: :incorporate</span><span class="p">,</span>
-  <span class="ss">proposal: :inference_001</span><span class="p">,</span>
+  <span class="ss">proposal: :incremental_inference_001</span><span class="p">,</span>
   <span class="ss">revision: </span><span class="mi">1</span>
 </code></pre></div></div>
 
@@ -523,7 +630,7 @@
 <a href="https://docs.ruby-lang.org/en/3.3/" target="_blank" rel="noopener noreferrer">Ruby documentation</a> and <a href="https://hexdocs.pm/elixir/Kernel.html#%7C%3E/2" target="_blank" rel="noopener noreferrer">Elixir pipe operator</a>.</li>
   <li>Microsoft Learn, <a href="https://learn.microsoft.com/en-us/dotnet/fsharp/language-reference/functions/" target="_blank" rel="noopener noreferrer">F# function composition and pipelines</a>.</li>
   <li>
-<a href="https://www.swi-prolog.org/pldoc/man?section=tabling" target="_blank" rel="noopener noreferrer">SWI-Prolog documentation — tabling</a> and <a href="https://souffle-lang.org/docs/datalog/" target="_blank" rel="noopener noreferrer">Soufflé — Datalog</a>.</li>
+<a href="https://www.swi-prolog.org/pldoc/man?section=tabling-incremental" target="_blank" rel="noopener noreferrer">SWI-Prolog documentation — incremental tabling</a> and <a href="https://souffle-lang.org/docs/datalog/" target="_blank" rel="noopener noreferrer">Soufflé — Datalog</a>.</li>
   <li>Eiffel Software, <a href="https://www.eiffel.com/values/design-by-contract/introduction/" target="_blank" rel="noopener noreferrer">Design by Contract</a>; <a href="https://www.erlang.org/doc/system/design_principles.html" target="_blank" rel="noopener noreferrer">Erlang/OTP design principles</a>; Neo4j, <a href="https://neo4j.com/docs/cypher-manual/current/patterns/" target="_blank" rel="noopener noreferrer">Cypher graph patterns</a>.</li>
   <li>
 <a href="https://github.com/enogrob/project-zoat/blob/main/.skills/zoat-visual-infograph/references/README.md" target="_blank" rel="noopener noreferrer">ZOAT Visual Infograph reference catalog</a>: cover-project-zoat and context-semantic-continuity inspired the visual treatment; the official ZOAT logo was supplied as a brand reference.</li>
