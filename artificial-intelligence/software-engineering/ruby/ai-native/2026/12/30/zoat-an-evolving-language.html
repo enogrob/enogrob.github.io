@@ -411,7 +411,7 @@
 
 <h3 id="4-try-the-flow--walk-through-nature">4. Try the flow — WALK THROUGH NATURE</h3>
 
-<p>This complete setup loads the inquiry and visual guidance and declares the reference collection, but deliberately stops before requesting an infographic. The first experiment is still the textual traversal and explanation; the visual skill and reference source are prepared for a later, separate rendering step.</p>
+<p>This complete example connects the full HOLOFLUX walk, sufficiency assessment and infographic explanation. The walk requests an ordered inquiry with nature examples, relationships and synthesis; the final explication explicitly preserves those elements in the visual result.</p>
 
 <div class="language-ruby highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">source</span> <span class="ss">:project_zoat</span><span class="p">,</span>
   <span class="ss">uri: </span><span class="s2">"https://github.com/enogrob/project-zoat"</span><span class="p">,</span>
@@ -425,18 +425,25 @@
 <span class="n">source</span> <span class="ss">:visual_reference_directory</span><span class="p">,</span>
   <span class="ss">uri: </span><span class="s2">"https://github.com/enogrob/project-zoat/tree/main/.skills/zoat-visual-infograph/assets/references"</span>
 
-<span class="n">intention</span> <span class="s2">"Discover the archetypes of nature."</span>
+<span class="n">intention</span> <span class="s2">"Walk Through Nature — A HOLOFLUX inquiry into nature."</span>
 
 <span class="n">walk</span> <span class="ss">:holoflux</span><span class="p">,</span>
   <span class="ss">through: :nature</span><span class="p">,</span>
   <span class="ss">path: :complete</span><span class="p">,</span>
-  <span class="ss">with: </span><span class="p">[</span><span class="ss">:names</span><span class="p">,</span> <span class="ss">:description</span><span class="p">]</span>
+  <span class="ss">with: </span><span class="p">[</span><span class="ss">:order</span><span class="p">,</span> <span class="ss">:inquire</span><span class="p">,</span> <span class="ss">:nature_example</span><span class="p">,</span> <span class="ss">:relationships</span><span class="p">,</span> <span class="ss">:synthesis</span><span class="p">]</span>
 
-<span class="n">assess</span> <span class="ss">:understanding</span><span class="p">,</span> <span class="ss">for: :purpose</span>
-<span class="n">explain</span> <span class="ss">:understanding</span>
+<span class="n">assess</span> <span class="ss">:understanding</span><span class="p">,</span> <span class="ss">for: :sufficiency</span>
+
+<span class="n">explain</span> <span class="ss">:understanding</span><span class="p">,</span> <span class="ss">as: :infograph</span> <span class="k">do</span>
+  <span class="n">preserve</span> <span class="ss">:order</span>
+  <span class="n">preserve</span> <span class="ss">:inquire</span>
+  <span class="n">preserve</span> <span class="ss">:nature_example</span>
+  <span class="n">preserve</span> <span class="ss">:relationships</span>
+  <span class="n">preserve</span> <span class="ss">:synthesis</span>
+<span class="k">end</span>
 </code></pre></div></div>
 
-<p>The <code class="language-plaintext highlighter-rouge">walk</code> form is an experimental conversational interface described by the project guidance; it is not canonical executable Ruby. The HOLOFLUX contract describes one evolving understanding across selected inquiries. The assessment and explanation examine and present that accumulated understanding after the walk. Loading <code class="language-plaintext highlighter-rouge">zoat_visual_infograph</code> and declaring the reference directory prepares the visual guidance and its reference collection, but does not itself request or generate an infographic. No emoticons, illustrations or infographic are requested in this first experiment. A later visual step can consume the explained understanding and inspect selected reference images before rendering.</p>
+<p>This is the complete visual workflow: the walk gathers and organizes the inquiry; assessment evaluates whether the resulting understanding is sufficient; the final explanation requests an infographic and names the content that must remain visible. The visual skill and reference directory are loaded before the walk so the host can use the project’s visual guidance and reference collection. The notation expresses the intended workflow; actual skill resolution, reference inspection and image generation remain host-dependent and should be verified in the session.</p>
 
 <h3 id="5-assess-the-actual-gain">5. Assess the actual gain</h3>
 
