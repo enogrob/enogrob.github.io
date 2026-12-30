@@ -413,6 +413,8 @@
 
 <p>Instead of merely proposing a keyword, let’s try it in an actual conversational task. First, express the desired visual outcome using the project’s existing skills and the experimental <code class="language-plaintext highlighter-rouge">walk</code> notation:</p>
 
+<p><strong>Part 1 — Load ZOAT and HOLOFLUX</strong></p>
+
 <div class="language-ruby highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">source</span> <span class="ss">:project_zoat</span><span class="p">,</span>
   <span class="ss">uri: </span><span class="s2">"https://github.com/enogrob/project-zoat"</span><span class="p">,</span>
   <span class="ss">ref: </span><span class="s2">"main"</span><span class="p">,</span>
@@ -420,7 +422,11 @@
 
 <span class="n">apply_skill</span> <span class="ss">:zoat_lang_iop</span><span class="p">,</span> <span class="ss">from: :project_zoat</span>
 <span class="n">apply_skill</span> <span class="ss">:zoat_holoflux</span><span class="p">,</span> <span class="ss">from: :project_zoat</span>
-<span class="n">apply_skill</span> <span class="ss">:zoat_visual_infograph</span><span class="p">,</span> <span class="ss">from: :project_zoat</span>
+</code></pre></div></div>
+
+<p><strong>Part 2 — Load visual guidance and reference collection</strong></p>
+
+<div class="language-ruby highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">apply_skill</span> <span class="ss">:zoat_visual_infograph</span><span class="p">,</span> <span class="ss">from: :project_zoat</span>
 
 <span class="c1"># Visual reference collection. Resolve the directory in the project source.</span>
 <span class="n">source</span> <span class="ss">:visual_reference_directory</span><span class="p">,</span>
@@ -433,8 +439,11 @@
 <span class="c1"># Transfer visual grammar and hierarchy only. Exclude reference subjects,</span>
 <span class="c1"># titles, logos and distinctive layouts. If inspection or delivery is unavailable,</span>
 <span class="c1"># report the limitation and stop the reference-grounded generation.</span>
+</code></pre></div></div>
 
-<span class="n">intention</span> <span class="s2">"Discover the archetypes of nature
+<p><strong>Part 3 — Set the intention and request the nature walk</strong></p>
+
+<div class="language-ruby highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">intention</span> <span class="s2">"Discover the archetypes of nature
   through the complete HOLOFLUX movement"</span>
 
 <span class="n">walk</span> <span class="ss">:holoflux</span><span class="p">,</span>
