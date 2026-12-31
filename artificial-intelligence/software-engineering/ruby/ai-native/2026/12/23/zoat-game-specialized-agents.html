@@ -430,6 +430,7 @@
     const checkIcon = icon('<path d="m5 12 4 4L19 6"/>');
     const chatIcon = icon('<path d="M21 11.5a8.5 8.5 0 0 1-8.5 8.5H5l1.6-3.4A8.5 8.5 0 1 1 21 11.5Z"/>');
 
+    let chatTab;
     document.querySelectorAll("pre").forEach((pre) => {
       const code = pre.querySelector("code");
       if (!code) return;
@@ -470,6 +471,23 @@
       const chatUrl = new URL("https://chatgpt.com/");
       chatUrl.searchParams.set("q", code.textContent);
       chatLink.href = chatUrl.toString();
+      chatLink.addEventListener("click", (event) => {
+        if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey || event.button !== 0) return;
+        event.preventDefault();
+        try {
+          if (chatTab && !chatTab.closed) {
+            chatTab.location.href = chatUrl.toString();
+          } else {
+            chatTab = window.open(chatUrl.toString(), "zoat_blog_chatgpt");
+          }
+          if (chatTab) {
+            try { chatTab.opener = null; } catch (_) { /* Browser isolation may block access. */ }
+            chatTab.focus();
+          }
+        } catch (_) {
+          chatTab = window.open(chatUrl.toString(), "zoat_blog_chatgpt");
+        }
+      });
 
       actions.append(copyButton, chatLink);
       pre.classList.add("has-code-actions");
