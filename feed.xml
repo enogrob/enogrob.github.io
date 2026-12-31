@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="4.3.4">Jekyll</generator><link href="https://enogrob.github.io/feed.xml" rel="self" type="application/atom+xml" /><link href="https://enogrob.github.io/" rel="alternate" type="text/html" /><updated>2026-12-30T23:58:53+00:00</updated><id>https://enogrob.github.io/feed.xml</id><title type="html">enogrob - Roberto Nogueira’s blog</title><subtitle>Software/Telecommunications Engineer</subtitle><entry xml:lang="en"><title type="html">ZOAT — An Evolving Language</title><link href="https://enogrob.github.io/artificial-intelligence/software-engineering/ruby/ai-native/2026/12/30/zoat-an-evolving-language.html" rel="alternate" type="text/html" title="ZOAT — An Evolving Language" /><published>2026-12-30T07:00:00+00:00</published><updated>2026-12-30T07:00:00+00:00</updated><id>https://enogrob.github.io/artificial-intelligence/software-engineering/ruby/ai-native/2026/12/30/zoat-an-evolving-language</id><content type="html" xml:base="https://enogrob.github.io/artificial-intelligence/software-engineering/ruby/ai-native/2026/12/30/zoat-an-evolving-language.html"><![CDATA[<figure class="post-figure" style="margin: 1.5rem 0;">
+<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="4.3.4">Jekyll</generator><link href="https://enogrob.github.io/feed.xml" rel="self" type="application/atom+xml" /><link href="https://enogrob.github.io/" rel="alternate" type="text/html" /><updated>2026-12-31T06:47:25+00:00</updated><id>https://enogrob.github.io/feed.xml</id><title type="html">enogrob - Roberto Nogueira’s blog</title><subtitle>Software/Telecommunications Engineer</subtitle><entry xml:lang="en"><title type="html">ZOAT — An Evolving Language</title><link href="https://enogrob.github.io/artificial-intelligence/software-engineering/ruby/ai-native/2026/12/30/zoat-an-evolving-language.html" rel="alternate" type="text/html" title="ZOAT — An Evolving Language" /><published>2026-12-30T07:00:00+00:00</published><updated>2026-12-30T07:00:00+00:00</updated><id>https://enogrob.github.io/artificial-intelligence/software-engineering/ruby/ai-native/2026/12/30/zoat-an-evolving-language</id><content type="html" xml:base="https://enogrob.github.io/artificial-intelligence/software-engineering/ruby/ai-native/2026/12/30/zoat-an-evolving-language.html"><![CDATA[<figure class="post-figure" style="margin: 1.5rem 0;">
   <a href="https://github.com/enogrob/project-zoat#language-evolution-module">
     <img src="/assets/images/posts/zoat-an-evolving-language/cover.webp" alt="ZOAT Evolves, with ZOAT in crystalline spectrum colors and Evolves in deep navy. Python, Elixir, Prolog, Haskell, Rust, Go, F#, Smalltalk and Lisp join a luminous infinity motif in a colorful flux toward a central Ruby gemstone representing Ruby-shaped notation. The flux continues toward and envelops the luminous green ZOAT sphere; a golden Evolving Loop represents feedback." loading="eager" style="width:100%;height:auto;display:block;" />
   </a>
@@ -212,18 +212,7 @@
   <img src="/assets/generated/mermaid/1bb0b20fcb9e2ba966b4.svg" alt="Mermaid diagram" loading="lazy" decoding="async" />
 </figure>
 
-<p><strong>Implicit evolution</strong> starts during an ordinary task when the existing language genuinely limits expressiveness. The assistant proposes a candidate without silently modifying the active vocabulary, and continues the original inquiry where possible.</p>
-
-<p><strong>Explicit evolution</strong> starts with a direct request:</p>
-
-<div class="language-ruby highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">evolve</span> <span class="ss">:zoat</span><span class="p">,</span> <span class="ss">explore: :interactive_traversal</span>
-</code></pre></div></div>
-
-<p>This asks the module to investigate a possible language extension, not to install a traversal engine.</p>
-
-<h2 id="use-case--walking-through-nature">Use case — walking through nature</h2>
-
-<h3 id="zoat-interactive-workflow">ZOAT interactive workflow</h3>
+<p><strong>ZOAT interactive workflow</strong></p>
 
 <p>For a better interactive experience, install the <a href="https://chromewebstore.google.com/detail/chatgpt/hehggadaopoacecdllhhajmbjkdcmajg">ChatGPT Chrome extension</a> and open it alongside this article.</p>
 
@@ -248,6 +237,17 @@
 
 <span class="sr">/zoat enter, silent: false
 </span></code></pre></div></div>
+
+<p><strong>Implicit evolution</strong> starts during an ordinary task when the existing language genuinely limits expressiveness. The assistant proposes a candidate without silently modifying the active vocabulary, and continues the original inquiry where possible.</p>
+
+<p><strong>Explicit evolution</strong> starts with a direct request:</p>
+
+<div class="language-ruby highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">evolve</span> <span class="ss">:zoat</span><span class="p">,</span> <span class="ss">explore: :interactive_traversal</span>
+</code></pre></div></div>
+
+<p>This asks the module to investigate a possible language extension, not to install a traversal engine.</p>
+
+<h2 id="use-case--walking-through-nature">Use case — walking through nature</h2>
 
 <h3 id="an-ordinary-experience-becomes-a-language-discovery">An ordinary experience becomes a language discovery</h3>
 
