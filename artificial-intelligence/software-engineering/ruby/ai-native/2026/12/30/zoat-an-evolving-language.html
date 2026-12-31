@@ -425,7 +425,7 @@
     </tr>
     <tr>
       <td style="text-align: right">with</td>
-      <td>Presentation options, such as names, descriptions, emoticons and illustrations</td>
+      <td>Presentation options, such as names, descriptions, emoticons and illustrations, subject to visual guidance and user preferences</td>
     </tr>
   </tbody>
 </table>
@@ -442,7 +442,7 @@
 
 <h3 id="4-try-the-flow--walk-through-nature">4. Try the flow — WALK THROUGH NATURE</h3>
 
-<p>This complete example connects the full HOLOFLUX walk, sufficiency assessment and infographic explanation. The walk requests an ordered inquiry with nature examples, relationships and synthesis; the final explication explicitly preserves those elements in the visual result.</p>
+<p>This experimental example connects the proposed <code class="language-plaintext highlighter-rouge">walk</code> notation, sufficiency assessment and infographic explanation. The notation remains a proposal and has not been incorporated into canonical ZOAT. The walk requests an ordered inquiry with nature examples, relationships and synthesis; the final explication explicitly preserves those elements in the visual result.</p>
 
 <div class="language-ruby highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">source</span> <span class="ss">:project_zoat</span><span class="p">,</span>
   <span class="ss">uri: </span><span class="s2">"https://github.com/enogrob/project-zoat"</span><span class="p">,</span>
@@ -461,9 +461,9 @@
 <span class="n">walk</span> <span class="ss">:holoflux</span><span class="p">,</span>
   <span class="ss">through: :nature</span><span class="p">,</span>
   <span class="ss">path: :complete</span><span class="p">,</span>
+  <span class="ss">mode: :infograph</span><span class="p">,</span>
   <span class="ss">with: </span><span class="p">[</span><span class="ss">:order</span><span class="p">,</span> <span class="ss">:inquire</span><span class="p">]</span>
 
-<span class="n">explain</span> <span class="ss">:understanding</span>
 <span class="n">assess</span> <span class="ss">:understanding</span><span class="p">,</span> <span class="ss">for: :sufficiency</span>
 
 <span class="n">explicate</span> <span class="ss">:understanding</span><span class="p">,</span> <span class="ss">as: :infograph</span><span class="p">,</span> <span class="ss">for: :cover</span> <span class="k">do</span>
@@ -497,7 +497,7 @@
 <span class="k">end</span>
 </code></pre></div></div>
 
-<p>This is the complete visual workflow: the walk gathers and organizes the inquiry; assessment evaluates whether the resulting understanding is sufficient; the final explanation requests an infographic and names the content that must remain visible. The visual skill and reference directory are loaded before the walk so the host can use the project’s visual guidance and reference collection. The notation expresses the intended workflow; actual skill resolution, reference inspection and image generation remain host-dependent and should be verified in the session.</p>
+<p>This is the complete visual workflow: the walk gathers and organizes the inquiry; assessment evaluates whether the resulting understanding is sufficient; the final explanation requests an infographic and names the content that must remain visible. The proposed <code class="language-plaintext highlighter-rouge">mode: :infograph</code> identifies the requested presentation. The separate <code class="language-plaintext highlighter-rouge">explicate</code> block specifies the cover format and visual requirements, subject to host capabilities and available visual guidance. The visual skill and reference directory are loaded before the walk so the host can use the project’s visual guidance and reference collection. The notation expresses the intended workflow; actual skill resolution, reference inspection and image generation remain host-dependent and should be verified in the session.</p>
 
 <figure class="post-figure" style="margin: 1.5rem 0;">
   <a href="/assets/images/posts/zoat-an-evolving-language/holoflux-nature-walk.webp">
