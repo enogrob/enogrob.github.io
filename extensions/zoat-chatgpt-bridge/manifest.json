@@ -1,0 +1,35 @@
+{
+  "manifest_version": 3,
+  "name": "ZOAT ChatGPT Bridge",
+  "version": "1.0.0",
+  "description": "Insert blog code into an existing ChatGPT conversation.",
+  "permissions": [],
+  "host_permissions": [
+    "https://chatgpt.com/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://enogrob.github.io/*",
+        "http://localhost/*",
+        "http://127.0.0.1/*"
+      ],
+      "js": [
+        "blog.js"
+      ],
+      "run_at": "document_idle"
+    },
+    {
+      "matches": [
+        "https://chatgpt.com/*"
+      ],
+      "js": [
+        "chatgpt.js"
+      ],
+      "run_at": "document_idle"
+    }
+  ]
+}
