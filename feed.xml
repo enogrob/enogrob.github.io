@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="4.3.4">Jekyll</generator><link href="https://enogrob.github.io/feed.xml" rel="self" type="application/atom+xml" /><link href="https://enogrob.github.io/" rel="alternate" type="text/html" /><updated>2027-01-01T02:47:03+00:00</updated><id>https://enogrob.github.io/feed.xml</id><title type="html">enogrob - Roberto Nogueira’s blog</title><subtitle>Software/Telecommunications Engineer</subtitle><entry xml:lang="en"><title type="html">ZOAT — An Evolving Language</title><link href="https://enogrob.github.io/artificial-intelligence/software-engineering/ruby/ai-native/2026/12/30/zoat-an-evolving-language.html" rel="alternate" type="text/html" title="ZOAT — An Evolving Language" /><published>2026-12-30T07:00:00+00:00</published><updated>2026-12-30T07:00:00+00:00</updated><id>https://enogrob.github.io/artificial-intelligence/software-engineering/ruby/ai-native/2026/12/30/zoat-an-evolving-language</id><content type="html" xml:base="https://enogrob.github.io/artificial-intelligence/software-engineering/ruby/ai-native/2026/12/30/zoat-an-evolving-language.html"><![CDATA[<figure class="post-figure" style="margin: 1.5rem 0;">
+<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="4.3.4">Jekyll</generator><link href="https://enogrob.github.io/feed.xml" rel="self" type="application/atom+xml" /><link href="https://enogrob.github.io/" rel="alternate" type="text/html" /><updated>2027-01-01T12:14:01+00:00</updated><id>https://enogrob.github.io/feed.xml</id><title type="html">enogrob - Roberto Nogueira’s blog</title><subtitle>Software/Telecommunications Engineer</subtitle><entry xml:lang="en"><title type="html">ZOAT — An Evolving Language</title><link href="https://enogrob.github.io/artificial-intelligence/software-engineering/ruby/ai-native/2026/12/30/zoat-an-evolving-language.html" rel="alternate" type="text/html" title="ZOAT — An Evolving Language" /><published>2026-12-30T07:00:00+00:00</published><updated>2026-12-30T07:00:00+00:00</updated><id>https://enogrob.github.io/artificial-intelligence/software-engineering/ruby/ai-native/2026/12/30/zoat-an-evolving-language</id><content type="html" xml:base="https://enogrob.github.io/artificial-intelligence/software-engineering/ruby/ai-native/2026/12/30/zoat-an-evolving-language.html"><![CDATA[<figure class="post-figure" style="margin: 1.5rem 0;">
   <a href="https://github.com/enogrob/project-zoat#language-evolution-module">
     <img src="/assets/images/posts/zoat-an-evolving-language/cover.webp" alt="ZOAT Evolves, with ZOAT in crystalline spectrum colors and Evolves in deep navy. Python, Elixir, Prolog, Haskell, Rust, Go, F#, Smalltalk and Lisp join a luminous infinity motif in a colorful flux toward a central Ruby gemstone representing Ruby-shaped notation. The flux continues toward and envelops the luminous green ZOAT sphere; a golden Evolving Loop represents feedback." loading="eager" style="width:100%;height:auto;display:block;" />
   </a>
@@ -19,6 +19,10 @@
   <p><strong>Key idea</strong></p>
 
   <p>ZOAT is no longer concerned only with evolving understanding. It also provides a governed way to evolve the language we use to express that understanding.</p>
+</blockquote>
+
+<blockquote>
+  <p><strong>Try ZOAT in Chrome</strong> · Install the <a href="https://github.com/enogrob/project-zoat/blob/main/resources/extensions/zoat-chatgpt-bridge/README.md">ZOAT ChatGPT Bridge</a> to send a code block to a regular ChatGPT conversation. Follow the installation guide, authorize the ZOAT blog and project-zoat in Extension options, then reload the tabs. For the best experience, open <a href="https://github.com/enogrob/project-zoat">project-zoat</a> (or this post) and <a href="https://chatgpt.com/">ChatGPT</a> side by side in Chrome split view. Click the ChatGPT icon beside a code block. Review the code first, as an empty composer can submit it automatically.</p>
 </blockquote>
 
 <h2 id="contents">Contents</h2>
@@ -588,6 +592,9 @@
 <h2 id="references">References</h2>
 
 <ul>
+  <li>
+    <p><a href="https://github.com/enogrob/project-zoat/blob/main/resources/extensions/zoat-chatgpt-bridge/README.md">ZOAT ChatGPT Bridge — installation and Chrome split-view guide</a></p>
+  </li>
   <li>Roberto Nogueira, <a href="https://github.com/enogrob/project-zoat#language-evolution-module">ZOAT project — architecture and Language Evolution</a>.</li>
   <li><a href="https://github.com/enogrob/project-zoat/blob/main/docs/zoat-lang-iop-guide.md#language-evolution-module">ZOAT Lang IOP — Interactive Learning Guide</a>.</li>
   <li><a href="https://github.com/enogrob/project-zoat/blob/main/.skills/zoat-lang-iop/language-evolution.zoat">Language Evolution contract</a> and <a href="https://github.com/enogrob/project-zoat/blob/main/examples/language-evolution/proposal-template.md">portable proposal template</a>.</li>
@@ -611,6 +618,10 @@
 <p><strong><a href="https://chatgpt.com/plugins/plugins_6b32b54c1b6481918228bb17287510ea">Open the ZOAT ChatGPT plugin</a></strong></p>
 
 <p>The release reviewed for this article was version 0.3.0. If the plugin is unavailable to your account, use the repository-based workflow below.</p>
+
+<blockquote>
+  <p><strong>Try ZOAT in Chrome</strong> · Install the <a href="https://github.com/enogrob/project-zoat/blob/main/resources/extensions/zoat-chatgpt-bridge/README.md">ZOAT ChatGPT Bridge</a> to send a code block to a regular ChatGPT conversation. Follow the installation guide, authorize the ZOAT blog and project-zoat in Extension options, then reload the tabs. For the best experience, open <a href="https://github.com/enogrob/project-zoat">project-zoat</a> (or this post) and <a href="https://chatgpt.com/">ChatGPT</a> side by side in Chrome split view. Click the ChatGPT icon beside a code block. Review the code first, as an empty composer can submit it automatically.</p>
+</blockquote>
 
 <h2 id="contents">Contents</h2>
 
@@ -1259,9 +1270,18 @@
 <span class="n">present</span> <span class="ss">:final_image</span>
 </code></pre></div>  </div>
 
+  <h2 id="references">References</h2>
+
+  <ul>
+    <li><a href="https://github.com/enogrob/project-zoat/blob/main/resources/extensions/zoat-chatgpt-bridge/README.md">ZOAT ChatGPT Bridge — installation and Chrome split-view guide</a></li>
+  </ul>
 </details>]]></content><author><name></name></author><category term="artificial-intelligence" /><category term="software-engineering" /><category term="ruby" /><category term="ai-native" /><category term="zoat" /><category term="chatgpt" /><category term="plugins" /><category term="intent-oriented-programming" /><category term="ruby" /><category term="holoflux" /><category term="deep-understanding" /><summary type="html"><![CDATA[Explore ZOAT in ChatGPT, its Ruby-shaped intent notation, HOLOFLUX inquiry, and three-layer architecture.]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="https://enogrob.github.io/assets/images/posts/zoat-in-chatgpt/cover.png" /><media:content medium="image" url="https://enogrob.github.io/assets/images/posts/zoat-in-chatgpt/cover.png" xmlns:media="http://search.yahoo.com/mrss/" /></entry><entry xml:lang="en"><title type="html">Infinity in Everyday Life</title><link href="https://enogrob.github.io/knowledge-management/philosophy/2026/12/26/infinity-in-everyday-life.html" rel="alternate" type="text/html" title="Infinity in Everyday Life" /><published>2026-12-26T00:00:00+00:00</published><updated>2026-12-26T00:00:00+00:00</updated><id>https://enogrob.github.io/knowledge-management/philosophy/2026/12/26/infinity-in-everyday-life</id><content type="html" xml:base="https://enogrob.github.io/knowledge-management/philosophy/2026/12/26/infinity-in-everyday-life.html"><![CDATA[<figure>
   <img src="/assets/images/posts/infinity-in-everyday-life/cover.webp" alt="Illustrated portraits of Yukteswar and Kushi alongside a galaxy, a golden spiral, grains and plants." />
 </figure>
+
+<blockquote>
+  <p><strong>Try ZOAT in Chrome</strong> · Install the <a href="https://github.com/enogrob/project-zoat/blob/main/resources/extensions/zoat-chatgpt-bridge/README.md">ZOAT ChatGPT Bridge</a> to send a code block to a regular ChatGPT conversation. Follow the installation guide, authorize the ZOAT blog and project-zoat in Extension options, then reload the tabs. For the best experience, open <a href="https://github.com/enogrob/project-zoat">project-zoat</a> (or this post) and <a href="https://chatgpt.com/">ChatGPT</a> side by side in Chrome split view. Click the ChatGPT icon beside a code block. Review the code first, as an empty composer can submit it automatically.</p>
+</blockquote>
 
 <h2 id="contents">Contents</h2>
 
@@ -1755,6 +1775,10 @@ Ask the host to return only the two matching titles, with title, author, format 
 </figure>
 
 <h2 id="references">References</h2>
+
+<ul>
+  <li><a href="https://github.com/enogrob/project-zoat/blob/main/resources/extensions/zoat-chatgpt-bridge/README.md">ZOAT ChatGPT Bridge — installation and Chrome split-view guide</a></li>
+</ul>
 
 <figure style="display:flex; align-items:flex-start; gap:1rem; margin:0 0 1.5rem;">
   <img src="/assets/images/posts/infinity-in-everyday-life/yukteswar.webp" alt="Cover of A Ciência Sagrada by Swami Sri Yukteswar" style="width:110px; max-width:32%; height:auto; flex-shrink:0;" />
@@ -2501,6 +2525,10 @@ Ask the host to return only the two matching titles, with title, author, format 
 </aside>
 
 <p>Consider a reader exploring <em>Sophie’s World</em>. Instead of asking for a summary, they define a reusable reading skill, start at the beginning of the book, encounter relevant philosophical perspectives, and revisit their own ideas in a journal. They can temporarily invite another thinker into the conversation and then return to their reading position. This is the <a href="#philosophical-journey-lab">philosophical journey lab</a> later in the article: an example of composing a new experience around an intention.</p>
+
+<blockquote>
+  <p><strong>Try ZOAT in Chrome</strong> · Install the <a href="https://github.com/enogrob/project-zoat/blob/main/resources/extensions/zoat-chatgpt-bridge/README.md">ZOAT ChatGPT Bridge</a> to send a code block to a regular ChatGPT conversation. Follow the installation guide, authorize the ZOAT blog and project-zoat in Extension options, then reload the tabs. For the best experience, open <a href="https://github.com/enogrob/project-zoat">project-zoat</a> (or this post) and <a href="https://chatgpt.com/">ChatGPT</a> side by side in Chrome split view. Click the ChatGPT icon beside a code block. Review the code first, as an empty composer can submit it automatically.</p>
+</blockquote>
 
 <h2 id="contents">Contents</h2>
 
@@ -3279,6 +3307,9 @@ Mode: explanatory
 <h2 id="references">References</h2>
 
 <ul>
+  <li>
+    <p><a href="https://github.com/enogrob/project-zoat/blob/main/resources/extensions/zoat-chatgpt-bridge/README.md">ZOAT ChatGPT Bridge — installation and Chrome split-view guide</a></p>
+  </li>
   <li><a href="https://github.com/enogrob/project-zoat">Project ZOAT — public overview</a></li>
   <li><a href="https://en.wikipedia.org/wiki/Draft:ZOAT_(programming_language)">ZOAT (programming language) — Wikipedia draft</a> (submitted for review)</li>
   <li><a href="https://guides.rubyonrails.org/">Rails Guides</a></li>
@@ -3305,6 +3336,10 @@ Mode: explanatory
 <p>The goal is not to replace natural language.</p>
 
 <p>It is to make some of its hidden structure explicit.</p>
+
+<blockquote>
+  <p><strong>Try ZOAT in Chrome</strong> · Install the <a href="https://github.com/enogrob/project-zoat/blob/main/resources/extensions/zoat-chatgpt-bridge/README.md">ZOAT ChatGPT Bridge</a> to send a code block to a regular ChatGPT conversation. Follow the installation guide, authorize the ZOAT blog and project-zoat in Extension options, then reload the tabs. For the best experience, open <a href="https://github.com/enogrob/project-zoat">project-zoat</a> (or this post) and <a href="https://chatgpt.com/">ChatGPT</a> side by side in Chrome split view. Click the ChatGPT icon beside a code block. Review the code first, as an empty composer can submit it automatically.</p>
+</blockquote>
 
 <h2 id="contents">Contents</h2>
 
@@ -4326,6 +4361,9 @@ Mermaid Renderer
 <h2 id="references">References</h2>
 
 <ul>
+  <li>
+    <p><a href="https://github.com/enogrob/project-zoat/blob/main/resources/extensions/zoat-chatgpt-bridge/README.md">ZOAT ChatGPT Bridge — installation and Chrome split-view guide</a></p>
+  </li>
   <li><a href="https://enogrob.github.io/philosophy/consciousness/visual-learning/ruby/2026/09/08/architecture-of-the-mind-krishnamurti.html">Architecture of the Mind: A Visual Model Through Ruby and Systems Thinking</a></li>
   <li><a href="https://www.religion-online.org/book-chapter/chapter-1-the-implicate-or-enfolded-order-a-new-order-for-physics-by-david-bohm/">David Bohm — <em>The Implicate or Enfolded Order: A New Order for Physics</em></a></li>
   <li><a href="https://paricenter.com/our-focus/david-bohm/interview-conducted-by-john-briggs-and-f-david-peat-with-david-bohm/">Pari Center — Interview with David Bohm on the holomovement</a></li>
@@ -4357,6 +4395,10 @@ Mermaid Renderer
 <p><strong>What happens when voice becomes the natural interface for delegating work to AI?</strong></p>
 
 <p>I had already been exploring this possibility in my own software engineering workflow. The recent announcement of OpenAI’s Skydive has made the question even more compelling.</p>
+
+<blockquote>
+  <p><strong>Try ZOAT in Chrome</strong> · Install the <a href="https://github.com/enogrob/project-zoat/blob/main/resources/extensions/zoat-chatgpt-bridge/README.md">ZOAT ChatGPT Bridge</a> to send a code block to a regular ChatGPT conversation. Follow the installation guide, authorize the ZOAT blog and project-zoat in Extension options, then reload the tabs. For the best experience, open <a href="https://github.com/enogrob/project-zoat">project-zoat</a> (or this post) and <a href="https://chatgpt.com/">ChatGPT</a> side by side in Chrome split view. Click the ChatGPT icon beside a code block. Review the code first, as an empty composer can submit it automatically.</p>
+</blockquote>
 
 <h2 id="contents">Contents</h2>
 
@@ -4619,6 +4661,9 @@ Mermaid Renderer
 <h2 id="references">References</h2>
 
 <ul>
+  <li>
+    <p><a href="https://github.com/enogrob/project-zoat/blob/main/resources/extensions/zoat-chatgpt-bridge/README.md">ZOAT ChatGPT Bridge — installation and Chrome split-view guide</a></p>
+  </li>
   <li>OpenAI, <a href="https://openai.com/index/meet-skydive/">Meet Skydive</a>, December 14, 2026, updated December 18. <a href="https://help.openai.com/en/articles/20001745-using-skydive-on-mac-and-windows">Current availability and usage</a>.</li>
   <li>Microsoft, <a href="https://code.visualstudio.com/docs/configure/accessibility/voice">VS Code Voice Support</a>.</li>
   <li>OpenAI, <a href="https://help.openai.com/en/articles/11369540-using-codex-with-your-chatgpt-plan">Using Codex with your ChatGPT plan</a>.</li>
@@ -4634,6 +4679,10 @@ Mermaid Renderer
 <p>Imagine finding that page centuries later. You can read a few lines. You recognize some of the names. The paper is older than anything else in your library, so you place it at the beginning of your history.</p>
 
 <p>What would lead you to suspect that you were reading the end?</p>
+
+<blockquote>
+  <p><strong>Try ZOAT in Chrome</strong> · Install the <a href="https://github.com/enogrob/project-zoat/blob/main/resources/extensions/zoat-chatgpt-bridge/README.md">ZOAT ChatGPT Bridge</a> to send a code block to a regular ChatGPT conversation. Follow the installation guide, authorize the ZOAT blog and project-zoat in Extension options, then reload the tabs. For the best experience, open <a href="https://github.com/enogrob/project-zoat">project-zoat</a> (or this post) and <a href="https://chatgpt.com/">ChatGPT</a> side by side in Chrome split view. Click the ChatGPT icon beside a code block. Review the code first, as an empty composer can submit it automatically.</p>
+</blockquote>
 
 <h2 id="contents">Contents</h2>
 
@@ -4856,6 +4905,12 @@ Mermaid Renderer
   <li>Jiddu Krishnamurti, <a href="https://kfoundation.org/transcript/public-talk-5-paris-14-september-1961/">Fifth Public Talk, Paris, 14 September 1961</a>.</li>
   <li>Dzmitry Bahdanau, Kyunghyun Cho and Yoshua Bengio, <a href="https://arxiv.org/abs/1409.0473"><em>Neural Machine Translation by Jointly Learning to Align and Translate</em></a>, 2014.</li>
   <li>Ashish Vaswani et al., <a href="https://arxiv.org/abs/1706.03762"><em>Attention Is All You Need</em></a>, 2017.</li>
+</ul>
+
+<h2 id="references">References</h2>
+
+<ul>
+  <li><a href="https://github.com/enogrob/project-zoat/blob/main/resources/extensions/zoat-chatgpt-bridge/README.md">ZOAT ChatGPT Bridge — installation and Chrome split-view guide</a></li>
 </ul>]]></content><author><name></name></author><category term="ai-native" /><category term="software-engineering" /><category term="philosophy" /><category term="attention" /><category term="transformers" /><category term="krishnamurti" /><category term="michio-kushi" /><category term="understanding" /><category term="katakamuna" /><category term="civilization" /><summary type="html"><![CDATA[From Michio Kushi’s lost civilization and the spirals of Katakamuna to Krishnamurti and the Transformer, what do we lose when we forget how to look?]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="https://enogrob.github.io/assets/images/posts/attention-is-all-you-need-ai-got-the-message-did-we/01-cover.webp" /><media:content medium="image" url="https://enogrob.github.io/assets/images/posts/attention-is-all-you-need-ai-got-the-message-did-we/01-cover.webp" xmlns:media="http://search.yahoo.com/mrss/" /></entry><entry><title type="html">The Secret of the Sphinx — The Way Back</title><link href="https://enogrob.github.io/knowledge-management/symbolism/visual-learning/2026/12/13/the-secret-of-the-sphinx-the-way-back.html" rel="alternate" type="text/html" title="The Secret of the Sphinx — The Way Back" /><published>2026-12-13T00:00:00+00:00</published><updated>2026-12-13T00:00:00+00:00</updated><id>https://enogrob.github.io/knowledge-management/symbolism/visual-learning/2026/12/13/the-secret-of-the-sphinx-the-way-back</id><content type="html" xml:base="https://enogrob.github.io/knowledge-management/symbolism/visual-learning/2026/12/13/the-secret-of-the-sphinx-the-way-back.html"><![CDATA[<link rel="stylesheet" href="/assets/css/rich-visual.css" />
 
 <link rel="stylesheet" href="/assets/css/semantic-blocks.css" />
@@ -4863,6 +4918,10 @@ Mermaid Renderer
 <figure class="post-figure">
   <a href="/assets/images/posts/the-secret-of-the-sphinx-the-way-back/cover-spectrum.webp"><img src="/assets/images/posts/the-secret-of-the-sphinx-the-way-back/cover-spectrum.webp" alt="The Way Back. Sirius shines in the blue predawn sky above Giza as golden light reaches the horizon. Star-line figures evoke the celestial dog and Osiris–Orion. A traveler and child approach the Sphinx and pyramids along a translucent spectrum network. The green ZOAT emblem and spectrum lettering appear at bottom right." loading="eager" style="width:100%;height:auto;" /></a>
 </figure>
+
+<blockquote>
+  <p><strong>Try ZOAT in Chrome</strong> · Install the <a href="https://github.com/enogrob/project-zoat/blob/main/resources/extensions/zoat-chatgpt-bridge/README.md">ZOAT ChatGPT Bridge</a> to send a code block to a regular ChatGPT conversation. Follow the installation guide, authorize the ZOAT blog and project-zoat in Extension options, then reload the tabs. For the best experience, open <a href="https://github.com/enogrob/project-zoat">project-zoat</a> (or this post) and <a href="https://chatgpt.com/">ChatGPT</a> side by side in Chrome split view. Click the ChatGPT icon beside a code block. Review the code first, as an empty composer can submit it automatically.</p>
+</blockquote>
 
 <h2 id="contents">Contents</h2>
 
@@ -5231,6 +5290,10 @@ Mermaid Renderer
 <p>These Ruby-shaped expressions describe the creative direction interpreted by the language model. The image tool realizes the illustrations. Their relationship can be reviewed against the source and the resulting article.</p>
 
 <h2 id="references">References</h2>
+
+<ul>
+  <li><a href="https://github.com/enogrob/project-zoat/blob/main/resources/extensions/zoat-chatgpt-bridge/README.md">ZOAT ChatGPT Bridge — installation and Chrome split-view guide</a></li>
+</ul>
 
 <h3 id="earlier-essays">Earlier essays</h3>
 
